@@ -54,7 +54,6 @@ export const ZIPS: Record<string, Point & { town: string }> = {
   "02148": { town: "Malden", lat: 42.4291, lng: -71.0603 },
   "02149": { town: "Everett", lat: 42.4058, lng: -71.0544 },
   "02150": { town: "Chelsea", lat: 42.3961, lng: -71.0325 },
-  "02472-": { town: "Watertown", lat: 42.3709, lng: -71.1828 },
 };
 
 export const DEFAULT_CENTER: Point = { lat: 42.3601, lng: -71.0589 };
