@@ -1,0 +1,1129 @@
+[
+  {
+    "id": "st-francis-house",
+    "orgName": "St. Francis House",
+    "orgType": "nonprofit",
+    "name": "St. Francis House",
+    "address": "39 Boylston St",
+    "cities": [
+      "Boston"
+    ],
+    "categories": [
+      "clothing-adult",
+      "clothing-professional"
+    ],
+    "doesNotAccept": [
+      "kids clothing",
+      "costumes",
+      "used socks/underwear"
+    ],
+    "minCondition": "used",
+    "methods": [
+      "drop_off",
+      "free_pickup"
+    ],
+    "phone": "617-542-4211",
+    "email": null,
+    "season": null,
+    "notes": "Reported drop-off Mon/Wed/Thu 8am-2pm",
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.352,
+    "lng": -71.0627,
+    "precision": "address",
+    "hours": [
+      {
+        "day": 1,
+        "opens": "08:00",
+        "closes": "14:00"
+      },
+      {
+        "day": 3,
+        "opens": "08:00",
+        "closes": "14:00"
+      },
+      {
+        "day": 4,
+        "opens": "08:00",
+        "closes": "14:00"
+      }
+    ],
+    "hoursNote": "Drop-off hours as reported; not confirmed."
+  },
+  {
+    "id": "rosie-s-place",
+    "orgName": "Rosie's Place",
+    "orgType": "nonprofit",
+    "name": "Rosie's Place",
+    "address": "889 Harrison Ave",
+    "cities": [
+      "Boston"
+    ],
+    "categories": [
+      "clothing-adult"
+    ],
+    "doesNotAccept": [],
+    "minCondition": "used",
+    "methods": [
+      "appointment"
+    ],
+    "phone": null,
+    "email": null,
+    "season": null,
+    "notes": "Schedule drop-off ahead",
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.3344,
+    "lng": -71.0766,
+    "precision": "address",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "haley-house",
+    "orgName": "Haley House",
+    "orgType": "nonprofit",
+    "name": "Haley House",
+    "address": "23 Dartmouth St",
+    "cities": [
+      "Boston"
+    ],
+    "categories": [
+      "clothing-adult"
+    ],
+    "doesNotAccept": [],
+    "minCondition": "used",
+    "methods": [
+      "drop_off"
+    ],
+    "phone": null,
+    "email": null,
+    "season": null,
+    "notes": "Call ahead for details",
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.346,
+    "lng": -71.0738,
+    "precision": "address",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "pine-street-inn",
+    "orgName": "Pine Street Inn",
+    "orgType": "nonprofit",
+    "name": "Pine Street Inn",
+    "address": null,
+    "cities": [
+      "Boston"
+    ],
+    "categories": [
+      "clothing-adult",
+      "shoes"
+    ],
+    "doesNotAccept": [
+      "used professional clothing"
+    ],
+    "minCondition": "new",
+    "methods": [
+      "appointment"
+    ],
+    "phone": "617-892-9184",
+    "email": "volunteer@pinestreetinn.org",
+    "season": null,
+    "notes": "New adult clothing and shoes only",
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.3425,
+    "lng": -71.065,
+    "precision": "town",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "dress-for-success-boston",
+    "orgName": "Dress for Success Boston",
+    "orgType": "nonprofit",
+    "name": "Dress for Success Boston",
+    "address": "989 Commonwealth Ave",
+    "cities": [
+      "Boston"
+    ],
+    "categories": [
+      "clothing-professional"
+    ],
+    "doesNotAccept": [],
+    "minCondition": "like_new",
+    "methods": [
+      "drop_off"
+    ],
+    "phone": null,
+    "email": null,
+    "season": null,
+    "notes": "Interview-quality suits/dresses",
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.3527,
+    "lng": -71.1196,
+    "precision": "address",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "second-chances-second-chances-bins",
+    "orgName": "Second Chances",
+    "orgType": "nonprofit",
+    "name": "Second Chances bins",
+    "address": null,
+    "cities": [
+      "Arlington",
+      "Boston",
+      "Cambridge",
+      "Somerville",
+      "Medford"
+    ],
+    "categories": [
+      "clothing-adult",
+      "clothing-kids",
+      "shoes",
+      "outerwear",
+      "bags",
+      "athletic-wear"
+    ],
+    "doesNotAccept": [],
+    "minCondition": "used",
+    "methods": [
+      "bin"
+    ],
+    "phone": null,
+    "email": null,
+    "season": null,
+    "notes": "Multiple bin locations - need list",
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.3875,
+    "lng": -71.0995,
+    "precision": "town",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "goodwill-morgan-memorial-goodwill-commonwealth-ave",
+    "orgName": "Goodwill (Morgan Memorial)",
+    "orgType": "nonprofit",
+    "name": "Goodwill - Commonwealth Ave",
+    "address": "965 Commonwealth Ave",
+    "cities": [
+      "Boston"
+    ],
+    "categories": [
+      "clothing-adult",
+      "household"
+    ],
+    "doesNotAccept": [],
+    "minCondition": "used",
+    "methods": [
+      "drop_off"
+    ],
+    "phone": null,
+    "email": null,
+    "season": null,
+    "notes": "Also South Boston store",
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.3524,
+    "lng": -71.1184,
+    "precision": "address",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "city-of-boston-textile-drop-off-bins",
+    "orgName": "City of Boston",
+    "orgType": "government",
+    "name": "Textile drop-off bins",
+    "address": null,
+    "cities": [
+      "Boston"
+    ],
+    "categories": [
+      "textiles-worn",
+      "clothing-adult",
+      "clothing-kids"
+    ],
+    "doesNotAccept": [
+      "wet or soiled items"
+    ],
+    "minCondition": "worn",
+    "methods": [
+      "bin"
+    ],
+    "phone": "311",
+    "email": null,
+    "season": null,
+    "notes": "Accepts torn/stained textiles; some sites closed",
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.3601,
+    "lng": -71.0589,
+    "precision": "town",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "cradles-to-crayons-giving-factory-drop-off-sites",
+    "orgName": "Cradles to Crayons",
+    "orgType": "nonprofit",
+    "name": "Giving Factory + drop-off sites",
+    "address": null,
+    "cities": [
+      "Boston"
+    ],
+    "categories": [
+      "clothing-kids",
+      "baby-gear",
+      "toys",
+      "books-kids"
+    ],
+    "doesNotAccept": [
+      "stuffed animals",
+      "ride-on toys",
+      "play structures"
+    ],
+    "minCondition": "like_new",
+    "methods": [
+      "drop_off",
+      "mail"
+    ],
+    "phone": null,
+    "email": null,
+    "season": null,
+    "notes": "Ages 0-12",
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.3601,
+    "lng": -71.0589,
+    "precision": "town",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "room-to-grow-room-to-grow-boston",
+    "orgName": "Room to Grow",
+    "orgType": "nonprofit",
+    "name": "Room to Grow Boston",
+    "address": null,
+    "cities": [
+      "Boston"
+    ],
+    "categories": [
+      "baby-gear",
+      "clothing-baby"
+    ],
+    "doesNotAccept": [
+      "used car seats",
+      "used bottles",
+      "used stuffed animals",
+      "opened diapers"
+    ],
+    "minCondition": "like_new",
+    "methods": [
+      "appointment",
+      "mail"
+    ],
+    "phone": null,
+    "email": null,
+    "season": null,
+    "notes": "Car seats/bottles/diapers/stuffed animals must be new",
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.3601,
+    "lng": -71.0589,
+    "precision": "town",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "catie-s-closet-catie-s-closet-distribution-center",
+    "orgName": "Catie's Closet",
+    "orgType": "nonprofit",
+    "name": "Catie's Closet Distribution Center",
+    "address": "16 School St",
+    "cities": [
+      "Dracut"
+    ],
+    "categories": [
+      "clothing-kids",
+      "shoes",
+      "toiletries",
+      "school-supplies"
+    ],
+    "doesNotAccept": [],
+    "minCondition": "used",
+    "methods": [
+      "drop_off",
+      "drive"
+    ],
+    "phone": null,
+    "email": null,
+    "season": null,
+    "notes": "Outside core metro; mostly drives",
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.6704,
+    "lng": -71.3023,
+    "precision": "address",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "anton-s-cleaners-coats-for-kids-and-families",
+    "orgName": "Anton's Cleaners / Coats for Kids & Families",
+    "orgType": "nonprofit-partnership",
+    "name": "150+ drop-off sites (Anton's/Jordan's/Rockland Trust)",
+    "address": null,
+    "cities": [
+      "Metro-wide"
+    ],
+    "categories": [
+      "outerwear"
+    ],
+    "doesNotAccept": [
+      "vests",
+      "sweatshirts",
+      "spring coats",
+      "damaged coats"
+    ],
+    "minCondition": "used",
+    "methods": [
+      "drop_off"
+    ],
+    "phone": "978-851-3721",
+    "email": null,
+    "season": {
+      "from": "2026-10-09",
+      "to": "2027-01-09"
+    },
+    "notes": "Seasonal coat drive",
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.3601,
+    "lng": -71.0589,
+    "precision": "region",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "more-than-words-more-than-words-boston",
+    "orgName": "More Than Words",
+    "orgType": "nonprofit",
+    "name": "More Than Words Boston",
+    "address": "242 E Berkeley St",
+    "cities": [
+      "Boston"
+    ],
+    "categories": [
+      "books",
+      "clothing-adult"
+    ],
+    "doesNotAccept": [
+      "encyclopedias",
+      "magazines",
+      "textbooks over ~10 yrs"
+    ],
+    "minCondition": "used",
+    "methods": [
+      "drop_off",
+      "mail"
+    ],
+    "phone": null,
+    "email": null,
+    "season": null,
+    "notes": "Also Waltham store",
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.3446,
+    "lng": -71.0637,
+    "precision": "address",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "big-brother-big-sister-foundation-bbbsf-pickup",
+    "orgName": "Big Brother Big Sister Foundation",
+    "orgType": "nonprofit",
+    "name": "BBBSF pickup",
+    "address": "184 High St 3rd Fl",
+    "cities": [
+      "Boston"
+    ],
+    "categories": [
+      "books",
+      "textbooks",
+      "clothing-adult"
+    ],
+    "doesNotAccept": [
+      "magazines",
+      "catalogs"
+    ],
+    "minCondition": "used",
+    "methods": [
+      "free_pickup",
+      "drop_off"
+    ],
+    "phone": null,
+    "email": null,
+    "season": null,
+    "notes": "Free scheduled home pickup",
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.357,
+    "lng": -71.053,
+    "precision": "address",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "prison-book-program",
+    "orgName": "Prison Book Program",
+    "orgType": "nonprofit",
+    "name": "Prison Book Program",
+    "address": "Hancock St",
+    "cities": [
+      "Quincy"
+    ],
+    "categories": [
+      "books-paperback"
+    ],
+    "doesNotAccept": [
+      "hardcovers",
+      "water-damaged/highlighted books"
+    ],
+    "minCondition": "used",
+    "methods": [
+      "drop_off",
+      "mail"
+    ],
+    "phone": null,
+    "email": null,
+    "season": null,
+    "notes": "Paperbacks only; Media Mail",
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.26,
+    "lng": -71.013,
+    "precision": "town",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "greater-boston-food-bank-gbfb-hub",
+    "orgName": "Greater Boston Food Bank",
+    "orgType": "nonprofit",
+    "name": "GBFB (hub)",
+    "address": null,
+    "cities": [
+      "Boston"
+    ],
+    "categories": [
+      "food-nonperishable"
+    ],
+    "doesNotAccept": [],
+    "minCondition": "new",
+    "methods": [
+      "drive"
+    ],
+    "phone": null,
+    "email": null,
+    "season": null,
+    "notes": "Route donors to partner pantries via Partner Agency Locator",
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.3601,
+    "lng": -71.0589,
+    "precision": "region",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "project-soup-project-soup-pantry",
+    "orgName": "Project SOUP",
+    "orgType": "nonprofit",
+    "name": "Project SOUP pantry",
+    "address": "165 Broadway",
+    "cities": [
+      "Somerville"
+    ],
+    "categories": [
+      "food-nonperishable"
+    ],
+    "doesNotAccept": [],
+    "minCondition": "new",
+    "methods": [
+      "drop_off"
+    ],
+    "phone": null,
+    "email": null,
+    "season": null,
+    "notes": "Via Somerville Homeless Coalition",
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.387,
+    "lng": -71.086,
+    "precision": "address",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "food-for-free",
+    "orgName": "Food For Free",
+    "orgType": "nonprofit",
+    "name": "Food For Free",
+    "address": "11 Inman St",
+    "cities": [
+      "Cambridge"
+    ],
+    "categories": [
+      "food"
+    ],
+    "doesNotAccept": [],
+    "minCondition": "new",
+    "methods": [
+      "drop_off"
+    ],
+    "phone": null,
+    "email": null,
+    "season": null,
+    "notes": "Address from 2021 source",
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.37,
+    "lng": -71.101,
+    "precision": "address",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "east-end-house",
+    "orgName": "East End House",
+    "orgType": "nonprofit",
+    "name": "East End House",
+    "address": "105 Spring St",
+    "cities": [
+      "Cambridge"
+    ],
+    "categories": [
+      "food-nonperishable"
+    ],
+    "doesNotAccept": [],
+    "minCondition": "new",
+    "methods": [
+      "drop_off"
+    ],
+    "phone": null,
+    "email": null,
+    "season": null,
+    "notes": null,
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.37,
+    "lng": -71.08,
+    "precision": "address",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "community-fridge-fridge-in-the-square",
+    "orgName": "Community fridge",
+    "orgType": "mutual-aid",
+    "name": "Fridge in the Square",
+    "address": "45 Mt Auburn St",
+    "cities": [
+      "Cambridge"
+    ],
+    "categories": [
+      "food-fresh",
+      "food-nonperishable"
+    ],
+    "doesNotAccept": [
+      "cooked meals"
+    ],
+    "minCondition": "new",
+    "methods": [
+      "fridge"
+    ],
+    "phone": null,
+    "email": null,
+    "season": null,
+    "notes": "2021 data",
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.372,
+    "lng": -71.118,
+    "precision": "address",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "cambridge-city-growers-coast-fridge",
+    "orgName": "Cambridge City Growers",
+    "orgType": "mutual-aid",
+    "name": "Coast fridge",
+    "address": "5 Callender St",
+    "cities": [
+      "Cambridge"
+    ],
+    "categories": [
+      "food-fresh",
+      "food-nonperishable",
+      "raw-meat-frozen"
+    ],
+    "doesNotAccept": [],
+    "minCondition": "new",
+    "methods": [
+      "fridge"
+    ],
+    "phone": null,
+    "email": null,
+    "season": null,
+    "notes": "Raw meat freezer only; 2021 data",
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.362,
+    "lng": -71.104,
+    "precision": "address",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "community-for-us-by-us-bridge-fridge",
+    "orgName": "Community For Us By Us",
+    "orgType": "mutual-aid",
+    "name": "Bridge Fridge",
+    "address": "157 Windsor St",
+    "cities": [
+      "Cambridge"
+    ],
+    "categories": [
+      "food-fresh",
+      "food-nonperishable"
+    ],
+    "doesNotAccept": [],
+    "minCondition": "new",
+    "methods": [
+      "fridge"
+    ],
+    "phone": null,
+    "email": null,
+    "season": null,
+    "notes": "2021 data",
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.364,
+    "lng": -71.096,
+    "precision": "address",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "somerville-community-fridge-union-square-fridge",
+    "orgName": "Somerville Community Fridge",
+    "orgType": "mutual-aid",
+    "name": "Union Square fridge",
+    "address": "35 Prospect St",
+    "cities": [
+      "Somerville"
+    ],
+    "categories": [
+      "food-fresh",
+      "food-nonperishable"
+    ],
+    "doesNotAccept": [],
+    "minCondition": "new",
+    "methods": [
+      "fridge"
+    ],
+    "phone": null,
+    "email": null,
+    "season": null,
+    "notes": "2021 data",
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.378,
+    "lng": -71.094,
+    "precision": "address",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "somerville-community-fridge-winter-hill-fridge",
+    "orgName": "Somerville Community Fridge",
+    "orgType": "mutual-aid",
+    "name": "Winter Hill fridge",
+    "address": "36 Sewall St",
+    "cities": [
+      "Somerville"
+    ],
+    "categories": [
+      "food-fresh",
+      "food-nonperishable"
+    ],
+    "doesNotAccept": [],
+    "minCondition": "new",
+    "methods": [
+      "fridge"
+    ],
+    "phone": null,
+    "email": null,
+    "season": null,
+    "notes": "2021 data",
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.393,
+    "lng": -71.095,
+    "precision": "address",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "lovin-spoonfuls",
+    "orgName": "Lovin' Spoonfuls",
+    "orgType": "nonprofit",
+    "name": "Lovin' Spoonfuls",
+    "address": null,
+    "cities": [
+      "Statewide"
+    ],
+    "categories": [
+      "food-business-surplus"
+    ],
+    "doesNotAccept": [
+      "individual donations"
+    ],
+    "minCondition": "new",
+    "methods": [
+      "free_pickup"
+    ],
+    "phone": "617-390-4450",
+    "email": "info@lovinspoonfulsinc.org",
+    "season": null,
+    "notes": "Business donors only",
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.3601,
+    "lng": -71.0589,
+    "precision": "region",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "habitat-for-humanity-greater-boston-restore-west-roxbury",
+    "orgName": "Habitat for Humanity Greater Boston",
+    "orgType": "nonprofit",
+    "name": "ReStore West Roxbury",
+    "address": "1580 VFW Pkwy",
+    "cities": [
+      "Boston"
+    ],
+    "categories": [
+      "furniture",
+      "appliances",
+      "building-materials",
+      "household"
+    ],
+    "doesNotAccept": [],
+    "minCondition": "used",
+    "methods": [
+      "drop_off",
+      "free_pickup"
+    ],
+    "phone": null,
+    "email": null,
+    "season": null,
+    "notes": null,
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.277,
+    "lng": -71.162,
+    "precision": "address",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "st-vincent-de-paul-svdp-pickup",
+    "orgName": "St. Vincent de Paul",
+    "orgType": "nonprofit",
+    "name": "SVdP pickup",
+    "address": null,
+    "cities": [
+      "Statewide"
+    ],
+    "categories": [
+      "furniture",
+      "clothing-adult",
+      "household"
+    ],
+    "doesNotAccept": [],
+    "minCondition": "used",
+    "methods": [
+      "free_pickup"
+    ],
+    "phone": "800-675-2882",
+    "email": null,
+    "season": null,
+    "notes": null,
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.3601,
+    "lng": -71.0589,
+    "precision": "region",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "new-life-furniture-bank-of-ma-new-life-furniture-bank",
+    "orgName": "New Life Furniture Bank of MA",
+    "orgType": "nonprofit",
+    "name": "New Life Furniture Bank",
+    "address": null,
+    "cities": [
+      "Metro"
+    ],
+    "categories": [
+      "furniture"
+    ],
+    "doesNotAccept": [],
+    "minCondition": "used",
+    "methods": [
+      "drop_off"
+    ],
+    "phone": null,
+    "email": null,
+    "season": null,
+    "notes": "Basic furniture for families leaving homelessness",
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.3601,
+    "lng": -71.0589,
+    "precision": "region",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "household-goods-recycling-ministry-household-goods",
+    "orgName": "Household Goods Recycling Ministry",
+    "orgType": "nonprofit",
+    "name": "Household Goods",
+    "address": "530 Main St",
+    "cities": [
+      "Acton"
+    ],
+    "categories": [
+      "furniture",
+      "household"
+    ],
+    "doesNotAccept": [],
+    "minCondition": "used",
+    "methods": [
+      "drop_off"
+    ],
+    "phone": "978-635-1763",
+    "email": null,
+    "season": null,
+    "notes": "~20 mi from Boston",
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.467,
+    "lng": -71.43,
+    "precision": "address",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "thrift-shop-of-boston",
+    "orgName": "Thrift Shop of Boston",
+    "orgType": "nonprofit",
+    "name": "Thrift Shop of Boston",
+    "address": null,
+    "cities": [
+      "Roslindale"
+    ],
+    "categories": [
+      "clothing-adult",
+      "small-appliances",
+      "electronics",
+      "furniture",
+      "kitchen",
+      "linens",
+      "instruments",
+      "sporting-goods"
+    ],
+    "doesNotAccept": [],
+    "minCondition": "used",
+    "methods": [
+      "drop_off",
+      "free_pickup"
+    ],
+    "phone": null,
+    "email": null,
+    "season": null,
+    "notes": null,
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.287,
+    "lng": -71.129,
+    "precision": "town",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "resupply",
+    "orgName": "ReSupply",
+    "orgType": "for_profit",
+    "name": "ReSupply",
+    "address": null,
+    "cities": [
+      "Boston"
+    ],
+    "categories": [
+      "furniture",
+      "household"
+    ],
+    "doesNotAccept": [],
+    "minCondition": "used",
+    "methods": [
+      "paid_pickup"
+    ],
+    "phone": null,
+    "email": null,
+    "season": null,
+    "notes": "Paid pickup service routing to charities",
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.3601,
+    "lng": -71.0589,
+    "precision": "region",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "boston-building-resources-reuse-center",
+    "orgName": "Boston Building Resources",
+    "orgType": "nonprofit",
+    "name": "Reuse Center",
+    "address": "100 Terrace St",
+    "cities": [
+      "Boston"
+    ],
+    "categories": [
+      "building-materials"
+    ],
+    "doesNotAccept": [],
+    "minCondition": "used",
+    "methods": [
+      "drop_off",
+      "paid_pickup"
+    ],
+    "phone": "617-442-2262",
+    "email": null,
+    "season": null,
+    "notes": "Roxbury",
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.333,
+    "lng": -71.096,
+    "precision": "address",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "bikes-not-bombs",
+    "orgName": "Bikes Not Bombs",
+    "orgType": "nonprofit",
+    "name": "Bikes Not Bombs",
+    "address": null,
+    "cities": [
+      "Jamaica Plain"
+    ],
+    "categories": [
+      "bicycles"
+    ],
+    "doesNotAccept": [],
+    "minCondition": "used",
+    "methods": [
+      "drop_off",
+      "drive"
+    ],
+    "phone": null,
+    "email": "bikedonations@bikesnotbombs.org",
+    "season": null,
+    "notes": "Suggested $20 donation per bike",
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.31,
+    "lng": -71.11,
+    "precision": "town",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "massachusetts-rehabilitation-commission-requipment",
+    "orgName": "Massachusetts Rehabilitation Commission",
+    "orgType": "government",
+    "name": "REquipment",
+    "address": null,
+    "cities": [
+      "Statewide"
+    ],
+    "categories": [
+      "medical-equipment"
+    ],
+    "doesNotAccept": [],
+    "minCondition": "used",
+    "methods": [
+      "drop_off"
+    ],
+    "phone": null,
+    "email": null,
+    "season": null,
+    "notes": null,
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.3601,
+    "lng": -71.0589,
+    "precision": "region",
+    "hours": [],
+    "hoursNote": null
+  },
+  {
+    "id": "dignity-matters",
+    "orgName": "Dignity Matters",
+    "orgType": "nonprofit",
+    "name": "Dignity Matters",
+    "address": null,
+    "cities": [
+      "Westborough"
+    ],
+    "categories": [
+      "menstrual-products",
+      "underwear-new"
+    ],
+    "doesNotAccept": [],
+    "minCondition": "new",
+    "methods": [
+      "drop_off",
+      "mail"
+    ],
+    "phone": null,
+    "email": null,
+    "season": null,
+    "notes": "Prefers cash gifts",
+    "verified": false,
+    "lastVerified": null,
+    "lat": 42.269,
+    "lng": -71.617,
+    "precision": "town",
+    "hours": [],
+    "hoursNote": null
+  }
+]

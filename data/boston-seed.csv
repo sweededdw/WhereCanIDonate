@@ -1,0 +1,36 @@
+org_name,org_type,location_name,address,city,categories,does_not_accept,min_condition,methods,phone,contact_email,seasonal_window,notes,verified
+St. Francis House,nonprofit,St. Francis House,39 Boylston St,Boston,"clothing-adult;clothing-professional","kids clothing;costumes;used socks/underwear",used,"drop_off;free_pickup",617-542-4211,,,"Reported drop-off Mon/Wed/Thu 8am-2pm",no
+Rosie's Place,nonprofit,Rosie's Place,889 Harrison Ave,Boston,clothing-adult,,used,appointment,,,,Schedule drop-off ahead,no
+Haley House,nonprofit,Haley House,23 Dartmouth St,Boston,clothing-adult,,used,drop_off,,,,Call ahead for details,no
+Pine Street Inn,nonprofit,Pine Street Inn,,Boston,"clothing-adult;shoes","used professional clothing",new,appointment,617-892-9184,volunteer@pinestreetinn.org,,New adult clothing and shoes only,no
+Dress for Success Boston,nonprofit,Dress for Success Boston,989 Commonwealth Ave,Boston,clothing-professional,,like_new,drop_off,,,,Interview-quality suits/dresses,no
+Second Chances,nonprofit,Second Chances bins,,"Arlington;Boston;Cambridge;Somerville;Medford","clothing-adult;clothing-kids;shoes;outerwear;bags;athletic-wear",,used,bin,,,,Multiple bin locations - need list,no
+Goodwill (Morgan Memorial),nonprofit,Goodwill - Commonwealth Ave,965 Commonwealth Ave,Boston,"clothing-adult;household",,used,drop_off,,,,Also South Boston store,no
+City of Boston,government,Textile drop-off bins,,Boston,"textiles-worn;clothing-adult;clothing-kids","wet or soiled items",worn,bin,311,,,Accepts torn/stained textiles; some sites closed,no
+Cradles to Crayons,nonprofit,Giving Factory + drop-off sites,,Boston,"clothing-kids;baby-gear;toys;books-kids","stuffed animals;ride-on toys;play structures",like_new,"drop_off;mail",,,,Ages 0-12,no
+Room to Grow,nonprofit,Room to Grow Boston,,Boston,"baby-gear;clothing-baby","used car seats;used bottles;used stuffed animals;opened diapers",like_new,"appointment;mail",,,,Car seats/bottles/diapers/stuffed animals must be new,no
+Catie's Closet,nonprofit,Catie's Closet Distribution Center,16 School St,Dracut,"clothing-kids;shoes;toiletries;school-supplies",,used,"drop_off;drive",,,,Outside core metro; mostly drives,no
+Anton's Cleaners / Coats for Kids & Families,nonprofit-partnership,150+ drop-off sites (Anton's/Jordan's/Rockland Trust),,Metro-wide,outerwear,"vests;sweatshirts;spring coats;damaged coats",used,drop_off,978-851-3721,,2026-10-09/2027-01-09,Seasonal coat drive,no
+More Than Words,nonprofit,More Than Words Boston,242 E Berkeley St,Boston,"books;clothing-adult","encyclopedias;magazines;textbooks over ~10 yrs",used,"drop_off;mail",,,,Also Waltham store,no
+Big Brother Big Sister Foundation,nonprofit,BBBSF pickup,184 High St 3rd Fl,Boston,"books;textbooks;clothing-adult","magazines;catalogs",used,"free_pickup;drop_off",,,,Free scheduled home pickup,no
+Prison Book Program,nonprofit,Prison Book Program,Hancock St,Quincy,books-paperback,"hardcovers;water-damaged/highlighted books",used,"drop_off;mail",,,,Paperbacks only; Media Mail,no
+Greater Boston Food Bank,nonprofit,GBFB (hub),,Boston,food-nonperishable,,new,drive,,,,Route donors to partner pantries via Partner Agency Locator,no
+Project SOUP,nonprofit,Project SOUP pantry,165 Broadway,Somerville,food-nonperishable,,new,drop_off,,,,Via Somerville Homeless Coalition,no
+Food For Free,nonprofit,Food For Free,11 Inman St,Cambridge,food,,new,drop_off,,,,Address from 2021 source,no
+East End House,nonprofit,East End House,105 Spring St,Cambridge,food-nonperishable,,new,drop_off,,,,,no
+Community fridge,mutual-aid,Fridge in the Square,45 Mt Auburn St,Cambridge,"food-fresh;food-nonperishable",cooked meals,new,fridge,,,,2021 data,no
+Cambridge City Growers,mutual-aid,Coast fridge,5 Callender St,Cambridge,"food-fresh;food-nonperishable;raw-meat-frozen",,new,fridge,,,,Raw meat freezer only; 2021 data,no
+Community For Us By Us,mutual-aid,Bridge Fridge,157 Windsor St,Cambridge,"food-fresh;food-nonperishable",,new,fridge,,,,2021 data,no
+Somerville Community Fridge,mutual-aid,Union Square fridge,35 Prospect St,Somerville,"food-fresh;food-nonperishable",,new,fridge,,,,2021 data,no
+Somerville Community Fridge,mutual-aid,Winter Hill fridge,36 Sewall St,Somerville,"food-fresh;food-nonperishable",,new,fridge,,,,2021 data,no
+Lovin' Spoonfuls,nonprofit,Lovin' Spoonfuls,,Statewide,food-business-surplus,individual donations,new,free_pickup,617-390-4450,info@lovinspoonfulsinc.org,,Business donors only,no
+Habitat for Humanity Greater Boston,nonprofit,ReStore West Roxbury,1580 VFW Pkwy,Boston,"furniture;appliances;building-materials;household",,used,"drop_off;free_pickup",,,,,no
+St. Vincent de Paul,nonprofit,SVdP pickup,,Statewide,"furniture;clothing-adult;household",,used,free_pickup,800-675-2882,,,,no
+New Life Furniture Bank of MA,nonprofit,New Life Furniture Bank,,Metro,furniture,,used,drop_off,,,,Basic furniture for families leaving homelessness,no
+Household Goods Recycling Ministry,nonprofit,Household Goods,530 Main St,Acton,"furniture;household",,used,drop_off,978-635-1763,,,~20 mi from Boston,no
+Thrift Shop of Boston,nonprofit,Thrift Shop of Boston,,Roslindale,"clothing-adult;small-appliances;electronics;furniture;kitchen;linens;instruments;sporting-goods",,used,"drop_off;free_pickup",,,,,no
+ReSupply,for_profit,ReSupply,,Boston,"furniture;household",,used,paid_pickup,,,,Paid pickup service routing to charities,no
+Boston Building Resources,nonprofit,Reuse Center,100 Terrace St,Boston,building-materials,,used,"drop_off;paid_pickup",617-442-2262,,,Roxbury,no
+Bikes Not Bombs,nonprofit,Bikes Not Bombs,,Jamaica Plain,bicycles,,used,"drop_off;drive",,bikedonations@bikesnotbombs.org,,Suggested $20 donation per bike,no
+Massachusetts Rehabilitation Commission,government,REquipment,,Statewide,medical-equipment,,used,drop_off,,,,,no
+Dignity Matters,nonprofit,Dignity Matters,,Westborough,"menstrual-products;underwear-new",,new,"drop_off;mail",,,,Prefers cash gifts,no
