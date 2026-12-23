@@ -3,7 +3,7 @@
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import { useCallback, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { ArrowRight, List, MapPinned, Map as MapIcon, SlidersHorizontal } from "lucide-react";
 import { SearchForm } from "@/components/SearchForm";
 import { useNow } from "@/components/Clock";
@@ -18,6 +18,8 @@ import { CONDITIONS, METHODS, search, type Condition, type Method } from "@/lib/
 import type { Dot, Pin } from "@/components/ResultsMap";
 import { DisposalCard, DisposalLink } from "@/components/NobodyTakesIt";
 import { disposalGuideFor } from "@/data/disposal";
+import { ITEMS } from "@/data/items";
+import { iconsForQuery, placeName, saveRecent, whatLabel } from "@/lib/recent";
 
 const ResultsMap = dynamic(() => import("@/components/ResultsMap").then((m) => m.ResultsMap), {
   ssr: false,
@@ -65,6 +67,21 @@ export function SearchResults() {
     () => search({ q, origin, condition, methods, openNow, now }),
     [q, origin, condition, methods, openNow, now],
   );
+  // Remember this search for the home page's personal folders ("Books, Brighton").
+  const zipCode = zipInfo?.zip ?? "";
+  const zipTown = zipInfo?.town ?? "";
+  useEffect(() => {
+    const parts = q.split(",").map((p) => p.trim()).filter(Boolean);
+    if (!parts.length) return;
+    const params = new URLSearchParams({ q: parts.join(", ") });
+    if (zipCode) params.set("zip", zipCode);
+    saveRecent({
+      what: whatLabel(parts),
+      place: zipTown ? placeName(zipTown) : originKey ? "your area" : "Greater Boston",
+      href: `/search?${params.toString()}`,
+      icons: iconsForQuery(q, ITEMS),
+    });
+  }, [q, zipCode, zipTown, originKey]);
   const nearbyGroups = useMemo(() => groupByOrg(result.nearby), [result.nearby]);
   const regionalGroups = useMemo(() => groupByOrg(result.regional), [result.regional]);
   // Groups that collect exactly this (a hockey charity for "hockey") often have

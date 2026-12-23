@@ -25,10 +25,11 @@ export function DonatingTray() {
   function submit(e: FormEvent) {
     e.preventDefault();
     if (!selected.length) {
-      setError("Pick at least one item first: tap it in the pile or in the list below.");
+      setError("Pick at least one item first: open a category and tap what you’re giving.");
       return;
     }
-    const status = zipStatus(zip);
+    // The ZIP is optional: left empty, /find lists every place by name.
+    const status = zip.trim() ? zipStatus(zip) : "ok";
     if (status !== "ok") {
       setError(
         status === "outside"
@@ -39,8 +40,8 @@ export function DonatingTray() {
       return;
     }
     setError(null);
-    const z = lookupZip(zip)!.zip;
-    router.push(`/find?items=${selected.join(",")}&zip=${z}`);
+    const z = zip.trim() ? lookupZip(zip)!.zip : "";
+    router.push(`/find?items=${selected.join(",")}${z ? `&zip=${z}` : ""}`);
   }
 
   function locate() {
@@ -81,7 +82,7 @@ export function DonatingTray() {
           Donating <span className="tnum text-ink-2">({selected.length})</span>
         </h2>
         {selected.length === 0 ? (
-          <p className="truncate text-sm text-ink-2">Tap items in the pile, or pick them from the list.</p>
+          <p className="truncate text-sm text-ink-2">Open a category above and tap what you’re giving.</p>
         ) : (
           <ul role="list" className="tray-chips" aria-label="Picked items">
             <AnimatePresence initial={false}>
@@ -133,7 +134,7 @@ export function DonatingTray() {
             className="field h-12 pr-12"
             inputMode="text"
             autoComplete="postal-code"
-            placeholder="ZIP code, like 02467"
+            placeholder="ZIP code (optional)"
             value={zip}
             onChange={(e) => {
               setZip(e.target.value);

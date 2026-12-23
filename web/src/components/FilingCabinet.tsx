@@ -2,23 +2,27 @@
 
 // The home page filing cabinet: every page is a file in a drawer. The file
 // facing you is the current one; the rest stand behind it, each showing only
-// its top strip and tab. Scroll, drag, swipe or use the arrow keys to flip
-// through them in an endless loop; pick one and it lifts out of the drawer,
+// its top strip and tab. The arrow buttons or arrow keys flip through them in
+// an endless loop (swiping, dragging and the scroll wheel don't, so the order
+// never spins by accident); pick one and it lifts out of the drawer,
 // grows to fill the screen, and the page opens. Coming back plays it in
 // reverse and leaves the same file in front.
 //
 // Each file is a real link (new tabs, crawlers and screen readers work as
 // normal). The stack's geometry is in globals.css ("Filing cabinet"); this
 // file only moves one number per file (--d) plus hover and lift, with GSAP.
-// The list of files is src/data/cabinet.ts.
+// The list of files is src/data/cabinet.ts. Two of them are personal: once
+// someone has searched, they show that search ("Books, Brighton"); see
+// src/lib/recent.ts.
 
 import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useEffect, useRef, useState, type CSSProperties } from "react";
+import { useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import { gsap } from "gsap";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { CABINET, type CabinetColor, type CabinetFile } from "@/data/cabinet";
+import { readRecent, type RecentSearch } from "@/lib/recent";
 
 const COLORS: Record<CabinetColor, { bg: string; fg: string; sub: string; pill: string; pillFg: string; edge?: boolean }> = {
   navy: { bg: "#002664", fg: "#ffffff", sub: "rgb(255 255 255 / 0.8)", pill: "#ffc233", pillFg: "#000c1f" },
@@ -30,8 +34,6 @@ const COLORS: Record<CabinetColor, { bg: string; fg: string; sub: string; pill: 
 
 const EDGE = "rgb(0 12 31 / 0.1)";
 const STORE = "wcid:cabinet";
-/** Pixels of drag that move one file. */
-const DRAG_PX = 170;
 
 /** Where file i sits for progress p: 0 in front, 1, 2... behind, (-1, 0) leaving. */
 function depthOf(i: number, p: number, n: number) {
@@ -64,10 +66,37 @@ function clearReturn() {
   } catch {}
 }
 
-type Drag = { x: number; y: number; p0: number; axis: "x" | "y" | null; lastV: number; lastPos: number; lastT: number; id: number };
+/** A personal slot's folder, filled in from one of the visitor's searches. */
+function personalFile(base: CabinetFile, r: RecentSearch): CabinetFile {
+  const what = r.what.charAt(0).toUpperCase() + r.what.slice(1);
+  // Their items first, then a box and a pin: never another folder's couch.
+  const stickers = [...r.icons, "package", "round_pushpin"].filter((v, k, a) => a.indexOf(v) === k).slice(0, 3);
+  const around =
+    r.place === "Greater Boston" ? "Places across Greater Boston" : r.place === "your area" ? "Places near you" : `Places in and around ${r.place}`;
+  return {
+    ...base,
+    title: `${what}, ${r.place}`,
+    href: r.href,
+    preview: {
+      heading: `Where to donate ${r.what} in ${r.place}`,
+      line: `Your last search. ${around} that take ${r.what}. Check what each one turns away before you go.`,
+    },
+    art: { tab: r.icons[0] ?? base.art.tab, stickers, stamp: r.place },
+  };
+}
 
 export function FilingCabinet() {
-  const files = CABINET;
+  // Two slots show the visitor's last searches, newest first. They're read
+  // after hydration, so the server and first paint show the default folders.
+  const [recent, setRecent] = useState<RecentSearch[]>([]);
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time read of localStorage after hydration
+    setRecent(readRecent());
+  }, []);
+  const files = useMemo(
+    () => CABINET.map((f) => (f.personal !== undefined && recent[f.personal] ? personalFile(f, recent[f.personal]) : f)),
+    [recent],
+  );
   const n = files.length;
   const router = useRouter();
   const stageRef = useRef<HTMLUListElement>(null);
@@ -83,13 +112,6 @@ export function FilingCabinet() {
     lf: files.map(() => ({ v: 0 })),
     busy: false,
     reduced: false,
-    drag: null as Drag | null,
-    moved: false,
-    wheelAcc: 0,
-    wheelLock: 0,
-    loopSteps: 0,
-    loopDir: 0,
-    lastWheel: 0,
   });
   const [front, setFront] = useState(0);
 
@@ -248,45 +270,12 @@ export function FilingCabinet() {
         );
     }
 
-    // Wheel: one file per notch, eased and snapped. It only takes over once
-    // the whole drawer is on screen, and lets the page scroll on after one
-    // full pass through the files in the same direction.
-    const onWheel = (e: WheelEvent) => {
-      if (e.ctrlKey) return;
-      const delta = Math.abs(e.deltaY) >= Math.abs(e.deltaX) ? e.deltaY : e.deltaX;
-      if (!delta) return;
-      if (s.busy) {
-        e.preventDefault();
-        return;
-      }
-      const now = performance.now();
-      const dir = Math.sign(delta);
-      if (now - s.lastWheel > 1200 || dir !== s.loopDir) {
-        s.loopSteps = 0;
-        s.loopDir = dir;
-        s.wheelAcc = 0;
-      }
-      s.lastWheel = now;
-      const r = stage.getBoundingClientRect();
-      const onScreen = r.top >= -2 && r.bottom <= window.innerHeight + 2;
-      if (!onScreen || s.loopSteps >= n) return;
-      e.preventDefault();
-      s.wheelAcc += delta;
-      if (now < s.wheelLock || Math.abs(s.wheelAcc) < 40) return;
-      s.wheelAcc = 0;
-      s.wheelLock = now + 200;
-      s.loopSteps++;
-      step(dir);
-    };
-    stage.addEventListener("wheel", onWheel, { passive: false });
-
     const hv = s.hv;
     const lf = s.lf;
     return () => {
       cancelAnimationFrame(raf);
       motionQuery.removeEventListener("change", readMotion);
       window.removeEventListener("resize", readVis);
-      stage.removeEventListener("wheel", onWheel);
       gsap.killTweensOf(s);
       hv.forEach((o) => gsap.killTweensOf(o));
       lf.forEach((o) => gsap.killTweensOf(o));
@@ -301,52 +290,6 @@ export function FilingCabinet() {
     const el = fileRefs.current[front];
     if (stage && el && stage.contains(document.activeElement) && document.activeElement !== el) el.focus({ preventScroll: true });
   }, [front]);
-
-  function onPointerDown(e: React.PointerEvent) {
-    const s = st.current;
-    if (s.busy || e.button !== 0) return;
-    gsap.killTweensOf(s);
-    s.moved = false;
-    s.drag = { x: e.clientX, y: e.clientY, p0: s.p, axis: null, lastV: 0, lastPos: 0, lastT: performance.now(), id: e.pointerId };
-  }
-
-  function onPointerMove(e: React.PointerEvent) {
-    const s = st.current;
-    const g = s.drag;
-    if (!g || e.pointerId !== g.id) return;
-    const dx = e.clientX - g.x;
-    const dy = e.clientY - g.y;
-    if (!g.axis) {
-      if (Math.hypot(dx, dy) < 6) return;
-      // Touch: vertical swipes scroll the page (touch-action: pan-y), so only
-      // sideways swipes reach here. Mouse: either direction.
-      g.axis = e.pointerType === "touch" || Math.abs(dx) > Math.abs(dy) ? "x" : "y";
-      s.moved = true;
-      stageRef.current?.setPointerCapture(e.pointerId);
-    }
-    // Drag down or left brings the next file forward.
-    const pos = g.axis === "x" ? -dx : dy;
-    const now = performance.now();
-    g.lastV = (pos - g.lastPos) / Math.max(1, now - g.lastT);
-    g.lastPos = pos;
-    g.lastT = now;
-    s.p = g.p0 + pos / DRAG_PX;
-    paint();
-  }
-
-  function endDrag() {
-    const s = st.current;
-    const g = s.drag;
-    s.drag = null;
-    if (!g || !g.axis) return;
-    // Snap to the nearest file. A short, quick flick still counts as one
-    // file; velocity only counts if the pointer was moving when it let go.
-    const v = performance.now() - g.lastT > 80 ? 0 : g.lastV;
-    const moved = s.p - g.p0;
-    let steps = Math.round(moved);
-    if (steps === 0 && (Math.abs(moved) > 0.15 || Math.abs(v) > 0.3)) steps = Math.sign(moved || v);
-    goTo(Math.round(g.p0) + steps, 0.5);
-  }
 
   function onKeyDown(e: React.KeyboardEvent) {
     const dir = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
@@ -366,7 +309,7 @@ export function FilingCabinet() {
 
   function hover(i: number, on: boolean, e: React.PointerEvent) {
     const s = st.current;
-    if (e.pointerType !== "mouse" || s.reduced || s.busy || (on && s.drag)) return;
+    if (e.pointerType !== "mouse" || s.reduced || s.busy) return;
     gsap.to(s.hv[i], { v: on ? 1 : 0, duration: on ? 0.28 : 0.22, ease: "power2.out", overwrite: true, onUpdate: paint });
   }
 
@@ -376,7 +319,7 @@ export function FilingCabinet() {
         <h2 id="cabinet-title" className="text-3xl font-medium tracking-[-0.03em] sm:text-4xl">
           Everything else on the site
         </h2>
-        <p className="mt-3 text-ink-2">Flip through with a scroll, a swipe or the arrow keys. Pick a file to open it.</p>
+        <p className="mt-3 text-ink-2">Flip through with the arrows. Pick a file to open it.</p>
       </div>
 
       <nav aria-label="Pages on this site" className="mt-6">
@@ -385,23 +328,11 @@ export function FilingCabinet() {
           role="list"
           className="cab-stage"
           onKeyDown={onKeyDown}
-          onPointerDown={onPointerDown}
-          onPointerMove={onPointerMove}
-          onPointerUp={endDrag}
-          onPointerCancel={endDrag}
-          onClickCapture={(e) => {
-            // The click that ends a drag isn't a pick.
-            if (st.current.moved) {
-              e.preventDefault();
-              e.stopPropagation();
-              st.current.moved = false;
-            }
-          }}
         >
           {files.map((f, i) => {
             const c = COLORS[f.color];
             return (
-              <li key={f.href}>
+              <li key={i}>
                 <Link
                   ref={(el) => {
                     fileRefs.current[i] = el;

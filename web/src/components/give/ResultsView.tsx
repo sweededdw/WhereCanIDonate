@@ -6,6 +6,8 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { PlaceResult } from "@/lib/find";
+import { ITEM_BY_ID } from "@/data/items";
+import { placeName, saveRecent, whatLabel } from "@/lib/recent";
 import { PlaceCard } from "./PlaceCard";
 
 const PAGE = 12;
@@ -13,7 +15,7 @@ const PAGE = 12;
 export type OkOutcome = {
   zip: string;
   town: string;
-  origin: { lat: number; lng: number };
+  origin: { lat: number; lng: number } | null;
   itemIds: string[];
   results: PlaceResult[];
   regional: PlaceResult[];
@@ -27,6 +29,20 @@ export function ResultsView({ outcome, initialSaved }: { outcome: OkOutcome; ini
   const [activeId, setActiveId] = useState<string | null>(null);
   const [status, setStatus] = useState("");
   const listRef = useRef<HTMLOListElement>(null);
+
+  // Remember this search for the home page's personal folders ("Books, Brighton").
+  const { zip, town } = outcome;
+  const idsKey = itemIds.join(",");
+  useEffect(() => {
+    const items = idsKey.split(",").map((id) => ITEM_BY_ID.get(id)).filter((i) => !!i);
+    if (!items.length) return;
+    saveRecent({
+      what: whatLabel(items.map((i) => i.name)),
+      place: town ? placeName(town) : "Greater Boston",
+      href: `/find?items=${idsKey}${zip ? `&zip=${zip}` : ""}`,
+      icons: items.map((i) => i.icon).slice(0, 3),
+    });
+  }, [idsKey, zip, town]);
 
   // Mirror saved places into the URL without adding history entries.
   useEffect(() => {

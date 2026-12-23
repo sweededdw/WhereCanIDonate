@@ -96,9 +96,10 @@ export type FindOutcome =
   | { status: "outside-area"; zip: string; itemIds: string[] }
   | {
       status: "ok";
+      /** Empty when no ZIP was given: then every place is listed, by name. */
       zip: string;
       town: string;
-      origin: { lat: number; lng: number };
+      origin: { lat: number; lng: number } | null;
       itemIds: string[];
       /** Places to go to, nearest first, one per organization. */
       results: PlaceResult[];
@@ -124,18 +125,20 @@ export function findPlaces(input: FindInput, places: Place[]): FindOutcome {
   const zip = input.zip.trim();
   const itemIds = input.itemIds.filter((id) => ITEM_BY_ID.has(id));
   if (!itemIds.length) return { status: "no-items", zip };
-  const z = zipStatus(zip);
+  // A ZIP is optional. Without one there are no distances, so places are
+  // listed by name; with one that we can't place, say so.
+  const z = zip ? zipStatus(zip) : "ok";
   if (z === "invalid") return { status: "invalid-zip", zip, itemIds };
   if (z === "outside") return { status: "outside-area", zip, itemIds };
-  const where = lookupZip(zip)!;
-  const origin = { lat: where.lat, lng: where.lng };
+  const where = zip ? lookupZip(zip)! : null;
+  const origin = where ? { lat: where.lat, lng: where.lng } : null;
 
   const matched: { place: Place; acc: Map<string, Acceptance>; miles: number | null }[] = [];
   for (const place of places) {
     const acc = acceptedItems(place);
     if (!itemIds.every((id) => acc.has(id))) continue;
     if (place.season && !seasonStatus(place, input.now)?.active) continue;
-    const miles = place.precision === "region" ? null : milesBetween(origin, place);
+    const miles = place.precision === "region" || !origin ? null : milesBetween(origin, place);
     matched.push({ place, acc, miles });
   }
 
@@ -190,8 +193,8 @@ export function findPlaces(input: FindInput, places: Place[]): FindOutcome {
   const limit = input.limit ?? 60;
   return {
     status: "ok",
-    zip: where.zip,
-    town: where.town,
+    zip: where?.zip ?? "",
+    town: where?.town ?? "",
     origin,
     itemIds,
     results: groups.filter((g) => !g.first.place.precision.startsWith("region")).slice(0, limit).map(toResult),

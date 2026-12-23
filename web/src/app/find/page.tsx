@@ -39,26 +39,28 @@ async function FindContent({ searchParams }: { searchParams: PageProps<"/find">[
   );
 }
 
-const editHref = (ids: string[], zip: string) => {
-  const q = new URLSearchParams();
-  if (ids.length) q.set("items", ids.join(","));
-  if (zip) q.set("zip", zip);
-  return `/?${q.toString().replace(/%2C/g, ",")}#pick`;
-};
+// The front page search: what you're giving, and the ZIP carried over.
+const editHref = () => "/";
 
 function Header({ outcome }: { outcome: FindOutcome }) {
   const ids = outcome.status === "no-items" ? [] : outcome.itemIds;
   const items = ids.map((id) => ITEM_BY_ID.get(id)!);
   return (
     <header className="mb-8">
-      <Link href={editHref(ids, outcome.zip)} className="link-quiet inline-flex items-center gap-1.5 text-sm text-ink-2">
-        <ArrowLeft size={15} aria-hidden /> Change items
+      <Link href={editHref()} className="link-quiet inline-flex items-center gap-1.5 text-sm text-ink-2">
+        <ArrowLeft size={15} aria-hidden /> New search
       </Link>
       <h1 className="page-title mt-4 text-[clamp(2.25rem,1.6rem+2.6vw,3.75rem)]">
         {outcome.status === "ok" ? (
           <>
-            Places near {outcome.town.replace(/\s*\(.*\)$/, "")}{" "}
-            <span className="tnum text-ink-2">{outcome.zip}</span>
+            {outcome.zip ? (
+              <>
+                Places near {outcome.town.replace(/\s*\(.*\)$/, "")}{" "}
+                <span className="tnum text-ink-2">{outcome.zip}</span>
+              </>
+            ) : (
+              "Places in Greater Boston"
+            )}
           </>
         ) : (
           "Find places that take it"
@@ -76,7 +78,7 @@ function Header({ outcome }: { outcome: FindOutcome }) {
               </li>
             ))}
           </ul>
-          <Link href={editHref(ids, outcome.zip)} className="btn btn-soft h-9 px-3 text-sm">
+          <Link href={editHref()} className="btn btn-soft h-9 px-3 text-sm">
             <Pencil aria-hidden /> Edit
           </Link>
         </div>
@@ -105,7 +107,7 @@ function Body({ outcome, saved }: { outcome: FindOutcome; saved: string[] }) {
   if (outcome.status === "no-items") {
     return (
       <Notice title="Pick something to give first">
-        Choose one or more items on the <Link href="/#pick" className="underline underline-offset-4">front page</Link>, then add your ZIP.
+        Search for what you&rsquo;re giving on the <Link href="/" className="underline underline-offset-4">front page</Link>, with your ZIP.
       </Notice>
     );
   }

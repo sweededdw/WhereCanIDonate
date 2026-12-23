@@ -110,11 +110,35 @@ export function NeededList({ entries, topics, zip }: { entries: NeedEntry[]; top
 function NeedCard({ e, place, miles }: { e: NeedEntry; place: NeedEntry["places"][number]; miles: number | null }) {
   const tags = e.items.filter((i) => i.length <= SHORT);
   const lines = e.items.filter((i) => i.length > SHORT);
-  const tag = (t: string) => (
-    <li key={t} className="rounded-full bg-paper-2 px-3 py-1 text-sm first-letter:uppercase">
-      {t}
-    </li>
-  );
+  // Each short item is a toggle: pick the ones you'll buy and bring. Several
+  // can be on at once; the picks gather into a list you can copy for the store.
+  const [picked, setPicked] = useState<string[]>([]);
+  const [copied, setCopied] = useState(false);
+  const flip = (t: string) => {
+    setCopied(false);
+    setPicked((prev) => (prev.includes(t) ? prev.filter((x) => x !== t) : [...prev, t]));
+  };
+  const tag = (t: string) => {
+    const on = picked.includes(t);
+    return (
+      <li key={t}>
+        <button type="button" className="need-pick" aria-pressed={on} onClick={() => flip(t)}>
+          <span className="need-ball" aria-hidden />
+          <span className="inline-block first-letter:uppercase">{t}</span>
+        </button>
+      </li>
+    );
+  };
+  const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
+  async function copyList() {
+    const text = [e.name, ...(place.town ? [place.town] : []), "", ...tags.filter((t) => picked.includes(t)).map((t) => `- ${cap(t)}`)].join("\n");
+    try {
+      await navigator.clipboard.writeText(text);
+      setCopied(true);
+    } catch {
+      setCopied(false);
+    }
+  }
   const where = place.town ?? (place.mapped ? null : "Serves the whole area");
   return (
     <article className="rounded-3xl bg-surface p-5 ring-1 ring-line sm:p-6">
@@ -136,15 +160,31 @@ function NeedCard({ e, place, miles }: { e: NeedEntry; place: NeedEntry["places"
 
       {tags.length > 0 && (
         <>
-          <ul className="mt-4 flex flex-wrap gap-1.5">{tags.slice(0, TAGS_SHOWN).map(tag)}</ul>
+          <ul aria-label="What they need. Pick the ones you can bring." className="mt-4 flex flex-wrap gap-2">{tags.slice(0, TAGS_SHOWN).map(tag)}</ul>
           {tags.length > TAGS_SHOWN && (
             <details className="disclose group/more mt-1.5">
               <summary className="cursor-pointer list-none py-1 text-sm font-medium text-harbor [&::-webkit-details-marker]:hidden">
                 <span className="group-open/more:hidden">Show {tags.length - TAGS_SHOWN} more</span>
                 <span className="hidden group-open/more:inline">Show fewer</span>
               </summary>
-              <ul className="mt-1.5 flex flex-wrap gap-1.5">{tags.slice(TAGS_SHOWN).map(tag)}</ul>
+              <ul className="mt-1.5 flex flex-wrap gap-2">{tags.slice(TAGS_SHOWN).map(tag)}</ul>
             </details>
+          )}
+          {picked.length > 0 && (
+            <div className="need-list mt-3" role="status">
+              <span className="text-sm">
+                <span className="font-medium">Bringing {picked.length}</span>
+                <span className="text-ink-2">: {picked.map(cap).join(", ")}</span>
+              </span>
+              <span className="flex shrink-0 gap-2">
+                <button type="button" className="btn btn-primary h-9 px-3.5 text-sm" onClick={copyList}>
+                  {copied ? "Copied" : "Copy list"}
+                </button>
+                <button type="button" className="btn btn-quiet h-9 px-3 text-sm" onClick={() => { setPicked([]); setCopied(false); }}>
+                  Clear
+                </button>
+              </span>
+            </div>
           )}
         </>
       )}

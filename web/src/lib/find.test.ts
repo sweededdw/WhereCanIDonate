@@ -127,8 +127,20 @@ describe("distance sorting", () => {
 });
 
 describe("invalid ZIPs", () => {
-  test.each(["", "abc", "123", "0246", "Atlantis"])("rejects %j", (zip) => {
+  test.each(["abc", "123", "0246", "Atlantis"])("rejects %j", (zip) => {
     expect(findPlaces({ itemIds: ["t-shirt"], zip, now: NOW }, FIXTURES).status).toBe("invalid-zip");
+  });
+
+  test("no ZIP is fine: every place that takes it, by name, with no distances", () => {
+    const out = findPlaces({ itemIds: ["t-shirt"], zip: "  ", now: NOW }, FIXTURES);
+    expect(out.status).toBe("ok");
+    if (out.status !== "ok") return;
+    expect(out.origin).toBeNull();
+    expect(out.zip).toBe("");
+    expect(out.results.length).toBeGreaterThan(0);
+    expect(out.results.every((r) => r.miles === null)).toBe(true);
+    const names = out.results.map((r) => r.orgName);
+    expect(names).toEqual([...names].sort((a, b) => a.localeCompare(b)));
   });
 
   test("a real ZIP outside Greater Boston is told apart from a typo", () => {

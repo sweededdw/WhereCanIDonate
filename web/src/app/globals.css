@@ -363,6 +363,78 @@ body {
 .chip[aria-pressed="true"]:hover {
   background: var(--color-accent-hover);
 }
+/* Needed now: each item a group asks for is a line on your own shopping list.
+   Not a pill: a squarer key with a ring that fills into a solid black ball
+   when you pick it, on the marigold that marks "selected" across the site. */
+.need-pick {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 2.5rem;
+  padding: 0.4rem 0.85rem 0.4rem 0.7rem;
+  border-radius: 0.7rem;
+  font-size: 0.9375rem;
+  text-align: left;
+  background: var(--color-surface);
+  box-shadow: inset 0 0 0 1px var(--color-line-strong);
+  transition: background-color 150ms, box-shadow 150ms, scale 150ms var(--ease-out);
+}
+.need-pick:hover {
+  box-shadow: inset 0 0 0 1px var(--color-ink-3);
+}
+.need-pick:active {
+  scale: 0.97;
+}
+.need-pick:focus-visible {
+  outline: 2px solid var(--color-harbor);
+  outline-offset: 2px;
+}
+.need-pick[aria-pressed="true"] {
+  background: var(--color-accent-soft);
+  box-shadow: inset 0 0 0 1.5px var(--color-ink);
+  font-weight: 500;
+}
+.need-ball {
+  flex-shrink: 0;
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 999px;
+  box-shadow: inset 0 0 0 2px var(--color-ink-3);
+  transition: background-color 150ms, box-shadow 150ms, scale 220ms var(--ease-out);
+}
+.need-pick[aria-pressed="true"] .need-ball {
+  background: var(--color-ink);
+  box-shadow: none;
+  scale: 1.15;
+}
+@media (prefers-reduced-motion: reduce) {
+  .need-pick,
+  .need-ball {
+    transition: none;
+  }
+}
+/* The picks, gathered under the items, with Copy list and Clear. */
+.need-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding: 0.6rem 0.6rem 0.6rem 0.9rem;
+  border-radius: 0.9rem;
+  background: var(--color-paper);
+}
+
+/* A category button on the front page whose items are open underneath. */
+.cat-chip {
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+.cat-chip[aria-expanded="true"] {
+  background: var(--color-ink);
+  color: var(--color-paper);
+  box-shadow: none;
+}
 
 /* Small "New"-style pill badge. */
 .badge {
