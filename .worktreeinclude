@@ -1,0 +1,7 @@
+# Git-ignored files that Claude Code copies into each new worktree.
+# Same syntax as .gitignore; only files that are also ignored are copied.
+
+# Supabase URL and publishable key for local dev
+web/.env.local
+# Any other local env files, if added later
+web/.env*.local
