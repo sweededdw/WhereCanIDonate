@@ -1,0 +1,985 @@
+[
+ {
+  "org_name": "Beverly Bootstraps Thrift Shop",
+  "org_type": "nonprofit",
+  "mission": "Thrift shop whose proceeds fund Beverly Bootstraps' food pantry and services for neighbors in need.",
+  "website": "https://beverlybootstraps.org",
+  "donation_page_url": "https://beverlybootstrapsthrift.com/guidelines",
+  "phone": "978-921-4710",
+  "email": null,
+  "locations": [
+   {
+    "name": "Beverly Bootstraps Thrift Shop",
+    "street_address": "198 Rantoul St",
+    "city": "Beverly",
+    "zip": "01915",
+    "location_type": "store",
+    "donation_hours": "Mon-Sat 10 AM-4 PM (hours begin May 1, 2026, per beverlybootstraps.org)",
+    "notes": "Shop hours Mon-Fri 9:30-6, Sat 10-5. Closed Dec 24-26 and Dec 31-Jan 1."
+   }
+  ],
+  "accepts": [],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": "Closed Dec 24-26 and Dec 31-Jan 1.",
+  "status": "active",
+  "source_urls": [
+   "https://beverlybootstraps.org/",
+   "https://beverlybootstrapsthrift.com/guidelines"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Donation hours and address read on org page. The accepted/not-accepted list and furniture policy are on beverlybootstrapsthrift.com/guidelines but did not load, so accepts is empty; search snippets say furniture was by appointment (2020, unconfirmed).",
+  "route": "donation"
+ },
+ {
+  "org_name": "Beverly Bootstraps Food Pantry",
+  "org_type": "nonprofit",
+  "mission": "Operates a food pantry and services for Beverly-area residents in need.",
+  "website": "https://beverlybootstraps.org",
+  "donation_page_url": "https://beverlybootstraps.org/food-donations/",
+  "phone": "978-927-1561",
+  "email": "fooddrives@beverlybootstraps.org",
+  "locations": [
+   {
+    "name": "Beverly Bootstraps (main office/pantry)",
+    "street_address": "35 Park St",
+    "city": "Beverly",
+    "zip": "01915",
+    "location_type": "pantry",
+    "donation_hours": "Mon-Thu 10 AM-5 PM; Fri 10 AM-3 PM; fresh produce Mon-Wed 10-5. Can schedule a drop-off time via Calendly on their page.",
+    "notes": "24/7 automated food lockers at 10 Dane St (behind Anchor Bay Church) and outside 35 Park St entrance (client pickup)."
+   },
+   {
+    "name": "Stop & Shop collection box",
+    "street_address": "224 Elliott St",
+    "city": "Beverly",
+    "zip": null,
+    "location_type": "partner_drop_site",
+    "donation_hours": null,
+    "notes": "Community food collection box"
+   },
+   {
+    "name": "Stop & Shop collection box",
+    "street_address": "37 Enon St",
+    "city": "Beverly",
+    "zip": null,
+    "location_type": "partner_drop_site",
+    "donation_hours": null,
+    "notes": "Community food collection box"
+   },
+   {
+    "name": "Shaw's collection box",
+    "street_address": "71 Dodge St",
+    "city": "Beverly",
+    "zip": null,
+    "location_type": "partner_drop_site",
+    "donation_hours": null,
+    "notes": "Community food collection box"
+   },
+   {
+    "name": "Council on Aging collection box",
+    "street_address": "90 Colon St",
+    "city": "Beverly",
+    "zip": null,
+    "location_type": "partner_drop_site",
+    "donation_hours": null,
+    "notes": "Community food collection box"
+   }
+  ],
+  "accepts": [
+   "Non-perishable food",
+   "Toiletries and household cleaning supplies (food drives)",
+   "Fresh produce from gardens and farms"
+  ],
+  "does_not_accept": [],
+  "most_needed": [
+   "See their Top 10 list (not loaded)"
+  ],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off",
+   "appointment",
+   "wishlist_purchase"
+  ],
+  "seasonal_or_urgent_needs": "Closed Dec 24-26 and Dec 31-Jan 1.",
+  "status": "active",
+  "source_urls": [
+   "https://beverlybootstraps.org/",
+   "https://beverlybootstraps.org/food-donations/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Page does not state what food is not accepted or the current top needs (linked list not loaded). Box ZIPs not stated on page.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Marblehead Food Pantry",
+  "org_type": "nonprofit",
+  "mission": "Provides food to Marblehead residents in need, supplied by community donations.",
+  "website": "https://www.marbleheadfoodpantry.org",
+  "donation_page_url": null,
+  "phone": null,
+  "email": "info@marbleheadfoodpantry.org",
+  "locations": [
+   {
+    "name": "Masonic Lodge (donation drop-off)",
+    "street_address": "62 Pleasant St",
+    "city": "Marblehead",
+    "zip": "01945",
+    "location_type": "pantry",
+    "donation_hours": "Tuesdays 9-11 AM",
+    "notes": "Turn down driveway right of the building; sign near walkway."
+   }
+  ],
+  "accepts": [
+   "Non-perishable food",
+   "Paper goods",
+   "Toiletries",
+   "Rice and grains, dry beans, pasta sauce, canned tomatoes, soups, canned tuna/sardines/chicken, cereal, jelly, coffee, shelf-stable milk, cooking oil, flour, sugar, Ensure/Boost, toilet paper, toothpaste, soap, shampoo"
+  ],
+  "does_not_accept": [
+   "Expired, opened or damaged food (Board of Health rule)"
+  ],
+  "most_needed": [
+   "Recently purchased food preferred over closet clean-outs"
+  ],
+  "condition_required": "new",
+  "who_can_donate": null,
+  "methods": [
+   "drop_off",
+   "wishlist_purchase"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://www.marbleheadfoodpantry.org/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Search results showed an older listing at 80 Atlantic Ave; org page now gives 62 Pleasant St for drops. Page mentions 'either location' for checks, second location not named.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Town of Marblehead Swap Shed and Transfer Station",
+  "org_type": "government",
+  "mission": "Volunteer-run swap shed at the town Transfer Station where residents leave usable items for other residents to take free.",
+  "website": "https://marbleheadma.gov/trash-and-recycling/",
+  "donation_page_url": "https://marbleheadma.gov/trash-and-recycling/",
+  "phone": "781-631-4751",
+  "email": null,
+  "locations": [
+   {
+    "name": "Marblehead Transfer Station - Swap Shed",
+    "street_address": "5 Woodfin Terrace",
+    "city": "Marblehead",
+    "zip": "01945",
+    "location_type": "swap_shed",
+    "donation_hours": "Swap Shed: May-Oct every Saturday 9:00-11:30 AM; Nov-Apr first Saturday of the month 9:00-11:30 AM. Transfer Station Mon-Sat 7:30-3:25 (closed 12-1).",
+    "notes": "Resident facility sticker required for vehicle access. Transfer Station also has clothing/item donation containers (CMRK) for charities."
+   }
+  ],
+  "accepts": [
+   "Usable household items for other residents (per Patch: dishes, home goods, kids' bikes)"
+  ],
+  "does_not_accept": [
+   "Clothing",
+   "Computer monitors",
+   "Hazardous materials",
+   "TVs",
+   "Large appliances",
+   "Large furniture"
+  ],
+  "most_needed": [],
+  "condition_required": "gently_used",
+  "who_can_donate": "Marblehead residents with a facility sticker",
+  "methods": [
+   "drop_off",
+   "bin"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://marbleheadma.gov/?p=2058"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Page lists the unacceptable items; the positive accepts list is from a Patch article, not the town page. Town page says CMRK clothing/item containers exist at the Transfer Station but gives no accepted-items detail.",
+  "route": "donation"
+ },
+ {
+  "org_name": "The Salem Pantry",
+  "org_type": "nonprofit",
+  "mission": "Free food pantry and programs for Salem-area households with no income or residency requirements.",
+  "website": "https://www.thesalempantry.org",
+  "donation_page_url": "https://www.thesalempantry.org/donate-food/",
+  "phone": "978-552-3954",
+  "email": null,
+  "locations": [
+   {
+    "name": "The Salem Pantry offices and warehouse",
+    "street_address": "220 Highland Ave",
+    "city": "Salem",
+    "zip": "01970",
+    "location_type": "pantry",
+    "donation_hours": null,
+    "notes": "Drop-off hours not listed; call first. Closed Dec 24 through Jan 2."
+   }
+  ],
+  "accepts": [
+   "Shelf-stable, unopened, within-date food",
+   "Staples: flour, cooking oil, spices",
+   "Low-sodium, low-saturated-fat, low-added-sugar foods",
+   "Diapers, wipes, feminine hygiene products",
+   "Small grocery gift cards ($5-$15)"
+  ],
+  "does_not_accept": [
+   "Refrigerated or frozen items",
+   "Ripped or heavily dented packages",
+   "Unlabeled items"
+  ],
+  "most_needed": [
+   "Holiday meal items (stuffing, gravy, cranberry sauce, baking mixes) in season"
+  ],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off",
+   "wishlist_purchase"
+  ],
+  "seasonal_or_urgent_needs": "Year-end closure Dec 24 - Jan 2.",
+  "status": "active",
+  "source_urls": [
+   "https://www.thesalempantry.org/",
+   "https://www.thesalempantry.org/donate-food/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "No drop-off hours on the page. PEM holiday food drive (Nov-Dec) is an additional seasonal drop site.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Lifebridge Thrift Shop",
+  "org_type": "nonprofit",
+  "mission": "Thrift shop in Salem whose sales fund Lifebridge North Shore programs for people experiencing homelessness.",
+  "website": "https://lifebridgenorthshore.org",
+  "donation_page_url": "https://lifebridgenorthshore.org/locations/lifebridge-thrift-shop/",
+  "phone": "978-745-2459",
+  "email": "donate@lifebridgenorthshore.org",
+  "locations": [
+   {
+    "name": "Lifebridge Thrift Shop",
+    "street_address": "47 Canal St",
+    "city": "Salem",
+    "zip": "01970",
+    "location_type": "store",
+    "donation_hours": "Tue-Sat 10 AM-5 PM; closed Sun and Mon",
+    "notes": "Call ahead around holidays."
+   }
+  ],
+  "accepts": [
+   "Clothing",
+   "Furniture (pickup only, arrange by emailing donate@lifebridgenorthshore.org)",
+   "Electric kitchen appliances",
+   "Full cabinet sets",
+   "Household items",
+   "Books and artwork",
+   "Antiques, heirlooms and collectibles"
+  ],
+  "does_not_accept": [
+   "Children's items"
+  ],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off",
+   "free_pickup"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://lifebridgenorthshore.org/locations/lifebridge-thrift-shop/",
+   "https://www.lifebridgenorthshore.org/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Furniture cannot be dropped off. Older directories listed different hours (e.g., Tue-Fri / Sat 10-12); org page used here.",
+  "route": "donation"
+ },
+ {
+  "org_name": "My Brother's Table",
+  "org_type": "nonprofit",
+  "mission": "Soup kitchen serving free meals in Lynn.",
+  "website": "https://www.mybrotherstable.org",
+  "donation_page_url": null,
+  "phone": "781-595-3224",
+  "email": null,
+  "locations": [
+   {
+    "name": "My Brother's Table",
+    "street_address": "98 Willow St",
+    "city": "Lynn",
+    "zip": "01901",
+    "location_type": "pantry",
+    "donation_hours": "Org page lists general hours Mon-Fri 12-6 PM and Sat-Sun 2-4:30 PM; no separate donation hours, call ahead.",
+    "notes": null
+   }
+  ],
+  "accepts": [
+   "Grocery, big-box, gas, dollar and drug store gift cards",
+   "Shelf-stable juice and milk in small containers",
+   "Individual condiment packets",
+   "Individually wrapped cheese sticks",
+   "Shelf-stable fruit and pudding cups",
+   "Individually portioned snacks and cookies",
+   "Meal replacement bars",
+   "Single-serve creamers",
+   "Travel-size toiletries",
+   "Women's hygiene products",
+   "Toothbrushes, razors, deodorant",
+   "Adult hats and gloves"
+  ],
+  "does_not_accept": [],
+  "most_needed": [
+   "Monetary gifts go furthest (per org)"
+  ],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://www.mybrotherstable.org/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Hours are general org hours, not stated as donation hours. A Patch listing mentions frozen turkey drop-offs at 360 Washington St around Thanksgiving; not confirmed on org site.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Big Blue Bargains Thrift Shop",
+  "org_type": "school",
+  "mission": "Parent-volunteer thrift shop run through Swampscott schools; proceeds go to local school causes.",
+  "website": "https://high.swampscottps.org/big-blue-bargains-thrift-shop/",
+  "donation_page_url": "https://high.swampscottps.org/big-blue-bargains-thrift-shop/",
+  "phone": null,
+  "email": "bigbluebargains@gmail.com",
+  "locations": [
+   {
+    "name": "Big Blue Bargains",
+    "street_address": "155 Norfolk Ave",
+    "city": "Swampscott",
+    "zip": "01907",
+    "location_type": "store",
+    "donation_hours": "Donations only during store hours: Tue 5:30-7 PM; Thu 9:30 AM-12 PM; Sat 9 AM-1 PM",
+    "notes": "Former Clarke School Portables."
+   }
+  ],
+  "accepts": [],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://high.swampscottps.org/big-blue-bargains-thrift-shop/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Page defers accepted-item list to bigbluebargains.org (not read). ZIP 01907 is the Swampscott ZIP, not stated on page.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Anchor Food Pantry",
+  "org_type": "nonprofit",
+  "mission": "Food pantry serving Swampscott and Nahant residents.",
+  "website": "https://anchorfoodpantry.org",
+  "donation_page_url": null,
+  "phone": "781-479-3080",
+  "email": "theanchorfoodpantry@gmail.com",
+  "locations": [
+   {
+    "name": "Anchor Food Pantry",
+    "street_address": "86 Burrill St",
+    "city": "Swampscott",
+    "zip": "01907",
+    "location_type": "pantry",
+    "donation_hours": "Not confirmed. Pantry open Mon 11-1 and Wed 5-7 per org site; news reports say donations Wed 5-6 PM.",
+    "notes": null
+   }
+  ],
+  "accepts": [],
+  "does_not_accept": [],
+  "most_needed": [
+   "Hygiene items (news reports)"
+  ],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://anchorfoodpantry.org/"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Org site lists address and client hours and a PayPal donate button but no in-person donation details; donation hours come from Daily Item/Patch, which conflict (Wed 5-6 vs Mon 10-11 and Wed 5-6).",
+  "route": "donation"
+ },
+ {
+  "org_name": "Middleton Food Pantry",
+  "org_type": "government",
+  "mission": "Town food pantry serving Middleton residents.",
+  "website": "https://middletonma.gov/406/Food-Pantry",
+  "donation_page_url": "https://middletonma.gov/406/Food-Pantry",
+  "phone": "978-766-1402",
+  "email": null,
+  "locations": [
+   {
+    "name": "Middleton Food Pantry",
+    "street_address": "105 South Main St",
+    "city": "Middleton",
+    "zip": "01949",
+    "location_type": "pantry",
+    "donation_hours": "Mon, Wed, Thu 9:30 AM-2:30 PM; Fri 1-3 PM. Leave items on the designated table inside; for large donations call 978-766-1402.",
+    "notes": "Distribution Fridays, Middleton residents only."
+   }
+  ],
+  "accepts": [
+   "Food",
+   "Personal care items",
+   "Grocery store gift cards (drop off at pantry)"
+  ],
+  "does_not_accept": [],
+  "most_needed": [
+   "Family-size cereal",
+   "Coffee",
+   "Crackers",
+   "Individual-size detergent",
+   "Toilet tissue and paper towels",
+   "Peanut butter and jelly",
+   "Rice",
+   "Soup",
+   "Spaghetti sauce",
+   "Tuna fish"
+  ],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off",
+   "appointment"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://middletonma.gov/406/Food-Pantry"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Search snippet gave 38 Maple St, town page gives 105 South Main St; town page used. Page is internally inconsistent on distribution hours (12-1 vs 1-3). Market Basket donation box was mentioned in search, not on the page.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Trinity Thrift Shop (Trinity Episcopal Parish)",
+  "org_type": "faith_based",
+  "mission": "Parish thrift shop in Melrose selling clothing and household items.",
+  "website": "https://trinitymelrose.org/thrift-shop/",
+  "donation_page_url": "https://trinitymelrose.org/thrift-shop/",
+  "phone": "781-665-3890",
+  "email": null,
+  "locations": [
+   {
+    "name": "Trinity Thrift Shop",
+    "street_address": "131 W Emerson St",
+    "city": "Melrose",
+    "zip": "02176",
+    "location_type": "store",
+    "donation_hours": "Leave donations during shop hours: Mon 6:30-8 PM; Tue/Thu 10 AM-12 PM; Sat 9 AM-12 PM",
+    "notes": "Page says donation hours are 'in-flux'; parish office can confirm. Closed Dec 24 through Jan 3."
+   }
+  ],
+  "accepts": [
+   "New or gently used, clean clothing",
+   "Household items",
+   "A small bookcase"
+  ],
+  "does_not_accept": [
+   "TVs, computers, monitors and similar electronics",
+   "Large furniture such as beds or armoires"
+  ],
+  "most_needed": [],
+  "condition_required": "gently_used",
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": "Closed Dec 24 - Jan 3, reopens Jan 4.",
+  "status": "active",
+  "source_urls": [
+   "https://trinitymelrose.org/thrift-shop/",
+   "https://www.trinitymelrose.org/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Donation hours described as in flux.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Citizens Inn Haven from Hunger",
+  "org_type": "nonprofit",
+  "mission": "Operates a food pantry and community meals in Peabody and serves Peabody, Salem and Lynnfield households.",
+  "website": "https://www.citizensinn.org",
+  "donation_page_url": "https://www.citizensinn.org/other-ways-to-give",
+  "phone": "978-531-9775",
+  "email": "info@citizensinn.org",
+  "locations": [
+   {
+    "name": "Citizens Inn office (donation drop-off)",
+    "street_address": "81 Main St",
+    "city": "Peabody",
+    "zip": "01960",
+    "location_type": "pantry",
+    "donation_hours": "During normal business hours; do not leave items outside the office",
+    "notes": " Haven from Hunger pantry/meals are at 71 Wallis St, Peabody."
+   }
+  ],
+  "accepts": [
+   "Non-perishable food",
+   "Hygiene and toiletries",
+   "Diapers (including adult diapers)",
+   "Cleaning supplies",
+   "Socks"
+  ],
+  "does_not_accept": [
+   "Used in-kind items of any kind",
+   "Furniture",
+   "Used bedding (pillows, comforters, sheets)"
+  ],
+  "most_needed": [
+   "Diapers (SNAP does not cover them)",
+   "Food"
+  ],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": "Monthly focus items: diapers Feb and Sep, cleaning supplies Apr, hygiene May, socks Oct; Thanksgiving food drive in Nov.",
+  "status": "active",
+  "source_urls": [
+   "https://www.citizensinn.org/",
+   "https://www.citizensinn.org/other-ways-to-give"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Contact details on the Other Ways to Give page are inconsistent (two emails, two phones); 978-531-9775 / info@citizensinn.org taken from the home page. Peabody ZIP 01960 not on the page.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Zero Waste Melrose Swap Day",
+  "org_type": "nonprofit",
+  "mission": "Community reuse event run by Zero Waste Melrose where residents drop off and take free usable goods.",
+  "website": "https://patch.com/massachusetts/melrose/swap-day-returns-june-7-new-location",
+  "donation_page_url": null,
+  "phone": null,
+  "email": null,
+  "locations": [
+   {
+    "name": "Melrose High School parking lot (Melrose St entrance)",
+    "street_address": null,
+    "city": "Melrose",
+    "zip": "02176",
+    "location_type": "partner_drop_site",
+    "donation_hours": "Event only; 2025 event was Sat June 7, 8 AM-noon",
+    "notes": "Address of high school not stated in the source."
+   }
+  ],
+  "accepts": [
+   "Gently used clothing, shoes, books, bicycles, toys, sports equipment",
+   "Home decor, office supplies",
+   "Small household appliances (hair dryers, blenders, lamps, toasters)"
+  ],
+  "does_not_accept": [
+   "Unsorted boxes",
+   "Pillows, blankets, bedding, stuffed animals (use school textile bins)",
+   "TVs/monitors and electronics with recycling fee",
+   "Large appliances",
+   "Furniture",
+   "Car seats",
+   "Liquids",
+   "Cassettes, VCR tapes, cords"
+  ],
+  "most_needed": [],
+  "condition_required": "working",
+  "who_can_donate": null,
+  "methods": [
+   "event"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://patch.com/massachusetts/melrose/swap-day-returns-june-7-new-location"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Source is a Patch article about the June 2025 event, not the org's own page; the next date was not found. Street address of the high school is from general knowledge, unconfirmed. Same article says textiles go in white recycling bins at Melrose schools.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Stoneham Public Library book donations",
+  "org_type": "library",
+  "mission": "Public library that accepts new and gently used books from residents on set months.",
+  "website": "https://stoneham-ma.gov/314/Reuse-Drop-Off-Items",
+  "donation_page_url": "https://stoneham-ma.gov/314/Reuse-Drop-Off-Items",
+  "phone": null,
+  "email": null,
+  "locations": [
+   {
+    "name": "Stoneham Public Library",
+    "street_address": null,
+    "city": "Stoneham",
+    "zip": "02180",
+    "location_type": "library",
+    "donation_hours": "Book donations accepted in March, June, September and December; ask at main circulation desk",
+    "notes": "Street address not on the town page."
+   }
+  ],
+  "accepts": [
+   "New and gently used books"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": "gently_used",
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": "Collection months: Mar, Jun, Sep, Dec.",
+  "status": "active",
+  "source_urls": [
+   "https://stoneham-ma.gov/314/Reuse-Drop-Off-Items"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Read on the town's Reuse Drop-Off page, not the library's own site; library address from general knowledge. Same town page also lists book bins at Senior Center (136 Elm St) and Stop & Shop (259 Main St), and clothing bins at Town Hall (35 Central St) run by Epilepsy Foundation and Salvation Army (chains, skipped).",
+  "route": "donation"
+ },
+ {
+  "org_name": "First Church Stoneham Food Pantry",
+  "org_type": "faith_based",
+  "mission": "Church-run food pantry for Stoneham residents.",
+  "website": "https://www.firstchurchstoneham.org",
+  "donation_page_url": "https://www.firstchurchstoneham.org/giving",
+  "phone": "781-438-0097",
+  "email": null,
+  "locations": [
+   {
+    "name": "First Church Stoneham",
+    "street_address": "1 Church St",
+    "city": "Stoneham",
+    "zip": "02180",
+    "location_type": "pantry",
+    "donation_hours": "Third-party listing: small drop-offs Mon-Thu starting about 10 AM; use center double blue doors on Church St side",
+    "notes": "Distribution Thursdays 9:30-1 or by appointment per directories."
+   }
+  ],
+  "accepts": [
+   "Non-perishable, non-expired food",
+   "Household and personal care items"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": "Pantry clients: Stoneham residents with proof",
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://www.firstchurchstoneham.org/giving"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Only the giving page (money) was found on the church site; drop-off details are from directory listings and a search snippet.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Danvers People to People Food Pantry",
+  "org_type": "nonprofit",
+  "mission": "Run by the Danvers Community Council; provides food and necessities to qualified Danvers residents.",
+  "website": null,
+  "donation_page_url": null,
+  "phone": "978-739-4188",
+  "email": null,
+  "locations": [
+   {
+    "name": "Danvers People to People Food Pantry",
+    "street_address": "12 Sylvan St",
+    "city": "Danvers",
+    "zip": "01923",
+    "location_type": "pantry",
+    "donation_hours": "Unknown; directories list 2nd and 4th Wednesdays",
+    "notes": null
+   }
+  ],
+  "accepts": [
+   "Food",
+   "Financial support"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://foodpantries.org/li/ma_danvers_danvers-people-to-people-food-pantry"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "No official website found; directory listing only.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Gift and Thrift Shoppe (All Saints Parish)",
+  "org_type": "faith_based",
+  "mission": "Small church-run thrift shop in Danvers.",
+  "website": null,
+  "donation_page_url": null,
+  "phone": null,
+  "email": null,
+  "locations": [
+   {
+    "name": "Gift and Thrift Shoppe",
+    "street_address": "46 Cherry St",
+    "city": "Danvers",
+    "zip": "01923",
+    "location_type": "store",
+    "donation_hours": "Donations only when shop is open: Fri 1-3 PM, Sat 10 AM-2 PM (undated Patch post)",
+    "notes": null
+   }
+  ],
+  "accepts": [
+   "Most gently used items"
+  ],
+  "does_not_accept": [
+   "Clothing",
+   "Electronics",
+   "Books"
+  ],
+  "most_needed": [],
+  "condition_required": "gently_used",
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://patch.com/massachusetts/danvers/gift-thrift-shoppe-all-saints-north-shore-open"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Undated Patch community post only; no official page found.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Blessing Room Food Pantry (Calvary Christian Church)",
+  "org_type": "faith_based",
+  "mission": "Church-run food pantry in Lynnfield.",
+  "website": null,
+  "donation_page_url": null,
+  "phone": "781-592-4722",
+  "email": null,
+  "locations": [
+   {
+    "name": "The Blessing Room",
+    "street_address": "47 Grove St",
+    "city": "Lynnfield",
+    "zip": "01940",
+    "location_type": "pantry",
+    "donation_hours": "Unknown; call 781-592-4722",
+    "notes": "Patch article: drop-off baskets for food"
+   }
+  ],
+  "accepts": [
+   "Non-perishables",
+   "Diapers",
+   "Gently used and new clothing"
+  ],
+  "does_not_accept": [],
+  "most_needed": [
+   "Canned food",
+   "Juice drinks"
+  ],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://patch.com/massachusetts/lynnfield/food-pantries-how-you-can-help"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Undated Patch article and directories only; schedules conflict.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Top Cupboard Food Pantry",
+  "org_type": "faith_based",
+  "mission": "Food pantry at Trinity Episcopal Church serving Topsfield.",
+  "website": null,
+  "donation_page_url": null,
+  "phone": "978-807-8775",
+  "email": null,
+  "locations": [
+   {
+    "name": "Top Cupboard Food Pantry at Trinity Church",
+    "street_address": "124 River Rd",
+    "city": "Topsfield",
+    "zip": "01983",
+    "location_type": "pantry",
+    "donation_hours": null,
+    "notes": "Mail checks to P.O. Box 98, Topsfield"
+   }
+  ],
+  "accepts": [
+   "Non-expired food"
+  ],
+  "does_not_accept": [
+   "Bulk items"
+  ],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://www.topsfield-ma.gov/node/135974"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Town page 404ed; details from search snippets and directories only.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Winthrop Community Food Pantry",
+  "org_type": "faith_based",
+  "mission": "Volunteer food pantry in Winthrop connected to St. John's Episcopal Church.",
+  "website": null,
+  "donation_page_url": null,
+  "phone": "617-846-6884",
+  "email": null,
+  "locations": [
+   {
+    "name": "Winthrop Community Food Pantry",
+    "street_address": "222 Bowdoin St",
+    "city": "Winthrop",
+    "zip": "02152",
+    "location_type": "pantry",
+    "donation_hours": "Call to arrange; hours conflict across directories",
+    "notes": null
+   }
+  ],
+  "accepts": [
+   "Food"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "appointment"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://foodpantries.org/li/winthrop_community_food_pantry_02152"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "No official page found; not always staffed.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Revere Food Pantry (First Congregational Church)",
+  "org_type": "faith_based",
+  "mission": "Emergency food pantry run at First Congregational Church of Revere.",
+  "website": null,
+  "donation_page_url": null,
+  "phone": "781-284-4158",
+  "email": null,
+  "locations": [
+   {
+    "name": "First Congregational Church of Revere",
+    "street_address": "230 Beach St",
+    "city": "Revere",
+    "zip": "02151",
+    "location_type": "pantry",
+    "donation_hours": "Unknown",
+    "notes": null
+   }
+  ],
+  "accepts": [
+   "Food"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://revere.org/news/post/starting-april-5-revere-food-pantry-will-return-to-original-location-at-first-congregational-church"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "City notice from Feb 2023 gives address and Wed 6:15-8 PM distribution only; no donation info.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Wakefield Interfaith Food Pantry",
+  "org_type": "faith_based",
+  "mission": "Interfaith food pantry serving Wakefield.",
+  "website": null,
+  "donation_page_url": null,
+  "phone": "781-245-2510",
+  "email": null,
+  "locations": [
+   {
+    "name": "Americal Civic Center drop box (lower level)",
+    "street_address": "467 Main St",
+    "city": "Wakefield",
+    "zip": "01880",
+    "location_type": "pantry",
+    "donation_hours": "Drop box any time per directories",
+    "notes": null
+   }
+  ],
+  "accepts": [
+   "Non-perishable food (stew with meat, protein peanut butter, tomato products, tuna)"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://foodpantries.org/li/wakefield_interfaith_food_pantry_01880"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Do not use wifoodpantry.org: it redirected to an unrelated gambling domain. Details from search snippets only.",
+  "route": "donation"
+ }
+]

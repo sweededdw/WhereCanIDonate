@@ -1,0 +1,4861 @@
+[
+ {
+  "org_name": "City of Boston Public Works - Clothing and Textiles drop-off bins (Zero Waste Boston)",
+  "org_type": "government",
+  "operator": "Bins serviced by CMRK Inc. (for-profit textile recycler, Northborough MA): the city page tells residents to report overflowing bins to dispatch@cmrkne.com, and the free home pickup is booked through CMRK's Donation Centers of New England form. The city page does not otherwise name the bin operator.",
+  "beneficiary": "Not stated on the city page. Page says about 45% is sold as second-hand clothing, about 30% becomes industrial wiping cloths, about 20% is broken down into fibers.",
+  "mission": "City program so Boston residents can drop clothes, shoes and linens in a bin, book a free pickup, or bring them to a Zero Waste Day instead of putting them in the trash.",
+  "website": "https://www.boston.gov/trash-and-recycling/special-collection-items/clothing-and-textiles",
+  "donation_page_url": "https://www.boston.gov/trash-and-recycling/special-collection-items/clothing-and-textiles",
+  "bin_locator_url": "https://www.boston.gov/trash-and-recycling/special-collection-items/clothing-and-textiles#drop-off-locations",
+  "locator_data_format": "HTML list on web page (grouped by neighborhood, each address linked to Google Maps). No CSV/GeoJSON/API; no textile dataset on data.boston.gov (CKAN search for \"textile\" returned 0).",
+  "phone": null,
+  "email": "dispatch@cmrkne.com (overflowing bins only)",
+  "locations": [
+   {
+    "name": null,
+    "street_address": "115 Harvard Ave",
+    "city": "Boston",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "in the parking lot behind the buildings on Harvard Ave",
+    "neighborhood": "Allston"
+   },
+   {
+    "name": null,
+    "street_address": "2-4 Fidelis Way",
+    "city": "Boston",
+    "zip": "02135",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "neighborhood": "Brighton"
+   },
+   {
+    "name": "Commonwealth Development",
+    "street_address": "35 Fidelis Way",
+    "city": "Boston",
+    "zip": "02135",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Commonwealth Development",
+    "neighborhood": "Brighton"
+   },
+   {
+    "name": null,
+    "street_address": "398 Market Street",
+    "city": "Boston",
+    "zip": "02135",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "neighborhood": "Brighton"
+   },
+   {
+    "name": "Baldwin Early Learning Center",
+    "street_address": "121 Corey Road",
+    "city": "Boston",
+    "zip": "02135",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Baldwin Early Learning Center - off Washington St",
+    "neighborhood": "Brighton"
+   },
+   {
+    "name": "Boston Green Academy",
+    "street_address": "20 Warren Street",
+    "city": "Boston",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Boston Green Academy",
+    "neighborhood": "Brighton"
+   },
+   {
+    "name": "Mary Lyon Pilot High School",
+    "street_address": "95 Beechcroft Street",
+    "city": "Boston",
+    "zip": "02135",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Mary Lyon Pilot High School",
+    "neighborhood": "Brighton"
+   },
+   {
+    "name": null,
+    "street_address": "50 Monument Street",
+    "city": "Boston",
+    "zip": "02129",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "adjacent to basketball courts",
+    "neighborhood": "Charlestown"
+   },
+   {
+    "name": null,
+    "street_address": "162 Medford Street",
+    "city": "Boston",
+    "zip": "02129",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "neighborhood": "Charlestown"
+   },
+   {
+    "name": "Warren Prescott K-8",
+    "street_address": "8 Pearl Street",
+    "city": "Boston",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Warren Prescott K-8. Inside gates of school playground, by the basketball court. This bin is white. (City's map link points to 25 Pearl St, 02129)",
+    "neighborhood": "Charlestown"
+   },
+   {
+    "name": "Tai Tung Village",
+    "street_address": "240 Hudson Street",
+    "city": "Boston",
+    "zip": "02111",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Tai Tung Village - pathway off of Hudson St",
+    "neighborhood": "Chinatown"
+   },
+   {
+    "name": "Mather Elementary",
+    "street_address": "1 Parish Street",
+    "city": "Boston",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Mather Elementary",
+    "neighborhood": "Dorchester"
+   },
+   {
+    "name": "Boston International Newcomers Academy",
+    "street_address": "100 Maxwell Street",
+    "city": "Boston",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Boston International Newcomers Academy",
+    "neighborhood": "Dorchester"
+   },
+   {
+    "name": "PA Shaw Elementary",
+    "street_address": "429 Norfolk Street",
+    "city": "Boston",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "PA Shaw Elementary",
+    "neighborhood": "Dorchester"
+   },
+   {
+    "name": "Thomas J Kenny School",
+    "street_address": "19 Oakton Avenue",
+    "city": "Boston",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Thomas J Kenny School",
+    "neighborhood": "Dorchester"
+   },
+   {
+    "name": "UP Academy Holland",
+    "street_address": "85 Olney Street",
+    "city": "Boston",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "UP Academy Holland - at the corner of Olney and Geneva Ave",
+    "neighborhood": "Dorchester"
+   },
+   {
+    "name": "Municipal Parking Lot #05",
+    "street_address": "166 London Street",
+    "city": "Boston",
+    "zip": "02128",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Municipal Parking Lot #05",
+    "neighborhood": "East Boston"
+   },
+   {
+    "name": "Dante Alighieri Montessori School",
+    "street_address": "37 Gove Street",
+    "city": "Boston",
+    "zip": "02128",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Dante Alighieri Montessori School. This bin is white.",
+    "neighborhood": "East Boston"
+   },
+   {
+    "name": "McKinley Middle School",
+    "street_address": "50 St. Mary's Street",
+    "city": "Boston",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "McKinley Middle School",
+    "neighborhood": "Fenway & Mission Hill"
+   },
+   {
+    "name": "Edward M. Kennedy Academy for Health Careers",
+    "street_address": "10 Fenwood Road",
+    "city": "Boston",
+    "zip": "02115",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Edward M. Kennedy Academy for Health Careers",
+    "neighborhood": "Fenway & Mission Hill"
+   },
+   {
+    "name": "Boston Building Resources",
+    "street_address": "100 Terrace Street",
+    "city": "Boston",
+    "zip": "02120",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Boston Building Resources",
+    "neighborhood": "Fenway & Mission Hill"
+   },
+   {
+    "name": null,
+    "street_address": "Bow Street",
+    "city": "Boston",
+    "zip": "02136",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "adjacent to basketball courts (no street number published)",
+    "neighborhood": "Hyde Park"
+   },
+   {
+    "name": "George Wright Golf Course Parking Lot",
+    "street_address": "420 West St.",
+    "city": "Boston",
+    "zip": "02136",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "George Wright Golf Course Parking Lot",
+    "neighborhood": "Hyde Park"
+   },
+   {
+    "name": null,
+    "street_address": "1234 Hyde Park Ave",
+    "city": "Boston",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Parking lot (City's map link points to 90 Winthrop St, 02136)",
+    "neighborhood": "Hyde Park"
+   },
+   {
+    "name": null,
+    "street_address": "125 South Street",
+    "city": "Boston",
+    "zip": "02130",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "neighborhood": "Jamaica Plain"
+   },
+   {
+    "name": "James Hennigan School",
+    "street_address": "200 Heath Street",
+    "city": "Boston",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "James Hennigan School",
+    "neighborhood": "Jamaica Plain"
+   },
+   {
+    "name": "Nazzaro Center parking lot",
+    "street_address": "30 North Bennet Street",
+    "city": "Boston",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Nazzaro Center parking lot",
+    "neighborhood": "North End"
+   },
+   {
+    "name": null,
+    "street_address": "10 Taft Hill Terrace",
+    "city": "Boston",
+    "zip": "02131",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "neighborhood": "Roslindale"
+   },
+   {
+    "name": null,
+    "street_address": "128 Brookway Road",
+    "city": "Boston",
+    "zip": "02131",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "neighborhood": "Roslindale"
+   },
+   {
+    "name": "Alice Taylor Development",
+    "street_address": "Across from 30 Annunciation Road",
+    "city": "Boston",
+    "zip": "02120",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Alice Taylor Development",
+    "neighborhood": "Roxbury"
+   },
+   {
+    "name": "Boston Latin Academy",
+    "street_address": "205 Townsend Street",
+    "city": "Boston",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Boston Latin Academy - Warren St side. This bin is white.",
+    "neighborhood": "Roxbury"
+   },
+   {
+    "name": "Rafael Hernandez School",
+    "street_address": "61 School Street",
+    "city": "Boston",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Rafael Hernandez School",
+    "neighborhood": "Roxbury"
+   },
+   {
+    "name": "Municipal Lot 33",
+    "street_address": "3042 Washington St.",
+    "city": "Boston",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Municipal Lot 33",
+    "neighborhood": "Roxbury"
+   },
+   {
+    "name": "Public Works Central Facility",
+    "street_address": "400 Frontage Road",
+    "city": "Boston",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Public Works Central Facility (listed under the South Boston heading on boston.gov) Listed under the South Boston heading on the boston.gov page.",
+    "neighborhood": "South Boston"
+   },
+   {
+    "name": "Animal Rescue League of Boston",
+    "street_address": "Across from 1 Chandler St",
+    "city": "Boston",
+    "zip": "02116",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Animal Rescue League of Boston",
+    "neighborhood": "South End"
+   },
+   {
+    "name": "Millennium Park",
+    "street_address": "315 Gardner Street",
+    "city": "Boston",
+    "zip": "02132",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Millennium Park",
+    "neighborhood": "West Roxbury"
+   },
+   {
+    "name": null,
+    "street_address": "39-41 Corey Street",
+    "city": "Boston",
+    "zip": "02132",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "neighborhood": "West Roxbury"
+   },
+   {
+    "name": "Sophie Snow Place",
+    "street_address": "1205 Centre St",
+    "city": "Boston",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Sophie Snow Place",
+    "neighborhood": "West Roxbury"
+   },
+   {
+    "name": "The Patrick Lyndon Pilot School",
+    "street_address": "20 Mt Vernon St",
+    "city": "Boston",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "The Patrick Lyndon Pilot School",
+    "neighborhood": "West Roxbury"
+   }
+  ],
+  "location_count": 39,
+  "accepts": [
+   "tops, sweaters, sweatshirts, dresses",
+   "coats and jackets",
+   "pants, jeans, skirts, shorts, suits",
+   "socks, pajamas, underwear, bras",
+   "baby clothes",
+   "all shoes incl. boots, sneakers, sandals, slippers, cleats",
+   "sheets, pillowcases, blankets, comforters, quilts",
+   "towels, curtains, tablecloths, cloth napkins, aprons, dish cloths",
+   "hats, bags, belts, gloves, ties, scarves, bathrobes, jewelry",
+   "stuffed animals",
+   "HOME PICKUP ONLY: dishes, pots and pans, silverware; coffee makers, blenders, rice cookers; books, textbooks, CDs/DVDs in case; prints, paintings, sports memorabilia; most musical instruments, bikes, luggage; area rugs up to 4x4 ft"
+  ],
+  "does_not_accept": [
+   "wet items",
+   "moldy items",
+   "dirty / soiled items",
+   "severely stained or ripped items (page asks residents to avoid these)",
+   "bedding with rips, stains, soiling, pet hair or bed bugs",
+   "sleeping pillows",
+   "mattresses, mattress covers, rubber sheets, air mattresses",
+   "furniture",
+   "bulky items such as microwaves",
+   "pianos and organs",
+   "magazines",
+   "anything with bedbugs, moths or signs of infestation"
+  ],
+  "condition_required": "clean and dry, in a closed plastic bag; not soiled, severely stained or ripped",
+  "methods": [
+   "bin",
+   "free_pickup",
+   "drop_off"
+  ],
+  "pickup_details": "Free home pickup for Boston residents booked online with the city's partner at https://donation-form.donatene.org/?code=BOS (Donation Centers of New England / CMRK). Zero Waste Day drop-off events several Saturdays a year.",
+  "status": "active",
+  "source_urls": [
+   "https://www.boston.gov/trash-and-recycling/special-collection-items/clothing-and-textiles",
+   "https://cmrkne.com/",
+   "https://donatene.org/about-us/"
+  ],
+  "verified": true,
+  "retrieved": "2026-12-22",
+  "source_last_modified": "2026-12-18",
+  "conflicts_or_changes": [
+   "CONDITION: earlier note said the bins accept \"worn, torn and stained\" textiles. The city page today says the opposite: \"Please avoid giving any soiled, severely stained, or ripped items\" and bedding must have \"no rips, stains, soiling, pet hair, or bed bugs\". (MassDEP's statewide guidance still says worn/torn/stained is recoverable, but Boston's current vendor asks for better condition.)",
+   "OPERATOR: older boston.gov pages (seen only in search results) named Helpsy (info@helpsy.co) and Bay State Textiles school boxes. The current page routes overflow reports to dispatch@cmrkne.com and pickup to donatene.org, i.e. CMRK. Helpsy's own locator today lists no bins in Boston proper.",
+   "The city page lists 39 bin sites (list below). 400 Frontage Road is listed under the South Boston heading. Two entries have a street address in the city's map link that differs from the page text (Warren Prescott K-8: text \"8 Pearl Street\", map link 25 Pearl St; \"1234 Hyde Park Ave\": map link 90 Winthrop St). Some bins are described as white rather than blue.",
+   "Bay State Textiles' own locator separately lists 11 more boxes at Boston schools/sites that are NOT on the city list (see Bay State Textiles record).",
+   "ZIP codes are recorded only where the city's map link shows one; otherwise null."
+  ]
+ },
+ {
+  "org_name": "Second Chances, Inc.",
+  "org_type": "nonprofit",
+  "beneficiary": "Clothing is given free to people experiencing poverty, crisis and housing instability in Cambridge, Somerville and adjacent communities through partner shelters and service agencies; anything clients cannot use is recycled or sold wholesale to support the program.",
+  "mission": "Second Chances delivers free, empowering clothing to people experiencing poverty, crisis, and housing instability in Cambridge, Somerville, and adjacent communities.",
+  "website": "https://secondchances.org/",
+  "donation_page_url": "https://secondchances.org/donate-clothing/",
+  "bin_locator_url": "https://secondchances.org/donate-clothing/#where",
+  "locator_data_format": "HTML list on web page (accordion by city, Google Maps short links). No map dataset. Site sits behind a bot challenge (bunny.net) that blocks plain HTTP clients.",
+  "phone": null,
+  "email": null,
+  "contact_notes": "No phone or email is printed on the contact page; it asks people to use the web form at https://secondchances.org/contact/. Mailing address: P.O. Box 441328, Somerville, MA 02144-1328. Office in Somerville, warehouse in Cambridge - neither accepts clothing drop-offs. 501(c)(3), EIN 30-0307254.",
+  "locations": [
+   {
+    "name": "Whole Foods Market, Arlington",
+    "street_address": "808 Massachusetts Avenue",
+    "city": "Arlington",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Moved Oct 2024 to the far corner of the parking lot (upper right corner if the building is on your left)."
+   },
+   {
+    "name": "Museum of Science parking garage",
+    "street_address": "One Science Park",
+    "city": "Boston",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": "Garage hours: Sun-Thu 5:30 a.m.-11:00 p.m.; Fri-Sat 5:30 a.m.-midnight",
+    "notes": "Inside the garage, ground level, along the wall parallel to McGrath Highway, about halfway down on the right. Take a ticket; 30 minutes to exit without paying."
+   },
+   {
+    "name": "Elevate, Cambridge Crossing (residents only)",
+    "street_address": "One Leighton Street",
+    "city": "Cambridge",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "For Elevate residents only; concierge shows residents to the loading dock area. NOT a public bin."
+   },
+   {
+    "name": "Tufts University Campus",
+    "street_address": "101 Talbot Avenue",
+    "city": "Medford",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Bin is at the back of the driveway to the left of the office/house. Very close to the Medford/Somerville line."
+   },
+   {
+    "name": "Tufts University Campus - Houston Hall (additional location)",
+    "street_address": null,
+    "city": "Medford",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Side entrance to Houston Hall, near Carmichael Hall; corner parking space to the right of the green dumpsters. No street number published."
+   },
+   {
+    "name": "TAB parking lot, West Somerville",
+    "street_address": "169 Holland Street",
+    "city": "Somerville",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Bin is near the exit, to the left of the attendant's booth."
+   },
+   {
+    "name": "Fresh Connection, Cambridge (temporary public clothing drive)",
+    "street_address": "966 Cambridge Street",
+    "city": "Cambridge",
+    "zip": "02141",
+    "location_type": "attended_donation_center",
+    "access_hours": "Dec 13-31, 2026 only. Mon-Wed 9am-9pm; Thu-Sat 9am-10pm; Sun 10am-8pm; Dec 25 2-8pm; Dec 31 9am-10:30pm",
+    "notes": "TEMPORARY - ends Dec 31, 2026. Drop off in lobby."
+   },
+   {
+    "name": "Elements Massage, Medford (temporary public clothing drive)",
+    "street_address": "40 High Street",
+    "city": "Medford",
+    "zip": "02155",
+    "location_type": "attended_donation_center",
+    "access_hours": "Dec 1, 2026 - Jan 31, 2027 only. 9am-8:45pm daily; closes 3pm Dec 24 and Dec 31; closed Dec 25 and Jan 1",
+    "notes": "TEMPORARY - ends Jan 31, 2027. Drop off in lobby."
+   },
+   {
+    "name": "Eastern Bank, Somerville (temporary public clothing drive)",
+    "street_address": "102 Fellsway West @ Mystic Avenue",
+    "city": "Somerville",
+    "zip": "02145",
+    "location_type": "attended_donation_center",
+    "access_hours": "Dec 7-31, 2026 only. Mon-Thu 9am-4pm; Fri 9am-5pm; Sat 9am-noon; closes 3pm Dec 24 and Dec 31; closed Dec 25",
+    "notes": "TEMPORARY - ends Dec 31, 2026. Drop off in lobby."
+   },
+   {
+    "name": "Fresh Connection, Somerville (temporary public clothing drive)",
+    "street_address": "690 Broadway",
+    "city": "Somerville",
+    "zip": "02144",
+    "location_type": "attended_donation_center",
+    "access_hours": "Dec 13-31, 2026 only. Mon-Wed 9:30am-9pm; Thu-Sat 9am-10pm; Sun 10am-8pm; Dec 25 2-8pm; Dec 31 9am-10:30pm",
+    "notes": "TEMPORARY - ends Dec 31, 2026. Drop off in lobby."
+   }
+  ],
+  "location_count": 10,
+  "accepts": [
+   "clothing from any era, in any size, for any age or gender (women's, men's, children's)",
+   "footwear: shoes, sandals, sneakers, boots",
+   "outerwear: all kinds of coats and jackets",
+   "bathing suits, workout clothing, athletic wear",
+   "wearable accessories: belts, hats, scarves, gloves",
+   "purses and bags",
+   "costume jewelry",
+   "aprons"
+  ],
+  "does_not_accept": [
+   "anything not on the accepted list (\"We cannot accept donations of anything that is not listed above\")",
+   "hangers",
+   "boxes (use small or medium bags)",
+   "donations at the office or warehouse",
+   "cash/cheques in the bin (send financial gifts separately)"
+  ],
+  "most_needed": [
+   "men's clothing - all types and sizes",
+   "women's clothing, especially larger sizes",
+   "footwear in good condition for men and women"
+  ],
+  "condition_required": "good or better wearable condition",
+  "methods": [
+   "bin",
+   "drop_off"
+  ],
+  "pickup_details": "No home pickup. Will collect only from corporate/institutional clothing drives of 350 lb or more within a 30-minute drive of its Cambridge warehouse.",
+  "status": "active",
+  "source_urls": [
+   "https://secondchances.org/donate-clothing/",
+   "http://web.archive.org/web/20261016012018/https://secondchances.org/contact/",
+   "http://web.archive.org/web/20260308233254/https://secondchances.org/who-we-are/",
+   "https://www.arlingtonma.gov/departments/public-works/recycling-trash-composting/recycling-center"
+  ],
+  "verified": true,
+  "retrieved": "2026-12-22",
+  "source_last_modified": "2026-12-15",
+  "verification_notes": "Bin list, accepted items and rules read live from secondchances.org/donate-clothing/ (page modified 2026-12-15). Mission, EIN and mailing address read from archived copies of the org's own contact (2026-10-16) and who-we-are (2026-03-08) pages because the live site blocked automated reads of those pages.",
+  "conflicts_or_changes": [
+   "CLOSED: the two Cambridge bins at Fresh Pond / Danehy Park were REMOVED on October 26, 2026 after nearly two decades. Second Chances now has NO public bin in Cambridge and is looking for a new host site. (Helpsy's locator lists a Helpsy bin at Danehy Park, 98 Fern Street.)",
+   "The only remaining Cambridge bin (Elevate, One Leighton Street) is for building residents only.",
+   "Public bins today: Arlington (1), Boston (1, inside Museum of Science garage with garage hours), Medford (2, both on the Tufts campus), Somerville (1).",
+   "Earlier note listed \"bags\" generally - confirmed purses and bags are accepted; the org also takes costume jewelry and aprons. It takes ONLY wearable items: no linens, household goods, books or toys.",
+   "Four lobby clothing drives are running only through Dec 31, 2026 / Jan 31, 2027 - do not list as permanent.",
+   "Arlington's town page notes Second Chances \"takes only reusable items\"."
+  ]
+ },
+ {
+  "org_name": "Big Brother Big Sister Foundation (BBBSF)",
+  "org_type": "nonprofit",
+  "operator": "Collections are run on the CMRK Inc. / Donation Centers of New England platform: BBBSF's \"Schedule a Pickup\" page redirects to https://donation-form.donatene.org/?code=bbbs, its contact email is steve@cmrkne.com, and its phone 508-466-4590 is CMRK's pickup line. CMRK describes itself as a private used-goods collection company and registered professional fundraiser that pays a portion of proceeds to its non-profit partners.",
+  "beneficiary": "Donated goods are sold (mostly in bulk); proceeds pay the Foundation's operations and profits are distributed as unrestricted funding to Big Brothers Big Sisters mentoring agencies in Massachusetts. The Foundation itself does not provide mentoring.",
+  "mission": "BBBSF collects used clothing and household items and uses the funds generated to support mentoring programs serving more than 20,000 \"Littles\" and \"Bigs\" across Massachusetts.",
+  "website": "https://www.bbbsfoundation.org/",
+  "donation_page_url": "https://www.bbbsfoundation.org/schedule-a-pickup/",
+  "bin_locator_url": null,
+  "locator_data_format": "None published. The old locator (https://pickup.bbbsfoundation.org/Drop-Box-Locations) loads an empty table (\"No records to display\") and https://www.bbbsfoundation.org/Drop-Box-Locations returns 404.",
+  "phone": "508-466-4590 (main site; also text \"Pickup\" to this number per City of Waltham). Older pickup sub-site shows (800) 483-5503.",
+  "email": "info@bbbsfoundation.org (missed pickups); donate@bbbsfoundation.org (older sub-site); steve@cmrkne.com (questions, per Contact Us page)",
+  "locations": [
+   {
+    "name": "BBBSF Holbrook Headquarters (drop-off named only on the older pickup sub-site)",
+    "street_address": "5 Mear Rd",
+    "city": "Holbrook",
+    "zip": null,
+    "location_type": "attended_donation_center",
+    "access_hours": null,
+    "notes": "Outside the Boston metro core. Stated on pickup.bbbsfoundation.org (\"Or at our Holbrook Headquarters at 5 Mear Rd\"), a sub-site that still carries 2017-era content; hours not given - confirm before listing."
+   }
+  ],
+  "location_count": 1,
+  "accepts": [
+   "all clothing, all sizes, all seasons; night clothes and robes",
+   "shoes, boots, slippers, sneakers",
+   "household items ONLY: knick-knacks, dishware, glassware, pots and pans, small toaster ovens, jewelry and accessories, record albums",
+   "books: up to 3 small boxes",
+   "DVDs in cases, up to 3 boxes",
+   "small toys that fit in boxes; bicycles",
+   "musical instruments (not organs or pianos)",
+   "art and collectibles: fine art prints, paintings, coins, jewelry, one-of-a-kind items, sports memorabilia"
+  ],
+  "does_not_accept": [
+   "furniture of any kind",
+   "mattresses",
+   "lamps",
+   "suitcases",
+   "encyclopedias and magazines",
+   "loose DVDs",
+   "outside toys or riding toys (except bicycles)",
+   "organs and pianos",
+   "sharp objects",
+   "items not packed as required (clothing in tied plastic bags; breakables wrapped and boxed, under 20 lb)"
+  ],
+  "condition_required": "gently_used",
+  "methods": [
+   "free_pickup"
+  ],
+  "pickup_details": "Free curbside home pickup, booked online at https://www.bbbsfoundation.org/schedule-a-pickup/ (redirects to the Donation Centers of New England form, which checks service by ZIP) or by phone/text. Items must be curbside by 7 am, bagged/boxed and labeled \"BBBSF\"; drivers collect 7 am to dusk and do not enter homes. The older sub-site says trucks cover \"over 200 towns in Eastern Massachusetts\" on a 4-6 week cycle; no town list is published. The City of Waltham's site confirms it partners with BBBSF for home pickup. Trucks cannot stop on Route 9 or Commonwealth Avenue.",
+  "relationship_to_bbbs_eastern_massachusetts": "BBBSF is a separate 501(c)(3) (EIN 04-3323872, operating since March 1997) whose only role is to collect and resell goods and pass proceeds to mentoring agencies; it is not the mentoring agency. Its own pages send would-be mentors and families to bigsister.org or bbbsmb.org, and its older sub-site lists the agencies it funds as Big Brothers Big Sisters of Massachusetts Bay, Big Sister Association of Greater Boston, BBBS of Central Massachusetts/Metrowest, BBBS of Greater Attleboro, BBBS of Greater Lawrence, BBBS of New Bedford and Old Colony Y BBBS. The name \"Big Brothers Big Sisters of Eastern Massachusetts\" does not appear on the BBBSF pages read; the link to that agency is via the bbbsmb.org referral only and was not otherwise confirmed.",
+  "status": "active",
+  "source_urls": [
+   "https://www.bbbsfoundation.org/",
+   "https://www.bbbsfoundation.org/faqs/",
+   "https://www.bbbsfoundation.org/faqs/acceptable-non-acceptable-items/",
+   "https://www.bbbsfoundation.org/faqs/pickup-day-information/",
+   "https://www.bbbsfoundation.org/about-us2/",
+   "https://www.bbbsfoundation.org/about-us2/contact-us-2/",
+   "https://www.bbbsfoundation.org/thrift-stores/",
+   "https://pickup.bbbsfoundation.org/Pickup-and-Drop-off-Information",
+   "https://pickup.bbbsfoundation.org/About-the-BBBS-Foundation",
+   "https://pickup.bbbsfoundation.org/Drop-Box-Locations",
+   "https://www.city.waltham.ma.us/1965/Textile-Recycling-Options",
+   "https://donatene.org/"
+  ],
+  "verified": true,
+  "retrieved": "2026-12-22",
+  "conflicts_or_changes": [
+   "WRONG: \"184 High St, 3rd Floor, Boston\" is NOT a drop-off. The site footer labels it \"Mailing Address\" (184 High Street, 3rd Floor, Boston, MA 02110). Remove it as a donation location.",
+   "No donation centers or bins are published today. The current FAQ says \"We collect donations through residential picks ups.\" The drop-box locator is empty/404 and the thrift-store page says only that a new \"brick & mortar\" thrift store is \"Coming Soon\".",
+   "The only physical drop-off named anywhere is the Holbrook headquarters at 5 Mear Rd, and that appears only on the older pickup sub-site.",
+   "The two BBBSF sites disagree on items: the current main site takes all clothing and up to 3 boxes of books; the older sub-site says no undergarments, no stuffed animals, no textbooks, and up to 5 boxes of books. The main-site list is used above.",
+   "Site footer still reads \"Copyright 2021\" and the pickup-day page still refers to pandemic curbside rules, so parts of the site are stale.",
+   "Many items the earlier note called \"books and clothing\" are broader: small housewares, DVDs, small toys, bikes, instruments and collectibles are also taken."
+  ]
+ },
+ {
+  "org_name": "CMRK Inc. / Donation Centers of New England (DCNE)",
+  "org_type": "for_profit",
+  "beneficiary": "Goods are resold wholesale/retail; \"a portion\" of proceeds is paid to partner charities and rebates are paid to municipal partners. Charity partners named on its sites: Big Brother Big Sister Foundation, Children's Miracle Network Hospitals, MADD, The Greg Hill Foundation, Society of St. Vincent de Paul (Boston). CMRK says it has \"over 90 municipal partners\".",
+  "mission": "CMRK (\"Clothing with a Conscience\") collects second-hand clothing, shoes and household items through bins, home pickups and municipal programs and shares proceeds with charity and municipal partners.",
+  "website": "https://cmrkne.com/",
+  "donation_page_url": "https://donatene.org/",
+  "bin_locator_url": null,
+  "locator_data_format": "None published. donatene.org mentions 24/7 drop-off \"centers\" but neither site lists addresses or a map.",
+  "phone": "508-351-9000 (business / emergency bin service); 508-466-4590 (home pickups, Mon-Fri 7am-3pm; text \"PICKUPS\"); DCNE: 844-209-3408, 508-474-8966",
+  "email": "dispatch@cmrkne.com (general / overflowing bins); pickups@cmrkne.com; PICKUPS@DONATENE.ORG; SUPPORT@DONATENE.ORG",
+  "locations": [
+   {
+    "name": "CMRK Inc. office (not listed as a public drop-off)",
+    "street_address": "15 Railroad Dr.",
+    "city": "Northborough",
+    "zip": "01532",
+    "location_type": "attended_donation_center",
+    "access_hours": null,
+    "notes": "Corporate address from the site footer; outside Boston metro. Not stated to accept walk-in donations."
+   }
+  ],
+  "location_count": 1,
+  "accepts": [
+   "clothing, all sizes and seasons; pajamas and robes; undergarments",
+   "purses, jewelry and accessories",
+   "athletic sneakers, lifestyle shoes, dress shoes, boots",
+   "household items: knick-knacks, CDs/DVDs in case, dishware, pots and pans, cups, silverware, coffee makers, household linens, decorative pillows",
+   "all books and textbooks",
+   "toys and puzzles",
+   "art and collectibles: art prints, paintings, coins, one-of-a-kind items, sports memorabilia",
+   "most musical instruments incl. accordions and keyboards"
+  ],
+  "does_not_accept": [
+   "soiled, severely stained or ripped clothing",
+   "ripped, single or moldy shoes",
+   "furniture of any kind",
+   "mattresses",
+   "microwaves, fridges, televisions, washing machines, dryers",
+   "magazines and catalogs",
+   "organs",
+   "toys damaged beyond repair or missing key pieces"
+  ],
+  "condition_required": "gently_used",
+  "methods": [
+   "bin",
+   "free_pickup",
+   "curbside"
+  ],
+  "pickup_details": "Free home pickup booked at https://donation-form.donatene.org/ (choose a charity; municipal codes exist, e.g. ?code=BOS for Boston). Runs the City of Boston's textile bins/pickup and the City of Somerville's textile pickup; MassDEP lists CMRK for curbside, municipal drop-off bins and one-day events.",
+  "status": "active",
+  "source_urls": [
+   "https://cmrkne.com/",
+   "https://cmrkne.com/about-us/",
+   "https://cmrkne.com/services/",
+   "https://donatene.org/",
+   "https://donatene.org/about-us/",
+   "https://donatene.org/pickup-info-faqs/",
+   "https://donatene.org/contact-us/",
+   "https://www.mass.gov/doc/textile-collection-organizations-operating-in-massachusetts-that-serve-municipalities-including-websites-and-contact-info-0/download"
+  ],
+  "verified": true,
+  "retrieved": "2026-12-22",
+  "conflicts_or_changes": [
+   "New to the directory: this for-profit company is the operator behind three already-listed programs (City of Boston bins and pickup, BBBSF pickups, and now Somerville's program). DCNE's footer states it is \"an internal division of CMRK Inc., a private used goods collection, up-cycling and recycling company... a registered professional fundraiser where required.\"",
+   "MassDEP contact for CMRK (Sept 2026 list): Judy Vallecillo, judy@cmrkne.com, 617-992-1569."
+  ]
+ },
+ {
+  "org_name": "Helpsy",
+  "org_type": "for_profit",
+  "beneficiary": "Clothing is sold for reuse (higher grades to thrift stores in North America and secondhand markets abroad; lower grades become rags, stuffing or insulation). Helpsy pays host sites, charities and municipalities for bin placements; e.g. Malden directs its Helpsy proceeds to the Malden Public Schools Student Activities account, and Cambridge says proceeds fund \"payments to the City and bin hosts\".",
+  "mission": "Helpsy's mission is to keep clothing out of the trash; it is a Certified B Corp / Public Benefit Corporation that collects textiles through bins, home pickups and clothing drives.",
+  "website": "https://www.helpsy.com/",
+  "donation_page_url": "https://www.helpsy.com/what-we-accept",
+  "bin_locator_url": "https://www.helpsy.com/find-a-bin",
+  "locator_data_format": "Web map (Storepoint widget) backed by a public JSON feed: https://api.storepoint.co/v1/15b5f51f32e491/locations?rq - one request returns all 796 locations (150 in MA) with name, full street address, latitude and longitude. Importable.",
+  "phone": "(800) 244-6350",
+  "email": "info@helpsy.co",
+  "locations": [
+   {
+    "name": "Arlington Recycling Center",
+    "street_address": "51 Grove Street",
+    "city": "Arlington",
+    "zip": "02476",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Helpsy names this \"Arlington Recycling Center\" at 51 Grove Street; the Town of Arlington calls 51 Grove St the DPW (24/7 clothing/textile drop-off) and puts its Reuse & Recycle Center at 33 Ryder St.",
+    "lat": 42.418873,
+    "lng": -71.164489
+   },
+   {
+    "name": "The Newbury of Brookline",
+    "street_address": "123 Fisher Avenue",
+    "city": "Brookline",
+    "zip": "02445",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.330843,
+    "lng": -71.141993
+   },
+   {
+    "name": "Cambridgeport School",
+    "street_address": "89 Elm Street",
+    "city": "Cambridge",
+    "zip": "02139",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.369126,
+    "lng": -71.097975
+   },
+   {
+    "name": "Corporal Burns Park",
+    "street_address": "143 Banks Street",
+    "city": "Cambridge",
+    "zip": "02138",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.367362,
+    "lng": -71.11476
+   },
+   {
+    "name": "Danehy Park",
+    "street_address": "98 Fern Street",
+    "city": "Cambridge",
+    "zip": "02138",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Helpsy bin (Second Chances removed its own Danehy Park bins on Oct 26, 2026).",
+    "lat": 42.387412,
+    "lng": -71.137584
+   },
+   {
+    "name": "Donnelly Field",
+    "street_address": "48 Berkshire Street",
+    "city": "Cambridge",
+    "zip": "02141",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.369601,
+    "lng": -71.091429
+   },
+   {
+    "name": "Graham and Parks Elementary School",
+    "street_address": "44 Linnaean St",
+    "city": "Cambridge",
+    "zip": "02138",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.383326,
+    "lng": -71.123704
+   },
+   {
+    "name": "Haggerty School",
+    "street_address": "110 Cushing Street",
+    "city": "Cambridge",
+    "zip": "02138",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.377795,
+    "lng": -71.152536
+   },
+   {
+    "name": "Harvard Botanic Gardens",
+    "street_address": "89 Linnaean Street",
+    "city": "Cambridge",
+    "zip": "02138",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.382402,
+    "lng": -71.126336
+   },
+   {
+    "name": "Hoyt Field",
+    "street_address": "99 Gilmore Street",
+    "city": "Cambridge",
+    "zip": "02139",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.364011,
+    "lng": -71.111634
+   },
+   {
+    "name": "John M. Tobin Montessori School",
+    "street_address": "8 Fayette Street",
+    "city": "Cambridge",
+    "zip": "02139",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.371273,
+    "lng": -71.104331
+   },
+   {
+    "name": "Kennedy Longfellow School",
+    "street_address": "158 Spring Street",
+    "city": "Cambridge",
+    "zip": "02141",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.369695,
+    "lng": -71.087383
+   },
+   {
+    "name": "Massachusetts Institute of Technology",
+    "street_address": "350 Brookline Street",
+    "city": "Cambridge",
+    "zip": "02139",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.355303,
+    "lng": -71.108914
+   },
+   {
+    "name": "Regatta Riverview",
+    "street_address": "8 Museum Way",
+    "city": "Cambridge",
+    "zip": "02141",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.369782,
+    "lng": -71.072234
+   },
+   {
+    "name": "Russell Field",
+    "street_address": "73 Clifton Street",
+    "city": "Cambridge",
+    "zip": "02140",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.395746,
+    "lng": -71.13681
+   },
+   {
+    "name": "St. Bartholomew's Episcopal Church",
+    "street_address": "239 Harvard Street",
+    "city": "Cambridge",
+    "zip": "02139",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.368082,
+    "lng": -71.100347
+   },
+   {
+    "name": "Chelsea Soldiers Home",
+    "street_address": "91 Crest Avenue",
+    "city": "Chelsea",
+    "zip": "02150",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.400797,
+    "lng": -71.027857
+   },
+   {
+    "name": "Highland Park",
+    "street_address": "30 Willow Street",
+    "city": "Chelsea",
+    "zip": "02150",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.387654,
+    "lng": -71.027011
+   },
+   {
+    "name": "Brookline MA Lot - Across from Skyline Park",
+    "street_address": "815 Newton Street",
+    "city": "Chestnut Hill",
+    "zip": "02467",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.310142,
+    "lng": -71.168595
+   },
+   {
+    "name": "Gateway Center",
+    "street_address": "1 Mystic View Road",
+    "city": "Everett",
+    "zip": "02149",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.399841,
+    "lng": -71.070415
+   },
+   {
+    "name": "Gateway Center 2",
+    "street_address": "1 Mystic View Road",
+    "city": "Everett",
+    "zip": "02149",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 41.993781,
+    "lng": -71.210987
+   },
+   {
+    "name": "Curtis Tufts High School",
+    "street_address": "437 Main Street",
+    "city": "Medford",
+    "zip": "02155",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Medford's city page (per search summary) lists 437 Main Street as a Bay State Textiles school bin; operator at this site should be confirmed.",
+    "lat": 42.402622,
+    "lng": -71.107447
+   },
+   {
+    "name": "Melrose Elks",
+    "street_address": "75 Myrtle Street",
+    "city": "Melrose",
+    "zip": "02176",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.455599,
+    "lng": -71.066392
+   },
+   {
+    "name": "Roosevelt Elementary School",
+    "street_address": "244 Vinton Street",
+    "city": "Melrose",
+    "zip": "02176",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.465703,
+    "lng": -71.071692
+   },
+   {
+    "name": "Bigelow Middle School",
+    "street_address": "42 Vernon Street",
+    "city": "Newton",
+    "zip": "02458",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.353576,
+    "lng": -71.182014
+   },
+   {
+    "name": "Bowen Elementary",
+    "street_address": "280 Cypress Street",
+    "city": "Newton",
+    "zip": "02459",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.32124,
+    "lng": -71.189835
+   },
+   {
+    "name": "Burr Elementary",
+    "street_address": "171 Pine Street",
+    "city": "Newton",
+    "zip": "02466",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.351859,
+    "lng": -71.24235
+   },
+   {
+    "name": "Cabot Elementary School",
+    "street_address": "229 Cabot Street",
+    "city": "Newton",
+    "zip": "02460",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.349162,
+    "lng": -71.198946
+   },
+   {
+    "name": "Charles E. Brown Middle School",
+    "street_address": "125 Meadowbrook Road",
+    "city": "Newton",
+    "zip": "02459",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.30955,
+    "lng": -71.19191
+   },
+   {
+    "name": "Lincoln-Eliot Elementary",
+    "street_address": "191 Pearl Street",
+    "city": "Newton",
+    "zip": "02458",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.359907,
+    "lng": -71.194384
+   },
+   {
+    "name": "Mason-Rice Elementary",
+    "street_address": "149 Pleasant Street",
+    "city": "Newton",
+    "zip": "02459",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.332632,
+    "lng": -71.201577
+   },
+   {
+    "name": "Memorial Spaulding Elementary",
+    "street_address": "250 Brookline Street",
+    "city": "Newton",
+    "zip": "02459",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.301454,
+    "lng": -71.177882
+   },
+   {
+    "name": "Newton North High School",
+    "street_address": "457 Walnut Street",
+    "city": "Newton",
+    "zip": "02460",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.345699,
+    "lng": -71.210816
+   },
+   {
+    "name": "Newton South High School",
+    "street_address": "140 Brandeis Road",
+    "city": "Newton",
+    "zip": "02459",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.312657,
+    "lng": -71.184511
+   },
+   {
+    "name": "Newton, MA DPW",
+    "street_address": "115 Rumford Avenue",
+    "city": "Newton",
+    "zip": "02466",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.35806,
+    "lng": -71.242256
+   },
+   {
+    "name": "The Newton Public Schools Education Center",
+    "street_address": "100 Walnut Street",
+    "city": "Newton",
+    "zip": "02460",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.357203,
+    "lng": -71.208943
+   },
+   {
+    "name": "Ward Elementary",
+    "street_address": "10 Dolphin Road",
+    "city": "Newton",
+    "zip": "02458",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.340993,
+    "lng": -71.17943
+   },
+   {
+    "name": "Zervas Elementary School",
+    "street_address": "30 Beethoven Avenue",
+    "city": "Newton",
+    "zip": "02468",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.329348,
+    "lng": -71.21848
+   },
+   {
+    "name": "Argenziano School",
+    "street_address": "290 Washington Street",
+    "city": "Somerville",
+    "zip": "02143",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.378993,
+    "lng": -71.099776
+   },
+   {
+    "name": "West Somerville Neighborhood School",
+    "street_address": "177 Powder House Blvd",
+    "city": "Somerville",
+    "zip": "02144",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.405897,
+    "lng": -71.12632
+   },
+   {
+    "name": "Greater Boston Academy",
+    "street_address": "108 Pond Street",
+    "city": "Stoneham",
+    "zip": "02180",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.467881,
+    "lng": -71.096178
+   },
+   {
+    "name": "Stoneham Senior Center",
+    "street_address": "136 Elm Street",
+    "city": "Stoneham",
+    "zip": "02180",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.491637,
+    "lng": -71.088048
+   },
+   {
+    "name": "Bentley University - Lewis Hall - Lot 34",
+    "street_address": "175 Forest Street",
+    "city": "Waltham",
+    "zip": "02452",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.384841,
+    "lng": -71.225202
+   },
+   {
+    "name": "Bentley University - North Campus B - Lot 45",
+    "street_address": "175 Forest Street",
+    "city": "Waltham",
+    "zip": "02452",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.394403,
+    "lng": -71.213241
+   },
+   {
+    "name": "Bentley University - Rhodes Hall - Lot 17",
+    "street_address": "175 Forest Street",
+    "city": "Waltham",
+    "zip": "02452",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.386845,
+    "lng": -71.223135
+   },
+   {
+    "name": "Global Thrift",
+    "street_address": "322 Moody St.",
+    "city": "Waltham",
+    "zip": "02453",
+    "location_type": "store",
+    "access_hours": null,
+    "notes": "Partner thrift store listed in Helpsy locator",
+    "lat": 42.370421,
+    "lng": -71.2362
+   },
+   {
+    "name": "Shell - Waltham",
+    "street_address": "511 Totten Pond Road",
+    "city": "Waltham",
+    "zip": "02451",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.397157,
+    "lng": -71.259238
+   },
+   {
+    "name": "Watertown Recycling Center",
+    "street_address": "76 Stanley Avenue",
+    "city": "Watertown",
+    "zip": "02472",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.368093,
+    "lng": -71.207839
+   },
+   {
+    "name": "Alltown & Mobil - Wellesley",
+    "street_address": "453 Washington St",
+    "city": "Wellesley",
+    "zip": "02482",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.302801,
+    "lng": -71.286334
+   },
+   {
+    "name": "First Church of Winthrop Methodist",
+    "street_address": "217 Winthrop St",
+    "city": "Winthrop",
+    "zip": "02152",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.37694,
+    "lng": -70.983293
+   }
+  ],
+  "location_count": 50,
+  "location_count_note": "50 sites in Boston-metro towns out of 150 Massachusetts sites in the feed: Cambridge 14, Newton 14, Waltham 5, Somerville 2, Brookline 2 (one addressed Chestnut Hill), Arlington 1, Medford 1, Watertown 1, plus adjacent Chelsea 2, Everett 2, Melrose 2, Stoneham 2, Wellesley 1, Winthrop 1. None in Boston proper, Quincy or Malden.",
+  "accepts": [
+   "clothing of all kinds incl. sports jerseys, pajamas, intimates (slips, bras, underwear, socks), baby clothing",
+   "footwear: shoes, heels, flats, sandals, flip flops, boots, sneakers, cleats, slippers",
+   "accessories: hats, bags (pocketbooks, backpacks, duffle bags, totes), belts, gloves, ties, scarves, bathrobes, jewelry",
+   "linens: sheets/pillowcases, blankets, comforters, curtains/drapes, aprons, dish cloths, cloth napkins, table linens, quilts",
+   "luggage",
+   "stuffed animals"
+  ],
+  "does_not_accept": [
+   "furniture",
+   "housewares",
+   "(Cambridge program list also excludes bed pillows, pillows larger than a throw pillow, small fabric scraps and electric blankets)"
+  ],
+  "condition_required": "any condition if clean and dry (Brookline/Cambridge/Newton pages: clean, dry, odorless)",
+  "methods": [
+   "bin",
+   "free_pickup",
+   "curbside"
+  ],
+  "pickup_details": "Free home pickup in selected areas; enter ZIP at https://www.helpsy.com/home-pickup / https://www.helpsy.com/pickup to see the next three service days, or call 800-244-6350. Municipal partners in the metro area per city pages: Cambridge (weekly, scheduled), Watertown (Fridays), Malden (by appointment), Newton (home pickup), Brookline (Fridays, 3-bag minimum - unverified), Medford (Saturdays, 3-bag minimum - unverified). No tax receipts (\"Helpsy is not a nonprofit organization\").",
+  "status": "active",
+  "source_urls": [
+   "https://www.helpsy.com/find-a-bin",
+   "https://api.storepoint.co/v1/15b5f51f32e491/locations?rq",
+   "https://www.helpsy.com/what-we-accept",
+   "https://www.helpsy.com/home-pickup",
+   "https://www.helpsy.com/impact",
+   "https://www.mass.gov/doc/textile-collection-organizations-operating-in-massachusetts-that-serve-municipalities-including-websites-and-contact-info-0/download",
+   "https://recyclethat.com/"
+  ],
+  "verified": true,
+  "retrieved": "2026-12-22",
+  "conflicts_or_changes": [
+   "Helpsy no longer appears to run the City of Boston's bins: its locator has no sites in Boston proper and boston.gov now points to CMRK.",
+   "Locator includes a partner thrift store (Global Thrift, 322 Moody St., Waltham) alongside bins - filter by name on import.",
+   "The feed has no hours or site-type field; access hours are not published.",
+   "MassDEP contact (Sept 2026): Lisa Sciannella, lisa@helpsy.co.",
+   "\"Recycle That\" is Helpsy: https://recyclethat.com/ (read 2026-12-22) serves Helpsy-branded content (\"HELPSY is a for-profit B Corp...\", info@helpsy.co, 800-244-6350) and shows an older address, 201 Ferris Avenue, White Plains NY 10603. Any bins still labelled \"Recycle That\" should be listed under Helpsy."
+  ]
+ },
+ {
+  "org_name": "Bay State Textiles, Inc. (school box program)",
+  "org_type": "for_profit",
+  "beneficiary": "Textiles are sold (about half exported as used clothing; the rest cut into wiping rags or ground into fiber). Bay State Textiles pays a per-ton rebate (\"$120 per ton\" per its FAQ) to the participating school or municipality; in Quincy and Medford the money goes to each school's PTO.",
+  "mission": "Bay State Textiles partners with schools and municipalities in Massachusetts and Connecticut to divert clothing, shoes and linens from the waste stream through drop-off boxes while generating revenue for the host community.",
+  "website": "https://www.baystatetextiles.com/",
+  "donation_page_url": "https://www.baystatetextiles.com/what-we-do-dont-accept/",
+  "bin_locator_url": "https://www.baystatetextiles.com/locations/",
+  "locator_data_format": "Single HTML page with one table per town (name + street address, pasted from a spreadsheet). No map, coordinates, CSV or API, but the tables parse cleanly: 148 Massachusetts towns, 636 box sites.",
+  "phone": "617-877-2432",
+  "email": "samantha@baystatetextiles.com (Samantha Marino, MA Account Manager)",
+  "contact_notes": "17 Joseph Street, Kingston, MA 02364 is a processing center and does NOT accept donations. Export sales: Paul Curry, baystatetextiles@gmail.com, 508-415-3855 (also Spanish). MassDEP list gives 508-402-0079 for Samantha Marino.",
+  "locations": [
+   {
+    "name": "Brackett Elementary",
+    "street_address": "66 Eastern Ave",
+    "city": "Arlington",
+    "zip": "02476",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Arlington"
+   },
+   {
+    "name": "Dallin Elementary",
+    "street_address": "185 Florence Ave",
+    "city": "Arlington",
+    "zip": "02476",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Arlington"
+   },
+   {
+    "name": "Ottoson Middle School",
+    "street_address": "63 Acton St",
+    "city": "Arlington",
+    "zip": "02476",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Arlington"
+   },
+   {
+    "name": "Stratton Elementary",
+    "street_address": "180 Mountain Ave",
+    "city": "Arlington",
+    "zip": "02474",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Arlington"
+   },
+   {
+    "name": "Hardy Elementary",
+    "street_address": "52 Lake St",
+    "city": "Arlington",
+    "zip": "02474",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Arlington"
+   },
+   {
+    "name": "Gibbs Middle School",
+    "street_address": "41 Foster St",
+    "city": "Arlington",
+    "zip": "02474",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Arlington"
+   },
+   {
+    "name": "Pierce Elementary",
+    "street_address": "85 Park Avenue Extension",
+    "city": "Arlington",
+    "zip": "02474",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Arlington"
+   },
+   {
+    "name": "Bishop Elementary",
+    "street_address": "25 Columbia Rd",
+    "city": "Arlington",
+    "zip": "02474",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Arlington"
+   },
+   {
+    "name": "Thompson Elementary",
+    "street_address": "187 Everett St",
+    "city": "Arlington",
+    "zip": "02474",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Arlington"
+   },
+   {
+    "name": "Arlington High School",
+    "street_address": "869 Massachusetts Ave",
+    "city": "Arlington",
+    "zip": "02476",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Arlington"
+   },
+   {
+    "name": "Arlington Recycle Center",
+    "street_address": "33 Ryder St",
+    "city": "Arlington",
+    "zip": "02476",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Arlington"
+   },
+   {
+    "name": "Arlington DPW",
+    "street_address": "51 Grove St",
+    "city": "Arlington",
+    "zip": "02476",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Arlington"
+   },
+   {
+    "name": "New Mission High School",
+    "street_address": "655 Metropolitan Ave",
+    "city": "Hyde Park",
+    "zip": "02136",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Listed under \"Boston\" on Bay State Textiles' locator; not on the City of Boston's own bin list.",
+    "listed_under": "Boston"
+   },
+   {
+    "name": "Ohrenberger School",
+    "street_address": "175 W Boundary Rd",
+    "city": "West Roxbury",
+    "zip": "02132",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Listed under \"Boston\" on Bay State Textiles' locator; not on the City of Boston's own bin list.",
+    "listed_under": "Boston"
+   },
+   {
+    "name": "Kilmer Lower School",
+    "street_address": "35 Baker St",
+    "city": "Boston",
+    "zip": "02132",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Listed under \"Boston\" on Bay State Textiles' locator; not on the City of Boston's own bin list.",
+    "listed_under": "Boston"
+   },
+   {
+    "name": "Mozart School",
+    "street_address": "236 Beech St",
+    "city": "Roslindale",
+    "zip": "02131",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Listed under \"Boston\" on Bay State Textiles' locator; not on the City of Boston's own bin list.",
+    "listed_under": "Boston"
+   },
+   {
+    "name": "Phineas Bates Elementary",
+    "street_address": "426 Beech St",
+    "city": "Roslindale",
+    "zip": "02131",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Listed under \"Boston\" on Bay State Textiles' locator; not on the City of Boston's own bin list.",
+    "listed_under": "Boston"
+   },
+   {
+    "name": "JP Manning School",
+    "street_address": "130 Louders Ln",
+    "city": "Jamaica Plain",
+    "zip": "02130",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Listed under \"Boston\" on Bay State Textiles' locator; not on the City of Boston's own bin list.",
+    "listed_under": "Boston"
+   },
+   {
+    "name": "Up Academy Dorchester",
+    "street_address": "35 Westville St",
+    "city": "Boston",
+    "zip": "02124",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Listed under \"Boston\" on Bay State Textiles' locator; not on the City of Boston's own bin list.",
+    "listed_under": "Boston"
+   },
+   {
+    "name": "Henderson Lower School",
+    "street_address": "1669 Dorchester Ave",
+    "city": "Boston",
+    "zip": "02124",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Listed under \"Boston\" on Bay State Textiles' locator; not on the City of Boston's own bin list.",
+    "listed_under": "Boston"
+   },
+   {
+    "name": "Henderson Upper School",
+    "street_address": "18 Croftland Ave",
+    "city": "Boston",
+    "zip": "02124",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Listed under \"Boston\" on Bay State Textiles' locator; not on the City of Boston's own bin list.",
+    "listed_under": "Boston"
+   },
+   {
+    "name": "MIT Westgate Lot",
+    "street_address": "193 Amherst Alley",
+    "city": "Cambridge",
+    "zip": "02139",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Listed under \"Boston\" on the operator's page but the address is in Cambridge (MIT).",
+    "listed_under": "Boston"
+   },
+   {
+    "name": "MIT Albany Lot",
+    "street_address": "15 Albany St",
+    "city": "Cambridge",
+    "zip": "02139",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Listed under \"Boston\" on the operator's page but the address is in Cambridge (MIT).",
+    "listed_under": "Boston"
+   },
+   {
+    "name": "Emerson College",
+    "street_address": "Allen’s Alley",
+    "city": "Boston",
+    "zip": "02116",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Listed under \"Boston\" on Bay State Textiles' locator; not on the City of Boston's own bin list.",
+    "listed_under": "Boston"
+   },
+   {
+    "name": "MSPCA-Angell",
+    "street_address": "350 S Huntington Ave",
+    "city": "Jamaica Plain",
+    "zip": "02130",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Listed under \"Boston\" on Bay State Textiles' locator; not on the City of Boston's own bin list.",
+    "listed_under": "Boston"
+   },
+   {
+    "name": "Ferryway Elementary School",
+    "street_address": "150 Cross St",
+    "city": "Malden",
+    "zip": "02148",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Malden"
+   },
+   {
+    "name": "Salemwood Elementary School",
+    "street_address": "529 Salem St",
+    "city": "Malden",
+    "zip": "02148",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Malden"
+   },
+   {
+    "name": "Linden Elementary School",
+    "street_address": "29 Wescott St",
+    "city": "Malden",
+    "zip": "02148",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Malden"
+   },
+   {
+    "name": "Forestdale Elementary School",
+    "street_address": "74 Sylvan St",
+    "city": "Malden",
+    "zip": "02148",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Malden"
+   },
+   {
+    "name": "Early Learning Center",
+    "street_address": "257 Mountain Ave",
+    "city": "Malden",
+    "zip": "02148",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Malden"
+   },
+   {
+    "name": "Malden High School",
+    "street_address": "77 Salem St",
+    "city": "Malden",
+    "zip": "02148",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Malden"
+   },
+   {
+    "name": "Beebe Elementary School",
+    "street_address": "401 Pleasant St",
+    "city": "Malden",
+    "zip": "02148",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Malden"
+   },
+   {
+    "name": "Andrews Middle School",
+    "street_address": "3000 Mystic Valley Pkwy",
+    "city": "Medford",
+    "zip": "02155",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Medford"
+   },
+   {
+    "name": "McGlynn Elementary/ Middle School",
+    "street_address": "3002 Mystic Valley Pkwy",
+    "city": "Medford",
+    "zip": "02155",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Medford"
+   },
+   {
+    "name": "Medford High School",
+    "street_address": "489 Winthrop St",
+    "city": "Medford",
+    "zip": "02155",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Medford"
+   },
+   {
+    "name": "Roberts Elementary",
+    "street_address": "213 Park St",
+    "city": "Medford",
+    "zip": "02155",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Medford"
+   },
+   {
+    "name": "Brooks Elementary",
+    "street_address": "388 High St",
+    "city": "Medford",
+    "zip": "02155",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Medford"
+   },
+   {
+    "name": "Missituk Elementary",
+    "street_address": "37 Hicks Ave",
+    "city": "Medford",
+    "zip": "02155",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Medford"
+   },
+   {
+    "name": "Houston Hall – Tufts University",
+    "street_address": "190 Packard Ave",
+    "city": "Medford",
+    "zip": "02155",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Medford"
+   },
+   {
+    "name": "Chi Omega – Tufts University",
+    "street_address": "106 Professors Row",
+    "city": "Medford",
+    "zip": "02155",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Medford"
+   },
+   {
+    "name": "Southwest Middle School",
+    "street_address": "444 Granite Street",
+    "city": "Quincy",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Quincy city site: textile containers at every public school yard and the DPW are available 24/7 and earn cash for that school's PTO.",
+    "listed_under": "Quincy"
+   },
+   {
+    "name": "Amelio Della Chiesa Early Childhood Center",
+    "street_address": "100 Brooks Avenue",
+    "city": "Quincy",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Quincy city site: textile containers at every public school yard and the DPW are available 24/7 and earn cash for that school's PTO.",
+    "listed_under": "Quincy"
+   },
+   {
+    "name": "Christ Church",
+    "street_address": "12 Quincy Ave",
+    "city": "Quincy",
+    "zip": "02169",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Quincy city site: textile containers at every public school yard and the DPW are available 24/7 and earn cash for that school's PTO.",
+    "listed_under": "Quincy"
+   },
+   {
+    "name": "Clifford Marshall Elementary",
+    "street_address": "200 Moody Street",
+    "city": "Quincy",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Quincy city site: textile containers at every public school yard and the DPW are available 24/7 and earn cash for that school's PTO.",
+    "listed_under": "Quincy"
+   },
+   {
+    "name": "Point Webster Middle School",
+    "street_address": "60 Lancaster Street",
+    "city": "Quincy",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Quincy city site: textile containers at every public school yard and the DPW are available 24/7 and earn cash for that school's PTO.",
+    "listed_under": "Quincy"
+   },
+   {
+    "name": "Snug Harbor Elementary",
+    "street_address": "333 Palmer Street",
+    "city": "Quincy",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Quincy city site: textile containers at every public school yard and the DPW are available 24/7 and earn cash for that school's PTO.",
+    "listed_under": "Quincy"
+   },
+   {
+    "name": "A Hough Elementary",
+    "street_address": "1084 Sea Street",
+    "city": "Quincy",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Quincy city site: textile containers at every public school yard and the DPW are available 24/7 and earn cash for that school's PTO.",
+    "listed_under": "Quincy"
+   },
+   {
+    "name": "Broad Meadow Middle School",
+    "street_address": "50 Calvin Road",
+    "city": "Quincy",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Quincy city site: textile containers at every public school yard and the DPW are available 24/7 and earn cash for that school's PTO.",
+    "listed_under": "Quincy"
+   },
+   {
+    "name": "Merrymount Elementary",
+    "street_address": "4 Agawam Road",
+    "city": "Quincy",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Quincy city site: textile containers at every public school yard and the DPW are available 24/7 and earn cash for that school's PTO.",
+    "listed_under": "Quincy"
+   },
+   {
+    "name": "Quincy DPW",
+    "street_address": "55 Sea Street",
+    "city": "Quincy",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Quincy city site: textile containers at every public school yard and the DPW are available 24/7 and earn cash for that school's PTO.",
+    "listed_under": "Quincy"
+   },
+   {
+    "name": "Quincy High School",
+    "street_address": "100 Coddington St",
+    "city": "Quincy",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Quincy city site: textile containers at every public school yard and the DPW are available 24/7 and earn cash for that school's PTO.",
+    "listed_under": "Quincy"
+   },
+   {
+    "name": "Central Middle School",
+    "street_address": "875 Hancock Street",
+    "city": "Quincy",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Quincy city site: textile containers at every public school yard and the DPW are available 24/7 and earn cash for that school's PTO.",
+    "listed_under": "Quincy"
+   },
+   {
+    "name": "Beechwood Knoll Elementary",
+    "street_address": "225 Fenno Street",
+    "city": "Quincy",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Quincy city site: textile containers at every public school yard and the DPW are available 24/7 and earn cash for that school's PTO.",
+    "listed_under": "Quincy"
+   },
+   {
+    "name": "Atlantic Middle School",
+    "street_address": "86 Hollis Avenue",
+    "city": "Quincy",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Quincy city site: textile containers at every public school yard and the DPW are available 24/7 and earn cash for that school's PTO.",
+    "listed_under": "Quincy"
+   },
+   {
+    "name": "Parker Elementary",
+    "street_address": "148 Billings Road",
+    "city": "Quincy",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Quincy city site: textile containers at every public school yard and the DPW are available 24/7 and earn cash for that school's PTO.",
+    "listed_under": "Quincy"
+   },
+   {
+    "name": "North Quincy High School",
+    "street_address": "316 Hancock Street",
+    "city": "Quincy",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Quincy city site: textile containers at every public school yard and the DPW are available 24/7 and earn cash for that school's PTO.",
+    "listed_under": "Quincy"
+   },
+   {
+    "name": "Montclair Elementary",
+    "street_address": "8 Belmont Street",
+    "city": "Quincy",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Quincy city site: textile containers at every public school yard and the DPW are available 24/7 and earn cash for that school's PTO.",
+    "listed_under": "Quincy"
+   },
+   {
+    "name": "Wollaston Elementary",
+    "street_address": "205 Beale Street",
+    "city": "Quincy",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Quincy city site: textile containers at every public school yard and the DPW are available 24/7 and earn cash for that school's PTO.",
+    "listed_under": "Quincy"
+   },
+   {
+    "name": "Bernazzani Elementary",
+    "street_address": "701 Furnace Brook Parkway",
+    "city": "Quincy",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": "Quincy city site: textile containers at every public school yard and the DPW are available 24/7 and earn cash for that school's PTO.",
+    "listed_under": "Quincy"
+   },
+   {
+    "name": "Lewis Hall – Tufts University",
+    "street_address": "Tilton Ln",
+    "city": "Somerville",
+    "zip": "02144",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Somerville"
+   },
+   {
+    "name": "South Campus Garage – Tufts University",
+    "street_address": "20 Lower Campus Rd",
+    "city": "Somerville",
+    "zip": "02144",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Somerville"
+   },
+   {
+    "name": "Pierce Middle School",
+    "street_address": "451 Central Ave",
+    "city": "Milton",
+    "zip": "02186",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Milton"
+   },
+   {
+    "name": "Glover Elementary School",
+    "street_address": "225 Canton Ave",
+    "city": "Milton",
+    "zip": "02186",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Milton"
+   },
+   {
+    "name": "Collicot/Cunningham Elementary School",
+    "street_address": "80 Edge Hill Rd",
+    "city": "Milton",
+    "zip": "02186",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Milton"
+   },
+   {
+    "name": "Tucker Elementary School",
+    "street_address": "187 Blue Hills Pkwy",
+    "city": "Milton",
+    "zip": "02186",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Milton"
+   },
+   {
+    "name": "Milton High School",
+    "street_address": "25 Gile Rd",
+    "city": "Milton",
+    "zip": "02186",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Milton"
+   },
+   {
+    "name": "Milton Academy Bin 1",
+    "street_address": "331 Randolph Ave",
+    "city": "Milton",
+    "zip": "02186",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Milton"
+   },
+   {
+    "name": "Milton Academy Bin 2",
+    "street_address": "111 Centre St",
+    "city": "Milton",
+    "zip": "02186",
+    "location_type": "bin",
+    "access_hours": "24/7 (operator FAQ: bins have 24/7 access, emptied weekly)",
+    "notes": null,
+    "listed_under": "Milton"
+   }
+  ],
+  "location_count": 68,
+  "location_count_note": "68 listed here: Arlington 12, \"Boston\" 13 (11 in Boston + 2 MIT lots in Cambridge), Malden 7, Medford 8, Quincy 19, Somerville 2 (Tufts), Milton 7. Other nearby towns on the same page: Braintree 13, Lexington 10, Woburn 10, Melrose 8, Stoneham 7, Wellesley 3, Needham 2, Weston 1. Statewide 636 sites in 148 towns - see locator URL.",
+  "accepts": [
+   "clothing: tops, sweaters, sweatshirts, dresses, blazers, pants, jeans, skirts, shorts, coats, pajamas, slips, socks, undergarments (laundered)",
+   "footwear: shoes, heels, sandals, boots, sneakers, cleats, slippers, flip flops",
+   "accessories: hats, pocketbooks, belts, gloves, duffle bags, ties, scarves, totes, bathrobes",
+   "linens: sheets, blankets, draperies, pillows, towels, table linens, comforters, throw rugs, placemats",
+   "stuffed animals"
+  ],
+  "does_not_accept": [
+   "wet or dirty items (must be clean and dry)",
+   "the \"What We Do & Don't Accept\" page text read did not list specific refused items"
+  ],
+  "condition_required": "any condition - ripped and stained accepted - as long as clean and dry",
+  "methods": [
+   "bin"
+  ],
+  "pickup_details": null,
+  "status": "active",
+  "source_urls": [
+   "https://www.baystatetextiles.com/",
+   "https://www.baystatetextiles.com/locations/",
+   "https://www.baystatetextiles.com/what-we-do-dont-accept/",
+   "https://www.baystatetextiles.com/faq/",
+   "https://www.baystatetextiles.com/about-us-2/",
+   "https://www.baystatetextiles.com/massachusetts-school-box-programs/",
+   "https://www.baystatetextiles.com/contact/",
+   "https://www.quincyma.gov/departments/public_works/waste___recycle/how_can_i_get_rid_of.php",
+   "https://www.arlingtonma.gov/departments/public-works/recycling-trash-composting/recycling-center",
+   "https://www.mass.gov/doc/textile-collection-organizations-operating-in-massachusetts-that-serve-municipalities-including-websites-and-contact-info-0/download"
+  ],
+  "verified": true,
+  "retrieved": "2026-12-22",
+  "conflicts_or_changes": [
+   "For-profit: the FAQ states \"Bay State Textiles is a for-profit company, so your recycled textiles are not tax deductible.\"",
+   "Boston: the operator still lists 11 boxes at Boston schools and sites (New Mission HS, Ohrenberger, Kilmer Lower, Mozart, Phineas Bates, JP Manning, UP Academy Dorchester, Henderson Lower and Upper, Emerson College, MSPCA-Angell) that do not appear on the City of Boston's current list. The locator page has no date, so these should be treated as operator-claimed, not city-confirmed.",
+   "Rebate figures differ by source: operator FAQ says $120/ton; older third-party articles said $100/ton.",
+   "Quincy addresses on the operator page have no ZIP codes (null here)."
+  ]
+ },
+ {
+  "org_name": "Planet Aid, Inc.",
+  "org_type": "nonprofit",
+  "beneficiary": "Donated textiles are sold into the secondhand clothing trade; Planet Aid says proceeds fund community development projects in the U.S. and abroad and that partnership fundraising benefits PTOs, schools, municipalities and other local organizations.",
+  "mission": "Planet Aid's mission is to create global environmental and social progress, through its used-textile recycling program and the community-led projects it funds.",
+  "website": "https://www.planetaid.org/",
+  "donation_page_url": "https://www.planetaid.org/find-a-bin",
+  "bin_locator_url": "https://www.planetaid.org/find-a-bin",
+  "locator_data_format": "Web map backed by a public JSON API: https://api.binlocator.planetaid.org/AzureSearch/sites?latitude={lat}&longitude={lng} returns the 20 nearest sites per call (id, siteName, siteAddress, geoPoint, siteTypeCode). Importable by sweeping a grid of points; no bulk download.",
+  "phone": "888-224-0925 (general); Milford MA administrative office 508-893-0644; HQ 410-796-1510",
+  "email": "info@planetaid.org",
+  "contact_notes": "HQ: 6730 Santa Barbara Ct., Elkridge, MD 21075. New England: 47 Sumner St., Milford, MA 01757 (largest facility; has a 24-hour drop-off donation center - outside Boston metro). 501(c)(3), tax number 04-3348171; founded in Massachusetts in 1997.",
+  "locations": [
+   {
+    "name": "Gulf - Antoines Auto",
+    "street_address": "1432 Massachusetts Ave.",
+    "city": "Arlington",
+    "zip": "02476",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.42465,
+    "lng": -71.18726,
+    "planet_aid_site_id": "521"
+   },
+   {
+    "name": "Colony - Brothers Auto",
+    "street_address": "337 Mill St.",
+    "city": "Belmont",
+    "zip": "02478",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 3X4",
+    "lat": 42.40215,
+    "lng": -71.19481,
+    "planet_aid_site_id": "3793"
+   },
+   {
+    "name": "The Sudbury (Apartments)",
+    "street_address": "100 Sudbury St.",
+    "city": "Boston",
+    "zip": "02114",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 3X4. Site name suggests a residential building; bin may be for residents only.",
+    "lat": 42.36209,
+    "lng": -71.05974,
+    "planet_aid_site_id": "4629"
+   },
+   {
+    "name": "U-Haul - Boston",
+    "street_address": "985 Massachusetts Ave",
+    "city": "Boston",
+    "zip": "02118",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 3X4",
+    "lat": 42.32852,
+    "lng": -71.06895,
+    "planet_aid_site_id": "7177"
+   },
+   {
+    "name": "Metro Boston Alive",
+    "street_address": "116 Roxbury St.",
+    "city": "Boston",
+    "zip": "02119",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.32939,
+    "lng": -71.08567,
+    "planet_aid_site_id": "6678"
+   },
+   {
+    "name": "Warren Gardens",
+    "street_address": "45 Walnut Ave.",
+    "city": "Boston",
+    "zip": "02119",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.32356,
+    "lng": -71.08437,
+    "planet_aid_site_id": "8645"
+   },
+   {
+    "name": "City on a Hill Charter School",
+    "street_address": "58 Circuit St.",
+    "city": "Boston",
+    "zip": "02119",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.32399,
+    "lng": -71.08775,
+    "planet_aid_site_id": "6003"
+   },
+   {
+    "name": "Mission Main Apartments",
+    "street_address": "2A Horadan Way",
+    "city": "Boston",
+    "zip": "02120",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4. Site name suggests a residential building; bin may be for residents only.",
+    "lat": 42.33284,
+    "lng": -71.09703,
+    "planet_aid_site_id": "8595"
+   },
+   {
+    "name": "Express Gas - Dorchester",
+    "street_address": "1154 William T Morrissey Blvd.",
+    "city": "Boston",
+    "zip": "02122",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.28614,
+    "lng": -71.04199,
+    "planet_aid_site_id": "8517"
+   },
+   {
+    "name": "660 Washington Street Condos",
+    "street_address": "660 Washington St",
+    "city": "Boston",
+    "zip": "02124",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Site name suggests a residential building; bin may be for residents only.",
+    "lat": 42.2887717,
+    "lng": -71.0709815,
+    "planet_aid_site_id": "63777"
+   },
+   {
+    "name": "W.C. Caniff & Sons",
+    "street_address": "531 Cummins Hwy",
+    "city": "Boston",
+    "zip": "02136",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.2742422,
+    "lng": -71.10959580000001,
+    "planet_aid_site_id": "5093"
+   },
+   {
+    "name": "Twenty Two Liberty - Boston",
+    "street_address": "22 Liberty Drive",
+    "city": "Boston",
+    "zip": "02210",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 3X4",
+    "lat": 42.35454,
+    "lng": -71.04527,
+    "planet_aid_site_id": "62004"
+   },
+   {
+    "name": "A-Z Auto Center",
+    "street_address": "1550 Commonwealth Ave.",
+    "city": "Brighton",
+    "zip": "02135",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.34443,
+    "lng": -71.1417,
+    "planet_aid_site_id": "6677"
+   },
+   {
+    "name": "Audy's Mobil",
+    "street_address": "345 Boylston St.",
+    "city": "Brookline",
+    "zip": "02445",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4 RPI",
+    "lat": 42.33031,
+    "lng": -71.12562,
+    "planet_aid_site_id": "669"
+   },
+   {
+    "name": "Harvard Street Mobil",
+    "street_address": "198 Harvard St.",
+    "city": "Brookline",
+    "zip": "02446",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: Medium",
+    "lat": 42.33955,
+    "lng": -71.12133,
+    "planet_aid_site_id": "10228"
+   },
+   {
+    "name": "Solutions at Work",
+    "street_address": "1151 Massachusetts Ave",
+    "city": "Cambridge",
+    "zip": "02138",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Locator site type \"Virtual- No Box\" - may not have a physical bin; confirm before listing.",
+    "lat": 42.37167,
+    "lng": -71.11426,
+    "planet_aid_site_id": "6524"
+   },
+   {
+    "name": "Mobil - Fresh Pond - Lakkis",
+    "street_address": "343 Fresh Pond Pkwy.",
+    "city": "Cambridge",
+    "zip": "02138",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 3X4",
+    "lat": 42.3855,
+    "lng": -71.14084,
+    "planet_aid_site_id": "3829"
+   },
+   {
+    "name": "Walgreens - Cambridge",
+    "street_address": "330 River St.",
+    "city": "Cambridge",
+    "zip": "02139",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.36166,
+    "lng": -71.11383,
+    "planet_aid_site_id": "2249"
+   },
+   {
+    "name": "Mobil - Mass Ave - Lakkis",
+    "street_address": "2615 Massachusetts Ave.",
+    "city": "Cambridge",
+    "zip": "02140",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.40109,
+    "lng": -71.13526,
+    "planet_aid_site_id": "9024"
+   },
+   {
+    "name": "One First - Cambridge Condominiums",
+    "street_address": "150 Cambridge St.",
+    "city": "Cambridge",
+    "zip": "02141",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4. Site name suggests a residential building; bin may be for residents only.",
+    "lat": 42.3703913,
+    "lng": -71.0778421,
+    "planet_aid_site_id": "63096"
+   },
+   {
+    "name": "St. Anthony Church",
+    "street_address": "400 Cardinal Madeiros Ave",
+    "city": "Cambridge",
+    "zip": "02141",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.37165,
+    "lng": -71.08829,
+    "planet_aid_site_id": "6525"
+   },
+   {
+    "name": "River Court Condominiums",
+    "street_address": "10 Rogers St.",
+    "city": "Cambridge",
+    "zip": "02142",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 3X4. Site name suggests a residential building; bin may be for residents only.",
+    "lat": 42.3657007,
+    "lng": -71.0776795,
+    "planet_aid_site_id": "63469"
+   },
+   {
+    "name": "Third Square Apts.",
+    "street_address": "285 Third St",
+    "city": "Cambridge",
+    "zip": "02142",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 3X4. Site name suggests a residential building; bin may be for residents only.",
+    "lat": 42.3628,
+    "lng": -71.0848,
+    "planet_aid_site_id": "63776"
+   },
+   {
+    "name": "Scrubs Laundry",
+    "street_address": "228 Everett Ave.",
+    "city": "Chelsea",
+    "zip": "02150",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 3X4",
+    "lat": 42.39806,
+    "lng": -71.04076,
+    "planet_aid_site_id": "5770"
+   },
+   {
+    "name": "Chelsea Housing - Scrivano Apts.",
+    "street_address": "2 Webster Ct",
+    "city": "Chelsea",
+    "zip": "02150",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 3X4. Site name suggests a residential building; bin may be for residents only.",
+    "lat": 42.40414,
+    "lng": -71.02763,
+    "planet_aid_site_id": "8685"
+   },
+   {
+    "name": "Chelsea Housing - Mace",
+    "street_address": "2 Clinton Ct.",
+    "city": "Chelsea",
+    "zip": "02150",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.40174,
+    "lng": -71.01324,
+    "planet_aid_site_id": "8687"
+   },
+   {
+    "name": "BP - Dedham - Lakkis",
+    "street_address": "22 Bridge St.",
+    "city": "Dedham",
+    "zip": "02026",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.27003,
+    "lng": -71.17375,
+    "planet_aid_site_id": "3409"
+   },
+   {
+    "name": "Kimco - Dedham Pointe (DC)",
+    "street_address": "300 Boston Providence Hwy.",
+    "city": "Dedham",
+    "zip": "02026",
+    "location_type": "attended_donation_center",
+    "access_hours": null,
+    "notes": "Planet Aid site type: Donation Center",
+    "lat": 42.2541,
+    "lng": -71.1696,
+    "planet_aid_site_id": "62825"
+   },
+   {
+    "name": "Sacred Heart Parish - East Boston",
+    "street_address": "303 Paris St.",
+    "city": "East Boston",
+    "zip": "02128",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.3642,
+    "lng": -71.0257,
+    "planet_aid_site_id": "6115"
+   },
+   {
+    "name": "Auto Tech Inc.",
+    "street_address": "146 Main St.",
+    "city": "Everett",
+    "zip": "02149",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4 RPI",
+    "lat": 42.40576,
+    "lng": -71.06227,
+    "planet_aid_site_id": "10175"
+   },
+   {
+    "name": "Glendale Square",
+    "street_address": "317 Ferry St",
+    "city": "Everett",
+    "zip": "02149",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.4142954,
+    "lng": -71.0468518,
+    "planet_aid_site_id": "9757"
+   },
+   {
+    "name": "BP - Hyde Park",
+    "street_address": "792 Truman Hwy.",
+    "city": "Hyde Park",
+    "zip": "02136",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.24952,
+    "lng": -71.12249,
+    "planet_aid_site_id": "7711"
+   },
+   {
+    "name": "Tony's Fence",
+    "street_address": "1558 River St.",
+    "city": "Hyde Park",
+    "zip": "02136",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.24841,
+    "lng": -71.13093,
+    "planet_aid_site_id": "29514"
+   },
+   {
+    "name": "UHaul - Malden",
+    "street_address": "34 Broadway",
+    "city": "Malden",
+    "zip": "02148",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: Cart",
+    "lat": 42.4246487,
+    "lng": -71.0456106,
+    "planet_aid_site_id": "1854"
+   },
+   {
+    "name": "Demarco Produce",
+    "street_address": "333 Commercial St",
+    "city": "Malden",
+    "zip": "02148",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.415881,
+    "lng": -71.076301,
+    "planet_aid_site_id": "3541"
+   },
+   {
+    "name": "Dom's Sausage Co Inc",
+    "street_address": "10 Riverside Park",
+    "city": "Malden",
+    "zip": "02148",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.420696,
+    "lng": -71.075114,
+    "planet_aid_site_id": "63134"
+   },
+   {
+    "name": "Miracle Temple Ministries",
+    "street_address": "539 Salem St.",
+    "city": "Malden",
+    "zip": "02148",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Locator site type \"Virtual- No Box\" - may not have a physical bin; confirm before listing.",
+    "lat": 42.4316534,
+    "lng": -71.0494572,
+    "planet_aid_site_id": "63087"
+   },
+   {
+    "name": "In & Out Convenience",
+    "street_address": "463 Lebanon St.",
+    "city": "Malden",
+    "zip": "02148",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: Medium",
+    "lat": 42.44198,
+    "lng": -71.04909,
+    "planet_aid_site_id": "3847"
+   },
+   {
+    "name": "Moose Lodge 910 - Malden",
+    "street_address": "562 Broadway",
+    "city": "Malden",
+    "zip": "02148",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.43995,
+    "lng": -71.03304,
+    "planet_aid_site_id": "3406"
+   },
+   {
+    "name": "Al & Sons Gas",
+    "street_address": "638 High St.",
+    "city": "Medford",
+    "zip": "02155",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 5X5",
+    "lat": 42.42036,
+    "lng": -71.14162,
+    "planet_aid_site_id": "707"
+   },
+   {
+    "name": "St. Mary",
+    "street_address": "250 Brook Rd.",
+    "city": "Milton",
+    "zip": "02186",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.26202,
+    "lng": -71.08712,
+    "planet_aid_site_id": "10666"
+   },
+   {
+    "name": "BSA New England Base Camp",
+    "street_address": "411 Unquity Rd.",
+    "city": "Milton",
+    "zip": "02186",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.23399,
+    "lng": -71.09227,
+    "planet_aid_site_id": "6234"
+   },
+   {
+    "name": "BP - Lakkis",
+    "street_address": "964 Boylston St.",
+    "city": "Newton Highlands",
+    "zip": "02461",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 6X4 DD",
+    "lat": 42.31895,
+    "lng": -71.2106,
+    "planet_aid_site_id": "5578"
+   },
+   {
+    "name": "US Auto - Quincy",
+    "street_address": "588 Adams St.",
+    "city": "Quincy",
+    "zip": "02169",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4 RPI",
+    "lat": 42.25477,
+    "lng": -71.02964,
+    "planet_aid_site_id": "1201"
+   },
+   {
+    "name": "Eaves by Avalon",
+    "street_address": "290 Quarry St.",
+    "city": "Quincy",
+    "zip": "02169",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.24852,
+    "lng": -71.02211,
+    "planet_aid_site_id": "5034"
+   },
+   {
+    "name": "Father Bill's Place",
+    "street_address": "39 Broad St.",
+    "city": "Quincy",
+    "zip": "02169",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.25525,
+    "lng": -70.99425,
+    "planet_aid_site_id": "5616"
+   },
+   {
+    "name": "Quick 6 Liquor",
+    "street_address": "603 Washington St.",
+    "city": "Quincy",
+    "zip": "02169",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.2464587,
+    "lng": -70.9769377,
+    "planet_aid_site_id": "280"
+   },
+   {
+    "name": "RD - Walgreens - Quincy",
+    "street_address": "324 Hancock St",
+    "city": "Quincy",
+    "zip": "02171",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.2759731,
+    "lng": -71.027221,
+    "planet_aid_site_id": "9775"
+   },
+   {
+    "name": "Vin's Auto / AL Prime",
+    "street_address": "195 American Legion Hwy.",
+    "city": "Revere",
+    "zip": "02151",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.3663,
+    "lng": -71.0205,
+    "planet_aid_site_id": "8053"
+   },
+   {
+    "name": "Roslindale Market",
+    "street_address": "4140 Washington St.",
+    "city": "Roslindale",
+    "zip": "02131",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 3X4",
+    "lat": 42.28843,
+    "lng": -71.12574,
+    "planet_aid_site_id": "8336"
+   },
+   {
+    "name": "Roslindale Food Mart",
+    "street_address": "4443 Washington St.",
+    "city": "Roslindale",
+    "zip": "02131",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.28062,
+    "lng": -71.1348,
+    "planet_aid_site_id": "29658"
+   },
+   {
+    "name": "YMCA - Somerville",
+    "street_address": "101 Highland Ave",
+    "city": "Somerville",
+    "zip": "02143",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.38732,
+    "lng": -71.09923,
+    "planet_aid_site_id": "368"
+   },
+   {
+    "name": "Broadway Sunoco",
+    "street_address": "258 Broadway",
+    "city": "Somerville",
+    "zip": "02145",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 3X4",
+    "lat": 42.3906608,
+    "lng": -71.090726,
+    "planet_aid_site_id": "518"
+   },
+   {
+    "name": "Neighbors Who Care",
+    "street_address": "709 Main Street",
+    "city": "Waltham",
+    "zip": "02451",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 3X4",
+    "lat": 42.3764,
+    "lng": -71.23839,
+    "planet_aid_site_id": "44800"
+   },
+   {
+    "name": "Veronica's Convenience",
+    "street_address": "1074 Main St.",
+    "city": "Waltham",
+    "zip": "02451",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: Small Barn",
+    "lat": 42.37615,
+    "lng": -71.2551,
+    "planet_aid_site_id": "2263"
+   },
+   {
+    "name": "Avalon Bear Hill",
+    "street_address": "1449 Main St.",
+    "city": "Waltham",
+    "zip": "02451",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.38067,
+    "lng": -71.27006,
+    "planet_aid_site_id": "9371"
+   },
+   {
+    "name": "Pizzi Farm",
+    "street_address": "549 Lincoln St",
+    "city": "Waltham",
+    "zip": "02451",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 3X4",
+    "lat": 42.4049357,
+    "lng": -71.2488872,
+    "planet_aid_site_id": "63472"
+   },
+   {
+    "name": "Haitian Church",
+    "street_address": "1450 Trapelo Rd.",
+    "city": "Waltham",
+    "zip": "02451",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.41387,
+    "lng": -71.253,
+    "planet_aid_site_id": "57305"
+   },
+   {
+    "name": "YMCA - Waltham",
+    "street_address": "725 Lexington St.",
+    "city": "Waltham",
+    "zip": "02452",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.40015,
+    "lng": -71.23207,
+    "planet_aid_site_id": "390"
+   },
+   {
+    "name": "The Ridge Apartments",
+    "street_address": "55 Ridge Lane",
+    "city": "Waltham",
+    "zip": "02452",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4. Site name suggests a residential building; bin may be for residents only.",
+    "lat": 42.40629,
+    "lng": -71.23593,
+    "planet_aid_site_id": "60762"
+   },
+   {
+    "name": "Dunkin Donuts Parking Lot",
+    "street_address": "640 Arsenal St.",
+    "city": "Watertown",
+    "zip": "02472",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4 Open",
+    "lat": 42.36254,
+    "lng": -71.15305,
+    "planet_aid_site_id": "4634"
+   },
+   {
+    "name": "Watertown Service - Lakkis",
+    "street_address": "39 Watertown St.",
+    "city": "Watertown",
+    "zip": "02472",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.3645,
+    "lng": -71.18813,
+    "planet_aid_site_id": "8349"
+   },
+   {
+    "name": "410 Main St LLC",
+    "street_address": "414 Main St.",
+    "city": "Watertown",
+    "zip": "02472",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.37,
+    "lng": -71.1943,
+    "planet_aid_site_id": "1571"
+   },
+   {
+    "name": "Watertown Mews",
+    "street_address": "1 Repton Circle",
+    "city": "Watertown",
+    "zip": "02472",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.36776,
+    "lng": -71.21096,
+    "planet_aid_site_id": "5582"
+   },
+   {
+    "name": "West Newton Healthcare / Trader Joe's",
+    "street_address": "25 Armory St.",
+    "city": "West Newton",
+    "zip": "02465",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.35046,
+    "lng": -71.2199,
+    "planet_aid_site_id": "4086"
+   },
+   {
+    "name": "Elks - West Roxbury",
+    "street_address": "1 Morrell St.",
+    "city": "West Roxbury",
+    "zip": "02132",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.27368,
+    "lng": -71.16933,
+    "planet_aid_site_id": "29763"
+   },
+   {
+    "name": "Thompson's Town Liquors",
+    "street_address": "252 Washington Ave.",
+    "city": "Winthrop",
+    "zip": "02152",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Planet Aid site type: 4X4",
+    "lat": 42.37256,
+    "lng": -70.97199,
+    "planet_aid_site_id": "10672"
+   }
+  ],
+  "location_count": 67,
+  "location_count_note": "67 sites in Boston-metro towns, captured by querying the locator at 40 points across the metro area (108 distinct sites returned including outer suburbs). Because the API returns only the 20 nearest sites per query, dense areas may have a few more; re-sweep on import. Planet Aid states it has nearly 10,000 bins in 14 states.",
+  "accepts": [
+   "clothes",
+   "shoes",
+   "bedding",
+   "towels",
+   "curtains",
+   "sleeping bags",
+   "socks, underwear and bras",
+   "items with minor tears, stains or imperfections"
+  ],
+  "does_not_accept": [
+   "textiles tattered beyond repair",
+   "dirty, wet or moldy items",
+   "yarn, thread-bare items, spools of thread and similar cast-offs",
+   "toys",
+   "stuffed animals",
+   "furniture",
+   "electronics"
+  ],
+  "condition_required": "clean; gently used, minor tears and stains OK",
+  "methods": [
+   "bin",
+   "mail",
+   "drop_off"
+  ],
+  "pickup_details": "Home pickup is offered only in Milford, Millbury, Hopedale, Methuen and Bellingham, MA - none in the Boston metro area. Mail-in option via Give Back Box (up to 70 lb per box).",
+  "status": "active",
+  "source_urls": [
+   "https://www.planetaid.org/find-a-bin",
+   "https://api.binlocator.planetaid.org/AzureSearch/sites?latitude=42.3601&longitude=-71.0589",
+   "https://www.planetaid.org/service-areas/new-england",
+   "https://www.planetaid.org/about/mission",
+   "https://www.planetaid.org/contact-us",
+   "https://www.mass.gov/doc/textile-collection-organizations-operating-in-massachusetts-that-serve-municipalities-including-websites-and-contact-info-0/download"
+  ],
+  "verified": true,
+  "retrieved": "2026-12-22",
+  "conflicts_or_changes": [
+   "Not previously listed. Many metro sites are inside apartment/condo properties (site type \"3X4\") and may be residents-only; the locator does not say.",
+   "Three sites are typed \"Virtual- No Box\" in the feed - flagged in notes.",
+   "MassDEP contact (Sept 2026): Wayne Michaud, wmichaud@planetaid.org, 508-893-0644."
+  ]
+ },
+ {
+  "org_name": "American Red Cross of Massachusetts - clothing donation bins",
+  "org_type": "nonprofit",
+  "operator": "An unnamed outside vendor. The Red Cross page says items \"are then sold through a vendor and a portion of the proceeds benefits our Disaster Relief Fund.\" Neither the Red Cross page nor the linked bin-finder site (donateyourclothing.us) names the vendor.",
+  "beneficiary": "Items are sold through a vendor; a portion of the proceeds benefits the Red Cross Disaster Relief Fund. Goods are not given to disaster victims.",
+  "mission": "The American Red Cross of Massachusetts uses clothing-bin donations as a way of generating funds for its disaster relief work.",
+  "website": "https://www.redcross.org/local/massachusetts.html",
+  "donation_page_url": "https://www.redcross.org/local/massachusetts/ways-to-donate/clothing-donations.html",
+  "bin_locator_url": "https://donateyourclothing.us/",
+  "locator_data_format": "Web map (WordPress + Locatoraid Pro) with a JSON search endpoint: https://donateyourclothing.us/index.php?hcs=locatoraid&hca=search:search/{zip}/product/_PRODUCT_/lat/{lat}/lng/{lng}/limit/{n} returns name, street, city, zip, latitude, longitude. Importable. The page UI shows only the 3 nearest results.",
+  "phone": null,
+  "email": null,
+  "contact_notes": "No phone or email is given on the clothing donations page. Clothing is NOT accepted at the Red Cross Dedham headquarters.",
+  "locations": [
+   {
+    "name": "Boston Sports Club",
+    "street_address": "15 Gorham St",
+    "city": "Allston",
+    "zip": "02134",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.3482235,
+    "lng": -71.1330613
+   },
+   {
+    "name": "BP",
+    "street_address": "295 Mass Ave",
+    "city": "Arlington",
+    "zip": "02474",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.4093997,
+    "lng": -71.1463996
+   },
+   {
+    "name": "Veteran Rink",
+    "street_address": "422 Summer St",
+    "city": "Arlington",
+    "zip": "02474",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.4255161,
+    "lng": -71.1729798
+   },
+   {
+    "name": "Mobil",
+    "street_address": "365 Concord Ave",
+    "city": "Belmont",
+    "zip": "02478",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.3951633,
+    "lng": -71.172201
+   },
+   {
+    "name": "Back Bay Station",
+    "street_address": "100 Clarendon St",
+    "city": "Boston",
+    "zip": "02116",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.34804339999999,
+    "lng": -71.0742447
+   },
+   {
+    "name": "Wentworth Institute",
+    "street_address": "550 Huntington Ave",
+    "city": "Boston",
+    "zip": "02116",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.33704849999999,
+    "lng": -71.0965319
+   },
+   {
+    "name": "Walgreens",
+    "street_address": "65 Harvard St",
+    "city": "Brookline",
+    "zip": "02445",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.3355959,
+    "lng": -71.11947769999999
+   },
+   {
+    "name": "Rite Aid",
+    "street_address": "330 River St",
+    "city": "Cambridge",
+    "zip": "02138",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.3617632,
+    "lng": -71.1139048
+   },
+   {
+    "name": "Sunoco",
+    "street_address": "515 Concord Ave",
+    "city": "Cambridge",
+    "zip": "02138",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.3875181,
+    "lng": -71.1418892
+   },
+   {
+    "name": "Dedham Service Center",
+    "street_address": "106 Washington St",
+    "city": "Dedham",
+    "zip": "02026",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.2546542,
+    "lng": -71.1647879
+   },
+   {
+    "name": "NewBridge on the Charles",
+    "street_address": "5000 Great Meadow Rd",
+    "city": "Dedham",
+    "zip": "02026",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.2657043,
+    "lng": -71.1947493
+   },
+   {
+    "name": "Metamorphosis Convenience Store",
+    "street_address": "1153 Washington St",
+    "city": "Dorchester",
+    "zip": "02124",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.2722188,
+    "lng": -71.0691591
+   },
+   {
+    "name": "Express Gas",
+    "street_address": "1154 Morrissey Blvd",
+    "city": "Dorchester",
+    "zip": "02122",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.286171,
+    "lng": -71.04185129999999
+   },
+   {
+    "name": "Tony's Fence Co.",
+    "street_address": "1558 River St",
+    "city": "Hyde Park",
+    "zip": "02136",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.2484191,
+    "lng": -71.13094680000002
+   },
+   {
+    "name": "My Grandma's of New England",
+    "street_address": "1636 Hyde Park Ave",
+    "city": "Hyde Park",
+    "zip": "02136",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.2429823,
+    "lng": -71.12963859999999
+   },
+   {
+    "name": "Rite Aid",
+    "street_address": "90 River St",
+    "city": "Mattapan",
+    "zip": "02126",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.2706335,
+    "lng": -71.07456599999999
+   },
+   {
+    "name": "Al & Sons Gas",
+    "street_address": "638 High St",
+    "city": "Medford",
+    "zip": "02156",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Locator city field: \"Medford, west\"",
+    "lat": 42.4203283,
+    "lng": -71.1417676
+   },
+   {
+    "name": "Recycling Center",
+    "street_address": "629 Randolph Ave",
+    "city": "Milton",
+    "zip": "02186",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.2465362,
+    "lng": -71.0704621
+   },
+   {
+    "name": "Transfer Station",
+    "street_address": "115 Rumford Ave",
+    "city": "Newton",
+    "zip": "02458",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.35819120000001,
+    "lng": -71.2417534
+   },
+   {
+    "name": "Newtonville Gulf",
+    "street_address": "650 Washington St (Rt 16)",
+    "city": "Newton",
+    "zip": "02458",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.3534607,
+    "lng": -71.1996064
+   },
+   {
+    "name": "Sunoco",
+    "street_address": "645 Adams St",
+    "city": "Quincy",
+    "zip": "02169",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.2558957,
+    "lng": -71.03173880000001
+   },
+   {
+    "name": "Jim Mahoney's Auto Service",
+    "street_address": "398 Hyde Park Ave",
+    "city": "Roslindale",
+    "zip": "02131",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.2870438,
+    "lng": -71.1182634
+   },
+   {
+    "name": "Tom Lyons Service Center",
+    "street_address": "210 Lexington St",
+    "city": "Waltham",
+    "zip": "02452",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.3832882,
+    "lng": -71.2372475
+   },
+   {
+    "name": "Sunoco",
+    "street_address": "170 Galen St",
+    "city": "Watertown",
+    "zip": "02472",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.3592162,
+    "lng": -71.1850357
+   },
+   {
+    "name": "Ella's Gas",
+    "street_address": "167 Spring St",
+    "city": "West Roxbury",
+    "zip": "02132",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.27584239999999,
+    "lng": -71.1674264
+   },
+   {
+    "name": "G&G Auto Repair",
+    "street_address": "5135 Washington St",
+    "city": "West Roxbury",
+    "zip": "02132",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.2629016,
+    "lng": -71.1559709
+   }
+  ],
+  "location_count": 26,
+  "location_count_note": "26 sites in Boston-metro towns; a single query returned 300 sites within about 67 miles of Boston (the request limit), so the statewide total is larger.",
+  "accepts": [
+   "used clothing",
+   "shoes",
+   "household linens"
+  ],
+  "does_not_accept": null,
+  "condition_required": null,
+  "methods": [
+   "bin"
+  ],
+  "pickup_details": null,
+  "status": "active",
+  "source_urls": [
+   "https://www.redcross.org/local/massachusetts/ways-to-donate/clothing-donations.html",
+   "https://donateyourclothing.us/",
+   "https://www.windwardtrading.com/",
+   "https://www.mass.gov/doc/textile-collection-organizations-operating-in-massachusetts-that-serve-municipalities-including-websites-and-contact-info-0/download"
+  ],
+  "verified": true,
+  "retrieved": "2026-12-22",
+  "verification_notes": "Program description read live on redcross.org; bin addresses read live from the locator the Red Cross page links to. The locator carries no last-updated date and individual sites were not confirmed; several hosts are gas stations and pharmacies whose current status should be checked on the ground.",
+  "conflicts_or_changes": [
+   "Who runs the bins could NOT be confirmed from any operator-owned page. Third-party articles point to Windward Trading Group (listed by MassDEP as a bin operator, contact John O'Neil, john@windwardtrading.com, 508-586-9815), but Windward's own website does not mention bins or the Red Cross. \"Recycle That\" could not be tied to these bins.",
+   "These are fundraising bins operated by a commercial vendor on the charity's behalf, not a clothing-distribution program."
+  ]
+ },
+ {
+  "org_name": "Epilepsy Foundation New England Donation Center (EFNE)",
+  "org_type": "nonprofit",
+  "operator": "The Epilepsy Foundation New England Donation Center, LLC, in partnership with Savers (TVI, Inc., a for-profit thrift retailer), which buys the donated goods.",
+  "beneficiary": "Goods go to Savers thrift stores; Savers pays the Epilepsy Foundation New England, and proceeds support its services for people and families affected by epilepsy in New England.",
+  "mission": "Collects clothing and household goods to fund the Epilepsy Foundation New England's mission to assist individuals and families affected by epilepsy.",
+  "website": "https://www.donatenewengland.org/",
+  "donation_page_url": "https://www.donatenewengland.org/acceptable-items",
+  "bin_locator_url": "https://www.donatenewengland.org/drop-off-locations",
+  "locator_data_format": "Web map fed by a public Google Sheet (tab \"Bins\"): CSV at https://docs.google.com/spreadsheets/d/1id9uYz_JaBZBpOILocKcZjOvLC6T_ym_jjTQQrfHxL0/gviz/tq?tqx=out:csv&sheet=Bins - columns Bin Number, Name and Address, Town, State, Zip Code, Coordinate (lat/lng), map_link, type, accepts. 75 rows (MA 34, NH 25, ME 16). Importable.",
+  "phone": "(888) 322-8209; text DONATE to 334455",
+  "email": "Questions@donatenewengland.org (as shown on its MassDEP Beyond the Bin listing; not printed on its own pages read)",
+  "locations": [
+   {
+    "name": "Octagon Properties",
+    "street_address": "7 Southerland Rd.",
+    "city": "Brighton",
+    "zip": "02135",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Type field blank in source sheet; confirm bin is active.",
+    "lat": 42.3366155,
+    "lng": -71.1503161
+   },
+   {
+    "name": "Whole Foods",
+    "street_address": "15 Washington St.",
+    "city": "Brighton",
+    "zip": "02135",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Bin no. 137",
+    "lat": 42.3428962,
+    "lng": -71.1404764
+   },
+   {
+    "name": "Whole Foods",
+    "street_address": "2151 Mystic Valley Pkwy",
+    "city": "Medford",
+    "zip": "02155",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Bin no. 15-018",
+    "lat": 42.41728680000001,
+    "lng": -71.12668239999999
+   },
+   {
+    "name": "MIT-Sidney Pacific Dorm",
+    "street_address": "70 Pacific St",
+    "city": "Cambridge",
+    "zip": "02139",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Bin no. 18-018",
+    "lat": 42.3598002,
+    "lng": -71.1019621
+   },
+   {
+    "name": "Lasell Village",
+    "street_address": "120 Seminary Ave",
+    "city": "Newton",
+    "zip": "02466",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.3393176,
+    "lng": -71.24938569999999
+   },
+   {
+    "name": "Lasell University",
+    "street_address": "45 Myrtle Ave.",
+    "city": "Auburndale",
+    "zip": "02466",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.3417979,
+    "lng": -71.2478316
+   }
+  ],
+  "location_count": 6,
+  "location_count_note": "6 bins in the Boston metro core (Brighton 2, Cambridge 1, Medford 1, Newton/Auburndale 2); 1 more in Woburn. The site says \"over 100 locations in New England\" but the sheet behind the map holds 75.",
+  "accepts": [
+   "BINS: clothing and shoes (sheet \"accepts\" column)",
+   "PICKUP: all clothing incl. coats, hats, socks, outerwear, costumes, suits",
+   "shoes, sandals, boots; hats, scarves, gloves, belts, purses, jewelry",
+   "linens",
+   "household items: knick-knacks, dishware, glassware, pots, pans, silverware, bakeware, small appliances",
+   "books, hardcover and paperback",
+   "small toys with all pieces",
+   "collectibles: coins, one-of-a-kind items, sports memorabilia",
+   "flat-screen TVs under 27 inches in working order"
+  ],
+  "does_not_accept": [
+   "damaged, broken or unusable items",
+   "furniture",
+   "mattresses",
+   "large exercise equipment (treadmills, ellipticals)",
+   "magazines, newspapers, encyclopedias, textbooks",
+   "outside or ride-on toys",
+   "sharp objects",
+   "wet items"
+  ],
+  "condition_required": "clean, reusable, working condition",
+  "methods": [
+   "bin",
+   "free_pickup",
+   "drop_off"
+  ],
+  "pickup_details": "Free curbside pickup (7am to dusk; label items \"EF\"), scheduled online via https://onlinedonationpickup.com/newengland/ or by phone. Towns served per its own list include Boston (Allston, Brighton, Charlestown, Hyde Park, Jamaica Plain, Mattapan), Arlington, Belmont, Brookline, Cambridge, Dedham, Everett, Malden, Medford, Milton, Newton, Quincy, Revere, Somerville, Waltham and Watertown. Weekly or biweekly in most areas. Donations are tax-deductible (QR code on bins for receipt).",
+  "status": "active",
+  "source_urls": [
+   "https://www.donatenewengland.org/drop-off-locations",
+   "https://docs.google.com/spreadsheets/d/1id9uYz_JaBZBpOILocKcZjOvLC6T_ym_jjTQQrfHxL0/gviz/tq?tqx=out:csv&sheet=Bins",
+   "https://www.donatenewengland.org/acceptable-items",
+   "https://www.donatenewengland.org/faq",
+   "https://www.donatenewengland.org/cities-towns-msc",
+   "https://stores.savers.com/ma/westroxbury/community-donation-center-cdc1065.html",
+   "https://www.mass.gov/doc/textile-collection-organizations-operating-in-massachusetts-that-serve-municipalities-including-websites-and-contact-info-0/download"
+  ],
+  "verified": true,
+  "retrieved": "2026-12-22",
+  "conflicts_or_changes": [
+   "Not previously listed. This is the charity Savers pays for donations at its Massachusetts stores (see Savers record).",
+   "Site footer copyright is 2023 and one Brighton row has a blank type field, so the bin sheet may not be fully current.",
+   "MassDEP contact (Sept 2026): Bethany Chase-Reynolds, bethany@donatenewengland.org, 617-401-7425."
+  ]
+ },
+ {
+  "org_name": "Savers (TVI, Inc.) Community Donation Centers / GreenDrop",
+  "org_type": "for_profit",
+  "beneficiary": "Savers pays its local nonprofit partner for each donation and resells the goods. At the West Roxbury store the partner is the Epilepsy Foundation of New England. Savers' site states \"Shopping in our stores does not support any nonprofit.\"",
+  "mission": "For-profit thrift retailer that accepts donations on behalf of local nonprofits, pays them for the goods and resells the items.",
+  "website": "https://www.savers.com/",
+  "donation_page_url": "https://stores.savers.com/ma/",
+  "bin_locator_url": "https://stores.savers.com/ma/",
+  "locator_data_format": "Web store-locator pages (one HTML page per store, with address, hours and map coordinates). No download.",
+  "phone": "(617) 340-2256 (West Roxbury donation center)",
+  "email": null,
+  "locations": [
+   {
+    "name": "Savers Community Donation Center - W. Roxbury",
+    "street_address": "1230 VFW Pkwy",
+    "city": "West Roxbury",
+    "zip": "02132",
+    "location_type": "attended_donation_center",
+    "access_hours": "Mon-Sat 7:30 a.m.-9:00 p.m.; Sun 9:30 a.m.-7:00 p.m. (page showed a holiday closure on Fri Dec 25)",
+    "notes": "Attended donation door at the Savers thrift store. Nonprofit partner: Epilepsy Foundation of New England.",
+    "lat": 42.2780898,
+    "lng": -71.1695884
+   }
+  ],
+  "location_count": 1,
+  "location_count_note": "West Roxbury is the only Savers in the Boston metro core. Other Massachusetts stores: Danvers, Fall River, Framingham, Hanover, Marlborough, New Bedford, North Attleborough, Norwood, Plymouth, Saugus, West Springfield, Wilmington, Worcester. GreenDrop (Savers' attended-trailer brand) lists only one Massachusetts site, in Leominster - none in the Boston metro area.",
+  "accepts": [
+   "clothes",
+   "household items"
+  ],
+  "does_not_accept": null,
+  "condition_required": null,
+  "methods": [
+   "drop_off"
+  ],
+  "pickup_details": null,
+  "status": "active",
+  "source_urls": [
+   "https://stores.savers.com/ma/",
+   "https://stores.savers.com/ma/westroxbury/community-donation-center-cdc1065.html",
+   "https://locations.gogreendrop.com/ma/"
+  ],
+  "verified": true,
+  "retrieved": "2026-12-22",
+  "conflicts_or_changes": [
+   "GreenDrop attended trailers: none in Greater Boston today (only Leominster, MA is listed on gogreendrop.com).",
+   "Which charity is paid varies by store; only West Roxbury (Epilepsy Foundation of New England) was read. Search results indicated most MA Savers stores also name EFNE and West Springfield names Hartsprings Foundation - not re-verified.",
+   "Detailed accepted/refused item list was not read."
+  ]
+ },
+ {
+  "org_name": "Cradles to Crayons (Boston / Massachusetts)",
+  "org_type": "nonprofit",
+  "operator": "Cradles to Crayons runs its own purple mailbox-style bins and indoor bins hosted by schools, congregations and Old Navy stores.",
+  "beneficiary": "Children in Massachusetts: donated items are sorted at the Giving Factory warehouse in Newton, packaged for individual children and distributed free through a network of Service Partners.",
+  "mission": "\"Our mission strives to provide every child with the essentials they need to feel safe, warm, and valued.\" (items-we-accept page)",
+  "website": "https://www.cradlestocrayons.org/boston/",
+  "donation_page_url": "https://www.cradlestocrayons.org/boston/take-action/donate-goods/",
+  "bin_locator_url": "https://www.cradlestocrayons.org/boston/take-action/donate-goods/find-local-drop-off/",
+  "locator_data_format": "Super Store Finder (WordPress plugin) map backed by a public XML feed: https://www.cradlestocrayons.org/boston/wp-content/plugins/superstorefinder-wp/ssf-wp-xml.php - 83 Massachusetts drop-offs with name, address, ZIP, latitude/longitude, free-text description and hours. Importable.",
+  "phone": "617-779-4700 (Boston office, 281 Newtonville Avenue, Newton MA 02460)",
+  "email": "admin@cradlestocrayons.org (website help address in the site footer; general questions go through the contact form at https://www.cradlestocrayons.org/contact-us/). MassDEP's September 2026 collector list gives akabir@cradlestocrayons.org for municipal bin hosting.",
+  "locations": [
+   {
+    "name": "Arlington Heights Nursery School",
+    "street_address": "10 Acton St",
+    "city": "Arlington",
+    "zip": "02476",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Purple mailbox-style donation bin located in parking lot. Accepts donations of clothing, and shoes. Please securely bag/box your donations before placing in the bin and do not leave any donations outside the bin.",
+    "lat": 42.4226154,
+    "lng": -71.1766465
+   },
+   {
+    "name": "Old Navy - Downtown Crossing",
+    "street_address": "430 Washington Street",
+    "city": "Boston",
+    "zip": "02111",
+    "location_type": "bin",
+    "access_hours": "Host business's opening hours (not listed; the listing says to verify them before dropping off)",
+    "notes": "Indoor donation bin collecting clothing and shoes ONLY. Please verify stores current hours before dropping off your donations.",
+    "lat": 42.3558865,
+    "lng": -71.0596303
+   },
+   {
+    "name": "Old Navy - South Bay",
+    "street_address": "8 Allstate Road",
+    "city": "Boston",
+    "zip": "02125",
+    "location_type": "bin",
+    "access_hours": "Host business's opening hours (not listed; the listing says to verify them before dropping off)",
+    "notes": "Indoor donation bin collecting clothing and shoes ONLY. Please verify stores current hours before dropping off your donations.",
+    "lat": 42.3272047,
+    "lng": -71.0613417
+   },
+   {
+    "name": "Brookline Teen Center",
+    "street_address": "40 Aspinwall Ave",
+    "city": "Brookline",
+    "zip": "02446",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Purple mailbox-style donation bin located in parking lot. Please securely bag/box your donations before placing in the bin and do not leave any donations outside the bin.",
+    "lat": 42.3369329,
+    "lng": -71.1202035
+   },
+   {
+    "name": "Old Navy - Dedham",
+    "street_address": "300 Providence Highway",
+    "city": "Dedham",
+    "zip": "02026",
+    "location_type": "bin",
+    "access_hours": "Host business's opening hours (not listed; the listing says to verify them before dropping off)",
+    "notes": "Indoor donation bin collecting clothing and shoes ONLY. Please verify stores current hours before dropping off your donations.",
+    "lat": 42.2541684,
+    "lng": -71.1692666
+   },
+   {
+    "name": "Old Navy - Everett",
+    "street_address": "9 Mystic View Road",
+    "city": "Everett",
+    "zip": "02149",
+    "location_type": "bin",
+    "access_hours": "Host business's opening hours (not listed; the listing says to verify them before dropping off)",
+    "notes": "Indoor donation bin collecting clothing and shoes ONLY. Please verify stores current hours before dropping off your donations.",
+    "lat": 42.3988767,
+    "lng": -71.0688121
+   },
+   {
+    "name": "FOCUS Real Estate - Jamaica Plain",
+    "street_address": "34 South Street",
+    "city": "Jamaica Plain",
+    "zip": "02130",
+    "location_type": "bin",
+    "access_hours": "Host business's opening hours (not listed; the listing says to verify them before dropping off)",
+    "notes": "Indoor donation bin collecting clothing and shoes ONLY. The bin is only accessible during the store's business hours. Please verify business hours before dropping off your donations. Source spells the neighborhood \"Jamacia Plain\".",
+    "lat": 42.3084225,
+    "lng": -71.115415
+   },
+   {
+    "name": "Temple Shalom",
+    "street_address": "475 Winthrop Street",
+    "city": "Medford",
+    "zip": "02155",
+    "location_type": "bin",
+    "access_hours": "Accessible for drop-offs 24/7",
+    "notes": "Purple-mailbox style bin located in rear parking lot. Accepts all donations listed in our donation guidelines . Please securely bag/box your donations before placing in the unit and do not leave any donations outside the unit.",
+    "lat": 42.4276459,
+    "lng": -71.124698
+   },
+   {
+    "name": "Thacher Montessori",
+    "street_address": "1425 Blue Hill Ave",
+    "city": "Milton",
+    "zip": "02186",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": null,
+    "lat": 42.2224113,
+    "lng": -71.1192779
+   },
+   {
+    "name": "Cradles to Crayons Giving Factory",
+    "street_address": "281 Newtonville Ave",
+    "city": "Newton",
+    "zip": "02460",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Please drop-off your donations in the outdoor bin located in front of our building. Thank you!",
+    "lat": 42.3527856,
+    "lng": -71.1984141
+   },
+   {
+    "name": "Walker Therapeutic & Educational Programs Roxbury – Girls Empowerment Zone.",
+    "street_address": "2990 Washington Street",
+    "city": "Roxbury",
+    "zip": "02119",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Purple mailbox-style donation bin located in the parking lot off Westminster Ave. Do not leave donations outside of the bin.",
+    "lat": 42.3172886,
+    "lng": -71.0965006
+   },
+   {
+    "name": "Chapel Hill Chauncy Hall School",
+    "street_address": "375 Lexington Street",
+    "city": "Waltham",
+    "zip": "02452",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Purple mailbox-style donation bin located in parking lot. The bin is on the right after the Lexington Street entrance . Please securely bag/box your donations before placing in the bin and do not leave any donations outside the bin.",
+    "lat": 42.3892336,
+    "lng": -71.2383883
+   },
+   {
+    "name": "Old Navy - Arsenal Yards",
+    "street_address": "110 Arsenal Yards Boulevard",
+    "city": "Watertown",
+    "zip": "02472",
+    "location_type": "bin",
+    "access_hours": "Host business's opening hours (not listed; the listing says to verify them before dropping off)",
+    "notes": "Indoor donation bin collecting clothing and shoes ONLY. Please verify stores current hours before dropping off your donations.",
+    "lat": 42.3616186,
+    "lng": -71.1586106
+   },
+   {
+    "name": "The Goddard School of Watertown",
+    "street_address": "26 Chestnut Street",
+    "city": "Watertown",
+    "zip": "02472",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "Purple mailbox-style donation bin located in parking lot. Please securely bag/box your donations before placing in the bin and do not leave any donations outside the bin.",
+    "lat": 42.3672016,
+    "lng": -71.1893081
+   }
+  ],
+  "location_count": 14,
+  "accepts": [
+   "children's clothing and coats (new and like-new)",
+   "shoes, boots, sneakers and sandals",
+   "NEW socks and underwear",
+   "NEW pajamas",
+   "new arts and crafts / school supplies",
+   "unopened diapers and training pants",
+   "new hygiene items",
+   "Most needed: infant and toddler clothing, T-shirts in all sizes, socks, winter coats, sneakers",
+   "Note: most bins take clothing and shoes ONLY (indoor Old Navy / FOCUS bins say so explicitly); a few say they take everything in the donation guidelines"
+  ],
+  "does_not_accept": [
+   "toys or baby gear of any kind (stuffed animals, play structures, strollers, car seats)",
+   "bathing suits or costumes",
+   "bedding",
+   "bicycles or ride-on toys",
+   "books and clothing with family-related messaging",
+   "clothes hangers",
+   "cribs of any kind",
+   "DVDs/CDs/VHS tapes/computer games",
+   "electronics",
+   "furniture and household goods",
+   "knitted hats, mittens or gloves",
+   "sports equipment (rackets, mitts, hockey sticks, bats, helmets, skates, pads)",
+   "religious or holiday-related books",
+   "used arts and crafts/school supplies",
+   "used hygiene products, baby food, breast pumps and supplies, bottles",
+   "used underwear or socks",
+   "violent toys/games",
+   "whitening toothpaste"
+  ],
+  "condition_required": "new_or_like_new (children's items only; \"not ripped, stained, or broken, and appropriate for children\")",
+  "methods": [
+   "bin",
+   "drop_off"
+  ],
+  "pickup_details": null,
+  "status": "active",
+  "source_urls": [
+   "https://www.cradlestocrayons.org/boston/take-action/donate-goods/",
+   "https://www.cradlestocrayons.org/boston/take-action/donate-goods/items-we-accept/",
+   "https://www.cradlestocrayons.org/boston/take-action/donate-goods/find-local-drop-off/",
+   "https://www.cradlestocrayons.org/boston/wp-content/plugins/superstorefinder-wp/ssf-wp-xml.php",
+   "https://www.cradlestocrayons.org/contact-us/"
+  ],
+  "verified": true,
+  "retrieved": "2026-12-22",
+  "source_last_modified": null,
+  "conflicts_or_changes": [
+   "Not previously listed. The donate page says \"more than 70 drop-off locations\"; the feed behind the map holds 83. This is a reuse charity for children, not a general textile recycler: worn, stained or adult items do not belong in these bins."
+  ],
+  "location_count_note": "14 listed here: 11 in the metro core plus Everett, Dedham and Milton. The feed holds 83 drop-offs statewide; other nearby ones include Babson College (Wellesley), Cambridge School of Weston, Lexington Montessori and St. Brigid Parish (Lexington), Lincoln Elementary (Winchester), Little Hands Big Hearts Preschool (Woburn) and Old Navy South Shore Plaza (Braintree). One feed entry (\"Old Navy - Lee, 50 Water Street, Lee, MA\") carries ZIP 02138, which is a Cambridge ZIP - treat as a data error, not a Cambridge site.",
+  "contact_notes": "Registered 501(c)(3), Tax ID 04-3584367 (site footer)."
+ },
+ {
+  "org_name": "Morgan Memorial Goodwill Industries (Goodwill Boston)",
+  "org_type": "nonprofit",
+  "operator": "Goodwill staffs its own stores and donation centers. Its site lists no unattended drop boxes.",
+  "beneficiary": "Revenue from donated goods supports Goodwill's job training, career development and related services for people facing barriers to employment.",
+  "mission": "\"Our mission is to help individuals with barriers to self-sufficiency to achieve independence and dignity through work.\"",
+  "website": "https://goodwillmass.org/",
+  "donation_page_url": "https://goodwillmass.org/what-to-donate/",
+  "bin_locator_url": "https://goodwillmass.org/stores/hours-location/",
+  "locator_data_format": "Plain HTML list of stores and donation centers with addresses, phones and hours (also a map locator at https://goodwillmass.org/stores/locator/). No download; small enough to transcribe.",
+  "phone": "617-445-1010 (Boston headquarters, 1010 Harrison Avenue, Boston MA 02119)",
+  "email": null,
+  "locations": [
+   {
+    "name": "Goodwill Allston/Brighton",
+    "street_address": "965 Commonwealth Avenue",
+    "city": "Boston",
+    "zip": "02215",
+    "location_type": "store",
+    "access_hours": "Mon-Sat 10am-7pm, Sun 11am-6pm",
+    "notes": "Goodwill store with a staffed donation center; hours shown are the \"Donation Center Hours\" on Goodwill's page.",
+    "phone": "617-254-0112"
+   },
+   {
+    "name": "Goodwill Arlington donation center",
+    "street_address": "905 Massachusetts Avenue",
+    "city": "Arlington",
+    "zip": "02474",
+    "location_type": "attended_donation_center",
+    "access_hours": "Mon-Sun 8am-4pm",
+    "notes": "Listed with donation center hours only (no store hours, no phone)."
+   },
+   {
+    "name": "Goodwill Boston (headquarters store, outlet and donation center)",
+    "street_address": "1010 Harrison Avenue",
+    "city": "Boston",
+    "zip": "02119",
+    "location_type": "store",
+    "access_hours": "Mon-Sun 8am-5pm",
+    "notes": "Goodwill store with a staffed donation center; hours shown are the \"Donation Center Hours\" on Goodwill's page.",
+    "phone": "617-541-1270"
+   },
+   {
+    "name": "Goodwill Cambridge",
+    "street_address": "520 Massachusetts Avenue",
+    "city": "Cambridge",
+    "zip": "02139",
+    "location_type": "store",
+    "access_hours": "Mon-Sat 10am-7pm, Sun 12pm-6pm",
+    "notes": "Only store hours are listed for Cambridge (no separate donation center hours); the page says all stores accept donations.",
+    "phone": "617-868-6330"
+   },
+   {
+    "name": "Goodwill Hyde Park",
+    "street_address": "892 River Street",
+    "city": "Hyde Park",
+    "zip": "02136",
+    "location_type": "store",
+    "access_hours": "Mon-Sat 9am-6pm, Sun 12pm-5pm",
+    "notes": "Goodwill store with a staffed donation center; hours shown are the \"Donation Center Hours\" on Goodwill's page.",
+    "phone": "617-752-8500"
+   },
+   {
+    "name": "Goodwill Jamaica Plain",
+    "street_address": "678 Centre Street",
+    "city": "Jamaica Plain",
+    "zip": "02130",
+    "location_type": "store",
+    "access_hours": "Mon-Sat 10am-7pm, Sun 11am-6pm",
+    "notes": "Goodwill store with a staffed donation center; hours shown are the \"Donation Center Hours\" on Goodwill's page.",
+    "phone": "617-522-1415"
+   },
+   {
+    "name": "Goodwill Newton donation center",
+    "street_address": "295 California Street",
+    "city": "Newton",
+    "zip": "02458",
+    "location_type": "attended_donation_center",
+    "access_hours": "Mon-Sun 8am-4pm",
+    "notes": "Listed with donation center hours only (no store hours, no phone)."
+   },
+   {
+    "name": "Goodwill Quincy",
+    "street_address": "625 Southern Artery",
+    "city": "Quincy",
+    "zip": "02169",
+    "location_type": "store",
+    "access_hours": "Mon-Sat 10am-5pm, Sun 12pm-5pm",
+    "notes": "Goodwill store with a staffed donation center; hours shown are the \"Donation Center Hours\" on Goodwill's page.",
+    "phone": "617-745-4144"
+   },
+   {
+    "name": "Goodwill Somerville",
+    "street_address": "230 Elm Street",
+    "city": "Somerville",
+    "zip": "02144",
+    "location_type": "store",
+    "access_hours": "Mon-Sat 10am-7pm, Sun 11am-6pm",
+    "notes": "Goodwill store with a staffed donation center; hours shown are the \"Donation Center Hours\" on Goodwill's page.",
+    "phone": "617-628-3618"
+   },
+   {
+    "name": "Goodwill South Boston",
+    "street_address": "470 West Broadway",
+    "city": "South Boston",
+    "zip": "02127",
+    "location_type": "store",
+    "access_hours": "Mon-Sat 10am-6pm, Sun 12pm-6pm",
+    "notes": "Goodwill store with a staffed donation center; hours shown are the \"Donation Center Hours\" on Goodwill's page.",
+    "phone": "617-307-6367"
+   },
+   {
+    "name": "Goodwill Waltham donation center",
+    "street_address": "215 Waverley Oaks Road",
+    "city": "Waltham",
+    "zip": "02452",
+    "location_type": "attended_donation_center",
+    "access_hours": "Mon-Sun 8am-4pm",
+    "notes": "Listed with donation center hours only (no store hours, no phone)."
+   },
+   {
+    "name": "Goodwill Lexington donation center",
+    "street_address": "59 Worthen Road",
+    "city": "Lexington",
+    "zip": "02420",
+    "location_type": "attended_donation_center",
+    "access_hours": "Mon-Sun 8am-4pm",
+    "notes": "Adjacent town. Donation center hours only."
+   },
+   {
+    "name": "Goodwill Winchester donation center",
+    "street_address": "375 Cambridge Street",
+    "city": "Winchester",
+    "zip": "01890",
+    "location_type": "attended_donation_center",
+    "access_hours": "Mon-Sun 8am-4pm",
+    "notes": "Adjacent town. Donation center hours only."
+   }
+  ],
+  "location_count": 13,
+  "accepts": [
+   "antiques, collectibles",
+   "artwork",
+   "bedspreads, blankets, curtains, tablecloths, decorative pillows",
+   "bicycles",
+   "books, records, tapes, CDs, DVDs",
+   "clothing, belts, scarves, ties, pocketbooks",
+   "cookware, dishes, pots and pans",
+   "housewares and decorative items",
+   "jewelry",
+   "new sealed toys",
+   "shoes and boots",
+   "small electronic devices (radios, DVD players, VCRs)",
+   "small home furnishings - one-person-carry items only",
+   "small kitchen appliances (blenders, coffee pots)",
+   "sporting goods"
+  ],
+  "does_not_accept": [
+   "camping equipment containing gas, oil or butane",
+   "exercise equipment",
+   "fish tanks",
+   "food or beverages",
+   "furnaces or wall heaters",
+   "large furniture including office and outdoor",
+   "gas-powered garden tools",
+   "hazardous materials (paint, oil, cleaning products, batteries, extinguishers)",
+   "live animals",
+   "mattresses, box springs, waterbeds, bed frames, futons, pillows",
+   "pianos and organs",
+   "plants",
+   "plumbing or building supplies",
+   "recyclable consumer materials (aluminum, glass, plastic, cardboard)",
+   "sofa beds",
+   "televisions",
+   "used toys"
+  ],
+  "condition_required": "good_usable (\"clean and in good, usable condition\"; staff may decline items based on condition, size or inability to reuse)",
+  "methods": [
+   "drop_off"
+  ],
+  "pickup_details": null,
+  "status": "active",
+  "source_urls": [
+   "https://goodwillmass.org/stores/hours-location/",
+   "https://goodwillmass.org/what-to-donate/",
+   "https://goodwillmass.org/our-mission/"
+  ],
+  "verified": true,
+  "retrieved": "2026-12-22",
+  "source_last_modified": null,
+  "conflicts_or_changes": [
+   "No unattended Goodwill bins: every site on Goodwill's own page is a staffed store or donation center with posted hours. MassDEP's September 2026 list does show Goodwill offering \"donation bins at municipal drop-off sites\" and one-day events to municipalities, but Goodwill's public pages list only staffed sites and sticker-only transfer-station points."
+  ],
+  "location_count_note": "13 attended sites: 11 in the metro core plus Lexington and Winchester. Goodwill also lists resident-sticker-only collection points at some town transfer stations (e.g. Wellesley, Medfield) - not captured.",
+  "contact_notes": "501(c)(3), Federal Tax ID 04-2106765 (site footer). MassDEP's September 2026 list gives a municipal contact: Adam Dossas, adossas@goodwillmass.org, 617-541-1434."
+ },
+ {
+  "org_name": "More Than Words",
+  "org_type": "nonprofit",
+  "operator": "More Than Words runs its own donation containers, pickups and three stores; the businesses are youth-run.",
+  "beneficiary": "Donated books, clothing and home goods stock youth-run retail businesses that provide paid job training for young adults.",
+  "mission": "\"Empowering youth to take charge of their lives by taking charge of a business.\" Donated goods \"help power our youth-run businesses and create paid job-training opportunities for young adults.\"",
+  "website": "https://mtwyouth.org/",
+  "donation_page_url": "https://shop.mtwyouth.org/pages/donate-your-stuff",
+  "bin_locator_url": "https://shop.mtwyouth.org/pages/donationdropoff",
+  "locator_data_format": "Embedded interactive map (Shopify \"Maps by Develic\" widget). Container addresses are not in the page HTML and there is no list or download; the widget loads them through its own signed API. Not captured - would need manual transcription from the map or a list requested from the organization.",
+  "phone": "Boston 617-674-5565 (contact page; the donate page shows 617-865-6473 for Boston drop-offs); Waltham 781-314-9330; Cambridge 617-749-4278",
+  "email": "info@mtwyouth.org (general); bookdrives@mtwyouth.org (furniture drop-off review); tgolden@mtwyouth.org (hosting a container)",
+  "locations": [
+   {
+    "name": "More Than Words Boston",
+    "street_address": "242 E. Berkeley St.",
+    "city": "Boston",
+    "zip": "02118",
+    "location_type": "store",
+    "access_hours": "During store open hours (hours not on the pages read)",
+    "notes": "Ring the bell at the marked side garage door or bring donations into the store. Call ahead for 20+ boxes/bags. Also the mailing address for mailed donations (\"Attn: Donations\").",
+    "phone": "617-674-5565"
+   },
+   {
+    "name": "More Than Words Waltham",
+    "street_address": "56 Felton St.",
+    "city": "Waltham",
+    "zip": "02453",
+    "location_type": "store",
+    "access_hours": "During store open hours (hours not on the pages read)",
+    "notes": "Use the outdoor donation bins or bring donations through the first garage door. Call ahead for 20+ boxes/bags.",
+    "phone": "781-314-9330"
+   },
+   {
+    "name": "More Than Words Cambridge",
+    "street_address": "563 Massachusetts Ave.",
+    "city": "Cambridge",
+    "zip": "02139",
+    "location_type": "store",
+    "access_hours": "By appointment only - call ahead to confirm a drop-off time",
+    "notes": "Limited space: donations accepted only with a confirmed drop-off time. Bring to the back door and ring the bell, or into the store.",
+    "phone": "617-749-4278"
+   }
+  ],
+  "location_count": 3,
+  "accepts": [
+   "books (most genres; adult, teen, children's; clean, good condition)",
+   "CDs, DVDs and video games in original cases",
+   "vinyl records in original sleeves",
+   "small home electronics and game consoles in working condition",
+   "clothing, all genders and ages, clean and gently used",
+   "shoes in pairs",
+   "bags, backpacks, belts, hats, scarves, wearable jewelry",
+   "housewares, picture frames, artwork, working lamps, unused candles, ceramics, seasonal decorations",
+   "dinnerware, glasses, serveware, non-electric kitchenware",
+   "gently used bedding and linens; decorative pillows only; clean rugs",
+   "games (complete, in original boxes), unopened puzzles, gently used toys, baby toys and clothing",
+   "clean working sporting goods",
+   "arts/craft and office supplies in resalable condition",
+   "furniture only after photo review and approval"
+  ],
+  "does_not_accept": [
+   "appliances",
+   "audio cassettes and VHS",
+   "broken, damaged or incomplete items",
+   "cleaning supplies and chemicals",
+   "encyclopedias, magazines, periodicals; textbooks more than 10 years old",
+   "food or perishable items",
+   "cribs, car seats, strollers",
+   "items with strong odors, mold or mildew",
+   "mattresses, beds, box springs, bed frames",
+   "opened beauty or hygiene products",
+   "opened puzzles",
+   "paint or hazardous materials",
+   "stained, torn or heavily worn items",
+   "stuffed animals",
+   "undergarments (underwear or socks)"
+  ],
+  "condition_required": "gently_used (\"gently used, clean, complete, and resalable\")",
+  "methods": [
+   "bin",
+   "drop_off",
+   "free_pickup",
+   "mail"
+  ],
+  "pickup_details": "Pickup scheduled online at https://shop.mtwyouth.org/pages/donation-pickups; minimum 8 boxes/bags; Massachusetts only, typically within about an hour of Boston (the scheduler checks the address). Drivers cannot enter homes - leave items on a porch, driveway, open garage or first-floor lobby. Window usually 10am-3pm on the chosen date; tax receipt emailed. Furniture only if pre-approved from photos.",
+  "status": "active",
+  "source_urls": [
+   "https://shop.mtwyouth.org/pages/donate-your-stuff",
+   "https://shop.mtwyouth.org/pages/donationdropoff",
+   "https://shop.mtwyouth.org/pages/donation-pickups",
+   "https://shop.mtwyouth.org/pages/contact-us"
+  ],
+  "verified": true,
+  "retrieved": "2026-12-22",
+  "source_last_modified": null,
+  "conflicts_or_changes": [
+   "Not previously listed. Two different Boston phone numbers appear on the organization's own pages (617-674-5565 on Contact, 617-865-6473 on Donate Your Stuff). Container addresses still need to be collected from the map."
+  ],
+  "location_count_note": "3 store drop-offs captured. More Than Words also has unattended donation containers at libraries, transfer stations, schools and businesses around Greater Boston (\"some open 24/7, others residents only or on a schedule\") - addresses are only on the interactive map and were not captured.",
+  "contact_notes": "Tax ID printed in the site footer as \"042-784985\". MassDEP's September 2026 list gives Tania Golden, tgolden@mtwyouth.org, 617-865-2487 for municipal programs."
+ },
+ {
+  "org_name": "The Salvation Army - Boston Adult Rehabilitation Center (ARC) family stores",
+  "org_type": "nonprofit",
+  "operator": "Salvation Army ARC. Its Boston ARC site lists stores and the ARC, and does not mention unattended bins.",
+  "beneficiary": "Boston Adult Rehabilitation Center (the site ties its Family Store & Donation Centers to the ARC; how proceeds are used is not spelled out on the page read).",
+  "mission": "\"The Salvation Army, an international movement, is an evangelical part of the universal Christian Church. Its message is based on the Bible. Its ministry is motivated by the love of God. Its mission is to preach the gospel of Jesus Christ and to meet human needs in His name without discrimination.\"",
+  "website": "https://bostonarc.salvationarmy.org/",
+  "donation_page_url": "https://bostonarc.salvationarmy.org/",
+  "bin_locator_url": null,
+  "locator_data_format": null,
+  "phone": "800-728-7825 (800-SA-TRUCK); Saugus ARC (781) 231-0803",
+  "email": null,
+  "locations": [
+   {
+    "name": "Salvation Army Family Store - Somerville",
+    "street_address": "487 Broadway",
+    "city": "Somerville",
+    "zip": "02145",
+    "location_type": "store",
+    "access_hours": null,
+    "notes": "Only Salvation Army ARC store in the metro core named on the Boston ARC site. Hours not captured.",
+    "phone": "800-728-7825"
+   },
+   {
+    "name": "Salvation Army Adult Rehabilitation Center - Saugus",
+    "street_address": "209 Broadway",
+    "city": "Saugus",
+    "zip": "01906",
+    "location_type": "attended_donation_center",
+    "access_hours": null,
+    "notes": "Outside the metro core (north). Hours not captured.",
+    "phone": "(781) 231-0803"
+   }
+  ],
+  "location_count": 2,
+  "accepts": null,
+  "does_not_accept": null,
+  "condition_required": null,
+  "methods": [
+   "drop_off",
+   "free_pickup"
+  ],
+  "pickup_details": "Pickup line 800-SA-TRUCK (800-728-7825) appears on the Boston ARC site and in MassDEP's list; service towns and item rules were not captured.",
+  "status": "active",
+  "source_urls": [
+   "https://bostonarc.salvationarmy.org/",
+   "https://www.mass.gov/doc/textile-collection-organizations-operating-in-massachusetts-that-serve-municipalities-including-websites-and-contact-info-0/download"
+  ],
+  "verified": false,
+  "retrieved": "2026-12-22",
+  "source_last_modified": null,
+  "conflicts_or_changes": [
+   "Salvation Army bins: none are mentioned on the Boston ARC site. MassDEP's September 2026 collector list says the Salvation Army offers \"donation bins at municipal drop-off sites\" (contact Tim Tierney, timothy.tierney@use.salvationarmy.org, 800-SA-TRUCK), but no bin addresses are published. Do not list Salvation Army bins without an address source."
+  ],
+  "location_count_note": "The Boston ARC site also names a family store at 10 Munroe St, Lynn, and one in Haverhill.",
+  "verification_notes": "Mission, store addresses and phones come from the Boston ARC site read today (footer: 209 Broadway, Saugus, Massachusetts 01906, 1-800-SAL-ARMY). Accepted items, store hours and pickup towns were not on the page read, so the record is marked unverified overall. org_type is set to nonprofit because the site describes the organization as a church ministry; no tax-status statement was on the page."
+ },
+ {
+  "org_name": "Society of St. Vincent de Paul Council of Boston",
+  "org_type": "nonprofit",
+  "operator": "SVdP Boston's own site describes thrift-shop drop-off only. Separately, Donation Centers of New England (CMRK, for-profit) lists \"Saint Vincent De Paul\" among the charities its pickups support.",
+  "beneficiary": "\"Helping Neighbors in Need Across Eastern Massachusetts\" (homepage title).",
+  "mission": null,
+  "website": "https://www.svdpboston.org/",
+  "donation_page_url": "https://www.svdpboston.org/donate/donate-goods/",
+  "bin_locator_url": null,
+  "locator_data_format": null,
+  "phone": "781-344-3100; 781-341-4560",
+  "email": null,
+  "locations": [],
+  "location_count": 0,
+  "accepts": [
+   "gently used clothing",
+   "shoes and accessories",
+   "linens and bedding",
+   "small household goods",
+   "books",
+   "toys and games",
+   "seasonal items"
+  ],
+  "does_not_accept": null,
+  "condition_required": "gently_used",
+  "methods": [
+   "drop_off"
+  ],
+  "pickup_details": "No clothing pickup is described on SVdP Boston's own donate-goods page; furniture is referred to donate.resupply.com. Donation Centers of New England offers free home pickup credited to \"Saint Vincent De Paul\" (its form uses code=stvin) - see the CMRK record.",
+  "status": "active",
+  "source_urls": [
+   "https://www.svdpboston.org/",
+   "https://www.svdpboston.org/donate/donate-goods/",
+   "https://donatene.org/"
+  ],
+  "verified": true,
+  "retrieved": "2026-12-22",
+  "source_last_modified": null,
+  "conflicts_or_changes": [
+   "St. Vincent de Paul bins: none are mentioned on SVdP Boston's own site and no bin locator exists. If a directory entry claims SVdP drop boxes in Greater Boston, it could not be confirmed. The only metro-area route found is home pickup through CMRK / Donation Centers of New England."
+  ],
+  "location_count_note": "No sites in the Boston metro core. The donate-goods page points clothing donors to \"Find a thrift shop near you\": Lawrence, Lowell, Lynn, Plainville and Stoughton. Address shown on the site: 18 Canton St, Stoughton MA 02072.",
+  "verification_notes": "Read through a fetch tool; pages returned content normally. Homepage states: \"The Society of St. Vincent de Paul Council of Boston is a registered 501(c) (3) nonprofit organization.\" The mission statement itself is on a linked page that was not read (null). No email is shown."
+ },
+ {
+  "org_name": "Simple Recycling",
+  "org_type": null,
+  "operator": "Simple Recycling (corporate status is not stated on the pages read; confirm before labelling it for-profit or nonprofit).",
+  "beneficiary": null,
+  "mission": null,
+  "website": "https://simplerecycling.com/",
+  "donation_page_url": "https://simplerecycling.com/schedule-pickup/",
+  "bin_locator_url": "https://simplerecycling.com/drop-off-locations/",
+  "locator_data_format": "Drop-off page exists but was not read; no Boston-metro addresses captured.",
+  "phone": "(866) 835-5068",
+  "email": "info@simplerecycling.com (from MassDEP's September 2026 collector list)",
+  "locations": [],
+  "location_count": 0,
+  "accepts": [
+   "clothing",
+   "shoes",
+   "linens",
+   "small household goods"
+  ],
+  "does_not_accept": [
+   "furniture",
+   "mattresses",
+   "hazardous items"
+  ],
+  "condition_required": "any_condition_clean_dry (City of Waltham: ripped or dirty is OK; not wet, moldy or contaminated)",
+  "methods": [
+   "curbside",
+   "free_pickup"
+  ],
+  "pickup_details": "Free pickup scheduled in advance by ZIP at https://simplerecycling.com/schedule-pickup/ or by phone. Put items in any clean, dry bag or box labeled \"Simple Recycling\" outside the front door by 7:30 am. The old pink bags are no longer required. Massachusetts town programs named on its site: Framingham, Natick, Shrewsbury, Danvers, Revere, Chelmsford, Ashland, Grafton, Waltham, Tewksbury. Somerville (ZIPs 02143-02145) and Brookline (ZIPs 02445-02447) are listed as direct service areas, not town programs.",
+  "status": "active",
+  "source_urls": [
+   "https://simplerecycling.com/",
+   "https://simplerecycling.com/textile-recycling/",
+   "https://www.city.waltham.ma.us/1965/Textile-Recycling-Options",
+   "https://www.somervillema.gov/departments/programs/curbside-textile-recycling-program"
+  ],
+  "verified": true,
+  "retrieved": "2026-12-22",
+  "source_last_modified": null,
+  "conflicts_or_changes": [
+   "CHANGED: Somerville's city program no longer uses Simple Recycling - the city page now names Donation Centers of New England (CMRK). Simple Recycling still shows Somerville ZIPs as serviceable on its own site, so residents can book it directly, but it is not the city vendor. Pink bags are no longer required anywhere."
+  ],
+  "verification_notes": "Homepage and Massachusetts page read through a fetch tool; org type, mission and beneficiary are not stated on either and are left null."
+ },
+ {
+  "org_name": "City of Cambridge - Textiles Recycling (curbside + drop-off bins)",
+  "org_type": "government",
+  "operator": "Helpsy (for-profit B Corp) under city partnership; Helpsy pays the City and bin hosts.",
+  "beneficiary": "Payments from Helpsy go to the City of Cambridge and to bin hosts.",
+  "mission": "Keep textiles out of the trash (Massachusetts banned textile disposal in November 2022).",
+  "website": "https://www.cambridgema.gov/",
+  "donation_page_url": "https://www.cambridgema.gov/services/textilesrecycling",
+  "bin_locator_url": "https://www.cambridgema.gov/services/textilesrecycling",
+  "locator_data_format": "No static list on the city page - bins are found by searching \"textiles\" in the city's \"Get Rid of It Right\" tool. Helpsy's own locator feed lists 14 Cambridge sites (see the Helpsy record). The Cambridge open-data portal has only tonnage datasets, no bin sites.",
+  "phone": "617-349-4000 (City Hall)",
+  "email": "recycle@cambridgema.gov",
+  "locations": [],
+  "location_count": 0,
+  "accepts": [
+   "all clean and dry clothing, even if stained or torn",
+   "linens and towels",
+   "shoes",
+   "accessories"
+  ],
+  "does_not_accept": [
+   "bed pillows and pillows larger than a throw pillow",
+   "small fabric scraps",
+   "electric blankets",
+   "anything other than clothing/textiles (Helpsy picks up only textiles)"
+  ],
+  "condition_required": "any_condition_clean_dry",
+  "methods": [
+   "curbside",
+   "bin"
+  ],
+  "pickup_details": "Free weekly curbside collection, but only by advance scheduling at https://www.helpsy.com/pickup. Bags out by 7 am with a note reading \"Textiles Pickup\". Full or overflowing bin: helpsy.com/contact or info@helpsy.co.",
+  "status": "active",
+  "source_urls": [
+   "https://www.cambridgema.gov/services/textilesrecycling"
+  ],
+  "verified": true,
+  "retrieved": "2026-12-22",
+  "source_last_modified": "2026-01-12",
+  "conflicts_or_changes": [],
+  "location_count_note": "0 here to avoid duplicates: the 14 Cambridge bin addresses are in the Helpsy record. Bay State Textiles lists 2 MIT lots in Cambridge (193 Amherst Alley, 15 Albany St) and Epilepsy Foundation New England lists a bin at 70 Pacific St."
+ },
+ {
+  "org_name": "City of Somerville - Curbside Textile Recycling Program",
+  "org_type": "government",
+  "operator": "Donation Centers of New England (a division of CMRK Inc., for-profit).",
+  "beneficiary": null,
+  "mission": null,
+  "website": "https://www.somervillema.gov/",
+  "donation_page_url": "https://www.somervillema.gov/departments/programs/curbside-textile-recycling-program",
+  "bin_locator_url": null,
+  "locator_data_format": "Two drop-off sites named in page text; no street addresses, no dataset. Somerville open-data portal has no textile dataset.",
+  "phone": "311",
+  "email": null,
+  "locations": [
+   {
+    "name": "Somerville City Hall textile drop-off",
+    "street_address": null,
+    "city": "Somerville",
+    "zip": null,
+    "location_type": "attended_donation_center",
+    "access_hours": "Mon-Fri 8:30am-12pm and 1pm-3:30pm",
+    "notes": "Named on the city page without a street address; add the address from the city directory before publishing. Hours as written on the page for the two drop-off locations."
+   },
+   {
+    "name": "Somerville DPW yard textile drop-off",
+    "street_address": null,
+    "city": "Somerville",
+    "zip": null,
+    "location_type": "attended_donation_center",
+    "access_hours": "Mon-Fri 8:30am-12pm and 1pm-3:30pm",
+    "notes": "Named on the city page without a street address."
+   }
+  ],
+  "location_count": 2,
+  "accepts": [
+   "clean, dry textiles and clothing",
+   "shoes and accessories",
+   "linens",
+   "dishware",
+   "books",
+   "toys",
+   "art",
+   "small musical instruments",
+   "sports equipment"
+  ],
+  "does_not_accept": [
+   "soiled, moldy or bug-infested items",
+   "severely stained or ripped items (\"avoid\")",
+   "bags or boxes over 50 lb"
+  ],
+  "condition_required": "clean_dry_usable (avoid severely stained or ripped)",
+  "methods": [
+   "curbside",
+   "free_pickup",
+   "drop_off"
+  ],
+  "pickup_details": "Free doorstep pickup (at the door, not the curb), scheduled in advance with Donation Centers of New England. Bags or boxes up to 50 lb.",
+  "status": "active",
+  "source_urls": [
+   "https://www.somervillema.gov/departments/programs/curbside-textile-recycling-program"
+  ],
+  "verified": true,
+  "retrieved": "2026-12-22",
+  "source_last_modified": null,
+  "conflicts_or_changes": [
+   "CHANGED: vendor is now Donation Centers of New England (CMRK). Older guides name Simple Recycling and pink bags - no longer correct. Second Chances also keeps a public bin at 169 Holland St, Helpsy lists 2 Somerville sites and Bay State Textiles lists 2 Tufts boxes in Somerville (see those records)."
+  ]
+ },
+ {
+  "org_name": "Town of Brookline - Textile Recovery",
+  "org_type": "government",
+  "operator": "Helpsy (for-profit B Corp).",
+  "beneficiary": null,
+  "mission": null,
+  "website": "https://www.brooklinema.gov/",
+  "donation_page_url": "https://www.brooklinema.gov/3767/Textile-Recovery",
+  "bin_locator_url": null,
+  "locator_data_format": "Town page could not be opened (HTTP 403 to automated requests). Bin addresses below are confirmed in Helpsy's own locator feed.",
+  "phone": "617-730-2156 (DPW; from a search-engine summary of the town page, not read directly)",
+  "email": null,
+  "locations": [
+   {
+    "name": "Helpsy bins across from Skyline Park",
+    "street_address": "815 Newton Street",
+    "city": "Chestnut Hill (Brookline)",
+    "zip": "02467",
+    "location_type": "bin",
+    "access_hours": "24/7 (per search summary of the town page)",
+    "notes": "Two blue Helpsy bins; bag items. Address confirmed in Helpsy's locator feed as \"Brookline MA Lot - Across from Skyline Park\". Duplicate of the Helpsy record entry.",
+    "confirmed_by": "Helpsy feed"
+   },
+   {
+    "name": "The Newbury of Brookline",
+    "street_address": "123 Fisher Avenue",
+    "city": "Brookline",
+    "zip": "02445",
+    "location_type": "bin",
+    "access_hours": null,
+    "notes": "In Helpsy's locator feed; not mentioned in the summary of the town page. May be a residential building - confirm public access. Duplicate of the Helpsy record entry.",
+    "confirmed_by": "Helpsy feed"
+   }
+  ],
+  "location_count": 2,
+  "accepts": [
+   "all dry, odorless clothing and household textiles in any condition (per search summary)"
+  ],
+  "does_not_accept": null,
+  "condition_required": "any_condition_clean_dry",
+  "methods": [
+   "bin",
+   "curbside"
+  ],
+  "pickup_details": "Per search summary of the town page: free Helpsy home pickup every Friday 7am-5pm for 3 or more bags, scheduled at helpsy.co/brooklinema or 800-244-6350; label bags \"Helpsy\".",
+  "status": "active",
+  "source_urls": [
+   "https://www.brooklinema.gov/3767/Textile-Recovery (403 - not read; details from search-engine summary)",
+   "https://api.storepoint.co/v1/15b5f51f32e491/locations?rq"
+  ],
+  "verified": false,
+  "retrieved": "2026-12-22",
+  "source_last_modified": null,
+  "conflicts_or_changes": [
+   "Simple Recycling's site shows direct pickup in Brookline ZIPs 02445-02447, but that is not the town program."
+  ],
+  "verification_notes": "Town website blocks automated requests. Program details come from a search-engine summary of the town page; the two bin addresses are independently confirmed in Helpsy's live feed. Have a person open the town page to confirm hours, the Friday pickup rule and the DPW phone."
+ },
+ {
+  "org_name": "City of Newton - Textiles (Helpsy bins, home pickup, Resource Recovery Center)",
+  "org_type": "government",
+  "operator": "Helpsy (for-profit B Corp) for bins and home pickup; charities collect at the Resource Recovery Center.",
+  "beneficiary": null,
+  "mission": null,
+  "website": "https://www.newtonma.gov/",
+  "donation_page_url": "https://www.newtonma.gov/government/public-works/sustainable-materials-management/recycle-at-the-curb",
+  "bin_locator_url": null,
+  "locator_data_format": "City page gives a count (\"12 sites\") but no addresses. Helpsy's feed lists 14 Newton sites with addresses and coordinates (see the Helpsy record).",
+  "phone": null,
+  "email": "recycling@newtonma.gov",
+  "locations": [
+   {
+    "name": "Newton Resource Recovery Center",
+    "street_address": null,
+    "city": "Newton",
+    "zip": null,
+    "location_type": "attended_donation_center",
+    "access_hours": null,
+    "notes": "City page says all types of textiles, including shoes, belts and stuffed animals, \"can be donated to various charities at the Resource Recovery Center\" but gives no street address or hours on that page. Helpsy's feed lists a bin at \"Newton, MA DPW\", 115 Rumford Avenue, 02466 - likely the same site, but confirm the address and hours with the city before publishing."
+   }
+  ],
+  "location_count": 1,
+  "accepts": [
+   "clothing, bedding and other textiles - dry, clean, odorless and in any condition",
+   "shoes, belts, stuffed animals"
+  ],
+  "does_not_accept": null,
+  "condition_required": "any_condition_clean_dry",
+  "methods": [
+   "bin",
+   "free_pickup",
+   "drop_off"
+  ],
+  "pickup_details": "\"Helpsy offers home pickup service and (big blue) collection bins at 12 sites in Newton\" - schedule through Helpsy. Textiles must not go in curbside trash or recycling carts.",
+  "status": "active",
+  "source_urls": [
+   "https://www.newtonma.gov/government/public-works/sustainable-materials-management/recycle-at-the-curb"
+  ],
+  "verified": true,
+  "retrieved": "2026-12-22",
+  "source_last_modified": null,
+  "conflicts_or_changes": [
+   "Bin count mismatch: the city page says 12 Helpsy sites; Helpsy's live feed lists 14 in Newton. Use the Helpsy feed for addresses."
+  ],
+  "location_count_note": "The 14 Newton Helpsy bin addresses are in the Helpsy record. Epilepsy Foundation New England lists bins at Lasell Village (120 Seminary Ave) and Lasell University (45 Myrtle Ave, Auburndale); Cradles to Crayons has its Giving Factory bin at 281 Newtonville Ave; Goodwill has a staffed donation center at 295 California St."
+ },
+ {
+  "org_name": "City of Quincy - Textile recycling containers (public schools + DPW)",
+  "org_type": "government",
+  "operator": "Not named on the city pages. Bay State Textiles' own locator lists 19 Quincy boxes, including the DPW at 55 Sea St and the public schools, so Bay State Textiles (for-profit) appears to be the operator.",
+  "beneficiary": "\"All donations earn cash for the PTO of that school.\"",
+  "mission": null,
+  "website": "https://www.quincyma.gov/",
+  "donation_page_url": "https://www.quincyma.gov/departments/public_works/waste___recycle/recycle.php",
+  "bin_locator_url": null,
+  "locator_data_format": "City page states the rule (\"every Quincy public school yard and at the DPW\") without an address list. Bay State Textiles' locations page has the 19 addresses as an HTML table (see that record).",
+  "phone": null,
+  "email": null,
+  "locations": [
+   {
+    "name": "Quincy DPW textile containers",
+    "street_address": "55 Sea St",
+    "city": "Quincy",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": "24/7",
+    "notes": "Named on the city page. Also in Bay State Textiles' list. Duplicate of the Bay State Textiles record entry."
+   }
+  ],
+  "location_count": 1,
+  "accepts": [
+   "all clothing including undergarments",
+   "drapery",
+   "bedding",
+   "shoes",
+   "hats",
+   "gloves",
+   "small toys",
+   "small rugs"
+  ],
+  "does_not_accept": [
+   "items stained with hazardous material such as motor oil"
+  ],
+  "condition_required": "any_condition (\"may be ripped, torn or stained\")",
+  "methods": [
+   "bin"
+  ],
+  "pickup_details": null,
+  "status": "active",
+  "source_urls": [
+   "https://www.quincyma.gov/departments/public_works/waste___recycle/recycle.php",
+   "https://www.quincyma.gov/departments/public_works/waste___recycle/how_can_i_get_rid_of.php",
+   "https://www.baystatetextiles.com/locations/"
+  ],
+  "verified": true,
+  "retrieved": "2026-12-22",
+  "source_last_modified": null,
+  "conflicts_or_changes": [
+   "Operator is inferred from Bay State Textiles' locator, not stated by the city. Planet Aid also lists 5 Quincy bins on private lots (see that record)."
+  ],
+  "location_count_note": "1 here; the remaining 18 school-yard addresses are in the Bay State Textiles record (19 Quincy rows)."
+ },
+ {
+  "org_name": "City of Medford - Textile recycling (Helpsy home pickup + school bins)",
+  "org_type": "government",
+  "operator": "Helpsy (for-profit B Corp) for home pickup; Bay State Textiles (for-profit) for school bins.",
+  "beneficiary": "School bins fund the schools' PTOs (per search summary of the city page).",
+  "mission": null,
+  "website": "https://www.medfordma.org/",
+  "donation_page_url": "https://www.medfordma.org/for-residents/recycling/t",
+  "bin_locator_url": null,
+  "locator_data_format": "City page could not be opened (HTTP 403 to automated requests). Bay State Textiles' locator lists 8 Medford sites; Helpsy's feed lists 1.",
+  "phone": "781-393-2417 (DPW; from a search-engine summary of the city page, not read directly)",
+  "email": null,
+  "locations": [],
+  "location_count": 0,
+  "accepts": null,
+  "does_not_accept": null,
+  "condition_required": null,
+  "methods": [
+   "free_pickup",
+   "bin"
+  ],
+  "pickup_details": "Per search summary of the city page: Helpsy home pickup on Saturdays with a 3-bag minimum, scheduled at helpsy.co/medfordma or 1-800-244-6350.",
+  "status": "active",
+  "source_urls": [
+   "https://www.medfordma.org/for-residents/recycling/t (403 - not read; details from search-engine summary)",
+   "https://www.baystatetextiles.com/locations/",
+   "https://api.storepoint.co/v1/15b5f51f32e491/locations?rq"
+  ],
+  "verified": false,
+  "retrieved": "2026-12-22",
+  "source_last_modified": null,
+  "conflicts_or_changes": [
+   "Operator conflict at Curtis-Tufts High School, 437 Main St: the summary of the city page and Bay State Textiles' list both tie Medford school bins to Bay State Textiles, while Helpsy's feed also lists a site at 437 Main St. One of the two listings is probably stale - check the bin on site or with the DPW."
+  ],
+  "location_count_note": "0 here to avoid duplicates: 8 Medford school addresses are in the Bay State Textiles record and 1 in the Helpsy record. Second Chances has two Tufts bins (101 Talbot Ave and Houston Hall), Epilepsy Foundation New England has a bin at Whole Foods, 2151 Mystic Valley Pkwy, and Cradles to Crayons at Temple Shalom, 475 Winthrop St.",
+  "verification_notes": "City website blocks automated requests. Have a person open the page to confirm pickup day, bag minimum and DPW phone."
+ },
+ {
+  "org_name": "City of Malden - Curbside Textile Recycling",
+  "org_type": "government",
+  "operator": "Helpsy (for-profit B Corp).",
+  "beneficiary": "Proceeds go to the Malden Public Schools Student Activities account.",
+  "mission": null,
+  "website": "https://www.cityofmalden.org/",
+  "donation_page_url": "https://www.cityofmalden.org/644/Curbside-Textile-Recycling",
+  "bin_locator_url": null,
+  "locator_data_format": "No bin list on the city page. Bay State Textiles' locator lists 7 Malden school boxes (not mentioned by the city); Planet Aid lists 6 Malden bins.",
+  "phone": "781-397-7000 (City of Malden); Helpsy 800-244-6350",
+  "email": "info@helpsy.co (Helpsy)",
+  "locations": [],
+  "location_count": 0,
+  "accepts": null,
+  "does_not_accept": null,
+  "condition_required": null,
+  "methods": [
+   "curbside"
+  ],
+  "pickup_details": "Free curbside pickup by appointment with Helpsy (800-244-6350, info@helpsy.co).",
+  "status": "active",
+  "source_urls": [
+   "https://www.cityofmalden.org/644/Curbside-Textile-Recycling"
+  ],
+  "verified": true,
+  "retrieved": "2026-12-22",
+  "source_last_modified": null,
+  "conflicts_or_changes": [],
+  "location_count_note": "0 here: Malden addresses are in the Bay State Textiles (7) and Planet Aid (6) records. Helpsy's feed lists no Malden bins."
+ },
+ {
+  "org_name": "Town of Arlington - Textile drop-off (DPW yard, school bins, Reuse & Recycle Center)",
+  "org_type": "government",
+  "operator": "Bins at the DPW belong to Helpsy and Bay State Textiles (both for-profit); school bins are Bay State Textiles; the Whole Foods bin is Second Chances (nonprofit).",
+  "beneficiary": null,
+  "mission": null,
+  "website": "https://www.arlingtonma.gov/",
+  "donation_page_url": "https://www.arlingtonma.gov/departments/public-works/recycling-trash-composting/recycling-center",
+  "bin_locator_url": null,
+  "locator_data_format": "Sites named in page text; school addresses are in Bay State Textiles' HTML table (12 Arlington rows).",
+  "phone": "781-316-3108",
+  "email": "recycle@town.arlington.ma.us",
+  "locations": [
+   {
+    "name": "Arlington DPW yard - clothing/shoes/textiles and books/media bins",
+    "street_address": "51 Grove Street",
+    "city": "Arlington",
+    "zip": null,
+    "location_type": "bin",
+    "access_hours": "24/7",
+    "notes": "Bins for both Helpsy and Bay State Textiles. Helpsy's feed calls this \"Arlington Recycling Center\" (ZIP 02476). Duplicate of entries in the Helpsy and Bay State Textiles records."
+   },
+   {
+    "name": "Arlington Reuse & Recycle Center",
+    "street_address": "33 Ryder Street",
+    "city": "Arlington",
+    "zip": null,
+    "location_type": "attended_donation_center",
+    "access_hours": "By appointment only",
+    "notes": "Arlington residents only."
+   }
+  ],
+  "location_count": 2,
+  "accepts": [
+   "clothing, shoes and textiles (\"Bay State Textiles takes all textiles, Second Chances takes only reusable items\")",
+   "books and media at the DPW bins"
+  ],
+  "does_not_accept": [
+   "moldy or damp textiles",
+   "rags with paint or chemicals (these go in the trash)"
+  ],
+  "condition_required": "any_condition_clean_dry for Bay State Textiles/Helpsy bins; wearable only for the Second Chances bin",
+  "methods": [
+   "bin",
+   "drop_off"
+  ],
+  "pickup_details": null,
+  "status": "active",
+  "source_urls": [
+   "https://www.arlingtonma.gov/departments/public-works/recycling-trash-composting/recycling-center"
+  ],
+  "verified": true,
+  "retrieved": "2026-12-22",
+  "source_last_modified": null,
+  "conflicts_or_changes": [],
+  "location_count_note": "School bin addresses are in the Bay State Textiles record; the Second Chances bin (Whole Foods, 808 Massachusetts Ave) is in that record. Goodwill has a staffed donation center at 905 Massachusetts Ave."
+ },
+ {
+  "org_name": "City of Watertown - Textiles Recycling",
+  "org_type": "government",
+  "operator": "Helpsy (for-profit B Corp).",
+  "beneficiary": null,
+  "mission": null,
+  "website": "https://watertown-ma.gov/",
+  "donation_page_url": "https://watertown-ma.gov/textiles-recycling",
+  "bin_locator_url": null,
+  "locator_data_format": "One drop-off site named in page text.",
+  "phone": "617-972-6486 (search results also show 617-972-6420 - not confirmed on the page)",
+  "email": "311@watertown-ma.gov (search results also show recycle@watertown-ma.gov - not confirmed on the page)",
+  "locations": [
+   {
+    "name": "Watertown Recycle Center",
+    "street_address": "76 Stanley Avenue",
+    "city": "Watertown",
+    "zip": null,
+    "location_type": "attended_donation_center",
+    "access_hours": "Tue, Fri, Sat 9am-4pm",
+    "notes": "Enter only from Green River Way. Helpsy's feed lists the same address as a bin site (ZIP 02472). Duplicate of the Helpsy record entry."
+   }
+  ],
+  "location_count": 1,
+  "accepts": null,
+  "does_not_accept": null,
+  "condition_required": null,
+  "methods": [
+   "curbside",
+   "drop_off"
+  ],
+  "pickup_details": "Free Helpsy curbside pickup every Friday, booked in advance at https://www.helpsy.com/pickup; bagged items at the curb before 7 am.",
+  "status": "active",
+  "source_urls": [
+   "https://watertown-ma.gov/textiles-recycling"
+  ],
+  "verified": true,
+  "retrieved": "2026-12-22",
+  "source_last_modified": null,
+  "conflicts_or_changes": [],
+  "location_count_note": "Planet Aid lists 4 Watertown bins, the Red Cross finder lists a bin at 170 Galen St, and Cradles to Crayons has bins at Old Navy Arsenal Yards and the Goddard School (see those records).",
+  "verification_notes": "Read through a fetch tool; the page returned content normally."
+ },
+ {
+  "org_name": "City of Waltham - Textile Recycling Options",
+  "org_type": "government",
+  "operator": "Two vendors: Big Brother Big Sister Foundation home pickup (run on the CMRK platform) and Simple Recycling curbside pickup.",
+  "beneficiary": "The BBBSF option supports Big Brothers Big Sisters mentoring programs.",
+  "mission": null,
+  "website": "https://www.city.waltham.ma.us/",
+  "donation_page_url": "https://www.city.waltham.ma.us/1965/Textile-Recycling-Options",
+  "bin_locator_url": null,
+  "locator_data_format": "No city bin addresses on the page.",
+  "phone": "781-314-3390 (Recycling Department)",
+  "email": null,
+  "locations": [],
+  "location_count": 0,
+  "accepts": [
+   "clothing and textiles, ripped or dirty OK",
+   "housewares (BBBSF pickup)"
+  ],
+  "does_not_accept": [
+   "wet, moldy or contaminated textiles",
+   "textiles in the blue recycling cart (never)"
+  ],
+  "condition_required": "any_condition_dry",
+  "methods": [
+   "free_pickup",
+   "curbside"
+  ],
+  "pickup_details": "(1) BBBS Foundation free home pickup of clothing, textiles and housewares - text \"Pickup\" to 508-466-4590. (2) Simple Recycling - fill any bag labeled \"Simple Recycling\" and call 866-835-5068 or schedule online.",
+  "status": "active",
+  "source_urls": [
+   "https://www.city.waltham.ma.us/1965/Textile-Recycling-Options"
+  ],
+  "verified": true,
+  "retrieved": "2026-12-22",
+  "source_last_modified": null,
+  "conflicts_or_changes": [],
+  "location_count_note": "0 from the city. Other operators list Waltham sites: Helpsy 5 (including the Global Thrift partner store), Planet Aid 7, Goodwill donation center at 215 Waverley Oaks Rd, More Than Words at 56 Felton St, Cradles to Crayons at 375 Lexington St."
+ },
+ {
+  "org_name": "MassDEP textile disposal ban and \"Beyond the Bin\" recycling directory (state context)",
+  "org_type": "government",
+  "operator": "Massachusetts Department of Environmental Protection (MassDEP); Beyond the Bin is on MassDEP's Recycle Smart MA site.",
+  "beneficiary": null,
+  "mission": "\"In November 2022, Massachusetts banned textiles from disposal\" (effective November 1, 2022). Covered textiles: bedding, clothing, curtains, fabric, footwear, towels and similar items. They should be clean and dry; worn, torn or stained is acceptable for recovery.",
+  "website": "https://www.mass.gov/guides/textile-recovery",
+  "donation_page_url": "https://www.mass.gov/guides/textile-recovery",
+  "bin_locator_url": "https://www.recyclesmartma.org/beyond-the-bin-search/",
+  "locator_data_format": "Search-only web directory (WordPress: WP Job Manager + FacetWP); no download button. A public WordPress REST endpoint, https://recyclesmartma.org/wp-json/wp/v2/job-listings, returns all 2,671 listings as JSON (title, description, tags, link, modified date); 2,201 are tagged Clothing (tag id 132). Street address, hours, phone and coordinates are NOT in the JSON - they sit on each listing's HTML page (/location/<slug>/), so an import needs one page fetch per listing. Listings are self-reported by organizations.",
+  "phone": null,
+  "email": "Micaela.Guglielmi@mass.gov (textile recovery contact); mass.recycles@mass.gov (Beyond the Bin corrections)",
+  "locations": [],
+  "location_count": 0,
+  "accepts": [
+   "bedding",
+   "clothing",
+   "curtains",
+   "fabric",
+   "footwear",
+   "towels and similar items"
+  ],
+  "does_not_accept": [
+   "wet or moldy textiles",
+   "textiles contaminated with hazardous material"
+  ],
+  "condition_required": "any_condition_clean_dry",
+  "methods": [],
+  "pickup_details": null,
+  "status": "active",
+  "source_urls": [
+   "https://www.mass.gov/guides/textile-recovery",
+   "https://www.mass.gov/doc/textile-collection-organizations-operating-in-massachusetts-that-serve-municipalities-including-websites-and-contact-info-0/download",
+   "https://www.recyclesmartma.org/beyond-the-bin-search/",
+   "https://recyclesmartma.org/wp-json/wp/v2/job-listings"
+  ],
+  "verified": true,
+  "retrieved": "2026-12-22",
+  "source_last_modified": "Collector list PDF marked \"Updated September 2026\"",
+  "conflicts_or_changes": [],
+  "massdep_collector_list_sept_2026": [
+   {
+    "org": "Apparel Impact",
+    "services": [
+     "bins"
+    ],
+    "contact": "Joe Whitten, joe@apparelimpact.com, 603-505-4779"
+   },
+   {
+    "org": "Bay State Textiles",
+    "services": [
+     "bins",
+     "events"
+    ],
+    "contact": "Samantha Marino, samantha@baystatetextiles.com, 508-402-0079"
+   },
+   {
+    "org": "BINcentives",
+    "services": [
+     "curbside",
+     "bins",
+     "events"
+    ],
+    "contact": "Bill Randell, bill@advantagebenefits.com, 508-414-8305"
+   },
+   {
+    "org": "CMRK",
+    "services": [
+     "curbside",
+     "bins",
+     "events"
+    ],
+    "contact": "Judy Vallecillo, judy@cmrkne.com, 617-992-1569"
+   },
+   {
+    "org": "Cradles to Crayons",
+    "services": [
+     "bins"
+    ],
+    "contact": "Alicia Kabir, akabir@cradlestocrayons.org, 617-779-4700"
+   },
+   {
+    "org": "Epilepsy Foundation of New England",
+    "services": [
+     "curbside",
+     "bins",
+     "events"
+    ],
+    "contact": "Bethany Chase-Reynolds, bethany@donatenewengland.org, 617-401-7425"
+   },
+   {
+    "org": "Hartsprings Foundation",
+    "services": [
+     "curbside",
+     "bins",
+     "events"
+    ],
+    "contact": "Laurie Dimock, ldimock@hartsprings.org, 413-292-5704"
+   },
+   {
+    "org": "Helpsy",
+    "services": [
+     "curbside",
+     "bins",
+     "events"
+    ],
+    "contact": "Lisa Sciannella, lisa@helpsy.co, 800-244-6350"
+   },
+   {
+    "org": "More Than Words",
+    "services": [
+     "curbside",
+     "bins"
+    ],
+    "contact": "Tania Golden, tgolden@mtwyouth.org, 617-865-2487"
+   },
+   {
+    "org": "Morgan Memorial Goodwill",
+    "services": [
+     "bins",
+     "events"
+    ],
+    "contact": "Adam Dossas, adossas@goodwillmass.org, 617-541-1434"
+   },
+   {
+    "org": "Pay It Forward Recycling",
+    "services": [
+     "curbside",
+     "bins",
+     "events"
+    ],
+    "contact": "Gary Hagar, ghagar9036@gmail.com, 413-209-1635"
+   },
+   {
+    "org": "Planet Aid Inc",
+    "services": [
+     "curbside",
+     "bins",
+     "events"
+    ],
+    "contact": "Wayne Michaud, wmichaud@planetaid.org, 508-893-0644"
+   },
+   {
+    "org": "Salvation Army",
+    "services": [
+     "bins"
+    ],
+    "contact": "Tim Tierney, timothy.tierney@use.salvationarmy.org, 800-SA-TRUCK"
+   },
+   {
+    "org": "Simple Recycling",
+    "services": [
+     "curbside",
+     "bins",
+     "events"
+    ],
+    "contact": "info@simplerecycling.com, 866-835-5068"
+   },
+   {
+    "org": "Windward Trading Group",
+    "services": [
+     "bins"
+    ],
+    "contact": "John O'Neil, john@windwardtrading.com, 508-586-9815"
+   }
+  ],
+  "massdep_collector_list_note": "\"bins\" = donation bins at municipal drop-off sites; \"events\" = one-day collection events. These are business contacts for municipalities, not public donor hotlines - do not publish them as consumer contact details. Organizations on the list with no Boston-metro public sites found and no own-site check done: Apparel Impact (has a locator at apparelimpact.com/nearestbin), BINcentives, Hartsprings Foundation, Pay It Forward Recycling, Windward Trading Group (its website does not mention public bins).",
+  "open_data_check": "No downloadable statewide bin dataset exists. City open-data portals checked today: data.boston.gov (CKAN search \"textile\": 0 datasets), data.cambridgema.gov (only waste tonnage datasets), data.somervillema.gov (0). Boston publishes its bin list only as HTML on boston.gov."
+ },
+ {
+  "org_name": "Trashie - Take Back Bag (mail-in)",
+  "org_type": null,
+  "operator": "Trashie (corporate status not stated on the page read; the bag is sold as a paid product).",
+  "beneficiary": null,
+  "mission": null,
+  "website": "https://www.trashie.io/",
+  "donation_page_url": "https://shop.trashie.io/products/take-back-bag",
+  "bin_locator_url": null,
+  "locator_data_format": null,
+  "phone": null,
+  "email": null,
+  "locations": [],
+  "location_count": 0,
+  "accepts": [
+   "clothes: tops, jeans and pants, dresses and skirts, sweaters and hoodies, activewear and swimwear, bras, clean underwear and socks",
+   "shoes: sneakers, boots, heels and flats, sandals and slides",
+   "outerwear: coats, jackets, rain gear",
+   "baby and kids' clothes and shoes",
+   "accessories: handbags and totes, belts, hats, scarves, gloves, jewelry",
+   "linens: sheets, towels, blankets"
+  ],
+  "does_not_accept": [
+   "fabric scraps or cut-up textiles",
+   "anything wet, moldy or heavily stained",
+   "items ripped or damaged beyond repair",
+   "period underwear",
+   "uniforms with company logos"
+  ],
+  "condition_required": "clean_dry_usable (the page says \"Any brand, in usable condition\" and \"Send what you're done with, not what's done for\"; its FAQ says \"any condition, even single socks\")",
+  "methods": [
+   "mail"
+  ],
+  "pickup_details": "Paid service: $30 for a single Take Back Bag (4 for $90, 9 for $180); each holds up to 15 lb. Return shipping is free with no label to print (scan the QR code on the bag); each bag earns TrashieCash rewards ($5 for the first bag, $2 after). The page also advertises newly launched free home pickup with USPS, where available. Not available in Alaska or Hawaii.",
+  "status": "active",
+  "source_urls": [
+   "https://shop.trashie.io/products/take-back-bag"
+  ],
+  "verified": true,
+  "retrieved": "2026-12-22",
+  "source_last_modified": null,
+  "conflicts_or_changes": [
+   "Not a donation: the sender pays and no charity is named as beneficiary on the product page. The page contradicts itself on condition: the FAQ says \"any condition\" while the item list excludes heavily stained items and anything damaged beyond repair."
+  ],
+  "one_line": "Trashie Take Back Bag: buy a $30 bag, fill with up to 15 lb of clean, dry clothing, shoes, accessories and linens, send it back free for reuse/recycling and reward credit."
+ },
+ {
+  "org_name": "Retold Recycling (mail-in)",
+  "org_type": null,
+  "operator": "Retold Recycling (corporate status not stated on the page read; bags are sold as paid products and subscriptions).",
+  "beneficiary": null,
+  "mission": "\"Conveniently recycle your unwanted clothing and textiles\" - \"#NoLandfill\".",
+  "website": "https://www.retoldrecycling.com/",
+  "donation_page_url": "https://www.retoldrecycling.com/",
+  "bin_locator_url": null,
+  "locator_data_format": null,
+  "phone": null,
+  "email": null,
+  "locations": [],
+  "location_count": 0,
+  "accepts": [
+   "clothes, household textiles and fabric scraps (\"We accept all kinds of textiles\")"
+  ],
+  "does_not_accept": null,
+  "condition_required": null,
+  "methods": [
+   "mail"
+  ],
+  "pickup_details": "Paid service: \"The Solo Bag\" $17.90 with prepaid label; 3-pack $48.90 (listed $53.70); 10-pack $144.90 (listed $179); a \"just bags\" option without a mailing label is $15.50; subscriptions available. Each bag holds about 5 lb. Prices as shown today, some marked as sale prices.",
+  "status": "active",
+  "source_urls": [
+   "https://www.retoldrecycling.com/"
+  ],
+  "verified": true,
+  "retrieved": "2026-12-22",
+  "source_last_modified": null,
+  "conflicts_or_changes": [
+   "Not a donation: the sender pays and no charity benefits. \"TROT\", named in the research brief alongside Retold and Trashie, could not be matched to any textile mail-in program - no record created."
+  ],
+  "one_line": "Retold Recycling: buy a prepaid mail-in bag (about $18, holds ~5 lb) for any textiles including scraps; nothing goes to landfill."
+ }
+]

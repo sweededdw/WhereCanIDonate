@@ -1,0 +1,3801 @@
+{
+ "911-cell-phone-bank": {
+  "categories": [
+   "electronics"
+  ],
+  "general": [],
+  "refuses": [],
+  "bins": null,
+  "why": "Phones, tablets, laptops, cameras only; desktops refused, so not general."
+ },
+ "allston-brighton-food-pantry": {
+  "categories": [
+   "food-nonperishable"
+  ],
+  "general": [
+   "food-nonperishable"
+  ],
+  "refuses": [],
+  "bins": null
+ },
+ "american-red-cross-of-massachusetts-clothing-donation-bins": {
+  "categories": [
+   "clothing",
+   "shoes",
+   "linens"
+  ],
+  "general": [
+   "clothing",
+   "linens"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Only bins, so bins is null."
+ },
+ "animal-rescue-league-of-boston": {
+  "categories": [
+   "pet-supplies",
+   "cleaning-supplies"
+  ],
+  "general": [
+   "pet-supplies"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Dog/cat toys and clean linens for animals are pet-supplies."
+ },
+ "arlington-eats": {
+  "categories": [
+   "food-nonperishable",
+   "toiletries",
+   "menstrual-products",
+   "baby-supplies",
+   "cleaning-supplies"
+  ],
+  "general": [
+   "food-nonperishable",
+   "toiletries",
+   "menstrual-products",
+   "cleaning-supplies"
+  ],
+  "refuses": [],
+  "bins": null
+ },
+ "baby-basics-inc": {
+  "categories": [],
+  "general": [],
+  "refuses": [],
+  "bins": null,
+  "why": "Money only."
+ },
+ "bay-state-book-company": {
+  "categories": [
+   "books",
+   "textbooks",
+   "media"
+  ],
+  "general": [
+   "books"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Bins and free pickup both take books and media; no distinction stated."
+ },
+ "bay-state-textiles-inc": {
+  "categories": [
+   "clothing",
+   "clothing-adult",
+   "outerwear",
+   "shoes",
+   "bags",
+   "accessories",
+   "underwear-new",
+   "linens",
+   "toys",
+   "textiles-worn"
+  ],
+  "general": [
+   "clothing",
+   "linens"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Takes ripped and stained textiles if clean and dry; stuffed animals counted as toys."
+ },
+ "beantown-baby-diaper-bank": {
+  "categories": [
+   "baby-supplies"
+  ],
+  "general": [
+   "baby-supplies"
+  ],
+  "refuses": [],
+  "bins": null
+ },
+ "big-brother-big-sister-foundation": {
+  "categories": [
+   "clothing",
+   "shoes",
+   "accessories",
+   "kitchen",
+   "small-appliances",
+   "decor",
+   "books",
+   "media",
+   "toys",
+   "bicycles",
+   "instruments"
+  ],
+  "general": [
+   "clothing",
+   "books",
+   "kitchen",
+   "bicycles",
+   "instruments"
+  ],
+  "refuses": [
+   "furniture"
+  ],
+  "bins": null
+ },
+ "bikes-not-bombs": {
+  "categories": [
+   "bicycles",
+   "tools"
+  ],
+  "general": [
+   "bicycles"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Tools are bike tools, so not general; refused scooters, walkers and exercise equipment are single items."
+ },
+ "birthday-wishes": {
+  "categories": [
+   "toys",
+   "gift-cards"
+  ],
+  "general": [
+   "toys",
+   "gift-cards"
+  ],
+  "refuses": [
+   "clothing",
+   "electronics",
+   "furniture",
+   "decor",
+   "media"
+  ],
+  "bins": null
+ },
+ "books-for-africa": {
+  "categories": [
+   "books",
+   "books-kids",
+   "textbooks",
+   "religious-books",
+   "school-supplies"
+  ],
+  "general": [
+   "books-kids",
+   "textbooks",
+   "school-supplies"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Takes books under 15 years old but refuses many genres, so books parent is not general."
+ },
+ "boslab": {
+  "categories": [],
+  "general": [],
+  "refuses": [],
+  "bins": null,
+  "why": "Lab equipment has no matching category."
+ },
+ "boston-building-resources-reuse-center": {
+  "categories": [
+   "building-materials",
+   "appliances"
+  ],
+  "general": [
+   "appliances"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Paint refused, so building-materials not general."
+ },
+ "boston-children-s-hospital-child-life-services": {
+  "categories": [
+   "toys"
+  ],
+  "general": [],
+  "refuses": [
+   "gift-cards"
+  ],
+  "bins": null,
+  "why": "New items from its wish list only."
+ },
+ "boston-medical-center-in-kind-donations": {
+  "categories": [
+   "clothing"
+  ],
+  "general": [
+   "clothing"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "New clothing with tags only, via program wish lists."
+ },
+ "boston-music-project": {
+  "categories": [
+   "instruments"
+  ],
+  "general": [
+   "instruments"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Broad instrument families; pianos and organs refused."
+ },
+ "boston-public-health-commission-homeless-services": {
+  "categories": [
+   "outerwear",
+   "clothing-adult",
+   "clothing-professional",
+   "shoes",
+   "accessories",
+   "bags",
+   "toys",
+   "vision-hearing",
+   "books",
+   "arts-crafts"
+  ],
+  "general": [
+   "outerwear",
+   "shoes",
+   "clothing-professional",
+   "accessories",
+   "books"
+  ],
+  "refuses": [
+   "clothing-kids",
+   "clothing-baby",
+   "baby-gear",
+   "baby-supplies"
+  ],
+  "bins": null,
+  "why": "Adults only, so children's categories refused; toys are board games and cards only."
+ },
+ "boston-public-library-city-wide-friends-of-the-boston-public-library": {
+  "categories": [
+   "books",
+   "media"
+  ],
+  "general": [
+   "books"
+  ],
+  "refuses": [],
+  "bins": null
+ },
+ "boston-rescue-mission": {
+  "categories": [
+   "outerwear",
+   "clothing-adult",
+   "underwear-new",
+   "shoes",
+   "linens",
+   "cleaning-supplies",
+   "toiletries",
+   "gift-cards",
+   "food-nonperishable",
+   "food-fresh"
+  ],
+  "general": [
+   "outerwear",
+   "underwear-new",
+   "toiletries",
+   "cleaning-supplies",
+   "gift-cards",
+   "food-nonperishable",
+   "food-fresh"
+  ],
+  "refuses": [
+   "furniture"
+  ],
+  "bins": null,
+  "why": "Regular clothing is referred elsewhere, so clothing is not general or refused."
+ },
+ "boston-youth-symphony-orchestras": {
+  "categories": [
+   "instruments"
+  ],
+  "general": [],
+  "refuses": [],
+  "bins": null,
+  "why": "Only quality orchestral instruments after appraisal."
+ },
+ "brattle-book-shop": {
+  "categories": [
+   "books"
+  ],
+  "general": [
+   "books"
+  ],
+  "refuses": [
+   "textbooks"
+  ],
+  "bins": null,
+  "why": "Buys books rather than a charity donation, but takes them from the public."
+ },
+ "bread-of-life": {
+  "categories": [
+   "food",
+   "food-nonperishable",
+   "food-fresh",
+   "raw-meat-frozen",
+   "baby-supplies",
+   "gift-cards",
+   "clothing-adult",
+   "cleaning-supplies",
+   "toiletries"
+  ],
+  "general": [
+   "food",
+   "gift-cards"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Takes fresh, frozen and shelf-stable food from individuals."
+ },
+ "brides-across-america": {
+  "categories": [
+   "formalwear",
+   "accessories",
+   "gift-cards"
+  ],
+  "general": [
+   "formalwear",
+   "gift-cards"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Gowns under 3 years old; veils and jewelry counted as accessories."
+ },
+ "bridge-over-troubled-waters": {
+  "categories": [
+   "clothing",
+   "outerwear",
+   "baby-supplies",
+   "baby-gear",
+   "kitchen",
+   "cleaning-supplies",
+   "gift-cards"
+  ],
+  "general": [
+   "outerwear",
+   "gift-cards"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "New items only via wish lists; baby items and Welcome Home basket contents are unspecified so inferred."
+ },
+ "brookline-food-pantry": {
+  "categories": [
+   "food-nonperishable",
+   "baby-supplies",
+   "toiletries",
+   "cleaning-supplies",
+   "gift-cards"
+  ],
+  "general": [
+   "food-nonperishable",
+   "gift-cards"
+  ],
+  "refuses": [],
+  "bins": null
+ },
+ "buy-nothing-project": {
+  "categories": [
+   "household",
+   "furniture",
+   "kitchen",
+   "linens",
+   "decor",
+   "small-appliances",
+   "appliances",
+   "toys",
+   "baby-gear",
+   "instruments"
+  ],
+  "general": [
+   "household",
+   "toys",
+   "baby-gear",
+   "instruments"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Accepts anything a neighbor will take, so broad."
+ },
+ "cambridge-bike-give-back": {
+  "categories": [
+   "bicycles",
+   "tools",
+   "sporting-goods",
+   "accessories"
+  ],
+  "general": [
+   "bicycles"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Scooters and helmets counted under sporting-goods; locks and parts are bike gear."
+ },
+ "cambridge-women-s-center": {
+  "categories": [
+   "outerwear",
+   "shoes",
+   "underwear-new",
+   "clothing-adult",
+   "clothing-professional",
+   "bags",
+   "toiletries",
+   "menstrual-products",
+   "medical-supplies",
+   "food-nonperishable"
+  ],
+  "general": [
+   "clothing-professional",
+   "outerwear",
+   "shoes",
+   "underwear-new",
+   "bags",
+   "toiletries",
+   "menstrual-products"
+  ],
+  "refuses": [
+   "clothing-kids",
+   "household"
+  ],
+  "bins": null,
+  "why": "Women's adult clothing only; incontinence underwear mapped to medical-supplies; packaged snacks/bottled water to food-nonperishable."
+ },
+ "catholic-charities-boston": {
+  "categories": [
+   "food-nonperishable",
+   "gift-cards"
+  ],
+  "general": [
+   "food-nonperishable",
+   "gift-cards"
+  ],
+  "refuses": [
+   "furniture",
+   "clothing"
+  ],
+  "bins": null
+ },
+ "catie-s-closet": {
+  "categories": [
+   "clothing-kids",
+   "clothing-baby",
+   "clothing-professional",
+   "formalwear",
+   "outerwear",
+   "shoes",
+   "underwear-new",
+   "uniforms",
+   "bags",
+   "accessories",
+   "toiletries",
+   "menstrual-products",
+   "school-supplies"
+  ],
+  "general": [
+   "clothing-kids",
+   "outerwear",
+   "shoes",
+   "underwear-new",
+   "uniforms",
+   "toiletries",
+   "school-supplies"
+  ],
+  "refuses": [
+   "household",
+   "baby-gear",
+   "baby-supplies",
+   "toys",
+   "books"
+  ],
+  "bins": null,
+  "why": "Text lists both prom attire accepted and formal wear refused; I kept formalwear as accepted. Bin is in method list but not in location_types."
+ },
+ "cell-phones-for-soldiers": {
+  "categories": [
+   "electronics"
+  ],
+  "general": [],
+  "refuses": [],
+  "bins": null,
+  "why": "Only phones, tablets, MP3 players."
+ },
+ "centre-street-food-pantry": {
+  "categories": [
+   "food-nonperishable",
+   "gift-cards"
+  ],
+  "general": [
+   "food-nonperishable",
+   "gift-cards"
+  ],
+  "refuses": [],
+  "bins": null
+ },
+ "child-s-play-charity": {
+  "categories": [
+   "electronics",
+   "media"
+  ],
+  "general": [],
+  "refuses": [],
+  "bins": null,
+  "why": "New gaming hardware and software only, via hospital wish lists."
+ },
+ "children-with-hair-loss": {
+  "categories": [],
+  "general": [],
+  "refuses": [],
+  "bins": null,
+  "why": "Hair only, which has no category."
+ },
+ "circle-of-hope": {
+  "categories": [
+   "toiletries",
+   "menstrual-products",
+   "underwear-new",
+   "shoes",
+   "linens",
+   "clothing-adult",
+   "clothing-kids",
+   "clothing-baby",
+   "outerwear",
+   "athletic-wear"
+  ],
+  "general": [
+   "toiletries",
+   "menstrual-products",
+   "underwear-new",
+   "shoes",
+   "linens",
+   "outerwear",
+   "athletic-wear",
+   "clothing-kids"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Adult clothing is casual only, so clothing-adult not general."
+ },
+ "city-of-boston-textile-recycling-program": {
+  "categories": [
+   "clothing",
+   "clothing-adult",
+   "clothing-baby",
+   "outerwear",
+   "shoes",
+   "bags",
+   "accessories",
+   "underwear-new",
+   "linens",
+   "toys",
+   "kitchen",
+   "small-appliances",
+   "decor",
+   "books",
+   "textbooks",
+   "media",
+   "instruments",
+   "bicycles"
+  ],
+  "general": [
+   "clothing",
+   "linens",
+   "kitchen"
+  ],
+  "refuses": [
+   "furniture"
+  ],
+  "bins": [
+   "clothing",
+   "shoes",
+   "linens"
+  ],
+  "why": "Household goods, books, instruments and bikes are home pickup only; bins take textiles, shoes and accessories."
+ },
+ "city-of-cambridge-textiles-recycling": {
+  "categories": [
+   "clothing",
+   "shoes",
+   "accessories",
+   "linens",
+   "textiles-worn"
+  ],
+  "general": [
+   "clothing",
+   "linens"
+  ],
+  "refuses": [],
+  "bins": null
+ },
+ "city-of-malden-curbside-textile-recycling": {
+  "categories": [
+   "textiles-worn"
+  ],
+  "general": [],
+  "refuses": [],
+  "bins": null,
+  "why": "Record has no accepts text; inferred from curbside textile recycling name."
+ },
+ "city-of-newton-textiles": {
+  "categories": [
+   "clothing",
+   "shoes",
+   "accessories",
+   "linens",
+   "textiles-worn",
+   "toys"
+  ],
+  "general": [
+   "clothing",
+   "linens"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Bins not in location_types."
+ },
+ "city-of-quincy-textile-recycling-containers": {
+  "categories": [
+   "clothing",
+   "clothing-adult",
+   "shoes",
+   "outerwear",
+   "underwear-new",
+   "linens",
+   "toys",
+   "decor",
+   "textiles-worn"
+  ],
+  "general": [
+   "clothing",
+   "linens",
+   "textiles-worn"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Bin-only program, so bins null."
+ },
+ "city-of-somerville-curbside-textile-recycling-program": {
+  "categories": [
+   "clothing",
+   "shoes",
+   "accessories",
+   "linens",
+   "kitchen",
+   "books",
+   "toys",
+   "decor",
+   "instruments",
+   "sporting-goods"
+  ],
+  "general": [
+   "clothing",
+   "linens",
+   "books",
+   "toys",
+   "sporting-goods"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Dishware counted as kitchen, art as decor."
+ },
+ "city-of-somerville-winter-warming-center": {
+  "categories": [
+   "cleaning-supplies",
+   "toiletries",
+   "gift-cards"
+  ],
+  "general": [
+   "cleaning-supplies",
+   "toiletries",
+   "gift-cards"
+  ],
+  "refuses": [],
+  "bins": null
+ },
+ "city-of-waltham-textile-recycling-options": {
+  "categories": [
+   "clothing",
+   "textiles-worn",
+   "kitchen",
+   "linens",
+   "decor"
+  ],
+  "general": [
+   "clothing",
+   "textiles-worn",
+   "kitchen",
+   "linens",
+   "decor"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Housewares via BBBSF pickup mapped to kitchen, linens, decor."
+ },
+ "city-of-watertown-textiles-recycling": {
+  "categories": [
+   "clothing",
+   "textiles-worn"
+  ],
+  "general": [],
+  "refuses": [],
+  "bins": null,
+  "why": "No accepts text; inferred from the textile-recycling name only."
+ },
+ "cmrk-inc-donation-centers-of-new-england": {
+  "categories": [
+   "clothing",
+   "underwear-new",
+   "shoes",
+   "bags",
+   "accessories",
+   "kitchen",
+   "linens",
+   "decor",
+   "small-appliances",
+   "books",
+   "textbooks",
+   "media",
+   "toys",
+   "instruments"
+  ],
+  "general": [
+   "clothing",
+   "kitchen",
+   "linens",
+   "books",
+   "toys",
+   "instruments"
+  ],
+  "refuses": [
+   "furniture"
+  ],
+  "bins": null,
+  "why": "Bin is in methods but not location_types, so bins null."
+ },
+ "coats-for-kids-and-families": {
+  "categories": [
+   "outerwear"
+  ],
+  "general": [],
+  "refuses": [],
+  "bins": null,
+  "why": "Coats only; hats, mittens, vests and snow pants are refused, so outerwear is not general."
+ },
+ "coinstar-coins-that-count": {
+  "categories": [],
+  "general": [],
+  "refuses": [],
+  "bins": null
+ },
+ "comfort-cases": {
+  "categories": [
+   "clothing-kids",
+   "linens",
+   "bags",
+   "toys",
+   "school-supplies",
+   "toiletries"
+  ],
+  "general": [],
+  "refuses": [],
+  "bins": null,
+  "why": "New items only; narrow named items."
+ },
+ "community-boating-inc": {
+  "categories": [
+   "sporting-goods",
+   "arts-crafts",
+   "media",
+   "tools",
+   "toys",
+   "electronics",
+   "furniture",
+   "textiles-worn",
+   "boating"
+  ],
+  "general": [
+   "boating"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Wish list of specific items; sailing gear mapped to sporting-goods. Sailing and boating gear."
+ },
+ "community-giving-tree": {
+  "categories": [
+   "baby-gear",
+   "baby-supplies",
+   "clothing-kids",
+   "clothing-baby",
+   "linens",
+   "underwear-new",
+   "toiletries"
+  ],
+  "general": [
+   "baby-gear",
+   "clothing-kids",
+   "underwear-new"
+  ],
+  "refuses": [
+   "sporting-goods",
+   "food"
+  ],
+  "bins": null,
+  "why": "Says no furniture but takes cribs and toddler beds, so furniture left out of refuses."
+ },
+ "computers-4-people": {
+  "categories": [
+   "electronics"
+  ],
+  "general": [],
+  "refuses": [],
+  "bins": null,
+  "why": "Laptops, phones and tablets only from individuals."
+ },
+ "courageous-sailing": {
+  "categories": [
+   "outdoor-gear",
+   "boating"
+  ],
+  "general": [
+   "boating"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Boats ignored; boating equipment mapped to outdoor-gear. Sailing and boating gear."
+ },
+ "cradles-to-crayons": {
+  "categories": [
+   "clothing-kids",
+   "clothing-baby",
+   "outerwear",
+   "shoes",
+   "underwear-new",
+   "accessories",
+   "school-supplies",
+   "arts-crafts",
+   "baby-supplies",
+   "toiletries",
+   "books-kids"
+  ],
+  "general": [
+   "clothing-kids",
+   "clothing-baby",
+   "outerwear",
+   "shoes",
+   "underwear-new",
+   "school-supplies"
+  ],
+  "refuses": [
+   "toys",
+   "baby-gear",
+   "linens",
+   "bicycles",
+   "electronics",
+   "sporting-goods",
+   "media",
+   "furniture",
+   "household"
+  ],
+  "bins": [
+   "clothing-kids",
+   "clothing-baby",
+   "outerwear",
+   "shoes"
+  ],
+  "why": "Bins mostly clothing and shoes only; a few also take children's books."
+ },
+ "creative-chaos-emporium": {
+  "categories": [
+   "arts-crafts",
+   "school-supplies",
+   "books",
+   "media",
+   "toys",
+   "accessories",
+   "decor",
+   "garden"
+  ],
+  "general": [
+   "arts-crafts",
+   "school-supplies"
+  ],
+  "refuses": [
+   "clothing",
+   "furniture",
+   "appliances",
+   "cleaning-supplies",
+   "toiletries",
+   "medical-supplies",
+   "building-materials"
+  ],
+  "bins": null,
+  "why": "Books limited to arts/crafts how-to; large electronics ambiguous so electronics not refused."
+ },
+ "darien-book-aid-plan": {
+  "categories": [
+   "books",
+   "books-kids",
+   "textbooks",
+   "media"
+  ],
+  "general": [
+   "books-kids"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Selective book list; magazines counted as media. Drop-off is in Connecticut."
+ },
+ "diaper-circle": {
+  "categories": [
+   "baby-supplies",
+   "gift-cards"
+  ],
+  "general": [
+   "baby-supplies",
+   "gift-cards"
+  ],
+  "refuses": [],
+  "bins": null
+ },
+ "digitunity": {
+  "categories": [
+   "electronics"
+  ],
+  "general": [],
+  "refuses": [],
+  "bins": null
+ },
+ "dignity-matters": {
+  "categories": [
+   "menstrual-products",
+   "underwear-new",
+   "medical-supplies"
+  ],
+  "general": [
+   "menstrual-products",
+   "underwear-new"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Incontinence underwear mapped to medical-supplies."
+ },
+ "east-boston-community-soup-kitchen": {
+  "categories": [
+   "food-nonperishable",
+   "clothing",
+   "linens",
+   "toiletries"
+  ],
+  "general": [
+   "food-nonperishable"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Clothing, towels, toiletries are 'check first'."
+ },
+ "ebeauty-community": {
+  "categories": [],
+  "general": [],
+  "refuses": [],
+  "bins": null,
+  "why": "Wigs only, which has no category."
+ },
+ "elizabeth-peabody-house-food-pantry": {
+  "categories": [
+   "food-nonperishable"
+  ],
+  "general": [
+   "food-nonperishable"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Food types unspecified; assumed pantry staples."
+ },
+ "ellen-m-gifford-cat-shelter": {
+  "categories": [
+   "pet-supplies"
+  ],
+  "general": [
+   "pet-supplies"
+  ],
+  "refuses": [],
+  "bins": null
+ },
+ "epilepsy-foundation-new-england-donation-center": {
+  "categories": [
+   "clothing",
+   "shoes",
+   "accessories",
+   "bags",
+   "linens",
+   "books",
+   "kitchen",
+   "small-appliances",
+   "decor",
+   "toys",
+   "electronics",
+   "sporting-goods"
+  ],
+  "general": [
+   "clothing",
+   "linens",
+   "kitchen",
+   "small-appliances",
+   "books"
+  ],
+  "refuses": [
+   "furniture",
+   "appliances",
+   "building-materials",
+   "toiletries",
+   "vision-hearing",
+   "medical-equipment",
+   "baby-gear",
+   "baby-supplies",
+   "pet-supplies"
+  ],
+  "bins": [
+   "clothing",
+   "shoes",
+   "linens",
+   "books"
+  ]
+ },
+ "essex-county-habitat-for-humanity-restore": {
+  "categories": [
+   "appliances",
+   "small-appliances",
+   "building-materials",
+   "tools",
+   "furniture",
+   "decor",
+   "sporting-goods"
+  ],
+  "general": [
+   "appliances",
+   "small-appliances",
+   "tools"
+  ],
+  "refuses": [
+   "electronics",
+   "linens",
+   "clothing",
+   "books",
+   "media"
+  ],
+  "bins": null
+ },
+ "father-bill-s-and-mainspring": {
+  "categories": [
+   "underwear-new",
+   "shoes",
+   "clothing-adult",
+   "clothing-baby",
+   "bags",
+   "toiletries",
+   "linens",
+   "kitchen",
+   "cleaning-supplies",
+   "baby-supplies",
+   "gift-cards"
+  ],
+  "general": [
+   "underwear-new",
+   "toiletries",
+   "linens",
+   "kitchen",
+   "cleaning-supplies",
+   "baby-supplies",
+   "gift-cards"
+  ],
+  "refuses": [
+   "books",
+   "food",
+   "furniture",
+   "medical-equipment"
+  ],
+  "bins": null,
+  "why": "New items only; used clothing is refused but new clothing is taken, so clothing is not refused."
+ },
+ "food-link": {
+  "categories": [
+   "food-fresh"
+  ],
+  "general": [
+   "food-fresh"
+  ],
+  "refuses": [
+   "food-nonperishable"
+  ],
+  "bins": null,
+  "why": "Takes in-date perishable food from individuals but refers shelf-stable food elsewhere."
+ },
+ "fresh-start-furniture-bank": {
+  "categories": [
+   "furniture",
+   "linens",
+   "kitchen",
+   "small-appliances",
+   "decor",
+   "electronics"
+  ],
+  "general": [
+   "kitchen",
+   "linens",
+   "small-appliances"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Electronics only flat-screen TVs, others refused, so not listed as refused."
+ },
+ "friends-of-the-brookline-public-library": {
+  "categories": [
+   "books",
+   "media",
+   "toys"
+  ],
+  "general": [
+   "books"
+  ],
+  "refuses": [
+   "textbooks"
+  ],
+  "bins": null,
+  "why": "Only new sealed jigsaw puzzles for toys; CDs yes, DVDs no."
+ },
+ "friends-of-the-medford-public-library": {
+  "categories": [
+   "books",
+   "media",
+   "toys"
+  ],
+  "general": [
+   "books"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Media list excludes magazines, VHS, cassettes and records, so media is not general; games and puzzles counted as toys."
+ },
+ "friends-of-the-newton-free-library": {
+  "categories": [
+   "books",
+   "books-kids",
+   "books-paperback",
+   "media",
+   "toys"
+  ],
+  "general": [
+   "books"
+  ],
+  "refuses": [
+   "textbooks"
+  ],
+  "bins": null,
+  "why": "CDs/DVDs and puzzles/board games only, so media and toys not general."
+ },
+ "friends-of-the-robbins-library": {
+  "categories": [
+   "books",
+   "books-paperback",
+   "media"
+  ],
+  "general": [
+   "books"
+  ],
+  "refuses": [
+   "textbooks"
+  ],
+  "bins": null
+ },
+ "furnishing-hope-of-massachusetts": {
+  "categories": [
+   "furniture",
+   "linens",
+   "kitchen",
+   "decor",
+   "toiletries"
+  ],
+  "general": [
+   "furniture",
+   "linens",
+   "kitchen"
+  ],
+  "refuses": [],
+  "bins": null
+ },
+ "gbh-vehicle-donation-program": {
+  "categories": [],
+  "general": [],
+  "refuses": [],
+  "bins": null,
+  "why": "Vehicles only."
+ },
+ "give-n-glow": {
+  "categories": [
+   "toiletries",
+   "menstrual-products"
+  ],
+  "general": [
+   "toiletries",
+   "menstrual-products"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "New sealed beauty and hygiene items only."
+ },
+ "good-news-garage": {
+  "categories": [],
+  "general": [],
+  "refuses": [],
+  "bins": null
+ },
+ "good-sports": {
+  "categories": [],
+  "general": [],
+  "refuses": [],
+  "bins": null,
+  "why": "Only gives new equipment from manufacturers; no individual donations."
+ },
+ "habitat-for-humanity-greater-boston-cars-for-homes": {
+  "categories": [],
+  "general": [],
+  "refuses": [],
+  "bins": null,
+  "why": "Vehicles only."
+ },
+ "habitat-for-humanity-greater-boston-restore": {
+  "categories": [
+   "appliances",
+   "small-appliances",
+   "tools",
+   "garden",
+   "building-materials",
+   "furniture",
+   "decor",
+   "kitchen",
+   "books"
+  ],
+  "general": [
+   "appliances",
+   "small-appliances",
+   "tools",
+   "kitchen",
+   "decor"
+  ],
+  "refuses": [
+   "clothing",
+   "linens",
+   "toys",
+   "baby-gear",
+   "electronics",
+   "medical-equipment",
+   "pet-supplies"
+  ],
+  "bins": null,
+  "why": "Paint refused so building-materials not general; furniture partial. Garden: tools and lawn mowers only, so not general.",
+  "named": [
+   "shovels",
+   "rakes",
+   "hoses",
+   "lawn mowers"
+  ]
+ },
+ "habitat-for-humanity-metrowest-greater-worcester-restore": {
+  "categories": [
+   "furniture",
+   "appliances",
+   "small-appliances",
+   "building-materials",
+   "tools",
+   "garden",
+   "sporting-goods",
+   "decor"
+  ],
+  "general": [
+   "appliances",
+   "small-appliances"
+  ],
+  "refuses": [
+   "baby-gear",
+   "medical-equipment"
+  ],
+  "bins": null,
+  "why": "Furniture limited to solid wood and outdoor; building materials selective.",
+  "named": [
+   "shovels",
+   "rakes"
+  ]
+ },
+ "habitat-for-humanity-of-greater-plymouth-restore": {
+  "categories": [
+   "furniture",
+   "appliances",
+   "building-materials",
+   "decor",
+   "kitchen"
+  ],
+  "general": [
+   "furniture",
+   "appliances"
+  ],
+  "refuses": [
+   "clothing",
+   "linens",
+   "toys",
+   "baby-gear",
+   "baby-supplies"
+  ],
+  "bins": null,
+  "why": "Furniture taken broadly despite excluding mattresses and sleep sofas; building materials have many exclusions so not general."
+ },
+ "haley-house": {
+  "categories": [
+   "clothing",
+   "underwear-new",
+   "toiletries",
+   "food-nonperishable",
+   "gift-cards"
+  ],
+  "general": [
+   "clothing",
+   "food-nonperishable",
+   "gift-cards"
+  ],
+  "refuses": [],
+  "bins": null
+ },
+ "handup-mattress-resale-and-recycling": {
+  "categories": [
+   "furniture",
+   "electronics"
+  ],
+  "general": [],
+  "refuses": [],
+  "bins": null,
+  "why": "Mattresses and box springs mapped to furniture; electronics only on paid pickups."
+ },
+ "harvard-university-department-of-music": {
+  "categories": [
+   "instruments"
+  ],
+  "general": [],
+  "refuses": [],
+  "bins": null,
+  "why": "Pianos only."
+ },
+ "heading-home": {
+  "categories": [
+   "outerwear",
+   "bags",
+   "school-supplies",
+   "toiletries",
+   "cleaning-supplies",
+   "kitchen",
+   "gift-cards"
+  ],
+  "general": [
+   "outerwear",
+   "gift-cards"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "New items through kits and drives only."
+ },
+ "helpsy": {
+  "categories": [
+   "clothing",
+   "shoes",
+   "accessories",
+   "bags",
+   "linens",
+   "toys",
+   "textiles-worn"
+  ],
+  "general": [
+   "clothing",
+   "linens"
+  ],
+  "refuses": [
+   "furniture",
+   "kitchen",
+   "decor",
+   "small-appliances"
+  ],
+  "bins": null,
+  "why": "Housewares refusal mapped to kitchen/decor/small-appliances; stuffed animals mapped to toys."
+ },
+ "hope-and-comfort": {
+  "categories": [
+   "toiletries",
+   "menstrual-products",
+   "cleaning-supplies"
+  ],
+  "general": [
+   "toiletries",
+   "menstrual-products"
+  ],
+  "refuses": [],
+  "bins": null
+ },
+ "horizons-for-homeless-children": {
+  "categories": [
+   "baby-supplies",
+   "toys",
+   "books",
+   "arts-crafts"
+  ],
+  "general": [
+   "toys",
+   "books",
+   "arts-crafts"
+  ],
+  "refuses": [
+   "clothing",
+   "food",
+   "furniture",
+   "bicycles"
+  ],
+  "bins": null,
+  "why": "New items only; stuffed animals refused but toys otherwise broad."
+ },
+ "household-goods": {
+  "categories": [
+   "furniture",
+   "kitchen",
+   "linens",
+   "small-appliances",
+   "electronics",
+   "baby-gear",
+   "decor"
+  ],
+  "general": [
+   "kitchen",
+   "linens",
+   "small-appliances"
+  ],
+  "refuses": [
+   "clothing",
+   "food",
+   "toys",
+   "books",
+   "bicycles",
+   "sporting-goods",
+   "medical-equipment",
+   "instruments",
+   "pet-supplies",
+   "building-materials",
+   "appliances"
+  ],
+  "bins": null,
+  "why": "Furniture and decor are selective."
+ },
+ "housing-families": {
+  "categories": [
+   "food-nonperishable",
+   "kitchen",
+   "linens",
+   "decor",
+   "cleaning-supplies",
+   "toiletries",
+   "gift-cards"
+  ],
+  "general": [
+   "food-nonperishable",
+   "kitchen",
+   "linens",
+   "decor",
+   "cleaning-supplies",
+   "toiletries",
+   "gift-cards"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Housewares read as kitchen, linens and decor; the warming-center list adds cleaning supplies, hygiene and gift cards."
+ },
+ "human-i-t": {
+  "categories": [
+   "electronics"
+  ],
+  "general": [
+   "electronics"
+  ],
+  "refuses": [
+   "appliances"
+  ],
+  "bins": null
+ },
+ "hungry-for-music": {
+  "categories": [
+   "instruments"
+  ],
+  "general": [
+   "instruments"
+  ],
+  "refuses": [],
+  "bins": null
+ },
+ "i-support-the-girls": {
+  "categories": [
+   "underwear-new",
+   "menstrual-products",
+   "toiletries"
+  ],
+  "general": [
+   "underwear-new",
+   "menstrual-products",
+   "toiletries"
+  ],
+  "refuses": [],
+  "bins": null
+ },
+ "icna-relief-new-england": {
+  "categories": [
+   "food-nonperishable",
+   "food-fresh",
+   "religious-books",
+   "cleaning-supplies",
+   "baby-supplies",
+   "toiletries",
+   "kitchen",
+   "small-appliances",
+   "shoes",
+   "baby-gear"
+  ],
+  "general": [
+   "food-nonperishable"
+  ],
+  "refuses": [
+   "furniture",
+   "decor"
+  ],
+  "bins": null,
+  "why": "New items only."
+ },
+ "interfaith-social-services": {
+  "categories": [
+   "food-nonperishable",
+   "food-fresh",
+   "baby-supplies",
+   "toiletries",
+   "bags",
+   "clothing",
+   "shoes",
+   "accessories",
+   "textiles-worn",
+   "kitchen",
+   "linens",
+   "decor",
+   "electronics",
+   "toys",
+   "books",
+   "books-kids"
+  ],
+  "general": [
+   "food-nonperishable",
+   "food-fresh",
+   "toiletries",
+   "clothing",
+   "kitchen",
+   "linens",
+   "books"
+  ],
+  "refuses": [
+   "furniture",
+   "textbooks",
+   "medical-equipment"
+  ],
+  "bins": null,
+  "why": "Torn or worn clothing is taken for textile recycling; Halloween costumes covered by clothing."
+ },
+ "international-institute-of-new-england-boston": {
+  "categories": [
+   "gift-cards",
+   "linens",
+   "furniture",
+   "baby-supplies",
+   "cleaning-supplies",
+   "clothing-professional"
+  ],
+  "general": [
+   "gift-cards",
+   "cleaning-supplies"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Linens, furniture and diapers are narrow named items."
+ },
+ "internet-archive": {
+  "categories": [
+   "books",
+   "media"
+  ],
+  "general": [],
+  "refuses": [],
+  "bins": null,
+  "why": "Books and media of research interest only."
+ },
+ "jewish-cemetery-association-of-massachusetts-genizah": {
+  "categories": [
+   "religious-books"
+  ],
+  "general": [
+   "religious-books"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Worn sacred books for burial; ritual items like tefillin have no category."
+ },
+ "jewish-family-and-children-s-service": {
+  "categories": [
+   "gift-cards",
+   "school-supplies",
+   "food-nonperishable"
+  ],
+  "general": [
+   "gift-cards",
+   "school-supplies"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Drive-based, not walk-in."
+ },
+ "jfandcs-family-table-food-pantry": {
+  "categories": [
+   "food-nonperishable"
+  ],
+  "general": [
+   "food-nonperishable"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Kosher groceries bought from its wish list."
+ },
+ "lamb-awards-and-engraving-trophy-recycling": {
+  "categories": [],
+  "general": [],
+  "refuses": [],
+  "bins": null
+ },
+ "lego-replay": {
+  "categories": [
+   "toys"
+  ],
+  "general": [],
+  "refuses": [],
+  "bins": null
+ },
+ "leveling-the-playing-field": {
+  "categories": [
+   "sporting-goods",
+   "baseball-softball",
+   "basketball",
+   "football",
+   "hockey",
+   "lacrosse",
+   "soccer",
+   "golf",
+   "fitness"
+  ],
+  "general": [
+   "baseball-softball",
+   "basketball",
+   "football",
+   "hockey",
+   "lacrosse",
+   "soccer",
+   "golf",
+   "fitness"
+  ],
+  "refuses": [
+   "bicycles",
+   "winter-sports",
+   "skating"
+  ],
+  "bins": null,
+  "why": "Refuses skis, fishing gear, exercise machines so not general. Takes football, lacrosse, basketball, soccer, hockey, baseball/softball and golf gear plus free weights; refuses skis and snowboards. Skating refused except hockey skates (named under hockey)."
+ },
+ "little-free-library": {
+  "categories": [
+   "books"
+  ],
+  "general": [
+   "books"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "No stated rules; it is a book-sharing box network."
+ },
+ "locks-of-love": {
+  "categories": [],
+  "general": [],
+  "refuses": [],
+  "bins": null,
+  "why": "Hair only, which is ignored."
+ },
+ "magliteracy": {
+  "categories": [
+   "media"
+  ],
+  "general": [],
+  "refuses": [],
+  "bins": null,
+  "why": "Magazines and catalogs only."
+ },
+ "make-and-mend": {
+  "categories": [
+   "arts-crafts",
+   "school-supplies",
+   "books",
+   "garden"
+  ],
+  "general": [
+   "arts-crafts",
+   "school-supplies"
+  ],
+  "refuses": [
+   "clothing",
+   "linens",
+   "electronics",
+   "small-appliances",
+   "appliances",
+   "medical-supplies"
+  ],
+  "bins": null,
+  "named": [
+   "flower pots",
+   "gardening"
+  ]
+ },
+ "malden-public-library": {
+  "categories": [
+   "books",
+   "media"
+  ],
+  "general": [
+   "books"
+  ],
+  "refuses": [
+   "textbooks"
+  ],
+  "bins": null
+ },
+ "margaret-fuller-neighborhood-house": {
+  "categories": [
+   "food-nonperishable",
+   "pet-supplies",
+   "cleaning-supplies",
+   "clothing"
+  ],
+  "general": [
+   "food-nonperishable",
+   "clothing"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Clothing must be new."
+ },
+ "massachusetts-coalition-for-the-homeless": {
+  "categories": [
+   "linens",
+   "clothing-adult"
+  ],
+  "general": [
+   "linens"
+  ],
+  "refuses": [
+   "furniture"
+  ],
+  "bins": null,
+  "why": "New bedding, pillows and pajamas only."
+ },
+ "massdep-textile-disposal-ban-and-beyond-the-bin-recycling-directory": {
+  "categories": [
+   "clothing",
+   "linens",
+   "shoes",
+   "textiles-worn"
+  ],
+  "general": [
+   "clothing",
+   "linens"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "State context page, not an accepting org."
+ },
+ "material-aid-and-advocacy-program": {
+  "categories": [
+   "clothing-adult",
+   "outerwear",
+   "shoes",
+   "underwear-new",
+   "bags",
+   "outdoor-gear",
+   "linens",
+   "electronics",
+   "toiletries",
+   "menstrual-products",
+   "medical-supplies",
+   "gift-cards",
+   "food-nonperishable",
+   "cleaning-supplies"
+  ],
+  "general": [
+   "clothing-adult",
+   "outerwear",
+   "shoes",
+   "underwear-new",
+   "bags",
+   "outdoor-gear",
+   "menstrual-products",
+   "gift-cards"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Housewares refused except for Tag Sale, so no refusal listed."
+ },
+ "mission-of-deeds": {
+  "categories": [
+   "furniture",
+   "linens",
+   "kitchen",
+   "small-appliances",
+   "decor"
+  ],
+  "general": [
+   "kitchen",
+   "small-appliances"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Linens new only; furniture limited list, so neither general."
+ },
+ "more-than-words": {
+  "categories": [
+   "clothing-adult",
+   "clothing-kids",
+   "clothing-baby",
+   "shoes",
+   "bags",
+   "accessories",
+   "outerwear",
+   "books",
+   "textbooks",
+   "media",
+   "electronics",
+   "kitchen",
+   "decor",
+   "linens",
+   "toys",
+   "sporting-goods",
+   "school-supplies",
+   "arts-crafts",
+   "furniture"
+  ],
+  "general": [
+   "clothing-adult",
+   "clothing-kids",
+   "clothing-baby",
+   "shoes",
+   "bags",
+   "accessories",
+   "outerwear",
+   "books",
+   "media",
+   "kitchen",
+   "decor",
+   "linens",
+   "toys",
+   "school-supplies",
+   "arts-crafts"
+  ],
+  "refuses": [
+   "underwear-new",
+   "appliances",
+   "small-appliances",
+   "baby-gear",
+   "food",
+   "cleaning-supplies"
+  ],
+  "bins": [
+   "clothing-adult",
+   "clothing-kids",
+   "clothing-baby",
+   "shoes",
+   "bags",
+   "accessories",
+   "outerwear",
+   "books",
+   "textbooks",
+   "media",
+   "electronics",
+   "kitchen",
+   "decor",
+   "linens",
+   "toys",
+   "sporting-goods",
+   "school-supplies",
+   "arts-crafts"
+  ],
+  "why": "Its site holds containers to the same accepted-items list as its stores but says they are for smaller donations, so furniture is left off the bins (checked 2026-12-22)."
+ },
+ "morgan-memorial-goodwill-industries": {
+  "categories": [
+   "clothing",
+   "shoes",
+   "bags",
+   "accessories",
+   "outerwear",
+   "linens",
+   "books",
+   "media",
+   "kitchen",
+   "decor",
+   "small-appliances",
+   "electronics",
+   "furniture",
+   "bicycles",
+   "sporting-goods",
+   "toys"
+  ],
+  "general": [
+   "clothing",
+   "books",
+   "media",
+   "kitchen",
+   "decor",
+   "linens",
+   "small-appliances",
+   "bicycles",
+   "sporting-goods"
+  ],
+  "refuses": [
+   "building-materials"
+  ],
+  "bins": null,
+  "why": "Furniture is small one-person-carry only; toys are new sealed only; computers via Dell Reconnect."
+ },
+ "mspca-angell": {
+  "categories": [
+   "pet-supplies"
+  ],
+  "general": [
+   "pet-supplies"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Towels/sheets/blankets are for animal bedding; bin contents not described so bins null."
+ },
+ "mspca-angell-and-animal-rescue-league-of-boston-vehicle-donation": {
+  "categories": [],
+  "general": [],
+  "refuses": [],
+  "bins": null,
+  "why": "Vehicles only."
+ },
+ "mystic-valley-elder-services-emergency-closet": {
+  "categories": [
+   "toiletries",
+   "linens",
+   "food-nonperishable",
+   "gift-cards",
+   "books"
+  ],
+  "general": [
+   "toiletries",
+   "linens",
+   "food-nonperishable",
+   "gift-cards"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Large-print puzzle books mapped to books; new linens only."
+ },
+ "new-england-center-and-home-for-veterans": {
+  "categories": [
+   "clothing",
+   "shoes",
+   "toiletries",
+   "linens",
+   "gift-cards"
+  ],
+  "general": [
+   "clothing",
+   "toiletries",
+   "gift-cards"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "New items only."
+ },
+ "new-life-furniture-bank-of-ma": {
+  "categories": [
+   "furniture",
+   "kitchen",
+   "linens",
+   "small-appliances",
+   "decor"
+  ],
+  "general": [
+   "kitchen"
+  ],
+  "refuses": [
+   "building-materials",
+   "baby-gear",
+   "electronics",
+   "clothing",
+   "toys",
+   "food",
+   "pet-supplies",
+   "medical-equipment",
+   "instruments",
+   "sporting-goods",
+   "cleaning-supplies",
+   "appliances"
+  ],
+  "bins": null,
+  "why": "No beds or mattresses so furniture is not general; decor partly refused so not listed in refuses."
+ },
+ "newton-food-pantry": {
+  "categories": [
+   "food-nonperishable",
+   "toiletries",
+   "food-fresh"
+  ],
+  "general": [
+   "food-nonperishable",
+   "toiletries"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Fresh food only via the freedge, which closes 1/3/2027."
+ },
+ "on-the-rise": {
+  "categories": [
+   "clothing-adult",
+   "underwear-new",
+   "shoes",
+   "accessories",
+   "bags",
+   "outerwear",
+   "outdoor-gear",
+   "toiletries",
+   "linens",
+   "food-fresh"
+  ],
+  "general": [
+   "clothing-adult",
+   "underwear-new",
+   "shoes",
+   "accessories",
+   "bags",
+   "outerwear",
+   "toiletries"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Linens only limited basis; homemade meals mapped to food-fresh."
+ },
+ "partners-for-world-health": {
+  "categories": [
+   "medical-supplies",
+   "medical-equipment"
+  ],
+  "general": [
+   "medical-supplies",
+   "medical-equipment"
+  ],
+  "refuses": [],
+  "bins": null
+ },
+ "pianos-for-education": {
+  "categories": [
+   "instruments"
+  ],
+  "general": [],
+  "refuses": [],
+  "bins": null,
+  "why": "Pianos only."
+ },
+ "piers-park-sailing-center": {
+  "categories": [
+   "outdoor-gear",
+   "boating"
+  ],
+  "general": [
+   "boating"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Life jackets, sails and sailing equipment; boats ignored. Sailing and boating gear."
+ },
+ "pine-street-inn": {
+  "categories": [
+   "clothing-adult",
+   "shoes",
+   "underwear-new",
+   "outerwear",
+   "toiletries",
+   "linens",
+   "cleaning-supplies",
+   "food-nonperishable"
+  ],
+  "general": [
+   "clothing-adult",
+   "shoes",
+   "underwear-new",
+   "toiletries",
+   "cleaning-supplies",
+   "food-nonperishable"
+  ],
+  "refuses": [
+   "furniture",
+   "clothing-kids",
+   "toys",
+   "baby-gear",
+   "baby-supplies"
+  ],
+  "bins": null,
+  "why": "Children's items refusal mapped to kids' categories; outerwear only hats/gloves so not general."
+ },
+ "pitch-in-for-baseball-and-softball": {
+  "categories": [
+   "sporting-goods",
+   "baseball-softball"
+  ],
+  "general": [
+   "baseball-softball"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Baseball and softball only."
+ },
+ "planet-aid-inc": {
+  "categories": [
+   "clothing",
+   "shoes",
+   "underwear-new",
+   "linens",
+   "outdoor-gear",
+   "textiles-worn"
+  ],
+  "general": [
+   "clothing",
+   "linens"
+  ],
+  "refuses": [
+   "toys",
+   "furniture",
+   "electronics"
+  ],
+  "bins": null,
+  "why": "Bins and other routes take the same items."
+ },
+ "prison-book-program": {
+  "categories": [
+   "books",
+   "books-paperback",
+   "textbooks",
+   "religious-books",
+   "school-supplies"
+  ],
+  "general": [
+   "books-paperback"
+  ],
+  "refuses": [
+   "books-kids"
+  ],
+  "bins": null,
+  "why": "Refuses children's books so books not general; hardcovers and textbooks very limited."
+ },
+ "project-just-because": {
+  "categories": [
+   "clothing",
+   "clothing-adult",
+   "clothing-kids",
+   "outerwear",
+   "underwear-new",
+   "shoes",
+   "accessories",
+   "toys",
+   "books",
+   "kitchen",
+   "linens",
+   "decor",
+   "food-nonperishable"
+  ],
+  "general": [
+   "clothing",
+   "kitchen",
+   "linens",
+   "decor",
+   "food-nonperishable"
+  ],
+  "refuses": [
+   "furniture",
+   "appliances"
+  ],
+  "bins": null,
+  "why": "Toys, books and housewares are new only; no bin location type."
+ },
+ "project-linus": {
+  "categories": [
+   "linens",
+   "arts-crafts"
+  ],
+  "general": [],
+  "refuses": [],
+  "bins": null,
+  "why": "New handmade blankets and blanket-making materials only."
+ },
+ "project-soup": {
+  "categories": [
+   "food-nonperishable",
+   "baby-supplies",
+   "medical-supplies",
+   "toiletries",
+   "cleaning-supplies"
+  ],
+  "general": [
+   "food-nonperishable",
+   "toiletries",
+   "cleaning-supplies"
+  ],
+  "refuses": [
+   "toys",
+   "books",
+   "school-supplies"
+  ],
+  "bins": null,
+  "why": "Refusals are listed as SHC-wide, applied here."
+ },
+ "quincy-animal-shelter": {
+  "categories": [
+   "pet-supplies",
+   "cleaning-supplies",
+   "gift-cards"
+  ],
+  "general": [
+   "pet-supplies",
+   "cleaning-supplies",
+   "gift-cards"
+  ],
+  "refuses": [
+   "linens"
+  ],
+  "bins": null,
+  "why": "Towels are pet bedding so pet-supplies; people bedding refused."
+ },
+ "quincy-helping-hand": {
+  "categories": [
+   "medical-equipment"
+  ],
+  "general": [
+   "medical-equipment"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "List is what program lends; donors told to call."
+ },
+ "raising-a-reader-massachusetts": {
+  "categories": [
+   "books-kids"
+  ],
+  "general": [
+   "books-kids"
+  ],
+  "refuses": [
+   "religious-books"
+  ],
+  "bins": null
+ },
+ "reach-out-and-read-at-boston-children-s-hospital-primary-care-center": {
+  "categories": [
+   "books-kids"
+  ],
+  "general": [
+   "books-kids"
+  ],
+  "refuses": [],
+  "bins": null
+ },
+ "remarkable-donations": {
+  "categories": [
+   "household",
+   "furniture",
+   "kitchen",
+   "linens",
+   "decor",
+   "small-appliances"
+  ],
+  "general": [
+   "furniture",
+   "kitchen",
+   "linens",
+   "decor"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Defers to Household Goods guidelines; breadth inferred."
+ },
+ "replay-d": {
+  "categories": [
+   "electronics",
+   "media"
+  ],
+  "general": [
+   "electronics"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Buy-back shop rather than donation."
+ },
+ "requipment": {
+  "categories": [
+   "medical-equipment",
+   "medical-supplies"
+  ],
+  "general": [
+   "medical-equipment"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Intake currently on hold for most items; computers and phones refused."
+ },
+ "resupply": {
+  "categories": [
+   "household",
+   "furniture",
+   "appliances",
+   "small-appliances",
+   "kitchen",
+   "linens",
+   "decor",
+   "clothing",
+   "shoes",
+   "books"
+  ],
+  "general": [
+   "household",
+   "clothing",
+   "books"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Paid pickup service; all household children are listed."
+ },
+ "retold-recycling": {
+  "categories": [
+   "clothing",
+   "textiles-worn",
+   "linens"
+  ],
+  "general": [
+   "clothing",
+   "textiles-worn",
+   "linens"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Mail-in textile recycling, all kinds of textiles."
+ },
+ "rosie-s-place": {
+  "categories": [
+   "toiletries",
+   "underwear-new",
+   "books",
+   "arts-crafts",
+   "gift-cards"
+  ],
+  "general": [
+   "toiletries",
+   "underwear-new",
+   "books",
+   "arts-crafts",
+   "gift-cards"
+  ],
+  "refuses": [
+   "household",
+   "clothing-kids",
+   "baby-gear",
+   "baby-supplies",
+   "toys",
+   "medical-supplies",
+   "medical-equipment",
+   "textbooks"
+  ],
+  "bins": null,
+  "why": "Children's items refused mapped to kids categories; food and clothing have exceptions so left out."
+ },
+ "savers": {
+  "categories": [
+   "clothing",
+   "shoes",
+   "bags",
+   "linens",
+   "books",
+   "media",
+   "kitchen",
+   "decor",
+   "small-appliances",
+   "electronics",
+   "toys",
+   "sporting-goods",
+   "furniture"
+  ],
+  "general": [
+   "clothing",
+   "linens",
+   "books",
+   "media",
+   "kitchen",
+   "small-appliances",
+   "toys",
+   "sporting-goods"
+  ],
+  "refuses": [
+   "appliances",
+   "building-materials"
+  ],
+  "bins": null,
+  "why": "Furniture limited to small pieces; electronics exclude old TVs and desktops."
+ },
+ "second-chances": {
+  "categories": [
+   "clothing-adult",
+   "clothing-kids",
+   "outerwear",
+   "shoes",
+   "athletic-wear",
+   "accessories",
+   "bags"
+  ],
+  "general": [
+   "clothing-adult",
+   "clothing-kids",
+   "outerwear",
+   "shoes",
+   "athletic-wear",
+   "accessories",
+   "bags"
+  ],
+  "refuses": [
+   "toys",
+   "baby-gear",
+   "books",
+   "household"
+  ],
+  "bins": null,
+  "why": "Bins take the same list as other routes."
+ },
+ "secure-the-call": {
+  "categories": [
+   "electronics"
+  ],
+  "general": [],
+  "refuses": [],
+  "bins": null
+ },
+ "simple-recycling": {
+  "categories": [
+   "clothing",
+   "shoes",
+   "linens",
+   "textiles-worn",
+   "kitchen",
+   "decor"
+  ],
+  "general": [
+   "clothing",
+   "linens",
+   "kitchen",
+   "decor"
+  ],
+  "refuses": [
+   "furniture"
+  ],
+  "bins": null,
+  "why": "Small household goods read as kitchen and decor; any condition if clean and dry."
+ },
+ "smd-help": {
+  "categories": [
+   "medical-equipment"
+  ],
+  "general": [
+   "medical-equipment"
+  ],
+  "refuses": [
+   "food"
+  ],
+  "bins": null
+ },
+ "society-of-st-vincent-de-paul-council-of-boston": {
+  "categories": [
+   "clothing",
+   "shoes",
+   "accessories",
+   "linens",
+   "kitchen",
+   "decor",
+   "books",
+   "toys",
+   "furniture"
+  ],
+  "general": [
+   "clothing",
+   "linens",
+   "kitchen",
+   "decor",
+   "books",
+   "toys"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Furniture only via paid ReSupply pickup, so not general."
+ },
+ "soles4souls": {
+  "categories": [
+   "shoes",
+   "clothing"
+  ],
+  "general": [
+   "shoes",
+   "clothing"
+  ],
+  "refuses": [],
+  "bins": null
+ },
+ "solutions-at-work": {
+  "categories": [
+   "clothing-professional",
+   "clothing-kids",
+   "shoes",
+   "underwear-new",
+   "accessories",
+   "bags",
+   "outerwear",
+   "toiletries",
+   "books-kids",
+   "school-supplies",
+   "linens",
+   "outdoor-gear"
+  ],
+  "general": [
+   "clothing-professional",
+   "clothing-kids",
+   "shoes",
+   "underwear-new",
+   "accessories",
+   "bags",
+   "outerwear",
+   "toiletries",
+   "books-kids",
+   "school-supplies"
+  ],
+  "refuses": [
+   "furniture",
+   "toys",
+   "baby-gear",
+   "baby-supplies"
+  ],
+  "bins": null,
+  "why": "Adult clothing is professional attire only."
+ },
+ "somerville-homeless-coalition": {
+  "categories": [
+   "outerwear",
+   "shoes",
+   "underwear-new",
+   "bags",
+   "outdoor-gear",
+   "electronics",
+   "toiletries",
+   "food-nonperishable",
+   "baby-supplies",
+   "medical-supplies"
+  ],
+  "general": [
+   "outerwear",
+   "underwear-new",
+   "toiletries",
+   "food-nonperishable"
+  ],
+  "refuses": [
+   "toys",
+   "school-supplies",
+   "books"
+  ],
+  "bins": null,
+  "why": "Winter boots taken but dress shoes refused; adult diapers counted as medical-supplies."
+ },
+ "st-francis-house": {
+  "categories": [
+   "clothing-adult",
+   "clothing-professional",
+   "shoes",
+   "underwear-new",
+   "outerwear",
+   "accessories"
+  ],
+  "general": [
+   "clothing-adult",
+   "clothing-professional",
+   "shoes",
+   "underwear-new"
+  ],
+  "refuses": [
+   "linens",
+   "clothing-kids",
+   "books",
+   "household"
+  ],
+  "bins": null,
+  "why": "Everyday adult plus interview attire, but pajamas refused; outerwear only light jackets/hats."
+ },
+ "stamps-for-the-wounded": {
+  "categories": [],
+  "general": [],
+  "refuses": [],
+  "bins": null,
+  "why": "Stamps have no category; stamp catalogues are a minor book item."
+ },
+ "starkey-hearing-foundation-starkey-cares": {
+  "categories": [
+   "vision-hearing"
+  ],
+  "general": [],
+  "refuses": [],
+  "bins": null
+ },
+ "tek-collaborative": {
+  "categories": [
+   "electronics"
+  ],
+  "general": [
+   "electronics"
+  ],
+  "refuses": [],
+  "bins": null
+ },
+ "the-beautiful-stuff-project": {
+  "categories": [],
+  "general": [],
+  "refuses": [],
+  "bins": null,
+  "why": "Only business surplus materials by arrangement."
+ },
+ "the-bike-connector": {
+  "categories": [
+   "bicycles",
+   "tools"
+  ],
+  "general": [
+   "bicycles"
+  ],
+  "refuses": [
+   "clothing"
+  ],
+  "bins": null,
+  "why": "Currently only kids' bikes, normally all bikes."
+ },
+ "the-bra-recyclers": {
+  "categories": [
+   "underwear-new"
+  ],
+  "general": [
+   "underwear-new"
+  ],
+  "refuses": [],
+  "bins": null
+ },
+ "the-byte-shop": {
+  "categories": [
+   "electronics"
+  ],
+  "general": [
+   "electronics"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "No itemized list; electronics for repair/recycling."
+ },
+ "the-children-s-room": {
+  "categories": [
+   "gift-cards",
+   "arts-crafts",
+   "school-supplies"
+  ],
+  "general": [
+   "gift-cards",
+   "arts-crafts"
+  ],
+  "refuses": [],
+  "bins": null
+ },
+ "the-crayon-initiative": {
+  "categories": [
+   "school-supplies"
+  ],
+  "general": [],
+  "refuses": [],
+  "bins": null
+ },
+ "the-freecycle-network": {
+  "categories": [
+   "household",
+   "furniture",
+   "kitchen",
+   "electronics",
+   "toys",
+   "books",
+   "baby-gear",
+   "sporting-goods",
+   "arts-crafts",
+   "garden",
+   "school-supplies"
+  ],
+  "general": [
+   "household",
+   "electronics",
+   "toys",
+   "books",
+   "baby-gear",
+   "sporting-goods",
+   "arts-crafts",
+   "garden"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Peer-to-peer giveaway platform, not a receiver; any item allowed."
+ },
+ "the-record-co": {
+  "categories": [
+   "electronics",
+   "instruments"
+  ],
+  "general": [],
+  "refuses": [],
+  "bins": null,
+  "why": "Studio/audio gear, case by case."
+ },
+ "the-salvation-army": {
+  "categories": [
+   "clothing",
+   "household",
+   "furniture",
+   "kitchen",
+   "linens",
+   "decor",
+   "small-appliances",
+   "appliances",
+   "bicycles",
+   "books",
+   "electronics",
+   "sporting-goods",
+   "toys"
+  ],
+  "general": [
+   "clothing",
+   "household",
+   "bicycles",
+   "books",
+   "electronics",
+   "sporting-goods",
+   "toys"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "National list; local acceptance varies."
+ },
+ "the-sewing-machine-project": {
+  "categories": [
+   "arts-crafts"
+  ],
+  "general": [],
+  "refuses": [],
+  "bins": null
+ },
+ "the-sharewood-project": {
+  "categories": [
+   "medical-supplies",
+   "medical-equipment",
+   "electronics"
+  ],
+  "general": [],
+  "refuses": [],
+  "bins": null,
+  "why": "Clinic wish list of specific items."
+ },
+ "the-thrift-shop-of-boston": {
+  "categories": [
+   "clothing",
+   "shoes",
+   "accessories",
+   "bags",
+   "outerwear",
+   "linens",
+   "kitchen",
+   "small-appliances",
+   "decor",
+   "furniture",
+   "books",
+   "media",
+   "toys",
+   "bicycles",
+   "tools",
+   "garden",
+   "electronics",
+   "instruments",
+   "baby-gear",
+   "sporting-goods"
+  ],
+  "general": [
+   "clothing",
+   "books",
+   "media",
+   "kitchen",
+   "small-appliances",
+   "decor",
+   "bicycles",
+   "tools"
+  ],
+  "refuses": [
+   "food",
+   "medical-supplies"
+  ],
+  "bins": null,
+  "why": "Furniture excludes couches, beds and office furniture; linens exclude used bed linens; toys only new and organized.",
+  "named": [
+   "shovels",
+   "rakes",
+   "hoses"
+  ]
+ },
+ "the-wish-project": {
+  "categories": [
+   "small-appliances",
+   "decor",
+   "kitchen",
+   "linens",
+   "clothing",
+   "shoes",
+   "outerwear",
+   "toys",
+   "baby-gear",
+   "baby-supplies",
+   "textiles-worn"
+  ],
+  "general": [
+   "small-appliances",
+   "kitchen",
+   "linens",
+   "clothing",
+   "textiles-worn"
+  ],
+  "refuses": [
+   "furniture",
+   "appliances",
+   "electronics"
+  ],
+  "bins": null,
+  "why": "Only new toys; some baby gear refused."
+ },
+ "thomas-crane-public-library-friends-of-the-thomas-crane-public-library": {
+  "categories": [
+   "books",
+   "media"
+  ],
+  "general": [
+   "books"
+  ],
+  "refuses": [
+   "textbooks",
+   "toys"
+  ],
+  "bins": null,
+  "why": "CDs and DVDs only from media, so media is not general."
+ },
+ "thrifty-threads": {
+  "categories": [
+   "clothing-adult",
+   "clothing-kids",
+   "clothing-baby",
+   "shoes",
+   "underwear-new",
+   "outerwear",
+   "kitchen",
+   "decor"
+  ],
+  "general": [
+   "clothing-adult",
+   "clothing-kids",
+   "shoes",
+   "underwear-new",
+   "outerwear",
+   "kitchen",
+   "decor"
+  ],
+  "refuses": [
+   "baby-gear",
+   "toys",
+   "electronics",
+   "books",
+   "furniture"
+  ],
+  "bins": null
+ },
+ "town-of-arlington-textile-drop-off": {
+  "categories": [
+   "clothing",
+   "shoes",
+   "linens",
+   "textiles-worn",
+   "books",
+   "media"
+  ],
+  "general": [
+   "clothing",
+   "books"
+  ],
+  "refuses": [],
+  "bins": [
+   "clothing",
+   "shoes",
+   "linens",
+   "textiles-worn",
+   "books",
+   "media"
+  ],
+  "why": "Bin contents inferred from the textile and DPW book/media bins."
+ },
+ "trashie-take-back-bag": {
+  "categories": [
+   "clothing-adult",
+   "clothing-kids",
+   "clothing-baby",
+   "athletic-wear",
+   "underwear-new",
+   "shoes",
+   "outerwear",
+   "bags",
+   "accessories",
+   "linens",
+   "textiles-worn"
+  ],
+  "general": [
+   "clothing-adult",
+   "clothing-kids",
+   "athletic-wear",
+   "underwear-new",
+   "shoes",
+   "outerwear",
+   "bags",
+   "accessories",
+   "linens"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Paid mail-in product, not a charity; logo uniforms refused."
+ },
+ "uncommon-threads": {
+  "categories": [
+   "clothing-adult",
+   "clothing-professional",
+   "shoes",
+   "bags",
+   "accessories"
+  ],
+  "general": [],
+  "refuses": [
+   "clothing-kids"
+  ],
+  "bins": null,
+  "why": "Women's clothing only, so clothing-adult is not general."
+ },
+ "utec-mattress-recycling": {
+  "categories": [],
+  "general": [],
+  "refuses": [
+   "furniture",
+   "appliances"
+  ],
+  "bins": null,
+  "why": "Mattress recycling for a fee only, not donation; says it is not accepting donated mattresses."
+ },
+ "waltham-public-library-friends-of-the-waltham-public-library": {
+  "categories": [
+   "books"
+  ],
+  "general": [
+   "books"
+  ],
+  "refuses": [
+   "textbooks"
+  ],
+  "bins": null
+ },
+ "watertown-community-fridge": {
+  "categories": [
+   "food-fresh",
+   "raw-meat-frozen",
+   "menstrual-products",
+   "baby-supplies",
+   "cleaning-supplies"
+  ],
+  "general": [
+   "food-fresh",
+   "raw-meat-frozen",
+   "menstrual-products",
+   "cleaning-supplies"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Packaged food needs expiry dates; shelf-stable food not clearly named so omitted."
+ },
+ "watertown-food-pantry": {
+  "categories": [
+   "food-nonperishable"
+  ],
+  "general": [
+   "food-nonperishable"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Item rules not listed; assumed shelf-stable."
+ },
+ "watertown-free-public-library": {
+  "categories": [
+   "books"
+  ],
+  "general": [
+   "books"
+  ],
+  "refuses": [
+   "textbooks",
+   "media"
+  ],
+  "bins": null,
+  "why": "Zines counted as books."
+ },
+ "wbur-vehicle-donation": {
+  "categories": [],
+  "general": [],
+  "refuses": [],
+  "bins": null
+ },
+ "welcome-home": {
+  "categories": [
+   "kitchen",
+   "small-appliances",
+   "linens",
+   "decor",
+   "cleaning-supplies"
+  ],
+  "general": [
+   "kitchen",
+   "small-appliances",
+   "linens",
+   "decor"
+  ],
+  "refuses": [
+   "furniture",
+   "clothing",
+   "books",
+   "toys",
+   "tools",
+   "baby-gear"
+  ],
+  "bins": null
+ },
+ "wigs-for-kids": {
+  "categories": [],
+  "general": [],
+  "refuses": [],
+  "bins": null,
+  "why": "Hair only."
+ },
+ "woburn-host-lions-club-eyeglass-collection": {
+  "categories": [
+   "vision-hearing"
+  ],
+  "general": [],
+  "refuses": [],
+  "bins": null,
+  "why": "Eyeglasses only; bins are the only route."
+ },
+ "women-s-lunch-place": {
+  "categories": [
+   "clothing-adult",
+   "outerwear",
+   "shoes",
+   "underwear-new",
+   "accessories",
+   "bags",
+   "toiletries",
+   "menstrual-products",
+   "medical-supplies",
+   "books",
+   "electronics",
+   "gift-cards"
+  ],
+  "general": [
+   "clothing-adult",
+   "outerwear",
+   "shoes",
+   "underwear-new",
+   "bags",
+   "toiletries",
+   "menstrual-products",
+   "books",
+   "gift-cards"
+  ],
+  "refuses": [
+   "food",
+   "clothing-kids",
+   "toys",
+   "books-kids"
+  ],
+  "bins": null,
+  "why": "New clothing only except winter coats; children's books refused so books-kids in refuses."
+ },
+ "world-computer-exchange": {
+  "categories": [
+   "electronics"
+  ],
+  "general": [],
+  "refuses": [],
+  "bins": null
+ },
+ "y2y-harvard-square": {
+  "categories": [
+   "linens",
+   "toiletries"
+  ],
+  "general": [],
+  "refuses": [],
+  "bins": null,
+  "why": "Wish list only, items inferred from the few named."
+ },
+ "youth-enrichment-services": {
+  "categories": [
+   "sporting-goods",
+   "outerwear",
+   "outdoor-gear",
+   "bicycles",
+   "winter-sports",
+   "boating"
+  ],
+  "general": [
+   "winter-sports"
+  ],
+  "refuses": [
+   "baseball-softball"
+  ],
+  "bins": null,
+  "why": "Very limited; currently only snowboards. Snowboards are the main ask; paddles and PFDs on the wish list; refers baseball gear elsewhere."
+ },
+ "acton-swap-shop": {
+  "categories": [
+   "household",
+   "kitchen",
+   "toys",
+   "tools",
+   "garden",
+   "sporting-goods"
+  ],
+  "general": [
+   "kitchen",
+   "toys",
+   "tools"
+  ],
+  "refuses": [
+   "baby-gear",
+   "furniture",
+   "electronics",
+   "appliances",
+   "clothing",
+   "shoes",
+   "linens",
+   "books"
+  ],
+  "bins": null,
+  "named": [
+   "garden tools",
+   "bird feeders",
+   "folding chairs"
+  ],
+  "why": "Swap shop list: housewares, toys, hand and garden tools, sports gear; refuses car seats/cribs, big furniture, electronics, clothing, books. Sports listed without detail, so not general. Garden means hand tools and bird feeders, not seeds or soil."
+ },
+ "ashland-youth-and-family-services-food-pantry": {
+  "categories": [
+   "food-nonperishable",
+   "toiletries",
+   "baby-supplies",
+   "menstrual-products",
+   "cleaning-supplies",
+   "clothing",
+   "toys"
+  ],
+  "general": [
+   "food-nonperishable",
+   "toiletries",
+   "baby-supplies",
+   "menstrual-products",
+   "cleaning-supplies"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Pantry; clothing and toys only \"on a limited basis\", so not general."
+ },
+ "bedford-food-pantry": {
+  "categories": [
+   "food-nonperishable",
+   "toiletries"
+  ],
+  "general": [
+   "food-nonperishable",
+   "toiletries"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Takes money and Amazon wish-list items (food and personal care) only."
+ },
+ "beverly-bootstraps-food-pantry": {
+  "categories": [
+   "food-nonperishable",
+   "food-fresh",
+   "toiletries",
+   "cleaning-supplies"
+  ],
+  "general": [
+   "food-nonperishable",
+   "toiletries",
+   "cleaning-supplies"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Fresh produce from gardens/farms only, so food-fresh not general."
+ },
+ "chelmsford-friends-of-the-library": {
+  "categories": [
+   "books",
+   "books-kids",
+   "books-paperback",
+   "media"
+  ],
+  "general": [
+   "books",
+   "books-kids",
+   "books-paperback",
+   "media"
+  ],
+  "refuses": [
+   "textbooks"
+  ],
+  "bins": null,
+  "why": "Book sale donations; refuses magazines, encyclopedias, old textbooks."
+ },
+ "citizens-inn-haven-from-hunger": {
+  "categories": [
+   "food-nonperishable",
+   "toiletries",
+   "baby-supplies",
+   "cleaning-supplies",
+   "underwear-new"
+  ],
+  "general": [
+   "food-nonperishable",
+   "toiletries",
+   "baby-supplies",
+   "cleaning-supplies"
+  ],
+  "refuses": [
+   "furniture",
+   "linens"
+  ],
+  "bins": null,
+  "named": [
+   "socks"
+  ],
+  "why": "Pantry; refuses any used in-kind items, furniture and used bedding. Socks named."
+ },
+ "city-of-framingham-textile-recycling": {
+  "categories": [
+   "clothing",
+   "shoes",
+   "linens",
+   "accessories",
+   "bags",
+   "textiles-worn",
+   "outerwear",
+   "toys"
+  ],
+  "general": [
+   "clothing",
+   "shoes",
+   "linens",
+   "accessories",
+   "bags",
+   "textiles-worn",
+   "outerwear"
+  ],
+  "refuses": [],
+  "bins": null,
+  "named": [
+   "stuffed animals"
+  ],
+  "why": "Town textile program: all clothing, shoes, accessories, linens, stuffed animals; home collection also takes small housewares."
+ },
+ "dedham-food-pantry": {
+  "categories": [
+   "food-nonperishable",
+   "toiletries"
+  ],
+  "general": [
+   "food-nonperishable"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Own page lists no items; town notice says food and personal care."
+ },
+ "en-ka-pantry": {
+  "categories": [
+   "food-nonperishable",
+   "toiletries"
+  ],
+  "general": [
+   "food-nonperishable"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Wish-list items only."
+ },
+ "grandma-s-pantry-at-christ-church-waltham": {
+  "categories": [
+   "food-nonperishable",
+   "toiletries",
+   "cleaning-supplies"
+  ],
+  "general": [
+   "food-nonperishable"
+  ],
+  "refuses": [],
+  "bins": null,
+  "why": "Shelf-stable food; laundry detergent and personal care."
+ },
+ "lexington-food-pantry": {
+  "categories": [
+   "food-nonperishable"
+  ],
+  "general": [
+   "food-nonperishable"
+  ],
+  "refuses": [],
+  "bins": null
+ },
+ "lifebridge-thrift-shop": {
+  "categories": [
+   "clothing-adult",
+   "household",
+   "kitchen",
+   "small-appliances",
+   "furniture",
+   "books",
+   "decor"
+  ],
+  "general": [
+   "clothing-adult",
+   "kitchen",
+   "small-appliances",
+   "books",
+   "decor",
+   "furniture"
+  ],
+  "refuses": [
+   "clothing-kids",
+   "toys",
+   "baby-gear"
+  ],
+  "bins": null,
+  "why": "Thrift; furniture by pickup (email to arrange); no children's items."
+ },
+ "marblehead-food-pantry": {
+  "categories": [
+   "food-nonperishable",
+   "toiletries"
+  ],
+  "general": [
+   "food-nonperishable",
+   "toiletries"
+  ],
+  "refuses": [],
+  "bins": null
+ },
+ "medfield-food-cupboard": {
+  "categories": [
+   "food-nonperishable"
+  ],
+  "general": [
+   "food-nonperishable"
+  ],
+  "refuses": [],
+  "bins": null
+ },
+ "middleton-food-pantry": {
+  "categories": [
+   "food-nonperishable",
+   "toiletries",
+   "gift-cards"
+  ],
+  "general": [
+   "food-nonperishable",
+   "gift-cards"
+  ],
+  "refuses": [],
+  "bins": null,
+  "named": [
+   "grocery gift cards"
+  ]
+ },
+ "my-brother-s-table": {
+  "categories": [
+   "food-nonperishable",
+   "toiletries",
+   "menstrual-products",
+   "gift-cards",
+   "accessories"
+  ],
+  "general": [
+   "gift-cards"
+  ],
+  "refuses": [],
+  "bins": null,
+  "named": [
+   "hats",
+   "gloves",
+   "juice",
+   "snacks"
+  ],
+  "why": "Soup kitchen asks for single-serve foods, travel toiletries, gift cards, adult hats and gloves: specific lists, so only gift cards general."
+ },
+ "natick-is-united-common-good-mini-pantries": {
+  "categories": [
+   "food-nonperishable",
+   "toiletries"
+  ],
+  "general": [
+   "food-nonperishable",
+   "toiletries"
+  ],
+  "refuses": [],
+  "bins": null
+ },
+ "needham-community-council-thrift-store-and-donation-site": {
+  "categories": [
+   "clothing-adult",
+   "accessories",
+   "shoes",
+   "kitchen",
+   "small-appliances",
+   "linens",
+   "decor",
+   "household"
+  ],
+  "general": [
+   "clothing-adult",
+   "accessories",
+   "shoes",
+   "kitchen",
+   "small-appliances",
+   "decor"
+  ],
+  "refuses": [
+   "clothing-baby",
+   "toys",
+   "electronics",
+   "furniture",
+   "pet-supplies",
+   "books",
+   "media"
+  ],
+  "bins": null,
+  "named": [
+   "lamps",
+   "small tables",
+   "jewelry",
+   "holiday decorations"
+  ],
+  "why": "Thrift: adult and teen clothing, housewares; refuses infant/toddler clothes, toys, electronics, furniture, books."
+ },
+ "north-andover-recycle-center": {
+  "categories": [
+   "books",
+   "media",
+   "clothing"
+  ],
+  "general": [
+   "books",
+   "media"
+  ],
+  "refuses": [],
+  "bins": [
+   "clothing"
+  ],
+  "why": "Book and media drop; clothing goes in Planet Aid boxes."
+ },
+ "open-table": {
+  "categories": [
+   "food-nonperishable"
+  ],
+  "general": [
+   "food-nonperishable"
+  ],
+  "refuses": [],
+  "bins": null,
+  "named": [
+   "paper bags",
+   "egg cartons"
+  ]
+ },
+ "people-helping-people": {
+  "categories": [
+   "food-nonperishable"
+  ],
+  "general": [
+   "food-nonperishable"
+  ],
+  "refuses": [],
+  "bins": null
+ },
+ "reading-food-pantry": {
+  "categories": [
+   "food-nonperishable"
+  ],
+  "general": [
+   "food-nonperishable"
+  ],
+  "refuses": [],
+  "bins": null
+ },
+ "the-salem-pantry": {
+  "categories": [
+   "food-nonperishable",
+   "baby-supplies",
+   "menstrual-products",
+   "gift-cards"
+  ],
+  "general": [
+   "food-nonperishable",
+   "baby-supplies",
+   "menstrual-products",
+   "gift-cards"
+  ],
+  "refuses": [
+   "raw-meat-frozen"
+  ],
+  "bins": null
+ },
+ "sudbury-community-food-pantry": {
+  "categories": [
+   "food-nonperishable",
+   "cleaning-supplies",
+   "toiletries",
+   "baby-supplies"
+  ],
+  "general": [
+   "food-nonperishable"
+  ],
+  "refuses": [],
+  "bins": null
+ },
+ "tewksbury-community-pantry": {
+  "categories": [
+   "food-nonperishable"
+  ],
+  "general": [
+   "food-nonperishable"
+  ],
+  "refuses": [],
+  "bins": null
+ },
+ "town-of-bedford-textile-recycling": {
+  "categories": [
+   "clothing",
+   "shoes",
+   "linens",
+   "accessories",
+   "bags",
+   "textiles-worn"
+  ],
+  "general": [
+   "clothing",
+   "shoes",
+   "linens",
+   "accessories",
+   "bags",
+   "textiles-worn"
+  ],
+  "refuses": [],
+  "bins": [
+   "clothing",
+   "shoes",
+   "linens",
+   "accessories",
+   "bags",
+   "textiles-worn"
+  ],
+  "why": "Town textile bins; item list is an image, so the usual textile-bin set is assumed."
+ },
+ "town-of-dover-mary-s-swap-shop": {
+  "categories": [
+   "household",
+   "kitchen",
+   "decor",
+   "sporting-goods",
+   "books",
+   "toys",
+   "electronics"
+  ],
+  "general": [
+   "kitchen",
+   "decor",
+   "books",
+   "toys"
+  ],
+  "refuses": [
+   "textbooks"
+  ],
+  "bins": null,
+  "why": "Swap shop; small working electronics only and sports gear without detail, so not general."
+ },
+ "town-of-hingham-transfer-station-textile-bins": {
+  "categories": [
+   "clothing",
+   "shoes",
+   "linens"
+  ],
+  "general": [
+   "clothing",
+   "shoes",
+   "linens"
+  ],
+  "refuses": [],
+  "bins": [
+   "clothing",
+   "shoes",
+   "linens"
+  ],
+  "why": "Good-condition clothing, shoes, linens, bagged."
+ },
+ "town-of-marblehead-swap-shed-and-transfer-station": {
+  "categories": [
+   "household",
+   "kitchen",
+   "decor",
+   "bicycles"
+  ],
+  "general": [
+   "kitchen",
+   "decor"
+  ],
+  "refuses": [
+   "clothing",
+   "electronics",
+   "appliances",
+   "furniture"
+  ],
+  "bins": null,
+  "why": "Usable household items; kids' bikes per news, so bikes not general."
+ },
+ "town-of-milton-take-one-leave-one-shelves": {
+  "categories": [
+   "food-nonperishable",
+   "toiletries",
+   "menstrual-products"
+  ],
+  "general": [
+   "food-nonperishable",
+   "toiletries",
+   "menstrual-products"
+  ],
+  "refuses": [],
+  "bins": null
+ },
+ "town-of-milton-textile-boxes-and-red-cross-box": {
+  "categories": [
+   "clothing",
+   "shoes",
+   "linens",
+   "accessories",
+   "bags",
+   "textiles-worn"
+  ],
+  "general": [
+   "clothing",
+   "shoes",
+   "linens",
+   "textiles-worn"
+  ],
+  "refuses": [],
+  "bins": [
+   "clothing",
+   "shoes",
+   "linens",
+   "textiles-worn"
+  ],
+  "why": "Bay State boxes take usable or unwearable clothing and linens; Red Cross box clothing, shoes, linens."
+ },
+ "trinity-thrift-shop": {
+  "categories": [
+   "clothing",
+   "household",
+   "kitchen",
+   "decor",
+   "linens",
+   "furniture"
+  ],
+  "general": [
+   "clothing",
+   "kitchen",
+   "decor",
+   "linens"
+  ],
+  "refuses": [
+   "electronics"
+  ],
+  "bins": null,
+  "named": [
+   "bookcase"
+  ],
+  "why": "Clothing and household items; only small furniture (a small bookcase); no electronics or large furniture."
+ },
+ "wellesley-food-pantry": {
+  "categories": [
+   "food-nonperishable"
+  ],
+  "general": [
+   "food-nonperishable"
+  ],
+  "refuses": [],
+  "bins": null,
+  "named": [
+   "peanut butter",
+   "beans",
+   "canned chicken",
+   "coffee",
+   "tea",
+   "pasta",
+   "spices"
+  ],
+  "why": "Specific most-needed list; says it is well stocked on rice, stuffing, gravy, formula, Ensure."
+ },
+ "westwood-food-pantry": {
+  "categories": [
+   "food-nonperishable"
+  ],
+  "general": [
+   "food-nonperishable"
+  ],
+  "refuses": [],
+  "bins": null
+ }
+}

@@ -14,6 +14,7 @@ Last updated: 2026-12-22
 ## Clothing and accessories
 | Group | Items | Status | Notes |
 |---|---|---|---|
+| Who it's for | One button each: women's, men's, kids', baby | Now | Opens all places that take that group's clothes. |
 | Everyday | T-shirts, jeans, sweaters, hoodies, dresses, skirts, shorts, pajamas | Now | |
 | Winter | Coats, snow pants, boots, gloves, hats, scarves | **Urgent** | In season now through March. The kids' coat drive ends Jan 9, 2027. |
 | Professional | Suits, blazers, dress shirts, ties, dress shoes, work bags | Now | |
@@ -77,10 +78,10 @@ Last updated: 2026-12-22
 ## Sports and outdoors
 | Group | Items | Status | Notes |
 |---|---|---|---|
-| Team sports | Balls, bats, gloves, cleats, shin guards, pads, jerseys, lacrosse and hockey sticks | Now | |
-| Individual | Tennis rackets, golf clubs, skis, snowboards, skates, yoga mats | Now | |
-| Fitness | Dumbbells, resistance bands, kettlebells, benches, treadmills | Now | Large equipment is hard to place. |
-| Outdoors | Bikes, scooters, tents, sleeping bags, coolers, fishing gear, life jackets | Now | Sleeping bags and tents are also **Urgent** for winter outreach. |
+| Team sports | One button per sport: baseball and softball, basketball, football, hockey, lacrosse, soccer, volleyball | Now | Each opens places that take that sport's gear. |
+| Individual sports | One button per sport: tennis and racket sports, golf, skiing and snowboarding, skates and skateboards | Now | |
+| Fitness | Dumbbells, kettlebells, resistance bands, yoga mats, weight benches, treadmills | Now | Large equipment is hard to place. |
+| Outdoors | Bikes, camping gear, boating and paddling, fishing gear | Now | Sleeping bags and tents are also **Urgent** for winter outreach. |
 
 ## Electronics
 | Group | Items | Status | Notes |
@@ -124,7 +125,7 @@ Last updated: 2026-12-22
 ## Music and performance
 | Group | Items | Status | Notes |
 |---|---|---|---|
-| Instruments | Guitars, keyboards, violins, brass, woodwinds, drums, ukuleles | Now | |
+| Instruments | One button per family: guitars and strings, pianos and keyboards, brass, woodwinds, drums and percussion | Now | Acoustic pianos are hard to place. |
 | Gear | Amps, music stands, microphones, strings, reeds | Now | |
 | Theater | Costumes, props, dancewear, stage lighting | Later | Phase 3; initial research under way. |
 
@@ -148,7 +149,7 @@ Last updated: 2026-12-22
 | Group | Items | Status | Notes |
 |---|---|---|---|
 | Cash | One-time gifts, monthly gifts, matching gifts, spare change | Later | Phase 3. Link to each org's own giving page; the site never handles money. |
-| Gift cards | Grocery, gas, pharmacy, restaurant, clothing, rideshare | **Urgent** | The one money item worth having in v1: small, easy to hand over, and a fallback when an org can't take goods. Being researched. |
+| Gift cards | Grocery, gas, pharmacy, restaurant, clothing (rideshare dropped 2026-12-22: no organization asks for it) | **Urgent** | The one money item worth having in v1: small, easy to hand over, and a fallback when an org can't take goods. Being researched. |
 | Assets | Stock, crypto, real estate, life insurance benefits | Later | Phase 4. |
 | Points and passes | Airline miles, hotel points, transit passes, event tickets, museum passes | Later | Phase 4. |
 | Raffle and auction items | Gift baskets, signed memorabilia, vacation stays, restaurant experiences | Later | Phase 4. |

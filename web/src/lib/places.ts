@@ -1,9 +1,12 @@
-// Approximate ZIP centroids for the Boston metro launch market.
-// Prototype only: production geocodes the ZIP (or address) with Mapbox/Google.
+// ZIP centroids for the service area: everything within about 30 miles of Boston.
+// src/data/zips.json is built from GeoNames (data/scripts/build_zips.py). The
+// hand-written entries below give Boston and Cambridge ZIPs neighborhood names
+// and win over the generated ones.
+import AREA_ZIPS from "@/data/zips.json";
 
 export type Point = { lat: number; lng: number };
 
-export const ZIPS: Record<string, Point & { town: string }> = {
+const NAMED_ZIPS: Record<string, Point & { town: string }> = {
   "02108": { town: "Boston (Beacon Hill)", lat: 42.3576, lng: -71.0646 },
   "02109": { town: "Boston (North End)", lat: 42.3631, lng: -71.0537 },
   "02110": { town: "Boston (Financial District)", lat: 42.3573, lng: -71.0533 },
@@ -58,13 +61,71 @@ export const ZIPS: Record<string, Point & { town: string }> = {
 
 export const DEFAULT_CENTER: Point = { lat: 42.3601, lng: -71.0589 };
 
+export const ZIPS: Record<string, Point & { town: string }> = {
+  ...Object.fromEntries(
+    Object.entries(AREA_ZIPS as Record<string, Point & { town: string }>).map(([zip, z]) => [
+      zip,
+      { town: z.town, lat: z.lat, lng: z.lng },
+    ]),
+  ),
+  ...NAMED_ZIPS,
+};
+
+const townKey = (name: string) =>
+  name
+    .toLowerCase()
+    .replace(/\(.*?\)/g, "")
+    .replace(/,?\s*(ma|mass|massachusetts)\.?$/, "")
+    .replace(/[^a-z ]/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+
+// Town name -> its most central ZIP, so "Wellesley" or "newton, ma" works in
+// the ZIP box. A town with several ZIPs uses the one nearest their middle.
+const TOWN_ZIP: Map<string, string> = (() => {
+  // PO-box ZIPs (marked "po") still work when typed, but a town name should
+  // land on a ZIP people live in.
+  const area = AREA_ZIPS as Record<string, { po?: boolean }>;
+  const byTown = new Map<string, string[]>();
+  for (const [zip, z] of Object.entries(ZIPS)) {
+    if (area[zip]?.po) continue;
+    const k = townKey(z.town);
+    if (k) byTown.set(k, [...(byTown.get(k) ?? []), zip]);
+  }
+  const out = new Map<string, string>();
+  for (const [k, zips] of byTown) {
+    const mid = {
+      lat: zips.reduce((n, z) => n + ZIPS[z].lat, 0) / zips.length,
+      lng: zips.reduce((n, z) => n + ZIPS[z].lng, 0) / zips.length,
+    };
+    out.set(k, zips.reduce((a, b) => (milesBetween(ZIPS[a], mid) <= milesBetween(ZIPS[b], mid) ? a : b)));
+  }
+  return out;
+})();
+
+/** Town names the ZIP box understands, for suggestions. */
+export const TOWN_NAMES = [...new Set(Object.values(ZIPS).map((z) => z.town.replace(/\s*\(.*\)$/, "")))].sort();
+
 export function lookupZip(raw: string | null | undefined) {
   if (!raw) return null;
-  // Accept messy input: "02139-1234", " 2139", "Cambridge 02139".
+  // Accept messy input: "02139-1234", " 2139", "Cambridge 02139", or a town
+  // name such as "Wellesley" or "newton, ma".
   const digits = raw.replace(/\D/g, "");
-  const zip = digits.length === 4 ? "0" + digits : digits.slice(0, 5);
-  const hit = ZIPS[zip];
-  return hit ? { zip, ...hit } : null;
+  if (digits.length >= 4) {
+    const zip = digits.length === 4 ? "0" + digits : digits.slice(0, 5);
+    const hit = ZIPS[zip];
+    return hit ? { zip, ...hit } : null;
+  }
+  const key = townKey(raw);
+  if (key.length < 3) return null;
+  let zip = TOWN_ZIP.get(key);
+  if (!zip) {
+    // The start of a name: "welles" -> Wellesley (over Wellesley Hills),
+    // as long as one match is the start of all the others.
+    const starts = [...TOWN_ZIP.keys()].filter((k) => k.startsWith(key)).sort((a, b) => a.length - b.length);
+    if (starts.length && starts.every((k) => k.startsWith(starts[0]))) zip = TOWN_ZIP.get(starts[0]);
+  }
+  return zip ? { zip, ...ZIPS[zip] } : null;
 }
 
 export function milesBetween(a: Point, b: Point) {
@@ -86,4 +147,12 @@ export const TOWNS: { slug: string; name: string; center: Point }[] = [
   { slug: "brookline", name: "Brookline", center: { lat: 42.3318, lng: -71.1212 } },
   { slug: "quincy", name: "Quincy", center: { lat: 42.2529, lng: -71.0023 } },
   { slug: "newton", name: "Newton", center: { lat: 42.337, lng: -71.2092 } },
+  // Towns in the 30-mile ring with enough places for a page; centered on
+  // each town's main ZIP.
+  ...["Framingham", "Natick", "Wellesley", "Needham", "Lexington", "Salem", "Beverly", "Lynn", "Lowell", "Hingham", "Brockton"].map(
+    (name) => {
+      const z = lookupZip(name)!;
+      return { slug: name.toLowerCase(), name, center: { lat: z.lat, lng: z.lng } };
+    },
+  ),
 ];

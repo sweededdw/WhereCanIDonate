@@ -1,0 +1,1796 @@
+[
+ {
+  "org_name": "Bikes Not Bombs",
+  "org_type": "nonprofit",
+  "category": "bicycles",
+  "mission": "Reclaims donated bikes to fund and supply youth job-training programs in Boston and bike shipments to international and local partners; 'empowers Black and other marginalized youth and young adults' using the bicycle as a tool for economic mobility.",
+  "website": "https://bikesnotbombs.org/",
+  "donation_page_url": "https://bikesnotbombs.org/bike-recycling/",
+  "phone": "617-522-0222",
+  "email": "bikedonations@bikesnotbombs.org",
+  "locations": [
+   {
+    "name": "Bikes Not Bombs Hub & Bike Shop",
+    "street_address": "284 Amory Street",
+    "city": "Jamaica Plain",
+    "zip": "02130",
+    "location_type": "attended_donation_center",
+    "donation_hours": "Donation page: Tue-Fri 12-7pm, Sat 10am-5pm. A Jan 2026 site post says the shop is closed Wednesdays for the winter season (Tue, Thu, Fri 12-7; Sat 10-5). Closed for holidays Dec 23 2026; Bike Shop reopens Fri Jan 8 2027.",
+    "notes": "Come inside and fill out a donation form. Do not leave bikes outside or come outside shop hours. More than 10 bikes: call the shop for an appointment."
+   },
+   {
+    "name": "BNB Warehouse",
+    "street_address": "10 Harvard Street",
+    "city": "Dorchester",
+    "zip": "02124",
+    "location_type": "warehouse",
+    "donation_hours": null,
+    "notes": "Container loading and bike storage; not listed as a public drop-off point."
+   }
+  ],
+  "accepts": [
+   "All types of bikes (road, hybrid, mountain, BMX, tandem)",
+   "All sizes, adult and child",
+   "Bike parts of any kind",
+   "Tools of any kind",
+   "Some broken items (cracked frame with usable components, worn tires)",
+   "Accessories: bicycle bags, lights, pumps, locks with keys"
+  ],
+  "does_not_accept": [
+   "Anything with a significant amount of rust",
+   "Kick scooters",
+   "Anything with a gasoline motor",
+   "Exercise equipment",
+   "Adult tricycles",
+   "Trail-A-Bikes",
+   "Used helmets",
+   "Car racks",
+   "E-bikes",
+   "Walkers",
+   "Plastic tricycles"
+  ],
+  "condition_required": "any",
+  "methods": [
+   "drop_off",
+   "drive"
+  ],
+  "fees": "Encourages a $20 to $40 donation with every bike (voluntary, tax-deductible). No individual pickups.",
+  "seasonal_or_urgent_needs": "No bike drives were listed on the events calendar as of 2026-12-22 (calendar shows only a Jan 7-9 2027 container loading, a Jan 27 tour and the June 6 2027 Bike-A-Thon). Community bike drives are arranged by emailing bikedonations@ one to two months ahead.",
+  "status": "active",
+  "source_urls": [
+   "https://bikesnotbombs.org/bike-recycling/",
+   "https://bikesnotbombs.org/2026/01/06/new-hours-2026/",
+   "https://bikesnotbombs.org/calendar/",
+   "https://bikesnotbombs.org/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Suggested donation is now $20-$40 per bike, not a flat $20. Email bikedonations@bikesnotbombs.org confirmed. Old URL /donate-a-bike is a 404; page is now /bike-recycling/. Wednesday hours conflict between the donation page/footer (open) and a Jan 2026 winter-hours post (closed). General emails: mail@bikesnotbombs.org, shop@bikesnotbombs.org. Note: the org's homepage currently carries injected online-casino spam text, which suggests the site may be compromised; the donation page itself read normally."
+ },
+ {
+  "org_name": "Cambridge Bike Give Back",
+  "org_type": "nonprofit",
+  "category": "bicycles",
+  "mission": "Cambridge nonprofit that repairs donated bikes and gives them away free to neighbors who need them (10,000+ bikes since 2020, per its site).",
+  "website": "https://www.cambridgebikegiveback.org/",
+  "donation_page_url": "https://www.cambridgebikegiveback.org/donate-a-bike",
+  "phone": null,
+  "email": "cambridgebikegiveback@gmail.com",
+  "locations": [
+   {
+    "name": "CBGB shop, CambridgeSide garage",
+    "street_address": "Garage Level G1, Pavilion GK1, CambridgeSide, 100 Cambridgeside Pl",
+    "city": "Cambridge",
+    "zip": "02141",
+    "location_type": "attended_donation_center",
+    "donation_hours": "Anytime, no appointment needed (including after hours)",
+    "notes": "Enter the CambridgeSide garage, go down to Level G1; leave the bike in one of the two marked bike drop-off parking spots next to the shop."
+   }
+  ],
+  "accepts": [
+   "Adult and kids' bikes",
+   "E-bikes and scooters",
+   "Bikes in any condition (cracked frames, flat tires, rust, missing parts)",
+   "Helmets",
+   "Locks",
+   "Bike parts and tools"
+  ],
+  "does_not_accept": [],
+  "condition_required": "any",
+  "methods": [
+   "drop_off",
+   "free_pickup"
+  ],
+  "fees": "Free. Pickup anywhere in Massachusetts by request form; a small donation is suggested to cover pickup costs (Venmo, Cash App, cash/check payable to 4Market Bike INC, or card).",
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://www.cambridgebikegiveback.org/donate-a-bike",
+   "https://www.cambridgebikegiveback.org/",
+   "https://www.cambridgebikegiveback.org/contactus"
+  ],
+  "verified": true,
+  "conflicts_or_changes": null
+ },
+ {
+  "org_name": "The Bike Connector",
+  "org_type": "nonprofit",
+  "category": "bicycles",
+  "mission": "Lowell-based bicycle collective and bike shop that grew out of a youth Earn-a-Bike program and refurbishes donated bikes for the Lowell community.",
+  "website": "https://www.bikeconnector.org/",
+  "donation_page_url": "https://www.bikeconnector.org/recycle",
+  "phone": "978-596-1023",
+  "email": "info@bikeconnector.org",
+  "locations": [
+   {
+    "name": "The Bike Connector",
+    "street_address": "47 Lee St",
+    "city": "Lowell",
+    "zip": null,
+    "location_type": "attended_donation_center",
+    "donation_hours": "Winter 2026-27 shop hours: Tue, Wed, Thu 10am-5pm; Sat 10am-4pm. Closed Dec 23 - Jan 1.",
+    "notes": "Outside the core Boston metro area (Lowell). Zip code not shown on the page read."
+   }
+  ],
+  "accepts": [
+   "CURRENTLY: 20-inch and 24-inch kids' bikes only",
+   "Normally: bicycles in any condition",
+   "Bicycle components, new or working",
+   "Accessories (bags, baskets, racks, fenders, bells, mirrors, lights) undamaged and working",
+   "Tools in new or working condition",
+   "Bike stands and truing stands",
+   "Pumps"
+  ],
+  "does_not_accept": [
+   "All bikes other than 20-inch and 24-inch kids' bikes (temporary hold)",
+   "E-bikes unless complete (charger, keys) and working",
+   "Tandems and recumbents",
+   "Exercise equipment",
+   "Scooters",
+   "Clothing"
+  ],
+  "condition_required": "any",
+  "methods": [
+   "drop_off",
+   "drive"
+  ],
+  "fees": null,
+  "seasonal_or_urgent_needs": "Site banner: 'We are in need of 20\" and 24\" kids bikes... We have a hold on donations on other bikes at this time.'",
+  "status": "active",
+  "source_urls": [
+   "https://www.bikeconnector.org/recycle",
+   "https://www.bikeconnector.org/who-we-are"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Partial hold: only kids' bikes accepted right now."
+ },
+ {
+  "org_name": "CommonWheels",
+  "org_type": "nonprofit",
+  "category": "bicycles",
+  "mission": "Allston DIY bike collective offering free skill-sharing workshops, Open Shop tool access and group rides to help people maintain their own bikes.",
+  "website": "https://www.commonwheels.org/",
+  "donation_page_url": "https://www.commonwheels.org/get-involved",
+  "phone": null,
+  "email": "info@commonwheels.org",
+  "locations": [
+   {
+    "name": "CommonWheels (at Artisan's Asylum HQ)",
+    "street_address": null,
+    "city": "Allston",
+    "zip": "02134",
+    "location_type": "office",
+    "donation_hours": null,
+    "notes": "Site says it has moved into Artisan's Asylum HQ; no street address or phone is printed (template placeholders only)."
+   }
+  ],
+  "accepts": [],
+  "does_not_accept": [],
+  "condition_required": null,
+  "methods": [],
+  "fees": null,
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://www.commonwheels.org/",
+   "https://www.commonwheels.org/get-involved",
+   "https://www.commonwheels.org/about-us",
+   "https://www.commonwheels.org/programs",
+   "https://www.commonwheels.org/contact"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Its site has no bike or parts donation program at all: 'Donate' means money only. Should not be listed as a bike drop-off unless confirmed directly with the org."
+ },
+ {
+  "org_name": "Boston Bikes - Roll It Forward (City of Boston)",
+  "org_type": "government",
+  "category": "bicycles",
+  "mission": "Former City of Boston program that collected, repaired and gave away used bikes to low-income residents.",
+  "website": "https://www.boston.gov/departments/boston-bikes",
+  "donation_page_url": null,
+  "phone": null,
+  "email": null,
+  "locations": [],
+  "accepts": [],
+  "does_not_accept": [
+   "Bike donations (program ended)"
+  ],
+  "condition_required": null,
+  "methods": [],
+  "fees": null,
+  "seasonal_or_urgent_needs": null,
+  "status": "closed",
+  "source_urls": [
+   "https://www.boston.gov/departments/boston-bikes/roll-it-forward",
+   "https://www.boston.gov/departments/boston-bikes",
+   "https://www.boston.gov/departments/boston-bikes/youth-bike-programs"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Not running. The city's Roll It Forward page now redirects to a staff login (unpublished), and the current Boston Bikes and Youth Bike Programs pages do not mention it or bike donations. A search-engine summary of the old page says the program ran 2010-2017 and stopped accepting bikes when grant funding ended; that wording could not be read directly."
+ },
+ {
+  "org_name": "REquipment DME & AT Reuse Program (REquipment, Inc.)",
+  "org_type": "nonprofit",
+  "category": "medical",
+  "mission": "Provides free, gently used, refurbished durable medical equipment and assistive technology to people throughout Massachusetts; a program of MassMATCH.",
+  "website": "https://requipmentma.org/",
+  "donation_page_url": "https://requipmentma.org/donate-equipment",
+  "phone": "508-713-9690",
+  "email": "info@requipmentma.org",
+  "locations": [
+   {
+    "name": "Regional drop-off locations (by appointment only)",
+    "street_address": null,
+    "city": "Wakefield, Salem, Worcester, E. Bridgewater, New Bedford, Amherst, Pittsfield (W. Springfield also named on one page)",
+    "zip": null,
+    "location_type": "partner_drop_site",
+    "donation_hours": "By appointment only, after the donation is approved",
+    "notes": "Street addresses are not published; a drop-off time and place is scheduled after approval via the online donation form. Nearest to Boston: Wakefield and Salem."
+   },
+   {
+    "name": "REquipment, Inc. mailing address",
+    "street_address": "PO Box 2068",
+    "city": "Woburn",
+    "zip": "01888",
+    "location_type": "office",
+    "donation_hours": null,
+    "notes": "Mail only; not a drop-off."
+   }
+  ],
+  "accepts": [
+   "DURING CURRENT HOLD ONLY: shower and bath equipment, manual wheelchairs, rollators, adapted strollers and pediatric equipment, assistive technology (AT) equipment, power scooters, sling (Hoyer) lifts, basic power wheelchairs (no elevation or tilt)",
+   "Normally also: knee/upright/posterior/hemi walkers, forearm and knee crutches, tub seats and shower chairs, standing frames, bariatric equipment, portable and threshold ramps, gait trainers, bed trapezes, toilet assist rails, grab bars",
+   "New-in-box commodes and raised toilet seats",
+   "New-in-box CPAP/BiPAP supplies (on hold now)",
+   "Ostomy supplies, new in sealed packaging",
+   "Low/mid-tech assistive technology: magnifiers, talking devices, braille displays, amplified phones, vibrating alarm clocks, voice amplifiers, adaptive utensils, reachers, switch-adapted toys, sport wheelchairs, adaptive bicycles"
+  ],
+  "does_not_accept": [
+   "Hospital beds",
+   "Lift chairs (fabric or leather recliner type)",
+   "Commodes unless new-in-box",
+   "Underarm (axillary) crutches",
+   "Canes",
+   "Standard silver folding walkers",
+   "Stair and porch lifts",
+   "In-the-ear devices",
+   "Eye prosthetics",
+   "CPAP/BiPAP machines and oxygen-related equipment",
+   "Exam tables",
+   "Computers, tablets, smartphones"
+  ],
+  "condition_required": "gently_used",
+  "methods": [
+   "appointment",
+   "drop_off",
+   "paid_pickup",
+   "free_pickup"
+  ],
+  "fees": "Drop-off free. Pickup: $20 fee option; a no-fee pickup option exists but low-priority items may be passed over. Pickup can take two or more weeks.",
+  "seasonal_or_urgent_needs": "HOLD: Notice dated 10/15/2026 - 'due to overwhelming generosity and limited staff we must put a hold on accepting most donations. This hold will probably extend through December 31.' Only the short list above is accepted; CPAPs and supplies are included in the hold. Items should be under five years old (exceptions for high-demand or unusual items). Photos required for every item.",
+  "status": "active",
+  "source_urls": [
+   "https://requipmentma.org/donate-equipment",
+   "https://requipmentma.org/donate-online",
+   "https://dmereuse.org/what-we-do/devices-we-accept/",
+   "https://dmereuse.org/reuse-resource-list/",
+   "https://requipmentma.org/contact"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Website has changed: the old dmerequipment.org address returns 403; current sites are requipmentma.org and dmereuse.org. Partial intake hold in effect since 10/15/2026. Also listed: Customer Support toll-free 1-800-261-9841; photo email pics@dmereuse.org."
+ },
+ {
+  "org_name": "Hospital Equipment Loan Program (SMD-HELP / FreemasonsHELP)",
+  "org_type": "nonprofit",
+  "category": "medical",
+  "mission": "Volunteer-run 'lending library and recycling center for home medical/health equipment' operated by Massachusetts Freemasons; lends equipment free for home use.",
+  "website": "https://smd-help.org/",
+  "donation_page_url": "https://smd-help.org/",
+  "phone": "781-322-1052",
+  "email": "info@FreemasonsHELP.org",
+  "locations": [
+   {
+    "name": "H.E.L.P. Woburn",
+    "street_address": "500 West Cummings Park (rear of building)",
+    "city": "Woburn",
+    "zip": null,
+    "location_type": "attended_donation_center",
+    "donation_hours": "Saturdays 9am-12noon only; equipment donations 9-11:30am; beds and lifts only until 11am and scheduled ahead by phone",
+    "notes": "Join the car line to the back of the building and stay in your vehicle. REquipment's resource list gives the suite as 1150."
+   }
+  ],
+  "accepts": [
+   "Clean, good-condition home medical equipment (REquipment's list describes wheelchairs, rollators, tub benches, hospital beds, sling lifts, canes)",
+   "Electric hospital beds (scheduled ahead; truck or cargo van required)"
+  ],
+  "does_not_accept": [
+   "Anything broken",
+   "Opened packages of supplies",
+   "Unclean items",
+   "Non-electric beds",
+   "Blankets or fabric bed covers",
+   "Medicines",
+   "Electric wheelchairs",
+   "Food items",
+   "Cloth or fabric lift chairs",
+   "CPAP or nebulizer"
+  ],
+  "condition_required": "gently_used",
+  "methods": [
+   "drop_off"
+  ],
+  "fees": "No fees; money donations voluntary.",
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://smd-help.org/",
+   "https://dmereuse.org/reuse-resource-list/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": null
+ },
+ {
+  "org_name": "Partners for World Health",
+  "org_type": "nonprofit",
+  "category": "medical",
+  "mission": "Collects unused medical supplies and equipment from New England facilities and individuals and redistributes them locally and to hospitals and clinics abroad.",
+  "website": "https://www.partnersforworldhealth.org/",
+  "donation_page_url": "https://www.partnersforworldhealth.org/medicalsupplydonations",
+  "phone": "207-774-5555",
+  "email": "info@partnersforworldhealth.org",
+  "locations": [
+   {
+    "name": "PWH warehouse",
+    "street_address": "40 Walch Drive",
+    "city": "Portland, ME",
+    "zip": "04103",
+    "location_type": "warehouse",
+    "donation_hours": "Tue-Fri 9am-12pm and 1-4pm",
+    "notes": "Only drop-off and shipping address. About 110 miles from Boston."
+   },
+   {
+    "name": "Boston administrative office",
+    "street_address": "265 Franklin St, Suite 1702",
+    "city": "Boston",
+    "zip": "02110",
+    "location_type": "office",
+    "donation_hours": null,
+    "notes": "NOT a drop-off: 'Please do not ship items to our Boston Administrative Office.'"
+   }
+  ],
+  "accepts": [
+   "New medical supplies, clean and in packaging (in-date where specified)",
+   "Used items that are clean and in like-new condition",
+   "Equipment/DME/biomed: clean, like-new, fully functional with cords, batteries, attachments"
+  ],
+  "does_not_accept": [
+   "Damaged, dirty or broken items",
+   "Medications of any kind"
+  ],
+  "condition_required": "like_new",
+  "methods": [
+   "drop_off",
+   "mail",
+   "appointment"
+  ],
+  "fees": null,
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://www.partnersforworldhealth.org/medicalsupplydonations"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "No Massachusetts drop-off point; Boston address is administrative only. Large pickups must be scheduled."
+ },
+ {
+  "org_name": "Dignity Matters",
+  "org_type": "nonprofit",
+  "category": "hygiene",
+  "mission": "Collects and distributes free menstrual care products, bras and underwear to women, girls and others in need across Massachusetts.",
+  "website": "https://www.dignity-matters.org/",
+  "donation_page_url": "https://www.dignity-matters.org/donate-products/",
+  "phone": null,
+  "email": "karen@dignity-matters.org",
+  "locations": [
+   {
+    "name": "Mailing address for product donations",
+    "street_address": "PO Box 1262",
+    "city": "Westborough",
+    "zip": "01581",
+    "location_type": "office",
+    "donation_hours": null,
+    "notes": "Mail items here."
+   },
+   {
+    "name": "Permanent donation bins (Massachusetts)",
+    "street_address": null,
+    "city": null,
+    "zip": null,
+    "location_type": "bin",
+    "donation_hours": null,
+    "notes": "Bin finder: https://www.dignity-matters.org/donation-for-dignity-matter/ - the finder page could not be loaded on 2026-12-22 (server errors), so individual bin addresses are not confirmed."
+   },
+   {
+    "name": "Warehouse",
+    "street_address": null,
+    "city": null,
+    "zip": null,
+    "location_type": "warehouse",
+    "donation_hours": "By arrangement only",
+    "notes": "Large donations only, arranged by email; warehouse address is not published on the donation page."
+   }
+  ],
+  "accepts": [
+   "Pads, tampons, pantyliners, menstrual cups",
+   "Incontinence underwear",
+   "Open packages if items are individually wrapped",
+   "New underwear in original packaging, all sizes",
+   "New reusable period underwear",
+   "New or like-new bras, all sizes (including sports and maternity bras)"
+  ],
+  "does_not_accept": [],
+  "condition_required": "new",
+  "methods": [
+   "bin",
+   "mail",
+   "appointment"
+  ],
+  "fees": null,
+  "seasonal_or_urgent_needs": "Sanitary pads and incontinence underwear are the most requested items. Amazon Wish List ships straight to the warehouse.",
+  "status": "active",
+  "source_urls": [
+   "https://www.dignity-matters.org/donate-products/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Public can donate three ways: Amazon wish list, mail to PO Box 1262 Westborough, or permanent drop-off bins; warehouse drop-off is by email arrangement for large quantities only. No street address or phone on the donation page. Page last modified 2026-11-05. Site was returning 502 errors later the same day."
+ },
+ {
+  "org_name": "Hope & Comfort",
+  "org_type": "nonprofit",
+  "category": "hygiene",
+  "mission": "Distributes essential hygiene products through partner organizations to end hygiene insecurity for children and adults in Massachusetts.",
+  "website": "https://www.hopeandcomfort.org/",
+  "donation_page_url": "https://www.hopeandcomfort.org/product-drive",
+  "phone": "617-795-1608 x151",
+  "email": "info@hopeandcomfort.org",
+  "locations": [
+   {
+    "name": "Hope & Comfort Hygiene Hub",
+    "street_address": "33 4th Avenue",
+    "city": "Needham",
+    "zip": "02494",
+    "location_type": "warehouse",
+    "donation_hours": "By appointment only - email info@hopeandcomfort.org to schedule",
+    "notes": "No walk-in drop-offs."
+   }
+  ],
+  "accepts": [
+   "Soap (bars and liquid pumps, any size)",
+   "Body wash",
+   "Toothpaste",
+   "Toothbrushes (soft bristles preferred)",
+   "Shampoo and conditioner (including formulas for textured hair)",
+   "Deodorant sticks",
+   "Laundry detergent sheets",
+   "Menstrual products (pads and tampons)",
+   "Razors and shaving cream",
+   "Travel-size accepted, full-size preferred"
+  ],
+  "does_not_accept": [
+   "Liquid laundry detergent",
+   "Used, opened or expired products"
+  ],
+  "condition_required": "new",
+  "methods": [
+   "appointment",
+   "drive",
+   "mail"
+  ],
+  "fees": null,
+  "seasonal_or_urgent_needs": "Amazon Wish List available. Individuals are steered toward hosting a product drive; bulk corporate donations handled by email.",
+  "status": "active",
+  "source_urls": [
+   "https://www.hopeandcomfort.org/product-drive",
+   "https://www.hopeandcomfort.org/product-donations",
+   "https://www.hopeandcomfort.org/contact",
+   "https://www.hopeandcomfort.org/faq"
+  ],
+  "verified": true,
+  "conflicts_or_changes": null
+ },
+ {
+  "org_name": "Rosie's Place",
+  "org_type": "nonprofit",
+  "category": "hygiene",
+  "mission": "'To provide a safe and nurturing environment that helps poor and homeless women maintain their dignity, seek opportunity and find security in their lives.'",
+  "website": "https://www.rosiesplace.org/",
+  "donation_page_url": "https://www.rosiesplace.org/wishlist",
+  "phone": "617-442-9322",
+  "email": "volunteer@rosiesplace.org",
+  "locations": [
+   {
+    "name": "Rosie's Place",
+    "street_address": "889 Harrison Ave.",
+    "city": "Boston",
+    "zip": "02118",
+    "location_type": "attended_donation_center",
+    "donation_hours": "By scheduled drop-off after registering the donation online",
+    "notes": "Donations must be registered first so space and staff are available."
+   }
+  ],
+  "accepts": [
+   "Travel-size and full-size shampoo, conditioner, lotion, toothpaste, deodorant, body wash",
+   "Toothbrushes, floss",
+   "Chapstick",
+   "Disposable shaving razors",
+   "Hairbrushes, picks, combs",
+   "Elastic hair ties",
+   "New socks, underwear, sports bras in original packaging",
+   "Books (new or like new, no textbooks)",
+   "Unused yarn and crochet hooks",
+   "$25 gift cards (Target, Old Navy, Walmart, CVS, Walgreens)"
+  ],
+  "does_not_accept": [
+   "Children's items",
+   "Furniture, household items, appliances",
+   "Clothing",
+   "Medical supplies, equipment, OTC and prescription medicine",
+   "Food products",
+   "Pre-assembled care packages of the wishlist items (send loose items)"
+  ],
+  "condition_required": "new",
+  "methods": [
+   "appointment",
+   "drop_off"
+  ],
+  "fees": null,
+  "seasonal_or_urgent_needs": "Wishlist changes with guest needs.",
+  "status": "active",
+  "source_urls": [
+   "https://www.rosiesplace.org/wishlist",
+   "https://www.rosiesplace.org/how-to-give"
+  ],
+  "verified": true,
+  "conflicts_or_changes": null
+ },
+ {
+  "org_name": "Pine Street Inn",
+  "org_type": "nonprofit",
+  "category": "hygiene",
+  "mission": "Boston provider of emergency shelter, street outreach and supportive housing for people experiencing homelessness.",
+  "website": "https://www.pinestreetinn.org/",
+  "donation_page_url": "https://www.pinestreetinn.org/get-involved/donate-goods/",
+  "phone": "617-892-9184",
+  "email": "volunteer@pinestreetinn.org",
+  "locations": [
+   {
+    "name": "Pine Street Inn",
+    "street_address": "444 Harrison Avenue",
+    "city": "Boston",
+    "zip": "02118",
+    "location_type": "attended_donation_center",
+    "donation_hours": "By arrangement - contact volunteer@pinestreetinn.org or 617-892-9184 to arrange a drop-off",
+    "notes": null
+   }
+  ],
+  "accepts": [
+   "New travel-size and full-size toiletries",
+   "New adult clothing and shoes",
+   "New socks and underwear",
+   "New sheet sets (twin or full) and bath towels",
+   "All-purpose cleaner, disinfectant wipes, laundry detergent",
+   "Shelf-stable food and individually packaged snacks",
+   "Winter hats, gloves, hand warmers"
+  ],
+  "does_not_accept": [
+   "Used clothing",
+   "Used household goods",
+   "Furniture",
+   "Children's items",
+   "Prepared or refrigerated food, bread, anything with nuts or peanut butter"
+  ],
+  "condition_required": "new",
+  "methods": [
+   "appointment",
+   "drop_off",
+   "mail"
+  ],
+  "fees": null,
+  "seasonal_or_urgent_needs": "Most needed list is winter-focused: hats, gloves, hand warmers, socks, underwear. Amazon Wishlist available.",
+  "status": "active",
+  "source_urls": [
+   "https://www.pinestreetinn.org/get-involved/donate-goods/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Travel-size (hotel-size) toiletries are accepted if new and unused. Main line 617-892-9100, info@pinestreetinn.org."
+ },
+ {
+  "org_name": "Women's Lunch Place",
+  "org_type": "nonprofit",
+  "category": "hygiene",
+  "mission": "Daytime shelter and advocacy center for women experiencing homelessness and poverty in Boston.",
+  "website": "https://womenslunchplace.org/",
+  "donation_page_url": "https://womenslunchplace.org/in-kind-donations",
+  "phone": "617-267-1722",
+  "email": "info@womenslunchplace.org",
+  "locations": [
+   {
+    "name": "Women's Lunch Place",
+    "street_address": "67 Newbury Street",
+    "city": "Boston",
+    "zip": "02116",
+    "location_type": "attended_donation_center",
+    "donation_hours": "Mon-Sat 7am-2pm",
+    "notes": "More than one box, or a drive: email the Volunteer Coordinator (averil@womenslunchplace.org) or call 617-449-7185 first. Mail to: Shelter Manager at the same address."
+   }
+  ],
+  "accepts": [
+   "New, unused travel-size and regular toiletries (shampoo, conditioner, deodorant, face and body wash, lotion)",
+   "Toothpaste, toothbrushes, non-alcoholic mouthwash, floss",
+   "Menstrual products",
+   "Makeup and perfume samples",
+   "Shaving kits",
+   "Fixodent and denture cleaner",
+   "Band-Aids",
+   "New combs and hairbrushes",
+   "Incontinence briefs (Depends)",
+   "New clothing, socks, sports bras and cotton underwear",
+   "New or gently used winter coats",
+   "Backpacks, toiletry and drawstring bags",
+   "Earbuds and charging cords, sunglasses, small planners, adult coloring books"
+  ],
+  "does_not_accept": [
+   "Food or pantry items",
+   "Used clothing and shoes",
+   "Used towels, bedding, linens",
+   "Expired or used beauty and makeup products",
+   "Children's clothing, toys, books",
+   "Used furniture and home goods"
+  ],
+  "condition_required": "new",
+  "methods": [
+   "drop_off",
+   "mail"
+  ],
+  "fees": null,
+  "seasonal_or_urgent_needs": "Priority needs now: Depends, travel-sized toiletries, new 2XL-5XL clothing; winter coats, boots, hats, gloves.",
+  "status": "active",
+  "source_urls": [
+   "https://womenslunchplace.org/in-kind-donations"
+  ],
+  "verified": true,
+  "conflicts_or_changes": null
+ },
+ {
+  "org_name": "MSPCA-Angell (Boston Adoption Center)",
+  "org_type": "nonprofit",
+  "category": "pets",
+  "mission": "Animal shelter, adoption and veterinary organization that cares for homeless animals and provides community pet resources across Massachusetts.",
+  "website": "https://www.mspca.org/",
+  "donation_page_url": "https://www.mspca.org/adoption-center-wishlists/",
+  "phone": "617-522-5055",
+  "email": "adoption@mspca.org",
+  "locations": [
+   {
+    "name": "MSPCA Boston Adoption Center",
+    "street_address": "350 South Huntington Ave",
+    "city": "Boston (Jamaica Plain)",
+    "zip": "02130",
+    "location_type": "bin",
+    "donation_hours": "Donation bins during open hours: Tue-Sun 12-4pm; closed Mondays and holidays (12/24 closing 3pm)",
+    "notes": "Leave accepted items in the donation bins; do not leave donations outside the building. Other adoption centers: Nevins Farm (Methuen), Northeast Animal Shelter (Salem), Cape Cod."
+   }
+  ],
+  "accepts": [
+   "Cat and dog food, wet or dry, unopened and unexpired",
+   "Soft chewy dog treats; cat treats",
+   "Prescription food: only Feline c/d or other urinary diets",
+   "Unopened cat litter",
+   "Machine-washable towels, washcloths, flat sheets, blankets",
+   "Kuranda pet beds",
+   "Hard- or soft-sided cat and dog carriers and crates, clean and in excellent working condition"
+  ],
+  "does_not_accept": [
+   "Anything not on the list",
+   "Opened, expired or frozen pet food",
+   "Unused pet prescription medications (even sealed)"
+  ],
+  "condition_required": "gently_used",
+  "methods": [
+   "bin",
+   "drop_off",
+   "mail"
+  ],
+  "fees": null,
+  "seasonal_or_urgent_needs": "Amazon wishlists per adoption center; Polka Dog Bakery wishlist for Boston. Supply drives: humaneeducation@mspca.org.",
+  "status": "active",
+  "source_urls": [
+   "https://www.mspca.org/adoption-center-wishlists/",
+   "https://www.mspca.org/non-monetary-donations/",
+   "https://www.mspca.org/how-to-adopt/adoption-inquiry-boston/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Asks donors to limit supply donations strictly to the listed items; old sheets and towels in fair condition are accepted."
+ },
+ {
+  "org_name": "New Eyes for the Needy (used eyeglasses program)",
+  "org_type": "nonprofit",
+  "category": "vision_hearing",
+  "mission": "Provides new prescription eyeglasses to low-income people in the United States.",
+  "website": "https://new-eyes.org/",
+  "donation_page_url": "https://new-eyes.org/nen-statement-used-glasses-closure",
+  "phone": null,
+  "email": "info@new-eyes.org",
+  "locations": [
+   {
+    "name": "New Eyes",
+    "street_address": "PO Box 332, 830 Morris Tpke, Suite 401",
+    "city": "Short Hills, NJ",
+    "zip": "07078",
+    "location_type": "office",
+    "donation_hours": null,
+    "notes": "No longer accepts used glasses."
+   }
+  ],
+  "accepts": [],
+  "does_not_accept": [
+   "Used eyeglasses (program permanently closed)"
+  ],
+  "condition_required": null,
+  "methods": [],
+  "fees": null,
+  "seasonal_or_urgent_needs": null,
+  "status": "closed",
+  "source_urls": [
+   "https://new-eyes.org/nen-statement-used-glasses-closure"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Often cited in older guides as a mail-in destination for used glasses. Its own site says the used-glasses program was permanently closed by a 2020 board vote. Do not list as an eyeglass donation option."
+ },
+ {
+  "org_name": "Woburn Host Lions Club - eyeglass collection",
+  "org_type": "nonprofit",
+  "category": "vision_hearing",
+  "mission": "Local Lions club that collects used eyeglasses year-round to be cleaned, repaired and distributed to people in need worldwide.",
+  "website": "https://woburnlions.wildapricot.org/",
+  "donation_page_url": "https://woburnlions.wildapricot.org/eye-glass-donations",
+  "phone": null,
+  "email": "info@woburnhostlions.com",
+  "locations": [
+   {
+    "name": "Collection box, Hammond Square (in front of Dr. Tolchin's office)",
+    "street_address": "550 Main Street",
+    "city": "Woburn",
+    "zip": null,
+    "location_type": "bin",
+    "donation_hours": null,
+    "notes": null
+   },
+   {
+    "name": "Fire Station on Lexington Street (west side near the YMCA)",
+    "street_address": null,
+    "city": "Woburn",
+    "zip": null,
+    "location_type": "bin",
+    "donation_hours": null,
+    "notes": null
+   },
+   {
+    "name": "Woburn Public Library",
+    "street_address": null,
+    "city": "Woburn",
+    "zip": null,
+    "location_type": "bin",
+    "donation_hours": null,
+    "notes": null
+   },
+   {
+    "name": "Woburn City Hall",
+    "street_address": null,
+    "city": "Woburn",
+    "zip": null,
+    "location_type": "bin",
+    "donation_hours": null,
+    "notes": null
+   },
+   {
+    "name": "Saint Charles School and Church",
+    "street_address": null,
+    "city": "Woburn",
+    "zip": null,
+    "location_type": "bin",
+    "donation_hours": null,
+    "notes": null
+   },
+   {
+    "name": "EZ-Way Cleaners (corner of Main and Green St.)",
+    "street_address": null,
+    "city": "Woburn",
+    "zip": null,
+    "location_type": "bin",
+    "donation_hours": null,
+    "notes": null
+   },
+   {
+    "name": "All Woburn public schools",
+    "street_address": null,
+    "city": "Woburn",
+    "zip": null,
+    "location_type": "bin",
+    "donation_hours": null,
+    "notes": null
+   }
+  ],
+  "accepts": [
+   "Used eyeglasses"
+  ],
+  "does_not_accept": [],
+  "condition_required": "any",
+  "methods": [
+   "bin"
+  ],
+  "fees": null,
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://woburnlions.wildapricot.org/eye-glass-donations"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Example of how Lions boxes work: each local club lists its own box sites. Page is undated. Club mail: PO Box 81, Woburn MA 01801."
+ },
+ {
+  "org_name": "Animal Rescue League of Boston",
+  "org_type": "nonprofit",
+  "category": "pets",
+  "mission": "Animal welfare organization running adoption centers, a pet food pantry and veterinary and community services in Boston, Dedham and Cape Cod.",
+  "website": "https://www.arlboston.org/",
+  "donation_page_url": "https://www.arlboston.org/get-involved/wishlist/",
+  "phone": "617-426-9170",
+  "email": "info@arlboston.org",
+  "locations": [
+   {
+    "name": "ARL Boston Animal Care & Adoption Center",
+    "street_address": "10 Chandler Street",
+    "city": "Boston",
+    "zip": "02116",
+    "location_type": "attended_donation_center",
+    "donation_hours": "Tue-Sun 1-6pm",
+    "notes": "617-426-9170 x604; boston-adoption@arlboston.org"
+   },
+   {
+    "name": "ARL Dedham Animal Care & Adoption Center",
+    "street_address": "55 Anna's Place",
+    "city": "Dedham",
+    "zip": "02026",
+    "location_type": "attended_donation_center",
+    "donation_hours": "Tue-Sun 1-6pm",
+    "notes": "617-426-9170 x605; dedham-adoption@arlboston.org"
+   }
+  ],
+  "accepts": [
+   "Toys for dogs and cats",
+   "Treats, pill pockets, peanut butter",
+   "Laundry detergent",
+   "Unopened, unexpired pet food (also for the Pet Food Pantry)",
+   "Items on each center's wish list (PDFs for Boston and Dedham; Amazon, Chewy and Walmart lists)"
+  ],
+  "does_not_accept": [
+   "Opened or expired pet food",
+   "Opened grooming products such as shampoo",
+   "Medications",
+   "Pillows and pet beds",
+   "Soiled linens",
+   "Newspapers",
+   "Pet food storage containers",
+   "Worn or ripped leashes and collars",
+   "Stuffed animals with beads or plastic eyes"
+  ],
+  "condition_required": "new",
+  "methods": [
+   "drop_off",
+   "mail",
+   "drive"
+  ],
+  "fees": null,
+  "seasonal_or_urgent_needs": "Most needed: toys for dogs and cats, treats, pill pockets, peanut butter, laundry detergent. Drives: advancement@arlboston.org.",
+  "status": "active",
+  "source_urls": [
+   "https://www.arlboston.org/get-involved/wishlist/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Unlike MSPCA, ARL does not take pet beds or pillows; clean linens are not excluded but only 'soiled linens' are named. Call to check doubtful items."
+ },
+ {
+  "org_name": "Quincy Animal Shelter",
+  "org_type": "nonprofit",
+  "category": "pets",
+  "mission": "Nonprofit (501(c)(3)) animal shelter in Quincy caring for dogs and cats; no mission statement was captured from the page read.",
+  "website": "https://www.quincyanimalshelter.org/",
+  "donation_page_url": "https://www.quincyanimalshelter.org/get-involved/wish-list/",
+  "phone": null,
+  "email": "info@quincyanimalshelter.org",
+  "locations": [
+   {
+    "name": "Quincy Animal Shelter",
+    "street_address": "99 Quarry Street",
+    "city": "Quincy",
+    "zip": null,
+    "location_type": "attended_donation_center",
+    "donation_hours": "Tue-Sat 11am-4pm (Fridays by appointment only)",
+    "notes": "Mailing address for checks: P.O. Box 690088, Quincy, MA 02269-0088"
+   }
+  ],
+  "accepts": [
+   "Clean towels of any size",
+   "New or gently used small and medium pet beds",
+   "Paper towels, bleach, XL contractor trash bags, Dawn dish liquid, liquid HE laundry detergent (no pods)",
+   "Purina Pro Plan and Fancy Feast/Friskies cat, kitten and puppy food (named varieties)",
+   "Healthy dog training treats",
+   "Cat litter (unscented preferred)",
+   "Dog and cat toys",
+   "Gift cards (Stop & Shop, Petco, Pet Supplies Plus, Walmart; restaurants etc. for events)"
+  ],
+  "does_not_accept": [
+   "Bedding, blankets, comforters and sheets",
+   "Dog ramps, stairs, gates, wire crates, large pet beds",
+   "Used cat furniture, cat trees, feeders, litter boxes and food bowls"
+  ],
+  "condition_required": "gently_used",
+  "methods": [
+   "drop_off",
+   "mail"
+  ],
+  "fees": null,
+  "seasonal_or_urgent_needs": "Wish list page marked 'Updated November 2025'. Amazon and Chewy wish lists.",
+  "status": "active",
+  "source_urls": [
+   "https://www.quincyanimalshelter.org/get-involved/wish-list/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Takes towels but NOT blankets or sheets, and NOT wire crates."
+ },
+ {
+  "org_name": "Ellen M. Gifford Cat Shelter",
+  "org_type": "nonprofit",
+  "category": "pets",
+  "mission": "Cat shelter in Brighton; no mission statement was captured from the pages read.",
+  "website": "https://www.giffordcatshelter.org/",
+  "donation_page_url": "https://www.giffordcatshelter.org/donate",
+  "phone": "617-787-8872",
+  "email": null,
+  "locations": [
+   {
+    "name": "Gifford Cat Shelter",
+    "street_address": "30 Undine Road",
+    "city": "Brighton",
+    "zip": "02135",
+    "location_type": "attended_donation_center",
+    "donation_hours": "9am-5pm, seven days a week",
+    "notes": null
+   }
+  ],
+  "accepts": [
+   "Any cat-related donations"
+  ],
+  "does_not_accept": [
+   "Carpeted cat structures",
+   "Opened bags of food or treats"
+  ],
+  "condition_required": "gently_used",
+  "methods": [
+   "drop_off"
+  ],
+  "fees": null,
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://www.giffordcatshelter.org/donate",
+   "https://www.giffordcatshelter.org/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Mission wording is a paraphrase of the homepage title/tagline; site text read was limited."
+ },
+ {
+  "org_name": "Make & Mend",
+  "org_type": "for_profit",
+  "category": "art_craft",
+  "mission": "Somerville secondhand art and craft supply shop that resells donated creative materials.",
+  "website": "https://makeandmendshop.com/",
+  "donation_page_url": "https://makeandmendshop.com/pages/donate",
+  "phone": null,
+  "email": "hello@makeandmendshop.com",
+  "locations": [
+   {
+    "name": "Make & Mend shop",
+    "street_address": "21 Hawkins St.",
+    "city": "Somerville",
+    "zip": "02143",
+    "location_type": "store",
+    "donation_hours": "Small donations during business hours: Mon-Thu 11am-7pm, Fri-Sun 10am-7pm. Appointment required for donations needing a vehicle unloaded or help carrying.",
+    "notes": "No dumping. Mail-in address: P.O. Box 617, Somerville, MA 02143."
+   }
+  ],
+  "accepts": [
+   "Drawing, painting and coloring media; brushes; clean canvases; clay; ink",
+   "Printmaking, calligraphy and hand tools; scissors and cutting mats",
+   "Bead and jewelry supplies",
+   "Thread, yarn (not tangled), knitting/crochet/sewing tools and notions",
+   "Fabric larger than 10 x 10 inches; buttons, zippers, elastic, leather, lace, embroidery floss, patterns",
+   "Paper, sketchbooks, notebooks, envelopes, adhesives, stamps, stickers, ink pads, cards",
+   "Art, craft and sewing books; coloring books; vintage books and maps; zines",
+   "Enamel pins, patches, clean planters, small gardening supplies, mailers and shipping boxes"
+  ],
+  "does_not_accept": [
+   "Fake flowers and plants",
+   "Holiday decorations and non-craft Christmas items",
+   "Home linens",
+   "Sewing machines in any condition",
+   "Toxic, combustible or hazardous items, aerosols and spray paint",
+   "Clothing and hangers",
+   "Electronics and appliances",
+   "Tile and fabric samples",
+   "House paint",
+   "Medical supplies",
+   "Fabric scraps under 10 x 10 inches",
+   "Broken items or items needing repair",
+   "Binders and large office supplies",
+   "Anything needing more than one person to carry"
+  ],
+  "condition_required": "gently_used",
+  "methods": [
+   "drop_off",
+   "appointment",
+   "free_pickup",
+   "mail"
+  ],
+  "fees": "No fee stated. Contactless pickup within 8 miles of Boston by emailing info@makeandmendshop.com.",
+  "seasonal_or_urgent_needs": "Guidelines 'may change depending on our current inventory'. Items must be clean and free of mold, pests and moths.",
+  "status": "active",
+  "source_urls": [
+   "https://www.makeandmendshop.com/",
+   "https://makeandmendshop.com/pages/donate"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Org type not stated on the pages read; listed here as a retail shop. Lists above are condensed from the site (page was read through a summarizing fetch because the site blocks direct requests). No phone listed."
+ },
+ {
+  "org_name": "The Beautiful Stuff Project",
+  "org_type": "nonprofit",
+  "category": "art_craft",
+  "mission": "Nonprofit that turns donated reusable materials into hands-on art and STEAM experiences for children, teachers and community members.",
+  "website": "https://thebeautifulstuffproject.org/",
+  "donation_page_url": "https://thebeautifulstuffproject.org/donate/",
+  "phone": null,
+  "email": "bmartinez@thebeautifulstuffproject.org",
+  "locations": [],
+  "accepts": [
+   "Surplus materials from companies that would otherwise be thrown away (by arrangement)"
+  ],
+  "does_not_accept": [],
+  "condition_required": null,
+  "methods": [
+   "appointment"
+  ],
+  "fees": null,
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://thebeautifulstuffproject.org/donate/",
+   "https://thebeautifulstuffproject.org/contact/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Material donations are pitched at businesses, arranged by emailing the operations manager; no public drop-off address, hours or accepted-item list is published."
+ },
+ {
+  "org_name": "Extras for Creative Reuse",
+  "org_type": "nonprofit",
+  "category": "art_craft",
+  "mission": null,
+  "website": "http://extrasforcreativereuse.org/",
+  "donation_page_url": null,
+  "phone": null,
+  "email": null,
+  "locations": [],
+  "accepts": [],
+  "does_not_accept": [],
+  "condition_required": null,
+  "methods": [],
+  "fees": null,
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://itemlive.com/2014/12/18/more-in-store-where-supplies-meet-demand",
+   "https://trashtalkinlynn.blogspot.com/2016/11"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Could not be verified. The org's website did not respond on 2026-12-22 (connection fails; domain still resolves). Only dated third-party sources were found: a 2014 article placing it in Lynn and a 2016 blog post saying it had moved to 58 Pulaski Street (rear), Peabody, phone 978-587-3758. Treat any Lynn address as suspect and confirm it is still operating before listing."
+ },
+ {
+  "org_name": "Artisans Asylum",
+  "org_type": "nonprofit",
+  "category": "art_craft",
+  "mission": "Nonprofit community makerspace with shared workshops, tools and training for artists, inventors, students and entrepreneurs.",
+  "website": "https://www.artisansasylum.com/",
+  "donation_page_url": "https://www.artisansasylum.com/donate",
+  "phone": null,
+  "email": null,
+  "locations": [
+   {
+    "name": "Artisans Asylum",
+    "street_address": "96 Holton Street",
+    "city": "Brighton",
+    "zip": "02135",
+    "location_type": "office",
+    "donation_hours": null,
+    "notes": "Not a published drop-off point for goods."
+   }
+  ],
+  "accepts": [],
+  "does_not_accept": [],
+  "condition_required": null,
+  "methods": [],
+  "fees": null,
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://www.artisansasylum.com/donate",
+   "https://www.artisansasylum.com/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Donate page covers financial support only; no in-kind materials or tool donation program is described. Now at 96 Holton Street, Brighton (older guides list Somerville)."
+ },
+ {
+  "org_name": "ZUMIX",
+  "org_type": "nonprofit",
+  "category": "music",
+  "mission": "East Boston youth music and creative technology organization offering programs, lessons and community radio.",
+  "website": "https://www.zumix.org/",
+  "donation_page_url": "https://www.zumix.org/in-kind-donations/",
+  "phone": "617-568-9777",
+  "email": "info@zumix.org",
+  "locations": [
+   {
+    "name": "ZUMIX",
+    "street_address": "260 Sumner Street",
+    "city": "East Boston",
+    "zip": "02128",
+    "location_type": "office",
+    "donation_hours": null,
+    "notes": "In-kind intake paused."
+   }
+  ],
+  "accepts": [
+   "(When intake resumes) new or gently used brass, digital keyboards and stands, guitars, percussion, strings, ukuleles, woodwinds"
+  ],
+  "does_not_accept": [
+   "Instruments needing significant repair",
+   "All in-kind donations while the pause is in effect"
+  ],
+  "condition_required": "gently_used",
+  "methods": [],
+  "fees": null,
+  "seasonal_or_urgent_needs": "'Due to the high volume of donations, we are temporarily pausing acceptance of in-kind donations.'",
+  "status": "paused_in_kind_donations",
+  "source_urls": [
+   "https://www.zumix.org/in-kind-donations/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Instrument donations are paused; no end date given."
+ },
+ {
+  "org_name": "Boston Music Project",
+  "org_type": "nonprofit",
+  "category": "music",
+  "mission": "Boston music education nonprofit (501(c)(3)); only its instrument donation page was read, so no mission statement was captured.",
+  "website": "https://www.bostonmusicproject.org/",
+  "donation_page_url": "https://www.bostonmusicproject.org/instrumentdonations",
+  "phone": "617-286-6739",
+  "email": "programs@bostonmusicproject.org",
+  "locations": [
+   {
+    "name": "Boston Music Project (mailing address)",
+    "street_address": "P.O. Box 180772",
+    "city": "Boston",
+    "zip": "02118",
+    "location_type": "office",
+    "donation_hours": "Drop-off arranged individually after submitting the Instrument Donation Form",
+    "notes": "Drop-off options vary by instrument type; BMP does not provide transportation."
+   }
+  ],
+  "accepts": [
+   "New or gently used string instruments (violin, viola, cello, double bass)",
+   "Digital keyboards and keyboard stands",
+   "Percussion instruments",
+   "Brass instruments",
+   "Ukuleles",
+   "Guitars",
+   "Woodwinds"
+  ],
+  "does_not_accept": [
+   "Other instruments",
+   "Instruments that need significant repair"
+  ],
+  "condition_required": "gently_used",
+  "methods": [
+   "appointment",
+   "drop_off"
+  ],
+  "fees": null,
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://www.bostonmusicproject.org/instrumentdonations"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Mission sentence is a plain-language paraphrase; the page read was the donation page. Development contact for instrument drop-offs: ksherman@bostonmusicproject.org. Items valued over $5,000 need a donor-paid appraisal for a receipt."
+ },
+ {
+  "org_name": "Boston Youth Symphony Orchestras (BYSO)",
+  "org_type": "nonprofit",
+  "category": "music",
+  "mission": "Youth orchestra organization based at 855 Commonwealth Ave, Boston; donated instruments mainly support students in its Intensive Community Program.",
+  "website": "https://www.bysoweb.org/",
+  "donation_page_url": "https://www.bysoweb.org/instrument-donation/",
+  "phone": "617-353-3348",
+  "email": "dgrau@bu.edu",
+  "locations": [
+   {
+    "name": "BYSO",
+    "street_address": "855 Commonwealth Ave.",
+    "city": "Boston",
+    "zip": "02215",
+    "location_type": "office",
+    "donation_hours": "Drop-off or pick-up arranged individually after the instrument is accepted",
+    "notes": null
+   }
+  ],
+  "accepts": [
+   "Good-quality orchestral instruments ready for immediate student use",
+   "Urgently needed: Bach Stradivarius-level trumpet, Loree-level oboe, Fox-level bassoon, French horn"
+  ],
+  "does_not_accept": [
+   "Instruments needing more than minimal work",
+   "Instruments offered without detailed information and an appraisal"
+  ],
+  "condition_required": "like_new",
+  "methods": [
+   "appointment"
+  ],
+  "fees": null,
+  "seasonal_or_urgent_needs": "Urgent needs listed: professional-level trumpet, oboe, bassoon, French horn.",
+  "status": "active",
+  "source_urls": [
+   "https://www.bysoweb.org/instrument-donation/",
+   "https://www.bysoweb.org/donate/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Requires an appraisal and staff evaluation before accepting; suited to quality instruments, not beginner or damaged ones."
+ },
+ {
+  "org_name": "Hungry for Music",
+  "org_type": "nonprofit",
+  "category": "music",
+  "mission": "Collects donated musical instruments, repairs or refurbishes them and passes them on to new players ('Transforming Lives with the Gift of Music').",
+  "website": "https://hungryformusic.org/",
+  "donation_page_url": "https://hungryformusic.org/instruments/donate-an-instrument/",
+  "phone": "202-436-0803",
+  "email": "contact@hungryformusic.org",
+  "locations": [
+   {
+    "name": "No fixed Boston drop-off",
+    "street_address": null,
+    "city": null,
+    "zip": null,
+    "location_type": "partner_drop_site",
+    "donation_hours": null,
+    "notes": "After the online form, the org replies within 24-48 hours with a local volunteer pickup, a drop-off location, or shipping instructions."
+   }
+  ],
+  "accepts": [
+   "Musical instruments in any condition (playable preferred): strings, woodwinds, brass, percussion, electric keyboards, drum kits"
+  ],
+  "does_not_accept": [
+   "Upright pianos",
+   "Organs"
+  ],
+  "condition_required": "any",
+  "methods": [
+   "mail",
+   "free_pickup",
+   "appointment"
+  ],
+  "fees": null,
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://hungryformusic.org/instruments/donate-an-instrument/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Whether a Boston-area volunteer or drop-off point currently exists is not stated on the site; it is decided case by case after the form."
+ },
+ {
+  "org_name": "Good Sports",
+  "org_type": "nonprofit",
+  "category": "sports",
+  "mission": "Youth sports nonprofit ('Play For All') whose equipment donation program gives only brand-new equipment to youth programs.",
+  "website": "https://www.goodsports.org/",
+  "donation_page_url": "https://www.goodsports.org/contact/",
+  "phone": "617-471-1213",
+  "email": "info@goodsports.org",
+  "locations": [
+   {
+    "name": "Good Sports (mailing address)",
+    "street_address": "1515 Washington Street, Suite 300",
+    "city": "Braintree",
+    "zip": "02184",
+    "location_type": "office",
+    "donation_hours": null,
+    "notes": "Not a public drop-off."
+   }
+  ],
+  "accepts": [],
+  "does_not_accept": [
+   "Used or refurbished sports equipment ('We only donate brand-new equipment')"
+  ],
+  "condition_required": "new",
+  "methods": [],
+  "fees": null,
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://www.goodsports.org/contact/",
+   "https://www.goodsports.org/ways-to-give/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Not an option for household used gear. Address is now Braintree, not Quincy. Financial donations: donations@goodsports.org."
+ },
+ {
+  "org_name": "Leveling the Playing Field",
+  "org_type": "nonprofit",
+  "category": "sports",
+  "mission": "National youth sports charity that redistributes donated new and gently used sports equipment to under-resourced programs and schools.",
+  "website": "https://www.levelingtheplayingfield.org/",
+  "donation_page_url": "https://www.levelingtheplayingfield.org/ways-to-help/donate-equipment/",
+  "phone": null,
+  "email": "info@levelingtheplayingfield.org",
+  "locations": [
+   {
+    "name": "Philadelphia warehouse (nearest by ground to Boston)",
+    "street_address": "404 Elmwood Avenue",
+    "city": "Sharon Hill, PA",
+    "zip": "19079",
+    "location_type": "warehouse",
+    "donation_hours": "Mon-Fri 9am-5pm ET",
+    "notes": "Shipping address; donor pays shipping. Other warehouses: Buffalo NY, Baltimore MD, Silver Spring MD, Detroit MI, Atlanta."
+   }
+  ],
+  "accepts": [
+   "New and gently used sports equipment (golf clubs, bags and balls, helmets, and more - see site list)",
+   "Football helmets 5 years old or newer"
+  ],
+  "does_not_accept": [
+   "Equipment that is falling apart or unsafe"
+  ],
+  "condition_required": "gently_used",
+  "methods": [
+   "mail",
+   "drive"
+  ],
+  "fees": "Donor pays shipping.",
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://www.levelingtheplayingfield.org/ways-to-help/donate-equipment/",
+   "https://levelingtheplayingfield.org/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Correct name is 'Leveling the Playing Field' (levelingtheplayingfield.org). It has NO Boston or New England location or bin; only mail-in or a self-run collection drive applies."
+ },
+ {
+  "org_name": "Pitch In For Baseball & Softball",
+  "org_type": "nonprofit",
+  "category": "sports",
+  "mission": "'Increasing access to young baseball & softball players nationally and internationally' by collecting and redistributing equipment.",
+  "website": "https://pifbs.org/",
+  "donation_page_url": "https://pifbs.org/for-donors/donate-equipment/",
+  "phone": null,
+  "email": null,
+  "locations": [
+   {
+    "name": "PIFBS headquarters",
+    "street_address": null,
+    "city": "Philadelphia area, PA",
+    "zip": null,
+    "location_type": "warehouse",
+    "donation_hours": null,
+    "notes": "Street address not captured from the page read; see the donate-equipment page and Donated Item Guidelines."
+   }
+  ],
+  "accepts": [
+   "Baseball and softball equipment in safe, usable condition"
+  ],
+  "does_not_accept": [],
+  "condition_required": "gently_used",
+  "methods": [
+   "mail",
+   "drop_off",
+   "drive"
+  ],
+  "fees": null,
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://pifbs.org/for-donors/donate-equipment/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "National mail-in option; no Boston site."
+ },
+ {
+  "org_name": "Play It Again Sports",
+  "org_type": "for_profit",
+  "category": "sports",
+  "mission": null,
+  "website": "https://www.playitagainsports.com/",
+  "donation_page_url": "https://www.playitagainsports.com/sell-your-gear",
+  "phone": null,
+  "email": null,
+  "locations": [],
+  "accepts": [],
+  "does_not_accept": [],
+  "condition_required": null,
+  "methods": [],
+  "fees": null,
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://www.playitagainsports.com/sell-your-gear"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Not verified: the company site blocks automated reading (HTTP 403), so store locations, what it buys and terms were not confirmed. It is a resale chain (buys/trades gear), not a charity."
+ },
+ {
+  "org_name": "Belle of the Ball (Caring Partners, Inc. / Anton's Cleaners)",
+  "org_type": "nonprofit",
+  "category": "luggage_formal",
+  "mission": "Cleans and distributes donated prom dresses and accessories at no charge to high school juniors and seniors in Massachusetts and New Hampshire who could not otherwise attend prom.",
+  "website": "https://antons.com/belle/",
+  "donation_page_url": "https://antons.com/belle/collection-partners/",
+  "phone": null,
+  "email": "info@caringpartnersinc.org",
+  "locations": [
+   {
+    "name": "Any Anton's Cleaners store",
+    "street_address": null,
+    "city": "Eastern Massachusetts (multiple)",
+    "zip": null,
+    "location_type": "partner_drop_site",
+    "donation_hours": "Only during the collection window (2026 season: Feb 9 - late March/early April)",
+    "notes": "Full location lists are linked from the collection partners page by partner logo."
+   },
+   {
+    "name": "Jordan's Furniture stores",
+    "street_address": null,
+    "city": "Multiple",
+    "zip": null,
+    "location_type": "partner_drop_site",
+    "donation_hours": "Collection window only",
+    "notes": null
+   },
+   {
+    "name": "Rockland Trust Bank branches",
+    "street_address": null,
+    "city": "Multiple",
+    "zip": null,
+    "location_type": "partner_drop_site",
+    "donation_hours": "Collection window only",
+    "notes": "The drive-organizer page names Enterprise Bank instead of Rockland Trust; confirm which bank is participating."
+   }
+  ],
+  "accepts": [
+   "Gently worn, current-style prom gowns"
+  ],
+  "does_not_accept": [],
+  "condition_required": "gently_used",
+  "methods": [
+   "drop_off",
+   "drive"
+  ],
+  "fees": "Free; Anton's cleans the gowns at no charge.",
+  "seasonal_or_urgent_needs": "Seasonal: site shows collection dates 'February 9 - March 27' (another page says 2/9/26 - 4/4/26). 2027 dates are not posted yet.",
+  "status": "active",
+  "source_urls": [
+   "https://antons.com/belle/",
+   "https://antons.com/belle/collection-partners/",
+   "https://antons.com/belle/about/",
+   "https://antons.com/belle/collection-form/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Not year-round. Two pages disagree on the end date and on the bank partner."
+ },
+ {
+  "org_name": "Brides Across America",
+  "org_type": "nonprofit",
+  "category": "luggage_formal",
+  "mission": "Gives donated wedding gowns to military, first-responder and front-line healthcare brides.",
+  "website": "https://www.bridesacrossamerica.com/",
+  "donation_page_url": "https://www.bridesacrossamerica.com/giving/give-a-dress",
+  "phone": null,
+  "email": null,
+  "locations": [
+   {
+    "name": "Shipping address provided after acceptance",
+    "street_address": null,
+    "city": null,
+    "zip": null,
+    "location_type": "office",
+    "donation_hours": null,
+    "notes": "Submit the 'Tell Us About Your Gown' form; you are contacted only if accepted (up to 4 weeks), then given shipping instructions."
+   }
+  ],
+  "accepts": [
+   "Wedding gowns less than 3 years old in good condition",
+   "Veils, tiaras and accessories",
+   "Special occasion gowns",
+   "Jewelry and engagement rings",
+   "Gift cards and gift certificates"
+  ],
+  "does_not_accept": [
+   "Gowns more than 3 years old; vintage gowns",
+   "Undergarments and petticoats"
+  ],
+  "condition_required": "like_new",
+  "methods": [
+   "mail",
+   "appointment"
+  ],
+  "fees": "Soiled gowns can be sent with a $175 tax-deductible donation for cleaning. Donor ships the gown.",
+  "seasonal_or_urgent_needs": "Sizes needed: page says size 0-8 and 16-30 in one place and 'currently only accepting gowns size 16 and up' in another.",
+  "status": "active",
+  "source_urls": [
+   "https://www.bridesacrossamerica.com/giving/give-a-dress"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Size criteria are inconsistent on the org's own page. No address, phone or email shown on the page read."
+ },
+ {
+  "org_name": "Comfort Cases",
+  "org_type": "nonprofit",
+  "category": "luggage_formal",
+  "mission": "Packs new backpacks and duffels with comfort and personal-care items for children entering foster care nationwide.",
+  "website": "https://comfortcases.org/",
+  "donation_page_url": "https://comfortcases.org/donation-drives/",
+  "phone": null,
+  "email": null,
+  "locations": [
+   {
+    "name": "Comfort Cases national center",
+    "street_address": null,
+    "city": "Gaithersburg, MD",
+    "zip": null,
+    "location_type": "warehouse",
+    "donation_hours": null,
+    "notes": "In-person delivery for DC/MD/VA-area donors. Others ship via GiveBackBox ($20 UPS label for boxes up to 70 lb). Street address not captured from the page read."
+   }
+  ],
+  "accepts": [
+   "NEW items only: pajamas, blankets, backpacks, stuffed animals, journals, activity books",
+   "Travel-size toiletries"
+  ],
+  "does_not_accept": [
+   "Used items of any kind (including used luggage)",
+   "Full-size toiletries"
+  ],
+  "condition_required": "new",
+  "methods": [
+   "mail",
+   "drive"
+  ],
+  "fees": "$20 GiveBackBox shipping label.",
+  "seasonal_or_urgent_needs": "Donation Drive List is updated periodically; an Amazon wishlist is linked.",
+  "status": "active",
+  "source_urls": [
+   "https://comfortcases.org/donation-drives/",
+   "https://comfortcases.org/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Does not take used suitcases; new items only, and there is no Massachusetts drop-off."
+ },
+ {
+  "org_name": "Wonderfund of Massachusetts",
+  "org_type": "nonprofit",
+  "category": "luggage_formal",
+  "mission": null,
+  "website": "https://www.wonderfundma.org/",
+  "donation_page_url": null,
+  "phone": null,
+  "email": null,
+  "locations": [],
+  "accepts": [],
+  "does_not_accept": [],
+  "condition_required": null,
+  "methods": [],
+  "fees": null,
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://www.wonderfundma.org/"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Not verified: the site blocks automated reading (HTTP 403 on two tools). A search summary describes it as serving children engaged with the Massachusetts Department of Children and Families; whether it takes luggage or other goods from the public was not confirmed."
+ },
+ {
+  "org_name": "Quincy Helping Hand (State Rep. Bruce Ayers)",
+  "org_type": "mutual_aid",
+  "category": "medical",
+  "mission": "Free durable medical equipment loan program founded in 1991 for seniors, veterans and disabled residents of Quincy and the South Shore.",
+  "website": "https://www.repbruceayers.com/helpinghand",
+  "donation_page_url": "https://www.repbruceayers.com/helpinghand",
+  "phone": "617-472-9877",
+  "email": null,
+  "locations": [
+   {
+    "name": "Quincy Helping Hand",
+    "street_address": null,
+    "city": "Quincy",
+    "zip": null,
+    "location_type": "office",
+    "donation_hours": "By phone arrangement",
+    "notes": "No address published; call to arrange an equipment donation."
+   }
+  ],
+  "accepts": [
+   "Walkers",
+   "Wheelchairs",
+   "Crutches",
+   "Canes",
+   "Commodes",
+   "Tub benches"
+  ],
+  "does_not_accept": [],
+  "condition_required": null,
+  "methods": [
+   "appointment"
+  ],
+  "fees": null,
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://www.repbruceayers.com/helpinghand",
+   "https://dmereuse.org/reuse-resource-list/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Item list is what the program lends; the page tells donors to call for how to donate. Email on the page is obfuscated. Run from a state representative's office, so org_type is approximate."
+ },
+ {
+  "org_name": "Somerville Council on Aging - Durable Medical Equipment Loan Program",
+  "org_type": "government",
+  "category": "medical",
+  "mission": "City senior-services department; lends walkers, wheelchairs and shower chairs to residents.",
+  "website": "https://www.somervillema.gov/departments/health-and-human-services/council-aging",
+  "donation_page_url": null,
+  "phone": "617-625-6600 x2300",
+  "email": "AllCouncilOnAging@somervillema.gov",
+  "locations": [
+   {
+    "name": "Holland Street Center (COA main office)",
+    "street_address": "167 Holland Street",
+    "city": "Somerville",
+    "zip": null,
+    "location_type": "office",
+    "donation_hours": null,
+    "notes": "Call before bringing anything."
+   }
+  ],
+  "accepts": [],
+  "does_not_accept": [],
+  "condition_required": null,
+  "methods": [
+   "appointment"
+  ],
+  "fees": null,
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://www.somervillema.gov/departments/health-and-human-services/council-aging"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "The city page confirms the loan program exists but does not say whether or how it accepts donated equipment. REquipment's resource list notes many Councils on Aging keep small loan closets; find others via mcoaonline.org/coa-directory. Arlington's COA page (which a search summary says accepts some new or lightly used equipment) blocked reading."
+ },
+ {
+  "org_name": "Starkey Hearing Foundation / Starkey Cares (hearing aid recycling)",
+  "org_type": "nonprofit",
+  "category": "vision_hearing",
+  "mission": "Foundation focused on global hearing health training and advocacy; hearing aid recycling is now handled by Starkey's corporate 'Starkey Cares' program.",
+  "website": "https://www.starkeyhearingfoundation.org/",
+  "donation_page_url": "https://www.starkeyhearingfoundation.org/frequently-asked-questions/",
+  "phone": "855-686-2202",
+  "email": "starkeycares@starkey.com",
+  "locations": [
+   {
+    "name": "Starkey Cares (mail-in; address given on request)",
+    "street_address": null,
+    "city": null,
+    "zip": null,
+    "location_type": "office",
+    "donation_hours": null,
+    "notes": "Email or call for instructions; no mailing address is printed on the foundation FAQ."
+   }
+  ],
+  "accepts": [
+   "Used hearing aids and accessories (cleaned, refurbished or salvaged for parts)"
+  ],
+  "does_not_accept": [],
+  "condition_required": "any",
+  "methods": [
+   "mail"
+  ],
+  "fees": null,
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://www.starkeyhearingfoundation.org/frequently-asked-questions/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Change from older guides: the Starkey Hearing Foundation itself 'no longer provides this service' (the old Hear Now mail-in); it redirects donors to Starkey Cares, run by Starkey Hearing Technologies (a company)."
+ },
+ {
+  "org_name": "Lions Clubs International - eyeglass and hearing aid recycling",
+  "org_type": "nonprofit",
+  "category": "vision_hearing",
+  "mission": "Service club network whose local clubs collect used eyeglasses (and some hearing aids) for Lions Eyeglass Recycling Centers.",
+  "website": "https://www.lionsclubs.org/",
+  "donation_page_url": "https://www.lionsclubs.org/en/explore-our-clubs/eyeglasses-and-hearing-aids-recycling",
+  "phone": null,
+  "email": null,
+  "locations": [
+   {
+    "name": "Local Lions club collection boxes",
+    "street_address": null,
+    "city": "Varies by town",
+    "zip": null,
+    "location_type": "bin",
+    "donation_hours": null,
+    "notes": "Boxes are placed by each local club (libraries, town halls, opticians, senior centers). Use the Lions Club Locator or the town club's own page; Quincy, Medford and other District 33-K clubs exist but their pages list no box addresses."
+   }
+  ],
+  "accepts": [
+   "Used eyeglasses",
+   "Hearing aids (some clubs)"
+  ],
+  "does_not_accept": [],
+  "condition_required": "any",
+  "methods": [
+   "bin",
+   "mail"
+  ],
+  "fees": null,
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://www.lionsclubs.org/en/explore-our-clubs/eyeglasses-and-hearing-aids-recycling",
+   "https://e-clubhouse.org/sites/quincyma/projects.php",
+   "https://e-clubhouse.org/sites/medfordma/projects.php"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Not verified: lionsclubs.org blocks automated reading. Details above come from search summaries. No current list of box locations inside Boston, Cambridge, Somerville, Brookline or Newton was found."
+ }
+]

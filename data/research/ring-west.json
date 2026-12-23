@@ -1,0 +1,811 @@
+[
+ {
+  "org_name": "Needham Community Council Thrift Store and Donation Site",
+  "org_type": "nonprofit",
+  "mission": "The Needham Community Council runs a thrift store whose sales support its no-fee community programs, and a donation site for gently used goods.",
+  "website": "https://needhamcouncil.org/",
+  "donation_page_url": "https://needhamcouncil.org/thrift-store/",
+  "phone": "781-444-2415",
+  "email": "office@needhamcouncil.org",
+  "locations": [
+   {
+    "name": "Council Thrift & Donation Site",
+    "street_address": "570 Hillside Avenue",
+    "city": "Needham",
+    "zip": "02494",
+    "location_type": "store",
+    "donation_hours": "Mon 10-4; Tue and Thu 10-6; Fri 10-4; Sat 10-2; closed Wed and Sun. Donate only during store hours.",
+    "notes": "Bring items to the donation door on the right side of the building. Items left outside are not accepted."
+   }
+  ],
+  "accepts": [
+   "Women's and men's clothing and accessories (gently worn, no stains or tears)",
+   "Teen clothing (gently worn)",
+   "Shoes",
+   "Jewelry",
+   "Kitchen items, dishware, utensils, pots and pans",
+   "Small kitchen appliances",
+   "Linens and decor pillows (gently used)",
+   "Home decor, artwork and mirrors",
+   "Holiday items",
+   "Small furniture such as lamps and small tables"
+  ],
+  "does_not_accept": [
+   "Infant and toddler clothing",
+   "Toys",
+   "Knives",
+   "Electronics or hardware",
+   "Furniture",
+   "Pet supplies",
+   "Books, CDs and DVDs",
+   "Suitcases",
+   "Used picture frames",
+   "Hangers"
+  ],
+  "most_needed": [],
+  "condition_required": "gently_used",
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": "Hours may change for holidays or weather; the site lists a separate donation-sites PDF (June 2025) for items the store does not take.",
+  "status": "active",
+  "source_urls": [
+   "https://needhamcouncil.org/",
+   "https://needhamcouncil.org/thrift-store/",
+   "https://needhamcouncil.org/food-pantry/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "The Council's food pantry page did not list food drop-off hours or accepted items (only an Amazon wish list and food-drive invitation), so no pantry record was created. Pantry is at the same address.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Natick Service Council",
+  "org_type": "nonprofit",
+  "mission": "Natick Service Council provides food (Vi Tutuny Food Pantry), holiday gifts and basic-needs help to Natick-area residents in need.",
+  "website": "https://www.natickservicecouncil.org/",
+  "donation_page_url": "https://www.natickservicecouncil.org/in-kind-donations",
+  "phone": "508-655-1791",
+  "email": "info@natickservicecouncil.org",
+  "locations": [
+   {
+    "name": "Natick Service Council Food Pantry",
+    "street_address": "2 Webster Street",
+    "city": "Natick",
+    "zip": "01760",
+    "location_type": "pantry",
+    "donation_hours": null,
+    "notes": "Accepts donations at this address; hours are in image-based donation guides on its site that could not be read."
+   }
+  ],
+  "accepts": [
+   "Food donations in full-sized paper bags with handles or heavy plastic grocery bags"
+  ],
+  "does_not_accept": [
+   "Bags without handles or that are not full-sized grocery bags"
+  ],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://www.natickservicecouncil.org/",
+   "https://www.natickservicecouncil.org/in-kind-donations"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "The org's own pages show address and bag rules, but accepted items, needed items and drop-off hours are in image guides that could not be read. A web-search summary of older Patch articles said donations accepted daily 9-5 for non-perishable food; not confirmed on org page. Two phone numbers listed (508-655-1791, 508-653-9953).",
+  "route": "donation"
+ },
+ {
+  "org_name": "Natick Is United - Common Good Mini-Pantries",
+  "org_type": "nonprofit",
+  "mission": "Community-run free mini-pantries in Natick on the principle 'take what you need, leave what you can'.",
+  "website": "https://natickma.gov/2375/Common-Good-Mini-Pantries",
+  "donation_page_url": "https://natickma.gov/2375/Common-Good-Mini-Pantries",
+  "phone": null,
+  "email": "natickisunited@gmail.com",
+  "locations": [
+   {
+    "name": "Natick Center mini-pantry",
+    "street_address": "13 Common Street (outside Common Street Spiritual Center)",
+    "city": "Natick",
+    "zip": "01760",
+    "location_type": "pantry",
+    "donation_hours": "Anytime",
+    "notes": null
+   },
+   {
+    "name": "Cole Center mini-pantry",
+    "street_address": "179 Boden Lane",
+    "city": "Natick",
+    "zip": "01760",
+    "location_type": "pantry",
+    "donation_hours": "Anytime",
+    "notes": null
+   }
+  ],
+  "accepts": [
+   "Non-perishable foods",
+   "Unopened personal care items"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://natickma.gov/2375/Common-Good-Mini-Pantries"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Source is the Town of Natick page (not the organization's own site). Page says donations can be dropped off or picked up at any time; no hours listed. ZIPs assumed 01760 for Natick.",
+  "route": "donation"
+ },
+ {
+  "org_name": "City of Framingham - Textile Recycling (Recycling Drop-Off Center and Simple Recycling home collection)",
+  "org_type": "government",
+  "mission": "City program to keep clothing and textiles out of the trash: a drop-off container at the recycling center and free scheduled home collection by vendor Simple Recycling.",
+  "website": "https://framinghamma.gov/2222/Textile-Recycling",
+  "donation_page_url": "https://framinghamma.gov/2222/Textile-Recycling",
+  "phone": "508-532-5411",
+  "email": null,
+  "locations": [
+   {
+    "name": "Recycling Drop-Off Center",
+    "street_address": "255 Mount Wayte Avenue",
+    "city": "Framingham",
+    "zip": "01702",
+    "location_type": "bin",
+    "donation_hours": null,
+    "notes": "Place clothing in the container behind the attendant's shack. A valid recycling center permit is required. Page lists City Hall hours, not center hours."
+   }
+  ],
+  "accepts": [
+   "Footwear of all kinds",
+   "Clothing: coats, dresses, jeans, pants, shirts, sweaters, socks, undergarments, wool items, etc.",
+   "Accessories: backpacks, belts, gloves, pocketbooks, scarves, ties",
+   "Linens: blankets, comforters, curtains, sheets, pillows, towels, throw rugs",
+   "Stuffed animals (any condition)",
+   "Home collection also takes: jewelry, toys, tools, silverware, dishes, pots and pans"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": "any",
+  "who_can_donate": null,
+  "methods": [
+   "bin",
+   "drop_off",
+   "free_pickup"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://framinghamma.gov/2222/Textile-Recycling"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Items accepted in any condition if clean and dry. Home collection requires advance scheduling at simplerecycling.com or 866-835-5068; items left at the front door, not curb; pink bags no longer provided. Center hours not published on page. Unaccepted textile list not given.",
+  "route": "bin_or_textile_program"
+ },
+ {
+  "org_name": "Town of Dover - Mary's Swap Shop",
+  "org_type": "government",
+  "mission": "Town of Dover reuse area at the Transfer Station where residents leave and take good, usable household items.",
+  "website": "https://doverma.gov/208/Marys-Swap-Shop-Re-Use-Items",
+  "donation_page_url": "https://doverma.gov/208/Marys-Swap-Shop-Re-Use-Items",
+  "phone": null,
+  "email": "recycle@doverma.gov",
+  "locations": [
+   {
+    "name": "Mary's Swap Shop (Dover Transfer Station)",
+    "street_address": null,
+    "city": "Dover",
+    "zip": "02030",
+    "location_type": "swap_shed",
+    "donation_hours": "During regular Transfer Station hours (not listed on page)",
+    "notes": "Street address of the transfer station not given on the page; Town House is 5 Springdale Ave."
+   }
+  ],
+  "accepts": [
+   "Household goods",
+   "Sporting equipment",
+   "Books (no textbooks)",
+   "Games and toys with all pieces",
+   "Small electronics in working order"
+  ],
+  "does_not_accept": [
+   "Textbooks"
+  ],
+  "most_needed": [],
+  "condition_required": "gently_used",
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://doverma.gov/208/Marys-Swap-Shop-Re-Use-Items"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Eligibility, hours and full exclusion list not stated on page. Street address of the swap shop not given.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Town of Sherborn - Swap Shop",
+  "org_type": "government",
+  "mission": "Volunteer-run town swap shop with a main barn and year-round drop boxes for reusable items, textiles and books.",
+  "website": "https://sherbornma.org/560/Swap-Shop-General-Information",
+  "donation_page_url": "https://sherbornma.org/560/Swap-Shop-General-Information",
+  "phone": "508-651-7850",
+  "email": "SherbornRecycling@gmail.com",
+  "locations": [
+   {
+    "name": "Sherborn Swap Shop",
+    "street_address": null,
+    "city": "Sherborn",
+    "zip": "01770",
+    "location_type": "swap_shed",
+    "donation_hours": "Wed-Sun 9-3 (main barn seasonal, about Apr 1 - Oct 31; other containers year-round)",
+    "notes": "Page gives Town Hall (19 Washington St) only, not the swap shop's street address."
+   }
+  ],
+  "accepts": [
+   "Reusable household items in good condition",
+   "Bagged textiles (in drop boxes)",
+   "Books (in drop boxes)"
+  ],
+  "does_not_accept": [
+   "Televisions",
+   "Computer monitors",
+   "Dehumidifiers",
+   "Air conditioners",
+   "Freon-bearing appliances",
+   "Paint",
+   "Porcelain sinks or toilets",
+   "Wet or moldy lumber",
+   "Pet-stained or damp upholstered furniture"
+  ],
+  "most_needed": [],
+  "condition_required": "gently_used",
+  "who_can_donate": "Only Sherborn residents may drop off",
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": "Page says the main swap shop closed for the season on Sept 23, 2026 for facility upgrades; large furniture not accepted after Sept 13.",
+  "status": "paused",
+  "source_urls": [
+   "https://sherbornma.org/560/Swap-Shop-General-Information"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Main barn closed for season (reopening about April). Street address not given.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Sudbury Community Food Pantry",
+  "org_type": "nonprofit",
+  "mission": "Volunteer-run food pantry serving Sudbury and nearby residents, with in-person shopping and home delivery.",
+  "website": "https://www.sudburyfoodpantry.org/",
+  "donation_page_url": "https://www.sudburyfoodpantry.org/donate-groceries",
+  "phone": "978-443-7725",
+  "email": "info@sudburyfoodpantry.org",
+  "locations": [
+   {
+    "name": "Pantry",
+    "street_address": "534 Boston Post Road",
+    "city": "Wayland",
+    "zip": "01778",
+    "location_type": "pantry",
+    "donation_hours": null,
+    "notes": "Pantry hours (not donation hours): Tue and Fri 12-2:15; 2nd and 4th Tue evenings 5-7."
+   },
+   {
+    "name": "Donation box at Sudbury Farms",
+    "street_address": "439 Boston Post Road",
+    "city": "Sudbury",
+    "zip": "01776",
+    "location_type": "partner_drop_site",
+    "donation_hours": "Store hours",
+    "notes": "Box is after checkout."
+   },
+   {
+    "name": "Donation box at Shaw's",
+    "street_address": "509 Boston Post Road",
+    "city": "Sudbury",
+    "zip": "01776",
+    "location_type": "partner_drop_site",
+    "donation_hours": "Store hours",
+    "notes": "Box is after checkout."
+   }
+  ],
+  "accepts": [
+   "Shelf-stable food such as canned goods, pasta and cereal",
+   "Cleaning supplies, hygiene products and diapers (per Sudbury Town Social Worker page, not the pantry's own)"
+  ],
+  "does_not_accept": [],
+  "most_needed": [
+   "See pantry 'most needed' list and Amazon wishlist (not readable)"
+  ],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off",
+   "wishlist_purchase"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://www.sudburyfoodpantry.org/",
+   "https://www.sudburyfoodpantry.org/donate-groceries"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Pantry's own page lists no drop-off hours at 534 Boston Post Rd; grocery-store boxes are the stated method. Hygiene/diaper items come from a search summary of the town page, not the pantry's page.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Wellesley Food Pantry (Wellesley Friendly Aid)",
+  "org_type": "nonprofit",
+  "mission": "Food pantry run by Wellesley Friendly Aid Association, housed at Hills Church, serving Wellesley-area residents in need.",
+  "website": "https://wellesleyfoodpantry.org/",
+  "donation_page_url": "https://wellesleyfoodpantry.org/donate/",
+  "phone": "781-235-1188",
+  "email": null,
+  "locations": [
+   {
+    "name": "Wellesley Food Pantry",
+    "street_address": "207 Washington Street",
+    "city": "Wellesley",
+    "zip": "02481",
+    "location_type": "pantry",
+    "donation_hours": "Mon 2-3 pm",
+    "notes": "Also collection bins at Roche Bros., Linden Square (Wellesley)."
+   }
+  ],
+  "accepts": [
+   "Peanut butter (16 oz)",
+   "Baked, refried or dried beans",
+   "Canned chicken",
+   "Canned vegetables, especially peas and carrots",
+   "Coffee (10-12 oz bags)",
+   "Herbal teas",
+   "Spaghetti, thin fettucine or linguine",
+   "Spices"
+  ],
+  "does_not_accept": [
+   "Opened or expired food",
+   "Rice, stuffing, gravy, baby formula, Ensure (already well stocked)"
+  ],
+  "most_needed": [
+   "Fresh produce and frozen meats (via money)"
+  ],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off",
+   "bin"
+  ],
+  "seasonal_or_urgent_needs": "Closed for donations Dec 28 and 29 per the site.",
+  "status": "active",
+  "source_urls": [
+   "https://wellesleyfoodpantry.org/",
+   "https://wellesleyfoodpantry.org/donate/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Only a short wish list is accepted at present. Older third-party listings give different drop-off times; org's own page says Monday 2-3.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Wellesley College Students' Aid Society - Clothes Closet",
+  "org_type": "school",
+  "mission": "A Wellesley College student program that provides free clothing and basic resources to students, supplied by donations from alumnae and local supporters.",
+  "website": "https://www.wellesley.edu/about-us/offices-departments/students-aid-society/donate/clothing-resource-donations",
+  "donation_page_url": "https://www.wellesley.edu/about-us/offices-departments/students-aid-society/donate/clothing-resource-donations",
+  "phone": "781-283-1000",
+  "email": null,
+  "locations": [
+   {
+    "name": "WSAS Clothes Closet (loading dock, Schneider Center)",
+    "street_address": "106 Central Street",
+    "city": "Wellesley",
+    "zip": "02481",
+    "location_type": "office",
+    "donation_hours": "Not listed; no drop-offs Dec 15-Jan 31 and May 15-Aug 31",
+    "notes": "Use loading dock via small parking lot next to Schneider Center. Residential Resource Closet dock is on the lake side of the building."
+   }
+  ],
+  "accepts": [
+   "Clean, gently used clothing, footwear and accessories",
+   "New, unopened personal care items (toothbrushes, toothpaste, shampoo, conditioner, soap, deodorant, feminine hygiene products)"
+  ],
+  "does_not_accept": [
+   "Used or opened personal care items",
+   "Soiled or worn clothing"
+  ],
+  "most_needed": [
+   "Winter items: coats, boots, gloves, hats, scarves, sweaters",
+   "Professional clothing"
+  ],
+  "condition_required": "gently_used",
+  "who_can_donate": null,
+  "methods": [
+   "drop_off",
+   "mail"
+  ],
+  "seasonal_or_urgent_needs": "Closed to drop-offs Dec 15 - Jan 31 and May 15 - Aug 31.",
+  "status": "paused",
+  "source_urls": [
+   "https://www.wellesley.edu/about-us/offices-departments/students-aid-society/donate/clothing-resource-donations"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Currently inside the Dec 15 - Jan 31 no-drop-off window.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Ashland Youth and Family Services Food Pantry (Town of Ashland)",
+  "org_type": "government",
+  "mission": "Town of Ashland food pantry run through Ashland Youth and Family Services, stocked by local donations.",
+  "website": "https://ashlandmass.com/m/faq?cat=24",
+  "donation_page_url": "https://ashlandmass.com/m/faq?cat=24",
+  "phone": null,
+  "email": null,
+  "locations": [
+   {
+    "name": "Ashland Food Pantry (AYFS)",
+    "street_address": "101 Main Street",
+    "city": "Ashland",
+    "zip": "01721",
+    "location_type": "pantry",
+    "donation_hours": "Pantry open Mon, Wed, Thu 9-1; call about donation drop-off",
+    "notes": "Page names Town Hall at 101 Main St but does not state AYFS's address."
+   }
+  ],
+  "accepts": [
+   "Non-perishable food",
+   "Paper products",
+   "Toiletries",
+   "Diapers",
+   "Feminine products",
+   "Household cleaners",
+   "New clothing and toys for holidays and family emergencies",
+   "Some good-condition clothing and complete toys on a limited basis"
+  ],
+  "does_not_accept": [
+   "Expired or opened food",
+   "Over-the-counter medications or ointments"
+  ],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": "New clothing and toys sought for holidays.",
+  "status": "active",
+  "source_urls": [
+   "https://ashlandmass.com/m/faq?cat=24"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Pantry street address and donation drop-off hours not given on the page; address shown is Town Hall. Call first for clothing/toys/household goods because storage is limited.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Grandma's Pantry at Christ Church Waltham",
+  "org_type": "faith_based",
+  "mission": "Church-run pantry serving Waltham-area clients twice a month.",
+  "website": "https://www.christchurchwaltham.org/?p=4072",
+  "donation_page_url": "https://www.christchurchwaltham.org/?p=4072",
+  "phone": "781-891-6012",
+  "email": "office@christchurchwaltham.org",
+  "locations": [
+   {
+    "name": "Christ Church Episcopal",
+    "street_address": "750 Main Street",
+    "city": "Waltham",
+    "zip": "02451",
+    "location_type": "faith_site",
+    "donation_hours": "Arrange by calling office (Mon-Fri 9-2)",
+    "notes": "Pantry serves clients 2nd and 4th Saturdays 9-11 am."
+   }
+  ],
+  "accepts": [
+   "Unexpired shelf-stable non-perishable food (canned goods, boxed foods, cereal)",
+   "Laundry detergent and personal care items"
+  ],
+  "does_not_accept": [
+   "Perishable food (little refrigeration)"
+  ],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off",
+   "appointment"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://www.christchurchwaltham.org/?p=4072"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Page appears to be from 2022; confirm before visiting. Page has an inconsistency about Saturday vs Sunday pantry days.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Daniel's Table",
+  "org_type": "nonprofit",
+  "mission": "Framingham food-rescue organization that redistributes surplus food through a pantry and meals.",
+  "website": "https://www.danielstable.org/",
+  "donation_page_url": "https://www.danielstable.org/donate-danielstable",
+  "phone": "508-405-0769",
+  "email": "info@danielstable.org",
+  "locations": [
+   {
+    "name": "Daniel's Table",
+    "street_address": "26 Pearl Street",
+    "city": "Framingham",
+    "zip": "01702",
+    "location_type": "warehouse",
+    "donation_hours": null,
+    "notes": null
+   }
+  ],
+  "accepts": [],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://www.danielstable.org/",
+   "https://www.danielstable.org/donate-danielstable"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Donate page text did not load, so what in-kind donations are accepted is unknown. One directory gave 10 Pearl St; org site says 26 Pearl St.",
+  "route": "donation"
+ },
+ {
+  "org_name": "HOPE worldwide Massachusetts Framingham Food Pantry",
+  "org_type": "nonprofit",
+  "mission": "Volunteer food pantry in Framingham operated by HOPE worldwide.",
+  "website": "https://grassrootsfund.org/node/41998",
+  "donation_page_url": "https://framinghamlibrary.org/news-events/library-and-community-news/food-drive-at-the-main-library-1",
+  "phone": "508-848-2405",
+  "email": null,
+  "locations": [
+   {
+    "name": "HOPE worldwide Framingham Food Pantry",
+    "street_address": "214 Concord Street",
+    "city": "Framingham",
+    "zip": "01702",
+    "location_type": "pantry",
+    "donation_hours": null,
+    "notes": "Distribution reported as Saturdays 9-12 (directory listings)."
+   }
+  ],
+  "accepts": [
+   "Food donations (details unconfirmed)"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off",
+   "mail"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://framinghamlibrary.org/news-events/library-and-community-news/food-drive-at-the-main-library-1",
+   "https://directory.plentiful.org/massachusetts/framingham/hope-worldwide-massachusetts-framingham-food-pantry-032753ae"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Only directory/news sources found; no pantry-owned page read.",
+  "route": "donation"
+ },
+ {
+  "org_name": "A Place to Turn",
+  "org_type": "nonprofit",
+  "mission": "Natick emergency food pantry serving MetroWest residents; also takes clothing.",
+  "website": "https://www.aplacetoturn.org",
+  "donation_page_url": null,
+  "phone": "508-655-8868",
+  "email": null,
+  "locations": [
+   {
+    "name": "A Place to Turn",
+    "street_address": "99 Hartford Street",
+    "city": "Natick",
+    "zip": "01760",
+    "location_type": "pantry",
+    "donation_hours": "Mon 10-12 (reported)",
+    "notes": null
+   }
+  ],
+  "accepts": [
+   "Food (always helpful)",
+   "Clothing (per search summary)"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://foodpantries.org/li/natick-service-council"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Org site did not load (domain not found); details come from web-search summaries only. Verify the website address.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Southborough Food Pantry",
+  "org_type": "faith_based",
+  "mission": "Volunteer pantry at Pilgrim Church serving Southborough residents.",
+  "website": "https://linktr.ee/southboroughfoodpantry",
+  "donation_page_url": "https://www.mysouthborough.com/2026/08/05/dont-forget-the-food-pantry-this-summer-4-2/",
+  "phone": null,
+  "email": null,
+  "locations": [
+   {
+    "name": "Pilgrim Church donation bins (back entrance)",
+    "street_address": "15 Common Street",
+    "city": "Southborough",
+    "zip": "01772",
+    "location_type": "faith_site",
+    "donation_hours": "Thu 5-7 pm; Fri 8-10 am (first hour is setup; better to drop off during first hour)",
+    "notes": null
+   }
+  ],
+  "accepts": [
+   "Beverages: large cranberry juice, Capri Sun, ground coffee",
+   "Cookies and crackers",
+   "Canned sardines, boxed chicken broth, honey, olive/canola oil, mustard, olives",
+   "Laundry and dish detergent, liquid hand soap, tissues, shampoo"
+  ],
+  "does_not_accept": [],
+  "most_needed": [
+   "Items listed under accepts"
+  ],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off",
+   "wishlist_purchase"
+  ],
+  "seasonal_or_urgent_needs": "Summer shortages noted (Aug 2026 post).",
+  "status": "active",
+  "source_urls": [
+   "https://www.mysouthborough.com/2026/08/05/dont-forget-the-food-pantry-this-summer-4-2/"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Source is a local news site post (hours from a comment, not pantry announcement); pantry's own site was down. Mailing: c/o Pilgrim Church, PO Box 281, Southborough MA 01772.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Sister Thrift (benefits MetroWest Humane Society)",
+  "org_type": "nonprofit",
+  "mission": "Thrift stores whose sales of donated goods fund the MetroWest Humane Society no-kill shelter in Ashland.",
+  "website": "https://www.metrowesthumane.org",
+  "donation_page_url": null,
+  "phone": null,
+  "email": null,
+  "locations": [
+   {
+    "name": "Sister Thrift Framingham",
+    "street_address": "1251 Worcester Road",
+    "city": "Framingham",
+    "zip": "01701",
+    "location_type": "store",
+    "donation_hours": null,
+    "notes": null
+   }
+  ],
+  "accepts": [
+   "Clean clothing, books, shoes, household items, handbags, jewelry, decor (per directory)"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://mapquest.com/us/massachusetts/sister-thrift-371331228"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Only directory listings read; org site did not load. One listing showed it as closed. Shelter is at 30 Pond St, Ashland MA 01721.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Second Chances Thrift Shop (benefits Greyhound Friends)",
+  "org_type": "nonprofit",
+  "mission": "Natick thrift shop whose proceeds support Greyhound Friends of Hopkinton, a greyhound and dog rescue.",
+  "website": "https://secondchancesthriftshop.com",
+  "donation_page_url": null,
+  "phone": "508-435-5969",
+  "email": null,
+  "locations": [
+   {
+    "name": "Second Chances",
+    "street_address": "6 West Central Street",
+    "city": "Natick",
+    "zip": "01760",
+    "location_type": "store",
+    "donation_hours": "Wed-Sat 10-5 (older article)",
+    "notes": null
+   }
+  ],
+  "accepts": [],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://patch.com/massachusetts/natick/thrift-shop-gives-treasures-and-greyhounds-a-second-chance"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Only old Patch article found; org site returned 404. Accepted items unknown.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Marlborough Community Cupboard",
+  "org_type": "nonprofit",
+  "mission": "Marlborough food pantry run by United Way of Tri-County.",
+  "website": "https://uwotc.org",
+  "donation_page_url": null,
+  "phone": "508-370-4902",
+  "email": null,
+  "locations": [
+   {
+    "name": "Marlborough Community Cupboard (Walker Building)",
+    "street_address": "255 Main Street",
+    "city": "Marlborough",
+    "zip": "01752",
+    "location_type": "pantry",
+    "donation_hours": "Mon, Wed, Fri 9-1 (older article)",
+    "notes": null
+   }
+  ],
+  "accepts": [
+   "Non-perishable food",
+   "Pet food",
+   "Clothing"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://patch.com/massachusetts/marlborough/marlborough-community-cupboard-0"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Only news articles read; org page 404. Hours may be outdated.",
+  "route": "donation"
+ }
+]

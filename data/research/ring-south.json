@@ -1,0 +1,872 @@
+[
+ {
+  "org_name": "Hingham SWAP Shop (Town of Hingham DPW)",
+  "org_type": "government",
+  "mission": "Volunteer-run reuse area at the Hingham Transfer Station where residents drop off and take usable household items.",
+  "website": "https://www.hingham-ma.gov/272/SWAP-Shop",
+  "donation_page_url": "https://www.hingham-ma.gov/272/SWAP-Shop",
+  "phone": "781-741-1430",
+  "email": null,
+  "locations": [
+   {
+    "name": "Hingham SWAP Shop",
+    "street_address": "25 Bare Cove Park Dr",
+    "city": "Hingham",
+    "zip": "02043",
+    "location_type": "swap_shed",
+    "donation_hours": "Thu-Sun 10am-2pm, weather permitting",
+    "notes": "Furniture not accepted after 12:00pm Sundays; 10-minute visit limit"
+   }
+  ],
+  "accepts": [
+   "Items in good, usable condition (volunteers may refuse any item)"
+  ],
+  "does_not_accept": [
+   "Car seats",
+   "Computers",
+   "Bulky or upholstered furniture",
+   "Helmets",
+   "Large appliances",
+   "Mattresses",
+   "Paint",
+   "Rugs",
+   "TVs",
+   "Hazardous products"
+  ],
+  "most_needed": [],
+  "condition_required": "gently_used",
+  "who_can_donate": "Hingham residents with a valid residential transfer station sticker",
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://www.hingham-ma.gov/272/SWAP-Shop"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "A posted alert on the page says the shop is closed Saturday and Sunday, which conflicts with the Thu-Sun hours; check with Public Works (781-741-1430) first.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Town of Hingham - Transfer Station textile bins",
+  "org_type": "government",
+  "mission": "Town transfer station hosts charity textile bins so residents can donate clothing and linens instead of trashing them.",
+  "website": "https://hingham-ma.gov/252/Clothing-Drop-Off",
+  "donation_page_url": "https://hingham-ma.gov/252/Clothing-Drop-Off",
+  "phone": "781-741-1430",
+  "email": null,
+  "locations": [
+   {
+    "name": "Hingham Transfer Station textile bins",
+    "street_address": "25 Bare Cove Park Dr",
+    "city": "Hingham",
+    "zip": "02043",
+    "location_type": "bin",
+    "donation_hours": "Transfer Station Thu-Sun 7am-4pm",
+    "notes": "Bins operated by Bay State Textiles, Goodwill, Red Cross and St. Vincent de Paul"
+   }
+  ],
+  "accepts": [
+   "Clothing and shoes in good condition",
+   "Linens in good condition (Donate/Recycle bin)",
+   "All donations must be bagged"
+  ],
+  "does_not_accept": [
+   "Taking items out of the bins (it is not a swap shop)"
+  ],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": "Hingham residents with a Transfer Station sticker",
+  "methods": [
+   "bin"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://hingham-ma.gov/252/Clothing-Drop-Off"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Page does not list other excluded items. Residents with valid Transfer Station sticker only.",
+  "route": "bin_or_textile_program"
+ },
+ {
+  "org_name": "Westwood Food Pantry",
+  "org_type": "nonprofit",
+  "mission": "Provides essential provisions to Westwood individuals and families who need temporary assistance.",
+  "website": "https://westwoodfoodpantry.org/",
+  "donation_page_url": "https://westwoodfoodpantry.org/",
+  "phone": "",
+  "email": null,
+  "locations": [
+   {
+    "name": "Westwood Council on Aging (pantry drop-off)",
+    "street_address": "60 Nahatan St",
+    "city": "Westwood",
+    "zip": "02090",
+    "location_type": "pantry",
+    "donation_hours": "Mon-Thu 8am-4pm; Fri 8am-1pm",
+    "notes": "Food collection bins also reported at Roche Bros, Town Hall, library and police station (2023 article, unconfirmed)"
+   }
+  ],
+  "accepts": [
+   "All non-perishable items"
+  ],
+  "does_not_accept": [
+   "Bulk items"
+  ],
+  "most_needed": [
+   "sugar, flour, cake/brownie/pancake mix, syrup, cereal",
+   "peanut butter, jelly, salad dressing, salsa, mayonnaise, pasta sauce, olive oil, vegetable oil",
+   "canned chicken, white tuna, sardines, carrots, soup (beef stew, clam chowder, vegetable), baked beans",
+   "boxed pasta, cookies, crackers, black tea",
+   "toothpaste, toothbrushes, paper towels, toilet paper, adult sanitary products (L/XL), shampoo, body wash, bar soap"
+  ],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://westwoodfoodpantry.org/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Bins at other sites come from a news article only. No phone on the page; contact page not read.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Town of Milton - Take One, Leave One shelves",
+  "org_type": "government",
+  "mission": "Community shelves around Milton where residents take what they need and leave shelf-stable food and toiletries.",
+  "website": "https://miltonma.gov/1151/Mass-in-Motion",
+  "donation_page_url": "https://miltonma.gov/1151/Mass-in-Motion",
+  "phone": "617-898-4886",
+  "email": null,
+  "locations": [
+   {
+    "name": "Milton Council on Aging",
+    "street_address": "10 Walnut St",
+    "city": "Milton",
+    "zip": "02186",
+    "location_type": "partner_drop_site",
+    "donation_hours": null,
+    "notes": "Front door shelf"
+   },
+   {
+    "name": "Milton Town Hall",
+    "street_address": "525 Canton Ave",
+    "city": "Milton",
+    "zip": "02186",
+    "location_type": "partner_drop_site",
+    "donation_hours": null,
+    "notes": "First-floor hallway; Health Dept also takes shelf-stable items for emergency food bags (per search summary, not on this page)"
+   },
+   {
+    "name": "Milton Public Library",
+    "street_address": "476 Canton Ave",
+    "city": "Milton",
+    "zip": "02186",
+    "location_type": "partner_drop_site",
+    "donation_hours": null,
+    "notes": "Foyer shelf"
+   },
+   {
+    "name": "Winter Valley Building 5",
+    "street_address": "600 Canton Ave",
+    "city": "Milton",
+    "zip": "02186",
+    "location_type": "partner_drop_site",
+    "donation_hours": null,
+    "notes": "Page says residents only; a separate town page reportedly says the vestibule donation box is open to the public"
+   }
+  ],
+  "accepts": [
+   "Shelf-stable canned and dry goods",
+   "Pasta",
+   "Peanut butter and items in plastic jars",
+   "Soap, shampoo, toothpaste",
+   "Incontinence and feminine hygiene products"
+  ],
+  "does_not_accept": [
+   "Expired food",
+   "Dented cans",
+   "Perishables or fresh food",
+   "Breakable items",
+   "Open packages"
+  ],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://miltonma.gov/1151/Mass-in-Motion"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Milton Community Food Pantry reportedly is not accepting food or household donations (financial gifts only) per a town SNAP page I could not open (404); unverified.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Town of Milton - Textile boxes and Red Cross box",
+  "org_type": "government",
+  "mission": "Town lists school-lot textile boxes and a monthly Red Cross box at the recycling center for clothing and linen donations.",
+  "website": "https://miltonma.gov/375/Textiles",
+  "donation_page_url": "https://miltonma.gov/375/Textiles",
+  "phone": null,
+  "email": null,
+  "locations": [
+   {
+    "name": "Milton Recycling Center (Red Cross box)",
+    "street_address": null,
+    "city": "Milton",
+    "zip": null,
+    "location_type": "bin",
+    "donation_hours": "1st Saturday of each month, 9am-12pm",
+    "notes": null
+   },
+   {
+    "name": "Milton school lots (Bay State Textiles boxes)",
+    "street_address": "Glover, Pierce, Collicot/Cunningham, Milton High, Milton Academy, Tucker",
+    "city": "Milton",
+    "zip": null,
+    "location_type": "bin",
+    "donation_hours": null,
+    "notes": "Street addresses not given on the page"
+   }
+  ],
+  "accepts": [
+   "Clothing and linens, usable or unwearable (Bay State boxes)",
+   "Gently used clothing, shoes, linens (Red Cross box)"
+  ],
+  "does_not_accept": [
+   "Page lists no exclusions; see Bay State Textiles site"
+  ],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "bin"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://miltonma.gov/375/Textiles"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Recycling center street address not on the page. Bay State proceeds go to Milton PTOs.",
+  "route": "bin_or_textile_program"
+ },
+ {
+  "org_name": "Dedham Food Pantry",
+  "org_type": "nonprofit",
+  "mission": "Volunteer-run pantry working to end hunger in Dedham with consistent access to healthy food without judgment.",
+  "website": "https://dedhamfoodpantry.org/",
+  "donation_page_url": "https://dedhamfoodpantry.org/",
+  "phone": "781-269-1541",
+  "email": "manager@dedhamfoodpantry.org",
+  "locations": [
+   {
+    "name": "Dedham Food Pantry",
+    "street_address": "600 Washington St",
+    "city": "Dedham",
+    "zip": "02026",
+    "location_type": "pantry",
+    "donation_hours": "Tue-Fri 10am-12pm; Sat 12pm-2pm",
+    "notes": "North end of Dedham Plaza, behind Planet Fitness"
+   }
+  ],
+  "accepts": [
+   "Food and personal care products (per town notice; own page lists no item details)"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://dedhamfoodpantry.org/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Own page gives address and drop-off hours only, no accepted/needed list. Other listings give Saturday morning hours and a different phone (781-320-9442); site hours used.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Medfield Food Cupboard",
+  "org_type": "nonprofit",
+  "mission": "Non-denominational nonprofit providing supplemental or emergency food and select household and personal care items to Medfield residents.",
+  "website": "https://www.medfieldfoodcupboard.com/",
+  "donation_page_url": "https://www.medfieldfoodcupboard.com/donate-food",
+  "phone": "508-359-4958",
+  "email": "info@medfieldfoodcupboard.com",
+  "locations": [
+   {
+    "name": "Medfield Food Cupboard",
+    "street_address": "93 West St, Suite A10",
+    "city": "Medfield",
+    "zip": "02052",
+    "location_type": "pantry",
+    "donation_hours": null,
+    "notes": "Food bins at Council on Aging, Shaw's, United Church of Christ and St. Edward's Church (Shaw's bin reportedly removed per Patch)"
+   }
+  ],
+  "accepts": [
+   "Shelf-stable, unopened, unexpired food"
+  ],
+  "does_not_accept": [
+   "Perishables",
+   "Opened packages",
+   "Expired food",
+   "Jumbo-sized items"
+  ],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off",
+   "bin"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://www.medfieldfoodcupboard.com/",
+   "https://www.medfieldfoodcupboard.com/donate-food"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Page lists Shaw's bin but older news says it was removed; no hours given. Monetary gifts by mail to PO Box 172, Medfield 02052.",
+  "route": "donation"
+ },
+ {
+  "org_name": "The Charity Guild (Brockton)",
+  "org_type": "nonprofit",
+  "mission": "Provides food, clothing and household goods to Brockton-area people in need; a thrift store funds its food pantry.",
+  "website": "https://www.thecharityguild.org/",
+  "donation_page_url": "https://www.thecharityguild.org/support/",
+  "phone": "508-583-5280",
+  "email": "donate@thecharityguild.org",
+  "locations": [
+   {
+    "name": "The Charity Guild",
+    "street_address": "501 Main St",
+    "city": "Brockton",
+    "zip": "02301",
+    "location_type": "pantry",
+    "donation_hours": "Food donations by arrangement; thrift store reportedly Mon-Sat 10am-3pm (directory only)",
+    "notes": "Pantry Tue/Thu 10am, Wed 1pm"
+   }
+  ],
+  "accepts": [
+   "Food donations (email for current needs list and a drop-off time)",
+   "Clothing and household goods via thrift store (per directory, not on the org's page)"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "appointment",
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://www.thecharityguild.org/",
+   "https://www.thecharityguild.org/support/"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Org's pages say to email donate@thecharityguild.org to schedule food donations; no goods-donation hours or accepted list found on its site, so thrift details are unconfirmed.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Marge Crispin Center",
+  "org_type": "nonprofit",
+  "mission": "Braintree nonprofit running a food pantry and holiday charity drives for Braintree residents in need.",
+  "website": "https://margecrispincenter.org/",
+  "donation_page_url": "https://margecrispincenter.org/social-services",
+  "phone": "781-848-2124",
+  "email": "margecrispin@verizon.net",
+  "locations": [
+   {
+    "name": "Marge Crispin Center",
+    "street_address": "46 Lincoln St",
+    "city": "Braintree",
+    "zip": "02184",
+    "location_type": "pantry",
+    "donation_hours": "Pantry pick-up Tue and Thu 10am-1pm; donation drop-off hours not stated",
+    "notes": "Directories list 74 Pond St; org site says 46 Lincoln St"
+   }
+  ],
+  "accepts": [
+   "Food (details not on org page)",
+   "New toys for Braintree children at Christmas (Braintree Holiday/Friends)"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://www.margecrispincenter.org/",
+   "https://www.margecrispincenter.com/social-services/"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Org page gives no donation hours or accepted list; address differs from directories.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Weymouth Food Pantry",
+  "org_type": "nonprofit",
+  "mission": "Provides food to Weymouth-area residents in need.",
+  "website": "https://weymouthfoodpantry.org/",
+  "donation_page_url": "https://weymouthfoodpantry.org/donation-page",
+  "phone": "781-331-7682",
+  "email": "info@weymouthfoodpantry.org",
+  "locations": [
+   {
+    "name": "Weymouth Food Pantry Food Warehouse",
+    "street_address": "40 Reservoir Park Dr, Unit E",
+    "city": "Rockland",
+    "zip": "02370",
+    "location_type": "warehouse",
+    "donation_hours": "Larger donations Mon-Fri 9am-1pm; 20 bags or fewer 10-11am (days unclear)",
+    "notes": "Mailing address PO Box 890009, Weymouth 02189"
+   }
+  ],
+  "accepts": [
+   "Food (wish list is a downloadable file not read)"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://weymouthfoodpantry.org/",
+   "https://weymouthfoodpantry.org/locations-hours",
+   "https://weymouthfoodpantry.org/donation-page"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Own pages show only phone/mailing address; warehouse address and hours come from a search snippet of the pantry's document. Another directory says Tue-Fri 10am-1pm. Town (Weymouth) notice about Whipple Senior Center drop-off is from 2020.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Wellspring Multi-Service Centers (Hull and Weymouth thrift shops)",
+  "org_type": "nonprofit",
+  "mission": "Multi-service nonprofit with thrift shops selling donated household goods, clothing and furniture.",
+  "website": "https://www.wellspringcenters.org/",
+  "donation_page_url": null,
+  "phone": "781-925-3211",
+  "email": null,
+  "locations": [
+   {
+    "name": "Wellspring Hull",
+    "street_address": "814 Nantasket Ave",
+    "city": "Hull",
+    "zip": "02045",
+    "location_type": "store",
+    "donation_hours": null,
+    "notes": "Phone 781-925-3211 ext 114"
+   },
+   {
+    "name": "Wellspring Weymouth",
+    "street_address": "409 Washington St",
+    "city": "Weymouth",
+    "zip": "02188",
+    "location_type": "store",
+    "donation_hours": null,
+    "notes": "Another source gives 875 Washington St; phone 781-800-0246"
+   }
+  ],
+  "accepts": [
+   "Household and kitchen items",
+   "Clothing",
+   "Jewelry",
+   "Books",
+   "Furniture"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://hingham-ma.gov/290/Alternative-Recycling-Locations",
+   "https://www.wellspringcenters.org/"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Wellspring's own site only shows a 'Launching Soon' page. Items and addresses come from a town of Hingham page; hours unknown.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Norwood Swap Shop (Highland Cemetery)",
+  "org_type": "nonprofit",
+  "mission": "Volunteer-run swap shop where Norwood residents drop off and take working household items.",
+  "website": "https://norwoodrecord.com/article/norwood-swap-shop-experience-grows-highland-cemetery",
+  "donation_page_url": null,
+  "phone": "781-724-8883",
+  "email": null,
+  "locations": [
+   {
+    "name": "Norwood Swap Shop",
+    "street_address": "Highland Cemetery area",
+    "city": "Norwood",
+    "zip": null,
+    "location_type": "swap_shed",
+    "donation_hours": "Winter: first Saturday of the month 10am-1pm (Record, Jan 2026); older article: Sat 8am-12pm Sept-Dec",
+    "notes": "Rain can close it"
+   }
+  ],
+  "accepts": [
+   "Working items; large amounts are fine"
+  ],
+  "does_not_accept": [
+   "Broken items",
+   "Other restrictions listed at tinyurl.com/2s4jnd75 (not opened)"
+  ],
+  "most_needed": [],
+  "condition_required": "working",
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://norwoodrecord.com/article/norwood-swap-shop-experience-grows-highland-cemetery"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Only a news article read, no official page; street address missing; hours differ between articles.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Town of Walpole - Curbside textile and small household item collection",
+  "org_type": "government",
+  "mission": "Town program with Big Brothers Big Sisters Foundation and CMRK to collect bagged textiles and boxed small household items at the curb.",
+  "website": "https://www.walpole-ma.gov/",
+  "donation_page_url": null,
+  "phone": "508-660-7321",
+  "email": null,
+  "locations": [
+   {
+    "name": "Walpole curbside collection",
+    "street_address": null,
+    "city": "Walpole",
+    "zip": null,
+    "location_type": "bin",
+    "donation_hours": null,
+    "notes": "Health Department phone 508-660-7321"
+   }
+  ],
+  "accepts": [
+   "Bagged clothing and textiles",
+   "Boxed small household items (pots, pans, small decor)",
+   "Books, DVDs, small toys, musical instruments (per a town resource list)"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "curbside"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://www.walpole-ma.gov/node/85654"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Town page returned 404 when opened; details come from search snippets. Confirm program is still running.",
+  "route": "bin_or_textile_program"
+ },
+ {
+  "org_name": "Town of Sharon - Textile donation bins and free home pickup",
+  "org_type": "government",
+  "mission": "Sharon uses CMRK for textile bins at public schools and free home pickup, funding the schools' recycling program.",
+  "website": "https://www.sharonma.gov/",
+  "donation_page_url": null,
+  "phone": "781-784-1525",
+  "email": null,
+  "locations": [
+   {
+    "name": "Sharon public school lots",
+    "street_address": null,
+    "city": "Sharon",
+    "zip": null,
+    "location_type": "bin",
+    "donation_hours": null,
+    "notes": "Bins at all public schools; DPW contact curbsidecollection@townofsharon.org"
+   }
+  ],
+  "accepts": [
+   "Unsoiled textiles"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "bin",
+   "free_pickup"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://www.sharonschools.net/pages/9c7094dc-46e0-45af-8372-eba260b17e89"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "From search snippets of 2022-23 pages; not confirmed current.",
+  "route": "bin_or_textile_program"
+ },
+ {
+  "org_name": "Ilse Marks Food Pantry (Stoughton)",
+  "org_type": "nonprofit",
+  "mission": "Stoughton food pantry for Stoughton and Sharon residents.",
+  "website": null,
+  "donation_page_url": null,
+  "phone": "781-341-1994",
+  "email": null,
+  "locations": [
+   {
+    "name": "Ilse Marks Food Pantry",
+    "street_address": "116 Seaver St",
+    "city": "Stoughton",
+    "zip": "02072",
+    "location_type": "pantry",
+    "donation_hours": "Tue 8:30-10:30am (pantry hours)",
+    "notes": null
+   }
+  ],
+  "accepts": [
+   "Non-perishable food",
+   "Monetary gifts"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://foodpantries.org/li/ma_02072_-marks-food-pantry"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Directory listings only; one shows it closed; no org site found.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Canton Area Helpline",
+  "org_type": "nonprofit",
+  "mission": "Nonprofit helping Canton residents with food and other needs.",
+  "website": "https://cantonmahelpline.org",
+  "donation_page_url": null,
+  "phone": "781-821-8062",
+  "email": null,
+  "locations": [
+   {
+    "name": "Canton Area Helpline",
+    "street_address": "960 Washington St",
+    "city": "Canton",
+    "zip": "02021",
+    "location_type": "pantry",
+    "donation_hours": null,
+    "notes": null
+   }
+  ],
+  "accepts": [
+   "Non-perishable food",
+   "Monetary gifts"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://foodpantries.org/li/canton_area_helpline_02021"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Org site returned 403/404; directory listing only. Phone differs across sources (781-828-6666 elsewhere).",
+  "route": "donation"
+ },
+ {
+  "org_name": "Friendly Food Pantry of Randolph",
+  "org_type": "nonprofit",
+  "mission": "Randolph food pantry serving Randolph residents.",
+  "website": null,
+  "donation_page_url": null,
+  "phone": "339-987-5577",
+  "email": null,
+  "locations": [
+   {
+    "name": "Friendly Food Pantry",
+    "street_address": "1 Turner Ln",
+    "city": "Randolph",
+    "zip": "02368",
+    "location_type": "pantry",
+    "donation_hours": "Hours conflict: Tue 12-2pm and 6-7:30pm, or Mon 12:30-2:30 and 6-7:30pm",
+    "notes": null
+   }
+  ],
+  "accepts": [
+   "Food (details unconfirmed)"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://foodpantries.org/li/friendly_food_pantry_of_randolph_02368"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Directory and school-district listings only; Town of Randolph food guide PDF could not be read.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Holbrook Ecumenical Food Pantry",
+  "org_type": "faith_based",
+  "mission": "Food pantry serving Holbrook and Avon residents.",
+  "website": null,
+  "donation_page_url": null,
+  "phone": "781-767-4656",
+  "email": null,
+  "locations": [
+   {
+    "name": "Holbrook Ecumenical Food Pantry",
+    "street_address": "322 S Franklin St",
+    "city": "Holbrook",
+    "zip": "02343",
+    "location_type": "pantry",
+    "donation_hours": "2nd Saturday monthly 10-11:30am (pantry hours)",
+    "notes": null
+   }
+  ],
+  "accepts": [
+   "Non-expired food"
+  ],
+  "does_not_accept": [
+   "Expired items"
+  ],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://www.foodpantries.org/li/holbrook-ecumenical-food-pantry=02343"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Directory listing only.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Avon Baptist Church Food Pantry",
+  "org_type": "faith_based",
+  "mission": "Church-run food pantry in Avon.",
+  "website": null,
+  "donation_page_url": null,
+  "phone": "508-583-8076",
+  "email": null,
+  "locations": [
+   {
+    "name": "Avon Baptist Church",
+    "street_address": "119 N Main St",
+    "city": "Avon",
+    "zip": "02322",
+    "location_type": "faith_site",
+    "donation_hours": "Mon-Thu 8am-12pm (listed)",
+    "notes": null
+   }
+  ],
+  "accepts": [
+   "Food (details unconfirmed)"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://foodpantries.org/li/ma_02322_avon-baptist-church"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Directory listing only; phone differs (508-857-0452 elsewhere).",
+  "route": "donation"
+ },
+ {
+  "org_name": "Cohasset Food Pantry",
+  "org_type": "nonprofit",
+  "mission": "Free groceries for Cohasset-area residents.",
+  "website": null,
+  "donation_page_url": null,
+  "phone": "781-383-0219",
+  "email": null,
+  "locations": [
+   {
+    "name": "Cohasset Food Pantry",
+    "street_address": "129 S Main St",
+    "city": "Cohasset",
+    "zip": "02025",
+    "location_type": "pantry",
+    "donation_hours": "Tue 8:30-10:30am (pantry hours)",
+    "notes": null
+   }
+  ],
+  "accepts": [
+   "Food (details unconfirmed)"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": null,
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://www.foodhelpline.org/locations/cohasset"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Directory listing only; donation policy unknown.",
+  "route": "donation"
+ }
+]

@@ -10,71 +10,63 @@ Last updated: 2026-12-22
 
 ## 1. Research: Boston metro donation landscape
 
-Organizations are grouped by what they take. Details come from public sources of varying age. **Treat every row as unverified until someone has called or checked the org's own site.** The structured version is in [data/boston-seed.csv](data/boston-seed.csv).
+The first pass of this section was a list of about 35 organizations from guides of varying age. It has been replaced by research done on 2026-12-22, in which every organization's own website was read for what it takes, what it refuses, where and when, and how to reach it.
 
-### Clothing (adult)
-| Org | Where | Notes |
+**Where the research lives**
+
+| File | What it holds |
+|---|---|
+| [data/research/](data/research/) | The raw research files: adult clothing, kids and baby, books, food, furniture and household, technology, specialty items, urgent gaps, long-tail items, and drop boxes and bins; plus the ring 10–30 miles out (`bins-ring` from the bin operators' own locators, and `ring-west`, `ring-northwest`, `ring-northshore`, `ring-south`, `ring-chains`). |
+| [data/organizations.json](data/organizations.json) | All 406 organizations merged into one record each, with mission, contact details, accepted and refused items, locations, fees, pickup rules, status, sources and the date checked. |
+| [data/org-categories.json](data/org-categories.json) | Which item categories each organization belongs under, decided by reading its list rather than matching keywords. Edit this file to correct a listing. |
+| [data/item-routing.json](data/item-routing.json) | For 131 hard-to-place items (old TVs, paint, trophies, car seats), where each one can go, including recycling when nobody takes it as a donation. |
+| [web/src/data/locations.json](web/src/data/locations.json), [web/src/data/orgs.json](web/src/data/orgs.json) | What the site shows. Written by the import script; do not edit by hand. |
+
+**What is on the site:** 1,679 places from 195 organizations. 1,522 are pinned at their street address, 108 at their ZIP code, and 49 are regional or mail-in. By distance from downtown: 576 under 10 miles, 555 at 10–20, 492 at 20–30, and 7 just past 30.
+
+**The ring 10–30 miles out (added 2026-12-22).** Most of what is out there now is clothing and textile bins: about 950 of them, taken from the operators' own locators (Planet Aid, Bay State Textiles, Red Cross, Helpsy, Cradles to Crayons, Epilepsy Foundation). Staffed places are thin: 89 in the ring, against 168 inside 10 miles. Town-by-town research put 34 new organizations on the site (food pantries, town swap shops and textile programs, a few thrift shops) and 18 new chain branches (10 Goodwill, 7 Savers, the Salvation Army store in Lynn). Another 43 ring organizations were found but could not be confirmed on their own sites and are left off, among them Daniel's Table and Natick Service Council (Framingham/Natick), Charity Guild (Brockton), Weymouth Food Pantry, Open Pantry of Lowell, Woburn Council of Social Concern, Andover Thrift Shop and Bethany Thrift Shop (Quincy). Towns with no confirmed staffed place yet: Saugus, Peabody (thrift), Revere, Winthrop, Wakefield, Lynnfield, Topsfield, Weston, Wayland, Hudson, Marlborough (besides Savers), Concord (besides Goodwill), Lowell (besides St. Vincent de Paul), Billerica, Wilmington (besides Savers), Braintree, Weymouth, Randolph, Holbrook, Avon, Stoughton, Canton, Sharon, Norwood (besides Savers), Walpole, Hull and Cohasset.
+
+**What was left off the site, and why**
+
+| Group | Count | Reason |
 |---|---|---|
-| St. Francis House | 39 Boylston St, Boston | Takes regular and professional clothing. Drop-off reported Mon/Wed/Thu, 8am–2pm. Pickup available for large donations. Won't take kids' clothes, costumes, or used socks/underwear. 617-542-4211 |
-| Rosie's Place | 889 Harrison Ave, Boston | Schedule drop-off ahead. Serves women. |
-| Haley House | 23 Dartmouth St, Boston | Call ahead. |
-| Pine Street Inn | Boston | **New** adult clothing and shoes only. Sends used professional clothing to St. Francis House. volunteer@pinestreetinn.org / 617-892-9184 |
-| Dress for Success Boston | 989 Commonwealth Ave | Interview-quality suits and dresses only. |
-| Second Chances | Bins in Arlington, Boston, Cambridge, Somerville, Medford | Adult and kids' clothing, shoes, outerwear, bags, athletic wear. |
-| Goodwill (Morgan Memorial) | Several stores incl. 965 Comm Ave and South Boston | Broad intake. Proceeds fund job training. |
-| Salvation Army | Statewide thrift stores | Clothing, books, furniture, stuffed animals. |
-| City of Boston textile bins | Citywide | **Accepts worn, torn, and stained textiles** (wet/soiled items excluded). This is the "nobody else will take it" option. Some sites have closed, so check boston.gov. |
+| Not confirmed | 43 | The organization's own site could not be read (blocked, down, or Instagram-only), so details come from other sources. Includes the community fridges in Cambridge, Somerville, Brookline and Dorchester, Daily Table, Got Books, Better World Books boxes and the Brookline and Medford textile pages. A person needs to open these. |
+| Not taking donations now | 41 | Closed, paused, or unclear on the day checked. Includes Dress for Success Boston (intake reopens Jan 12-14), Room to Grow (registry only), The Greater Boston Food Bank (no walk-in food), Boomerangs under Fenway Health (closed June 2024) and Cambridge Public Library. |
+| Off-season drives | 5 | Toys for Tots, Christmas in the City, the Home for Little Wanderers gift drive, Belle of the Ball and the Belmont ski sale. They return when next season's dates are posted. |
+| Not a donation | 54 | City recycling and disposal programs, business-only takers (Food For Free, The Furniture Trust), neighbor-to-neighbor exchanges (Buy Nothing, Freecycle), shops that buy items and paid mail-in recycling bags. These belong in a future "nobody takes it? here is what to do" section. |
+| No category yet | 17 | Vehicles, hair, coins, stamps and trophies. See Phases 3 and 4 in the roadmap below. |
 
-### Kids and baby
-| Org | Where | Notes |
-|---|---|---|
-| Cradles to Crayons | Drop-off sites plus Giving Factory warehouse | Ages 0–12, new or like-new only. No stuffed animals, ride-on toys, or play structures. Mail-in option for clothing. |
-| Room to Grow | Boston, appointment only | Baby/toddler items in like-new condition. Car seats, bottles, diapers, and stuffed animals must be new. Donate-by-mail bags available. |
-| Catie's Closet | Dracut distribution center | Clothing, shoes, toiletries, school supplies for students. Mainly runs drives (outside the core metro). |
-| Coats for Kids & Families (Anton's Cleaners) | 150+ sites: Anton's, Jordan's, Rockland Trust | **Seasonal: Oct 9, 2026 – Jan 9, 2027.** Gently used coats in all sizes. No rips, broken zippers, vests, or spring coats. |
+**Corrections to the first pass.** These are the facts most likely to be repeated wrongly from older guides:
 
-### Books
-| Org | Where | Notes |
-|---|---|---|
-| More Than Words | 242 E Berkeley St, Boston (also Waltham) | Youth-run bookstore. Most genres. No encyclopedias, magazines, or textbooks over ~10 years old. Mail-in accepted. |
-| Big Brother Big Sister Foundation | Free home pickup across Greater Boston | Books and textbooks (no magazines or catalogs). Also clothing. |
-| Prison Book Program | Quincy | **Paperbacks only**, good condition. Mail via Media Mail or drop off during volunteer sessions. |
-| Friends of the Library groups | Per-town (e.g., Medford) | Each library has its own rules. Worth a per-town entry. |
+- **Rosie's Place** takes no clothing and no food from the public. It takes new socks, underwear and sports bras only.
+- **The Greater Boston Food Bank** does not take walk-in food. Food goes to a partner pantry.
+- **Food For Free** moved to 59 Inner Belt Rd, Somerville, and takes food from businesses only. **Lovin' Spoonfuls** is now Spoonfuls, in Newton, also business-only. **Daily Table** has closed.
+- **Cradles to Crayons** is at 281 Newtonville Ave, Newton, and takes no toys and no baby gear.
+- **Catie's Closet** is at 28 Loon Hill Rd, Dracut, with a bin at 63 Sprague St, Hyde Park.
+- **Coats for Kids & Families** runs October 5, 2026 to January 9, 2027.
+- **Habitat ReStore** pickup is a paid service through ReSupply. Drop-off is free.
+- **St. Vincent de Paul** has no store in the inner metro.
+- **Epilepsy Foundation New England** pickup takes no furniture.
+- **New Life Furniture Bank** is in Walpole and takes drop-offs on Saturdays only.
+- **Boomerangs** as run by Fenway Health closed in June 2024. More Than Words now uses the name, with stores in Boston, Waltham (56 Felton St) and Cambridge (563 Massachusetts Ave, by appointment), and takes clothing and housewares as well as books.
+- **Second Chances** removed its Danehy Park bins on October 26, 2026, so it has no public bin in Cambridge.
+- **Big Brother Big Sister Foundation**: 184 High St is a mailing address, not a drop-off. It collects by home pickup.
+- **City of Boston textile bins** are now run by CMRK, and the city page asks people to avoid soiled, badly stained or ripped items. For torn or stained fabric, the bins run by Bay State Textiles and Helpsy still take anything clean and dry.
+- **Bikes Not Bombs** is at 284 Amory St, suggests $20 to $40 with each bike, and is closed December 23 to January 8.
+- **Good Sports** (Braintree) takes new gear from manufacturers only. **CommonWheels** has no bike donation program.
+- **Prison Book Program** is at 1306 Hancock St, Quincy.
+- **Public libraries** mostly restrict or refuse book donations; the Friends groups are the route, each with its own rules.
 
-### Food
-| Org | Where | Notes |
-|---|---|---|
-| Greater Boston Food Bank | Hub for 600+ partner agencies | Best route is food drives, or giving directly to a partner pantry. Their Partner Agency Locator is the key data source. |
-| Project SOUP | 165 Broadway, Somerville | Food pantry. |
-| Food For Free | Cambridge | Food rescue and distribution. |
-| East End House | 105 Spring St, Cambridge | Pantry. |
-| Community fridges | Cambridge: 45 Mt Auburn St (Harvard Sq), 5 Callender St, 157 Windsor St. Somerville: 35 Prospect St, 36 Sewall St | Prefer produce, eggs, bread, beans over cooked meals. Locations are from 2021 and need re-checking. |
-| Lovin' Spoonfuls | Statewide | **Business donors only** (grocers, farms, restaurants). Useful as a separate "for businesses" listing. |
+**Still open**
 
-### Furniture and household goods
-| Org | Where | Notes |
-|---|---|---|
-| Habitat for Humanity ReStore | 1580 VFW Pkwy, West Roxbury | Furniture, appliances, building materials, household goods. Free pickup for large items. |
-| St. Vincent de Paul | Statewide | Furniture pickup. 800-675-2882 |
-| New Life Furniture Bank of MA | Metro area | Basic furniture for families leaving homelessness. |
-| Household Goods Recycling Ministry | 530 Main St, Acton | Furniture and housewares, usable as-is. ~20 mi out. |
-| Thrift Shop of Boston | Roslindale | Clothing, small appliances, electronics, furniture, linens, instruments, sporting goods. |
-| ReSupply | Boston | **For-profit paid pickup** that routes items to charities. Label it clearly as a service, not a charity. |
-
-### Building materials, bikes, medical, hygiene
-| Org | Where | Notes |
-|---|---|---|
-| Boston Building Resources | 100 Terrace St, Roxbury | New or gently used building materials. Tax-deductible. 617-442-2262 |
-| Bikes Not Bombs | Jamaica Plain, plus drives around the region | Bicycles. Suggested $20 donation per bike. |
-| MRC REquipment | Statewide | Durable medical equipment (wheelchairs, etc.). |
-| Dignity Matters | Westborough | Menstrual products and underwear. Prefers cash gifts. |
-
-### Gaps to fill in Phase 0
-- **Electronics and computers:** no confirmed nonprofit yet. Check Tech Goes Home, ReBoot-style programs, and Best Buy/Staples recycling.
-- **Toiletries and general hygiene:** shelters (Pine Street, Rosie's Place) probably take new toiletries. Confirm.
-- **Shoes, eyeglasses, sports equipment, instruments, pet supplies, mattresses:** not researched yet.
-- **Friends of the Library rules** for each metro town.
-- **Big Brother Big Sister** bin locations.
+- **Items with no confirmed taker in the metro:** scrubs, steel-toe boots, chef coats and school uniforms (general clothing takers only), maternity items, theater costumes, acoustic pianos, used car seats, seeds and soil. Used strollers, cribs and other baby gear have one confirmed taker (Community Giving Tree).
+- **Jewish religious books** go to the JCAM genizah program ($36 a box, by appointment). No confirmed route yet for other faiths' texts.
+- **Nobody asks for rideshare gift cards.** Grocery, pharmacy and general-store cards are the ones organizations list.
+- **Community fridges** post their status on Instagram, which could not be read. Only the Watertown and Newton fridges are confirmed.
+- **Food pantries:** about a dozen pantries on the GBFB locator were not reached.
+- **Bins:** More Than Words container addresses, Goodwill and Salvation Army bins at town drop-offs, and the smaller state-listed collectors (Apparel Impact, Hartsprings and others) are not captured. Helpsy, Planet Aid, Red Cross, Epilepsy Foundation, Cradles to Crayons and Bay State Textiles all publish locator data that could be imported on a schedule; the endpoints are noted in [data/research/bins.json](data/research/bins.json).
+- **Hours** are stored as each organization wrote them. They are not yet turned into opening times, so "open now" does not work for these listings.
+- **"Needed most right now" lists** come from each site on the day it was read and will go stale first.
 
 ### Existing directories (competitors and data sources)
 - **[City of Boston Zero Waste Directory](https://www.boston.gov/departments/public-works/bostons-zero-waste-directory)** (formerly the Circular Economy Directory PDF). This is the closest competitor and our best seed source. It is Boston-only, organized by org rather than by item, and has no hours, live status, or "won't accept" rules.
@@ -126,7 +118,13 @@ The full list of everything the site should eventually cover, with a status for 
 | Religious books | Need separate handling: some must be retired respectfully, not resold or recycled. |
 | Gift cards | The one money item worth having in v1: a fallback when an org can't take goods. |
 
-These "why now" reasons are working assumptions. The research under way will confirm which organizations actually flag each item as most needed.
+These "why now" reasons were checked against the research. Two changed: no organization asks for rideshare gift cards, and no workwear-specific taker was found, so scrubs and boots go to general clothing takers.
+
+**Switched off on the site until a place is listed** (as of 2026-12-22)
+
+The category pages only make an item clickable when at least one place on the site takes it. With the research imported, 346 of the 348 items in live groups are clickable. The two that are not are **seeds** and **soil**. Each item switches on by itself once a place that takes it is added. To see the current list, run `scripts/category-coverage.ts` from `web/`.
+
+A search now matches a place only if the place names that item, or takes its whole category. "Couch" finds the 9 organizations that take furniture in general, not every place that takes a desk. Items with only one or two takers (hearing aids, bandages, lawn mowers, most baby gear, religious books) are the thinnest parts of the data.
 
 **Future possibilities** (all listed in the taxonomy file):
 
@@ -206,12 +204,12 @@ You already have Supabase and Vercel connected here, so setup is quick.
 
 The data matters more than the code. Listings go stale quickly; most of the guides found during research were 2–5 years old.
 
-1. **Seed** (Phase 0): hand-enter about 60–100 Boston metro locations from:
-   - [data/boston-seed.csv](data/boston-seed.csv) (this research)
-   - City of Boston Zero Waste Directory
-   - GBFB Partner Agency Locator (food pantries)
-   - Somerville Food Security Coalition list and Cambridge resource lists
-2. **Verify:** call or check the website for every listing before launch. Record a `verifications` row with the source URL.
+1. **Research** (done 2026-12-22): ten research passes over each organization's own website, saved in [data/research/](data/research/). The first hand-made list, [data/boston-seed.csv](data/boston-seed.csv), is superseded and kept only for reference.
+2. **Build the site data.** Run these from the project root whenever research files change:
+   - `python3 data/scripts/merge_research.py` merges the research into `data/organizations.json`.
+   - `python3 data/scripts/geocode.py` looks up street addresses with the US Census geocoder (cached in `data/geocode-cache.json`).
+   - From `web/`: `JITI_ALIAS='{"@":"'$PWD'/src"}' node_modules/.bin/jiti scripts/import-research.ts` writes the two files the site reads. It lists only organizations that were confirmed on their own site and are taking donations, and prints what it left off and why.
+   - A new organization also needs an entry in `data/org-categories.json`. The import warns about any that are missing.
 3. **Keep fresh:**
    - Re-verify each listing every 90 days. Run a nightly job to flag stale listings and show "last verified X months ago" in the UI.
    - Run a weekly check of each org's donation page (Firecrawl or similar) that flags changes for human review. **Never auto-publish scraped changes.**
@@ -264,7 +262,9 @@ The data matters more than the code. Listings go stale quickly; most of the guid
 ---
 
 ## 8. Next steps
-1. Fill the research gaps (electronics, toiletries, shoes, library Friends groups).
-2. Finalize the category tree and aliases.
-3. Scaffold the Next.js + Supabase project and the schema migration.
-4. Import the seed CSV and build the search page.
+1. Have a person open the 86 unconfirmed organizations: the 43 inner-metro ones (community fridges, Brookline and Medford textile pages) and the 43 in the ring (see the list above). Many keep their donation lists in images or PDFs that automated reading could not get.
+1. Fill the ring towns with no confirmed staffed place (listed in section 1), starting with Brockton, Lowell, Framingham, Quincy and Weymouth, the biggest.
+2. Turn written hours into opening times so "open now" works.
+3. Add the "nobody takes it" section from the recycling and exchange records already collected.
+4. Import the bin operators' own locator feeds on a schedule instead of by hand.
+5. Move the data into Supabase and set up the 90-day re-check.

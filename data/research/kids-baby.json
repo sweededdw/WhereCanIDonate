@@ -1,0 +1,2539 @@
+[
+  {
+    "org_name": "Cradles to Crayons Massachusetts (Boston)",
+    "org_type": "nonprofit",
+    "mission": "Provides children from birth through age 12 who are living in homeless or low-income situations with clothing, shoes, school supplies and hygiene essentials, packaged at its Giving Factory warehouse and distributed free through service partners across Massachusetts.",
+    "website": "https://www.cradlestocrayons.org/boston/",
+    "donation_page_url": "https://www.cradlestocrayons.org/boston/take-action/donate-goods/",
+    "phone": "617-779-4700",
+    "email": null,
+    "locations": [
+      {
+        "name": "The Giving Factory (Cradles to Crayons Massachusetts warehouse)",
+        "street_address": "281 Newtonville Avenue",
+        "city": "Newton",
+        "zip": "02460",
+        "location_type": "warehouse",
+        "donation_hours": null,
+        "notes": "Self-serve: place bagged/boxed items in the unlocked PACKRAT storage containers / outdoor bin in the front parking lot. No hours are posted for the containers on the drop-off page. Also the mailing address for mailed donations."
+      },
+      {
+        "name": "Arlington Heights Nursery School",
+        "street_address": "10 Acton St",
+        "city": "Arlington",
+        "zip": "02476",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Outdoor purple mailbox-style bin. Purple mailbox-style donation bin located in parking lot. Accepts donations of clothing, and shoes. Please securely bag/box your donations before placing in the bin and do not leave any donations outside the bin."
+      },
+      {
+        "name": "Babson College",
+        "street_address": "231 Forest Street",
+        "city": "Wellesley",
+        "zip": "02481",
+        "location_type": "bin",
+        "donation_hours": "Accessible 24/7",
+        "notes": "Outdoor purple mailbox-style bin. Mailbox-style unit with purple Cradles to Crayons banner located in Lower Hollister parking lot. Accepts all donations listed in our donation guidelines . Please securely bag/box your donations before placing in the unit and do not leave any donations outside the unit. Directions: Enter through the Babson Campus Main Entrance, take your second left onto Map Hill D"
+      },
+      {
+        "name": "Brookline Teen Center",
+        "street_address": "40 Aspinwall Ave",
+        "city": "Brookline",
+        "zip": "02446",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Outdoor purple mailbox-style bin. Purple mailbox-style donation bin located in parking lot. Please securely bag/box your donations before placing in the bin and do not leave any donations outside the bin."
+      },
+      {
+        "name": "Cambridge School of Weston",
+        "street_address": "45 Georgian Road",
+        "city": "Weston",
+        "zip": "02493",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Outdoor purple mailbox-style bin. Purple mailbox-style donation bin located in parking lot . Please securely bag/box your donations before placing in the bin and do not leave any donations outside the bin"
+      },
+      {
+        "name": "Chapel Hill Chauncy Hall School",
+        "street_address": "375 Lexington Street",
+        "city": "Waltham",
+        "zip": "02452",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Outdoor purple mailbox-style bin. Purple mailbox-style donation bin located in parking lot. The bin is on the right after the Lexington Street entrance . Please securely bag/box your donations before placing in the bin and do not leave any donations outside the bin."
+      },
+      {
+        "name": "FOCUS Real Estate - Jamacia Plain",
+        "street_address": "34 South Street",
+        "city": "Jamaica Plain",
+        "zip": "02130",
+        "location_type": "bin",
+        "donation_hours": "Store business hours (indoor bin)",
+        "notes": "Indoor bin. Indoor donation bin collecting clothing and shoes ONLY. The bin is only accessible during the store's business hours. Please verify business hours before dropping off your donations."
+      },
+      {
+        "name": "Lexington Montessori",
+        "street_address": "130 Pleasant Street",
+        "city": "Lexington",
+        "zip": "02421",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Outdoor purple mailbox-style bin. Purple mailbox-style donation bin located in parking lot. Accepts clothing, shoes and books ONLY. Please securely bag/box your donations before placing in the bin and do not leave any donations outside the bin. Please AVOID dropping off during their pick up/drop off times: Monday - Friday: 8:45 AM - 9:30 AM/2:30 PM - 3:30 PM"
+      },
+      {
+        "name": "Lincoln Elementary School",
+        "street_address": "161 Mystic Valley Parkway",
+        "city": "Winchester",
+        "zip": "01890",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Outdoor purple mailbox-style bin. Purple mailbox-style donation bin located on main street side of the building. Accepts clothing, shoes and books ONLY. Please securely bag/box your donations before placing in the bin and do not leave any donations outside the bin."
+      },
+      {
+        "name": "Little Hands Big Hearts Preschool",
+        "street_address": "60 Forest Park Road",
+        "city": "Woburn",
+        "zip": "01801",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Outdoor purple mailbox-style bin. Purple mailbox-style bin located in the school parking lot. Please do not leave any donations outside of the bin."
+      },
+      {
+        "name": "Old Navy - Arsenal Yards",
+        "street_address": "110 Arsenal Yards Boulevard",
+        "city": "Watertown",
+        "zip": "02472",
+        "location_type": "bin",
+        "donation_hours": "Store business hours (indoor bin)",
+        "notes": "Indoor bin. Indoor donation bin collecting clothing and shoes ONLY. Please verify stores current hours before dropping off your donations."
+      },
+      {
+        "name": "Old Navy - Dedham",
+        "street_address": "300 Providence Highway",
+        "city": "Dedham",
+        "zip": "02026",
+        "location_type": "bin",
+        "donation_hours": "Store business hours (indoor bin)",
+        "notes": "Indoor bin. Indoor donation bin collecting clothing and shoes ONLY. Please verify stores current hours before dropping off your donations."
+      },
+      {
+        "name": "Old Navy - Downtown Crossing",
+        "street_address": "430 Washington Street",
+        "city": "Boston",
+        "zip": "02111",
+        "location_type": "bin",
+        "donation_hours": "Store business hours (indoor bin)",
+        "notes": "Indoor bin. Indoor donation bin collecting clothing and shoes ONLY. Please verify stores current hours before dropping off your donations."
+      },
+      {
+        "name": "Old Navy - Everett",
+        "street_address": "9 Mystic View Road",
+        "city": "Everett",
+        "zip": "02149",
+        "location_type": "bin",
+        "donation_hours": "Store business hours (indoor bin)",
+        "notes": "Indoor bin. Indoor donation bin collecting clothing and shoes ONLY. Please verify stores current hours before dropping off your donations."
+      },
+      {
+        "name": "Old Navy - South Bay",
+        "street_address": "8 Allstate Road",
+        "city": "Boston",
+        "zip": "02125",
+        "location_type": "bin",
+        "donation_hours": "Store business hours (indoor bin)",
+        "notes": "Indoor bin. Indoor donation bin collecting clothing and shoes ONLY. Please verify stores current hours before dropping off your donations."
+      },
+      {
+        "name": "Old Navy - South Shore Plaza Mall",
+        "street_address": "250 Granite Street",
+        "city": "Braintree",
+        "zip": "02184",
+        "location_type": "bin",
+        "donation_hours": "Store business hours (indoor bin)",
+        "notes": "Indoor bin. Indoor donation bin collecting clothing and shoes ONLY. Old Navy is located on the 2nd floor of the mall. Please verify stores current hours before dropping off your donations."
+      },
+      {
+        "name": "St. Brigid Parish",
+        "street_address": "2001 Massachusetts Avenue",
+        "city": "Lexington",
+        "zip": "02421",
+        "location_type": "bin",
+        "donation_hours": "24/7",
+        "notes": "Outdoor purple mailbox-style bin. Two purple mailbox-style donation bins located in rear parking lot. Accepts clothing, shoes and books ONLY. Please securely bag/box your donations before placing in the bin and do not leave any donations outside the bin."
+      },
+      {
+        "name": "Temple Shalom",
+        "street_address": "475 Winthrop Street",
+        "city": "Medford",
+        "zip": "02155",
+        "location_type": "bin",
+        "donation_hours": "Accessible for drop-offs 24/7",
+        "notes": "Outdoor purple mailbox-style bin. Purple-mailbox style bin located in rear parking lot. Accepts all donations listed in our donation guidelines . Please securely bag/box your donations before placing in the unit and do not leave any donations outside the unit."
+      },
+      {
+        "name": "Thacher Montessori",
+        "street_address": "1425 Blue Hill Ave",
+        "city": "Milton",
+        "zip": "02186",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Outdoor purple mailbox-style bin. "
+      },
+      {
+        "name": "The Goddard School of Watertown",
+        "street_address": "26 Chestnut Street",
+        "city": "Watertown",
+        "zip": "02472",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Outdoor purple mailbox-style bin. Purple mailbox-style donation bin located in parking lot. Please securely bag/box your donations before placing in the bin and do not leave any donations outside the bin."
+      },
+      {
+        "name": "Walker Therapeutic & Educational Programs Roxbury – Girls Empowerment Zone.",
+        "street_address": "2990 Washington Street",
+        "city": "Roxbury",
+        "zip": "02119",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Outdoor purple mailbox-style bin. Purple mailbox-style donation bin located in the parking lot off Westminster Ave. Do not leave donations outside of the bin."
+      }
+    ],
+    "accepts": [
+      "Children's clothing, all sizes (tops, bottoms, outerwear, accessories) - new or like-new",
+      "Winter coats",
+      "Shoes, sneakers, boots, sandals (toddler size 5 through adult size 10; rubber-band pairs together)",
+      "NEW socks, underwear and pajamas",
+      "NEW school supplies and arts & crafts supplies (markers, pencils, crayons, notebooks, folders, activity/coloring books)",
+      "NEW unopened diapers, training pants (2T-5T), baby wipes, baby wash, baby nail clippers",
+      "NEW hygiene items (soap, shampoo, toothpaste, toothbrushes, deodorant)",
+      "Some bins also take children's books (labelled \"clothing, shoes and books ONLY\") - check the individual bin listing"
+    ],
+    "does_not_accept": [
+      "Toys of any kind (including stuffed animals, play structures, violent toys/games)",
+      "Baby gear of any kind (strollers, car seats, etc.)",
+      "Cribs of any kind",
+      "Bathing suits or costumes",
+      "Bedding",
+      "Bicycles or ride-on toys",
+      "Books and clothing with family-related messaging (\"I Love Mommy\")",
+      "Religious or holiday-related books",
+      "Clothes hangers",
+      "DVDs/CDs/VHS/computer games",
+      "Electronics",
+      "Furniture and household goods",
+      "Knitted hats, mittens or gloves",
+      "Sports equipment (rackets, mitts, hockey sticks, bats, helmets, skates, pads)",
+      "Used arts and crafts / school supplies",
+      "Used hygiene products, baby food, breast pumps and supplies, bottles",
+      "Used underwear or socks",
+      "Whitening toothpaste"
+    ],
+    "condition_required": "like_new",
+    "methods": [
+      "drop_off",
+      "bin",
+      "mail",
+      "wishlist_purchase",
+      "drive"
+    ],
+    "seasonal_or_urgent_needs": "Most needed (as listed on site 2026-12-22): infant and toddler sized clothing, T-shirts in all sizes, socks, winter coats, sneakers. Amazon wish list updates monthly.",
+    "status": "active",
+    "source_urls": [
+      "https://www.cradlestocrayons.org/boston/take-action/donate-goods/",
+      "https://www.cradlestocrayons.org/boston/take-action/donate-goods/items-we-accept/",
+      "https://www.cradlestocrayons.org/boston/take-action/donate-goods/find-local-drop-off/",
+      "https://www.cradlestocrayons.org/boston/wp-content/plugins/superstorefinder-wp/ssf-wp-xml.php",
+      "https://cradlestocrayons.cdn.neptuneweb.com/boston/wp-content/uploads/sites/5/2025/05/BOS-Donation-Guidelines-05.2025.pdf",
+      "https://www.cradlestocrayons.org/contact-us/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "MAJOR CHANGES vs. the listed notes. (1) Toys and baby gear are no longer accepted AT ALL (not just stuffed animals/ride-ons/play structures); the org now frames itself around clothing insecurity. (2) The Giving Factory is at 281 Newtonville Avenue, Newton 02460 - any listing showing the old Brighton (155 North Beacon St) address is out of date. (3) \"Mail-in program\": the May 2025 guidelines PDF only says items can be mailed to 281 Newtonville Ave; no prepaid mail-in bag/label program is described on the site today. (4) The drop-off locator feed lists 83 sites in total (MA, plus Old Navy stores in NH and RI); only the 21 Boston-metro sites are included in locations here - the other bins are on the locator page. Most Old Navy and several other bins take clothing and shoes ONLY. Phone is the Boston office line from the national contact page; no public donations email is shown (contact is via web form)."
+  },
+  {
+    "org_name": "Room to Grow Boston",
+    "org_type": "nonprofit",
+    "mission": "Three-year program that gives expecting parents and families with babies and toddlers (ages 0-3) free parenting support and baby and toddler essentials.",
+    "website": "https://www.roomtogrow.org/",
+    "donation_page_url": "https://www.roomtogrow.org/donate-baby-items",
+    "phone": "617-859-4545",
+    "email": "info@roomtogrow.org",
+    "locations": [
+      {
+        "name": "South End Family Center (Dr. Gerald Hass Center)",
+        "street_address": "400 Shawmut Avenue",
+        "city": "Boston",
+        "zip": "02118",
+        "location_type": "office",
+        "donation_hours": null,
+        "notes": "Listed on the contact page as the Boston location. NOT currently a drop-off: item donations in Boston are paused."
+      },
+      {
+        "name": "Roxbury Family Center (new, at Bartlett Station)",
+        "street_address": null,
+        "city": "Roxbury",
+        "zip": null,
+        "location_type": "office",
+        "donation_hours": null,
+        "notes": "New Boston home announced as opening \"this fall\" (2026); the site gives no street address or opening date and the contact page still lists the South End address as of 2026-12-22."
+      }
+    ],
+    "accepts": [
+      "NEW baby and toddler items for ages 0-3 (when Boston donations resume)",
+      "Gently used books in great condition for ages 0-3",
+      "Purchases from the Boston Amazon registry (ships directly) - the only way to give items in Boston right now",
+      "Corporate in-kind donations: books, toys, clothing, equipment (contact info@roomtogrow.org)"
+    ],
+    "does_not_accept": [
+      "Used items other than books (site now says \"we focus on new items, along with gently used books for ages 0-3\")",
+      "Any in-person item drop-off in Boston while donations are paused"
+    ],
+    "condition_required": "new",
+    "methods": [
+      "wishlist_purchase",
+      "drive"
+    ],
+    "seasonal_or_urgent_needs": "Boston item donations are PAUSED while the org prepares to move to its new Roxbury Family Center; donors are directed to the Boston Amazon registry (https://www.amazon.com/registries/gl/guest-view/J8SHG43PDQID). Drop-off appointments are currently offered only at the South Bronx (NY) center.",
+    "status": "paused_in_kind_donations",
+    "source_urls": [
+      "https://www.roomtogrow.org/donate-baby-items",
+      "https://www.roomtogrow.org/contact-us",
+      "https://www.roomtogrow.org/boston"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "MAJOR CHANGES. (1) Boston in-kind drop-off is paused - there is no appointment drop-off in Boston today. (2) Policy is now NEW items only plus gently used books for ages 0-3; the old \"like-new baby/toddler items\" rule and the list of must-be-new exceptions (car seats, bottles, diapers, stuffed animals) no longer appear. (3) No mail-in bag program is mentioned any more. (4) The former Hyde Park donation drop-off at 63 Sprague St (shown in the City of Boston 2024 circular-economy directory) is not on the Room to Grow site; that address is now listed by Catie's Closet as its Boston Distribution Center. (5) Org is relocating from the South End to Bartlett Station, Roxbury; re-check for the new address and whether drop-offs resume."
+  },
+  {
+    "org_name": "Catie's Closet",
+    "org_type": "nonprofit",
+    "mission": "Gives children in need (students in grades preK-12) access to clothing and basic necessities, through in-school closets and emergency \"SOS\" orders, so they can thrive in school and in life.",
+    "website": "https://www.catiescloset.org/",
+    "donation_page_url": "https://www.catiescloset.org/donate-new-or-gently-used-items/",
+    "phone": "617-272-3621",
+    "email": null,
+    "locations": [
+      {
+        "name": "Catie's Closet Boston Distribution Center",
+        "street_address": "63 Sprague Street",
+        "city": "Boston (Hyde Park)",
+        "zip": "02136",
+        "location_type": "attended_donation_center",
+        "donation_hours": "Donation bin near the entrance is available 24/7; center staffed Mon-Fri 8am-4pm (drop-off page) / 9am-4pm (contact page)",
+        "notes": "Phone 617-272-3621. Serves Boston neighborhoods. Call ahead for large donations; pick-up may be available for a large number of donations."
+      },
+      {
+        "name": "Headquarters & Merrimack Valley Distribution Center",
+        "street_address": "28 Loon Hill Road",
+        "city": "Dracut",
+        "zip": "01826",
+        "location_type": "attended_donation_center",
+        "donation_hours": "Bin (far-right side of building) 24/7; staffed Mon-Fri 9am-5pm (drop-off page) / 10am-5pm (contact page)",
+        "notes": "Phone 978-957-2200. Outside the Boston metro area; listed because it is the HQ."
+      }
+    ],
+    "accepts": [
+      "New or gently used youth/teen clothing: jeans, pants, shorts, sweatpants, leggings, shirts, sweatshirts/hoodies, dresses, tank tops",
+      "Coats, hats and gloves",
+      "Accessories styled for children and teens",
+      "Prom attire, dresses, dress shirts and ties",
+      "NEW only: full-size youth toiletries (shampoo, body wash, toothpaste, deodorant, menstrual products, textured hair products, etc.)",
+      "NEW only: sneakers, boots, sandals and shoes",
+      "NEW only: socks and underwear, bras and sports bras",
+      "NEW only: uniforms and backpacks",
+      "NEW only: school supplies",
+      "Sizes: youth 4-20, teen XS-3X, teen girls 1-24, teen boys 28-48, infant & toddler newborn-3T"
+    ],
+    "does_not_accept": [
+      "Formal wear",
+      "Household goods",
+      "Furniture",
+      "Baby products",
+      "Toys",
+      "Books",
+      "Travel-sized toiletries",
+      "Opened or used toiletries or menstrual products",
+      "Items with excessive wear, rips, stains, or inappropriate sayings",
+      "Mature adult brands/styles (e.g. Talbots, Chico's, Loft)",
+      "Loose items, items in bins, hangers, large contractor bags"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "drop_off",
+      "bin",
+      "wishlist_purchase",
+      "drive",
+      "free_pickup"
+    ],
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://www.catiescloset.org/donate-new-or-gently-used-items/",
+      "https://www.catiescloset.org/donation-drop-off-locations/",
+      "https://www.catiescloset.org/contact-us/",
+      "https://www.catiescloset.org/about-caties-closet/mission-vision/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "(1) The listed \"16 School St, Dracut\" address is wrong/outdated: the site lists HQ & Merrimack Valley Distribution Center at 28 Loon Hill Road, Dracut 01826. (2) There IS now a Boston site: Boston Distribution Center, 63 Sprague Street, Hyde Park 02136, with a 24/7 donation bin. (3) Staffed hours differ slightly between the drop-off page and the contact page. (4) The list says both \"Prom attire\" is accepted and \"Formal wear\" is not - both statements are on the page. No public email is shown (web form only). free_pickup is only \"may be available for a large number of donations\"."
+  },
+  {
+    "org_name": "Coats for Kids & Families (Caring Partners, Inc. / Anton's Cleaners)",
+    "org_type": "nonprofit",
+    "mission": "Annual drive that collects good-quality winter coats, has them cleaned free by Anton's Cleaners, and distributes them through 90-100+ schools, shelters and social-service partners in Massachusetts and southern New Hampshire so that anyone who needs a coat has one.",
+    "website": "https://antons.com/cfk/",
+    "donation_page_url": "https://antons.com/cfk/collection-partners/",
+    "phone": null,
+    "email": "info@caringpartnersinc.org",
+    "locations": [
+      {
+        "name": "Anton's Cleaners - Arlington",
+        "street_address": "600 Massachusetts Ave.",
+        "city": "Arlington",
+        "zip": "02476",
+        "location_type": "partner_drop_site",
+        "donation_hours": "24-Hour Express Pick-up and Drop off 24/7",
+        "notes": "Store phone 781-648-1577. Hours are the store's posted hours; 24-hour/express locations may be unstaffed lockers - confirm coat drop-off with the store."
+      },
+      {
+        "name": "Anton's Cleaners - Boston - Charles St.",
+        "street_address": "37 Charles Street",
+        "city": "Boston",
+        "zip": "02114",
+        "location_type": "partner_drop_site",
+        "donation_hours": "M-F: 7am-7pm Sat: 9am-4pm Sun: Closed",
+        "notes": "Store phone 617-227-5140. Hours are the store's posted hours; 24-hour/express locations may be unstaffed lockers - confirm coat drop-off with the store."
+      },
+      {
+        "name": "Anton's Cleaners - Boston - Mass Ave",
+        "street_address": "203 Massachusetts Ave",
+        "city": "Boston",
+        "zip": "02115",
+        "location_type": "partner_drop_site",
+        "donation_hours": "Express Service Location Pick-up and Drop off 6AM-11PM Daily",
+        "notes": "Store phone 617-247-8887. Hours are the store's posted hours; 24-hour/express locations may be unstaffed lockers - confirm coat drop-off with the store."
+      },
+      {
+        "name": "Anton's Cleaners - Braintree",
+        "street_address": "125 Hancock St",
+        "city": "Braintree",
+        "zip": "02184",
+        "location_type": "partner_drop_site",
+        "donation_hours": "M-F: 7am-6pm Sat: 10am-2pm Sun: Closed",
+        "notes": "Store phone 781-843-9748. Hours are the store's posted hours; 24-hour/express locations may be unstaffed lockers - confirm coat drop-off with the store."
+      },
+      {
+        "name": "Anton's Cleaners - Lexington",
+        "street_address": "384 Waltham St",
+        "city": "Lexington",
+        "zip": "02421",
+        "location_type": "partner_drop_site",
+        "donation_hours": "24-Hour Express Pick-up and Drop off 24/7",
+        "notes": "Store phone 781-861-7670. Hours are the store's posted hours; 24-hour/express locations may be unstaffed lockers - confirm coat drop-off with the store."
+      },
+      {
+        "name": "Anton's Cleaners - Malden",
+        "street_address": "780 Main St",
+        "city": "Malden",
+        "zip": "02148",
+        "location_type": "partner_drop_site",
+        "donation_hours": "M-F: 7am-7pm Sat: 9am-4pm Sun: Closed",
+        "notes": "Store phone 781-324-9709. Hours are the store's posted hours; 24-hour/express locations may be unstaffed lockers - confirm coat drop-off with the store."
+      },
+      {
+        "name": "Anton's Cleaners - Melrose",
+        "street_address": "888 Main St",
+        "city": "Melrose",
+        "zip": "02176",
+        "location_type": "partner_drop_site",
+        "donation_hours": "M-F: 7am-7pm Sat: 9am-4pm Sun: Closed",
+        "notes": "Store phone 781-665-9874. Hours are the store's posted hours; 24-hour/express locations may be unstaffed lockers - confirm coat drop-off with the store."
+      },
+      {
+        "name": "Anton's Cleaners - Needham",
+        "street_address": "1433 Highland Ave",
+        "city": "Needham",
+        "zip": "02492",
+        "location_type": "partner_drop_site",
+        "donation_hours": "M-F: 7am-7pm Sat: 9am-4pm Sun: Closed",
+        "notes": "Store phone 781-444-1450. Hours are the store's posted hours; 24-hour/express locations may be unstaffed lockers - confirm coat drop-off with the store."
+      },
+      {
+        "name": "Anton's Cleaners - Newton",
+        "street_address": "980 Boylston St",
+        "city": "Newton",
+        "zip": "02461",
+        "location_type": "partner_drop_site",
+        "donation_hours": "M-F: 7am-7pm Sat: 9am-4pm Sun: Closed",
+        "notes": "Store phone 617-527-9188. Hours are the store's posted hours; 24-hour/express locations may be unstaffed lockers - confirm coat drop-off with the store."
+      },
+      {
+        "name": "Anton's Cleaners - Somerville",
+        "street_address": "723 Somerville Ave",
+        "city": "Somerville",
+        "zip": "02143",
+        "location_type": "partner_drop_site",
+        "donation_hours": "This is a 24/7 location",
+        "notes": "Store phone 617-776-6364. Hours are the store's posted hours; 24-hour/express locations may be unstaffed lockers - confirm coat drop-off with the store."
+      },
+      {
+        "name": "Anton's Cleaners - Boston - South Boston",
+        "street_address": "135 West Broadway",
+        "city": "South Boston",
+        "zip": "02127",
+        "location_type": "partner_drop_site",
+        "donation_hours": "M-F: 7am-7pm Sat: 8am-5pm Sun: Closed",
+        "notes": "Store phone 617-269-1014. Hours are the store's posted hours; 24-hour/express locations may be unstaffed lockers - confirm coat drop-off with the store."
+      },
+      {
+        "name": "Anton's Cleaners - Wellesley",
+        "street_address": "277 Linden St",
+        "city": "Wellesley",
+        "zip": "02482",
+        "location_type": "partner_drop_site",
+        "donation_hours": "M-F: 7am-7pm Sat: 8am-5pm Sun: Closed",
+        "notes": "Store phone 781-235-7977. Hours are the store's posted hours; 24-hour/express locations may be unstaffed lockers - confirm coat drop-off with the store."
+      },
+      {
+        "name": "Anton's Cleaners - Winchester",
+        "street_address": "600 Main St",
+        "city": "Winchester",
+        "zip": "01890",
+        "location_type": "partner_drop_site",
+        "donation_hours": "24-Hour Express Pick-up and Drop off 24/7",
+        "notes": "Store phone 781-729-0685. Hours are the store's posted hours; 24-hour/express locations may be unstaffed lockers - confirm coat drop-off with the store."
+      },
+      {
+        "name": "Anton's Cleaners - Woburn",
+        "street_address": "84 Washington Street",
+        "city": "Woburn",
+        "zip": "01801",
+        "location_type": "partner_drop_site",
+        "donation_hours": "M-F: 7am-7pm Sat: 8am-6pm Sun: Closed",
+        "notes": "Store phone 781-935-0035. Hours are the store's posted hours; 24-hour/express locations may be unstaffed lockers - confirm coat drop-off with the store."
+      },
+      {
+        "name": "All Jordan's Furniture and Rockland Trust locations",
+        "street_address": null,
+        "city": null,
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Also official drop-offs during the drive. Rockland Trust branch locator: https://www.rocklandtrust.com/about-us/get-in-touch/locations . Individual Jordan's/Rockland addresses were not read."
+      }
+    ],
+    "accepts": [
+      "Winter coats for children, adults and babies, all sizes, in good wearable condition (\"coats you would give a friend\")",
+      "Most needed: adult plus-size (2XL+), infant and toddler coats"
+    ],
+    "does_not_accept": [
+      "Coats with rips/tears, broken zippers or permanent stains",
+      "Sweatshirts",
+      "Vests",
+      "Snow pants",
+      "Hats, mittens and accessories"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "drop_off",
+      "drive"
+    ],
+    "seasonal_or_urgent_needs": "2026-27 collection dates: October 5, 2026 - January 9, 2027 at all Anton's Cleaners, Jordan's Furniture and Rockland Trust locations. Most needed sizes: adult 2XL+, infant, toddler.",
+    "status": "active",
+    "source_urls": [
+      "https://antons.com/cfk/",
+      "https://antons.com/cfk/collection-partners/",
+      "https://antons.com/cfk/about-us/faqs/",
+      "https://antons.com/cfk/about-us/contact-us/",
+      "https://www.antons.com/our-locations/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "(1) Start date is October 5, 2026, not October 9; end date January 9, 2027 is confirmed. (2) The phone number 978-851-3721 does not appear anywhere on the Coats for Kids site today (the contact page is a web form only; the only published contact is info@caringpartnersinc.org) - treat that number as unconfirmed. (3) Drop-off sites are found via the partner locators linked from the Collection Partners page."
+  },
+  {
+    "org_name": "Birthday Wishes",
+    "org_type": "nonprofit",
+    "mission": "Provides birthday parties and \"Birthday-in-a-Box\" kits with wrapped gifts to children ages 1-17 experiencing homelessness, delivered through shelters and other family housing programs.",
+    "website": "https://birthdaywishes.org/",
+    "donation_page_url": "https://birthdaywishes.org/gifts",
+    "phone": "866-388-9474",
+    "email": "deborah@birthdaywishes.org",
+    "locations": [
+      {
+        "name": "Birthday Wishes HQ / New England office",
+        "street_address": "144 North Road, Suite 1100",
+        "city": "Sudbury",
+        "zip": "01776",
+        "location_type": "office",
+        "donation_hours": "By appointment only: Tue, Wed, Thu 10:00am-4:40pm (as printed on the contact page)",
+        "notes": "Outside the core Boston metro (MetroWest). Drop-offs must be scheduled through the contact form. Offices closed Dec 24, 2026 through Jan 1, 2027."
+      }
+    ],
+    "accepts": [
+      "Brand-new toys/gifts in original unopened packaging for ages 1-17, each under $30 in value and no larger than 13\" x 10\"",
+      "Batteries for gifts that need them",
+      "Physical gift cards for teens in $25 increments (Target, Walmart, Old Navy, Amazon etc.; no digital codes)",
+      "Birthday-in-a-Box party supplies (contact the office first for current needs and guidelines)",
+      "Purchases from the New England Amazon wish list (ship directly)"
+    ],
+    "does_not_accept": [
+      "Used items and open toy packages",
+      "Wrapped gifts (must be unwrapped for inventory)",
+      "Clothing",
+      "Birthday cards and invitations",
+      "Computer games",
+      "Confetti",
+      "DVDs",
+      "Electronics",
+      "Furniture",
+      "Open packages of paper goods",
+      "Religious items",
+      "Ride-on toys",
+      "Room decor",
+      "Violent toys (guns, knives etc.)"
+    ],
+    "condition_required": "new",
+    "methods": [
+      "appointment",
+      "drop_off",
+      "wishlist_purchase",
+      "drive"
+    ],
+    "seasonal_or_urgent_needs": "Contact the office before buying: gift needs (age groups/items) change in real time. Holiday office closure Dec 24, 2026 - Jan 1, 2027.",
+    "status": "active",
+    "source_urls": [
+      "https://birthdaywishes.org/gifts",
+      "https://birthdaywishes.org/birthdayinabox",
+      "https://birthdaywishes.org/teen",
+      "https://birthdaywishes.org/contact"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Not previously listed. Note the office is now at 144 North Road, Sudbury (older guides list a Newton address). The only email printed on the site footer is a staff address (deborah@birthdaywishes.org)."
+  },
+  {
+    "org_name": "Circle of Hope",
+    "org_type": "nonprofit",
+    "mission": "Provides clothing and hygiene essentials to infants, children and adults experiencing homelessness and housing insecurity, to protect health and foster opportunities.",
+    "website": "https://www.circleofhopeonline.org/",
+    "donation_page_url": "https://www.circleofhopeonline.org/donateclothing",
+    "phone": "781-449-3700",
+    "email": null,
+    "locations": [
+      {
+        "name": "Circle of Hope Donation Center",
+        "street_address": "1329 Highland Avenue, Suite 3",
+        "city": "Needham",
+        "zip": "02492",
+        "location_type": "attended_donation_center",
+        "donation_hours": "Mondays-Thursdays and Saturdays, 10am-12pm",
+        "notes": "Look for the purple and white \"Donation Center\" sign between Eaton and Doherty funeral homes; right half of the building. CLOSED Wed Dec 23, 2026 through Sun Jan 3, 2027. Use kitchen-size or smaller bags."
+      }
+    ],
+    "accepts": [
+      "NEW or like-new infant clothing (sleepers, onesies, pants, shirts, sleep sacks)",
+      "NEW or like-new casual tops and pants for all ages/sizes/genders",
+      "NEW or like-new jackets and coats (fall/winter/spring)",
+      "NEW or like-new shorts, athletic wear, sports bras, maternity clothes",
+      "NEW only: underwear and socks",
+      "NEW only: shoes (winter boots, sneakers, flip flops)",
+      "NEW only: sheets, comforters, blankets, towels",
+      "NEW only: hygiene essentials (soap, shampoo, deodorant, pads, tampons, toothpaste, toothbrushes, etc.)",
+      "Assembled kits: Welcome Baby Bags, Hygiene Kits, Emergency Clothing Kits, Period Pouches, Postpartum Care Kits"
+    ],
+    "does_not_accept": [
+      "Anything not on the accepted lists (the page links to a list of other organizations for such items; that list was not read)"
+    ],
+    "condition_required": "like_new",
+    "methods": [
+      "drop_off",
+      "drive"
+    ],
+    "seasonal_or_urgent_needs": "Donation center closed Dec 23, 2026 - Jan 3, 2027.",
+    "status": "active",
+    "source_urls": [
+      "https://www.circleofhopeonline.org/donateclothing",
+      "https://www.circleofhopeonline.org/contact-us"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Not previously listed. Contact page shows individual staff emails only (e.g. Executive Director ari@circleofhopeonline.org); no general donations address."
+  },
+  {
+    "org_name": "Horizons for Homeless Children",
+    "org_type": "nonprofit",
+    "mission": "Improves the lives of young homeless children in Massachusetts and helps their families succeed through high-quality early education, Playspaces in family shelters, and family support services.",
+    "website": "https://horizonschildren.org/",
+    "donation_page_url": "https://horizonschildren.org/how-you-can-help-3/fundraise/",
+    "phone": "617-553-5454",
+    "email": "info@horizonschildren.org",
+    "locations": [
+      {
+        "name": "Edgerley Family Horizons Center",
+        "street_address": "1785 Columbus Avenue",
+        "city": "Roxbury",
+        "zip": "02119",
+        "location_type": "office",
+        "donation_hours": null,
+        "notes": "HQ and early education center. The site directs in-kind donors to its Amazon wish lists and to elagno@horizonschildren.org for questions/drives; it does not publish walk-in drop-off hours."
+      }
+    ],
+    "accepts": [
+      "NEW diapers and wipes (most needed, for 265 students at the Early Education Center)",
+      "NEW toys, books and art supplies for Playspaces in shelters (via Amazon wish lists)"
+    ],
+    "does_not_accept": [
+      "Used or gently used items of any kind (toys, books, etc.)",
+      "Clothing",
+      "Food",
+      "Stuffed animals",
+      "Bikes / ride-on toys",
+      "Furniture"
+    ],
+    "condition_required": "new",
+    "methods": [
+      "wishlist_purchase",
+      "drive"
+    ],
+    "seasonal_or_urgent_needs": "Most needed: diapers and wipes.",
+    "status": "active",
+    "source_urls": [
+      "https://horizonschildren.org/how-you-can-help-3/fundraise/",
+      "https://horizonschildren.org/contact-us/",
+      "https://horizonschildren.org/about-horizons/mission-vision/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Not previously listed. Caution: third-party summaries say Horizons takes gently used toys, clothing, stuffed animals, bikes and furniture - the org's own page lists exactly those under \"We do not accept\". In-kind contact: Emma Lagno, elagno@horizonschildren.org."
+  },
+  {
+    "org_name": "Marine Toys for Tots - Greater Boston Campaign",
+    "org_type": "nonprofit",
+    "mission": "U.S. Marine Corps Reserve program that collects new toys each fall and distributes them at Christmas through registered nonprofits and churches to less fortunate children; the Greater Boston campaign serves Norfolk and Suffolk counties.",
+    "website": "https://boston-ma.toysfortots.org/",
+    "donation_page_url": "https://boston-ma.toysfortots.org/local-coordinator-sites/lco-sites/donate-toys.aspx",
+    "phone": "978-501-3924",
+    "email": "greaterboston@toysfortots.org",
+    "locations": [
+      {
+        "name": "Hercules Capital (2026 Toys for Tots drop site)",
+        "street_address": "31 St James Ave",
+        "city": "Boston",
+        "zip": "02116",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/16/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "View Boston Observation Deck (2026 Toys for Tots drop site)",
+        "street_address": "800 Boylston Street, Suite 400",
+        "city": "Boston",
+        "zip": "02119",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/01/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Longwood Collective (2026 Toys for Tots drop site)",
+        "street_address": "375 Longwood Avenue",
+        "city": "Boston",
+        "zip": "02215",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/17/2026 - 12/14/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "The Envoy Hotel (2026 Toys for Tots drop site)",
+        "street_address": "70 Sleeper Street",
+        "city": "Boston",
+        "zip": "02210",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/12/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Beacon Bank (2026 Toys for Tots drop site)",
+        "street_address": "131 Clarendon St",
+        "city": "Boston",
+        "zip": "02116",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/09/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "The Gilardi Group (2026 Toys for Tots drop site)",
+        "street_address": "28 Atlantic Ave #225",
+        "city": "Boston",
+        "zip": "02109",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/08/2026 - 12/10/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Northeastern University Police Department (2026 Toys for Tots drop site)",
+        "street_address": "716 Columbus Ave, Suite 100",
+        "city": "Boston",
+        "zip": "02120",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/13/2026 - 12/14/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Beacon Bank (2026 Toys for Tots drop site)",
+        "street_address": "31 State Street",
+        "city": "Boston",
+        "zip": "02109",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/09/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Beacon Bank (2026 Toys for Tots drop site)",
+        "street_address": "61 Brookline Ave.",
+        "city": "Boston",
+        "zip": "02215",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/09/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Beacon Bank (2026 Toys for Tots drop site)",
+        "street_address": "1320 Washington St.",
+        "city": "Boston",
+        "zip": "02215",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/09/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Sugar Factory (2026 Toys for Tots drop site)",
+        "street_address": "101 South Market St.",
+        "city": "Boston",
+        "zip": "02109",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/23/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Rue Gilt Groupe (2026 Toys for Tots drop site)",
+        "street_address": "281 Summer street",
+        "city": "Boston",
+        "zip": "02210",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/24/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Tishman Speyer (2026 Toys for Tots drop site)",
+        "street_address": "1 Federal Street",
+        "city": "Boston",
+        "zip": "02110",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/23/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Tishman Speyer (2026 Toys for Tots drop site)",
+        "street_address": "125 High Street",
+        "city": "Boston",
+        "zip": "02110",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/23/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Tishman Speyer (2026 Toys for Tots drop site)",
+        "street_address": "321 Harrison Ave",
+        "city": "Boston",
+        "zip": "02118",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/23/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Boston University Police Department (2026 Toys for Tots drop site)",
+        "street_address": "32 Harry Agganis Way, Boston, MA 02215",
+        "city": "Boston",
+        "zip": "02215",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/01/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Cushman and Wakefield (2026 Toys for Tots drop site)",
+        "street_address": "28 State Street",
+        "city": "Boston",
+        "zip": "02109",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/16/2026 - 12/14/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "AAA Northeast (2026 Toys for Tots drop site)",
+        "street_address": "141 Congress st",
+        "city": "Boston",
+        "zip": "02110",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/02/2026 - 12/11/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "The Cooperative Bank (2026 Toys for Tots drop site)",
+        "street_address": "201 Main Street",
+        "city": "Boston",
+        "zip": "02129",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/01/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "InvoiceCloud (2026 Toys for Tots drop site)",
+        "street_address": "10 Fan Pier Boulevard",
+        "city": "Boston",
+        "zip": "02210",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/02/2026 - 12/11/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Wentworth Police department (2026 Toys for Tots drop site)",
+        "street_address": "610 Huntington ave",
+        "city": "Boston",
+        "zip": "02115",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/29/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Sal's Pizza (2026 Toys for Tots drop site)",
+        "street_address": "150 Tremont Street",
+        "city": "Boston",
+        "zip": "02111",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/13/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Teddy’s on the Hill (2026 Toys for Tots drop site)",
+        "street_address": "9 Bowdoin St",
+        "city": "Boston",
+        "zip": "02114",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/01/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "PLANET FITNESS (2026 Toys for Tots drop site)",
+        "street_address": "3525 Washington St",
+        "city": "Boston",
+        "zip": "02130",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/16/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "PLANET FITNESS (2026 Toys for Tots drop site)",
+        "street_address": "1870 Centre Street",
+        "city": "Boston",
+        "zip": "02132",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/16/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "PLANET FITNESS (2026 Toys for Tots drop site)",
+        "street_address": "892 River St Suite 100",
+        "city": "Boston",
+        "zip": "02136",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/16/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Planet Fitness (2026 Toys for Tots drop site)",
+        "street_address": "361 Newbury St",
+        "city": "Boston",
+        "zip": "02115",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/16/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Cushman and Wakefield (2026 Toys for Tots drop site)",
+        "street_address": "175 Federal Street",
+        "city": "Boston",
+        "zip": "02110",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/16/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Atlantic Wharf (2026 Toys for Tots drop site)",
+        "street_address": "280 Congress Street",
+        "city": "Boston",
+        "zip": "02210",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/16/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Berkeley College Police Department. (2026 Toys for Tots drop site)",
+        "street_address": "155 Massachusetts Avenue",
+        "city": "Boston",
+        "zip": "02115",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/01/2026 - 12/13/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Local 7 Ironworkers (2026 Toys for Tots drop site)",
+        "street_address": "195 Old Colony Ave",
+        "city": "Boston",
+        "zip": "02127",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/19/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Fat Ram's Pumpkin Tattoo (2026 Toys for Tots drop site)",
+        "street_address": "374 Centre St",
+        "city": "Boston",
+        "zip": "02130",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/20/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "MD Esthetics (2026 Toys for Tots drop site)",
+        "street_address": "218 Newbury Street",
+        "city": "Boston",
+        "zip": "02116",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 12/01/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "White Cap (2026 Toys for Tots drop site)",
+        "street_address": "420E ST",
+        "city": "Boston",
+        "zip": "02127",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/20/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Mattress Firm (2026 Toys for Tots drop site)",
+        "street_address": "125 Pearl St",
+        "city": "Braintree",
+        "zip": "02184",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/17/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Total Mortgage (2026 Toys for Tots drop site)",
+        "street_address": "476 Quincy Ave",
+        "city": "Braintree",
+        "zip": "02184",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/06/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Beacon Bank (2026 Toys for Tots drop site)",
+        "street_address": "125 Union Street",
+        "city": "Braintree",
+        "zip": "02184",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/09/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Beacon Bank (2026 Toys for Tots drop site)",
+        "street_address": "413 Washington St",
+        "city": "Brighton",
+        "zip": "02135",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/09/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Chestnut Park at Cleveland Circle (2026 Toys for Tots drop site)",
+        "street_address": "50 Sutherland Rd",
+        "city": "Brighton",
+        "zip": "02135",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/15/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Beacon Bank (2026 Toys for Tots drop site)",
+        "street_address": "2 Harvard Street",
+        "city": "Brookline",
+        "zip": "02445",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/09/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Beacon Bank (2026 Toys for Tots drop site)",
+        "street_address": "1324 Beacon St",
+        "city": "Brookline",
+        "zip": "02446",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/09/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Beacon Bank (2026 Toys for Tots drop site)",
+        "street_address": "1661 Beacon St.",
+        "city": "Brookline",
+        "zip": "02445",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/09/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Healthworks Fitness (2026 Toys for Tots drop site)",
+        "street_address": "325 Harvard St",
+        "city": "Brookline",
+        "zip": "02446",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/12/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Cambridge Fire Department (2026 Toys for Tots drop site)",
+        "street_address": "175 Cambridge Street",
+        "city": "Cambridge",
+        "zip": "02141",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 10/31/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "The Flatley Company (2026 Toys for Tots drop site)",
+        "street_address": "529 Main Street",
+        "city": "Charlestown",
+        "zip": "02129",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/16/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Beacon Bank (2026 Toys for Tots drop site)",
+        "street_address": "1220 Boylston Street",
+        "city": "Chestnut Hill",
+        "zip": "02467",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/09/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Tesla (2026 Toys for Tots drop site)",
+        "street_address": "840 Providence Hwy",
+        "city": "Dedham",
+        "zip": "02026",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/02/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Norfolk County Registry of Deeds (2026 Toys for Tots drop site)",
+        "street_address": "649 High Street",
+        "city": "Dedham",
+        "zip": "02026",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/13/2026 - 12/08/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Holiday Inn Boston- Dedham Hotel and conference center (2026 Toys for Tots drop site)",
+        "street_address": "55 Ariadne Road Dedham MA 02062 55 at Rey",
+        "city": "Dedham",
+        "zip": "02026",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/18/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "University Of Massachusetts Police Department (2026 Toys for Tots drop site)",
+        "street_address": "100 Morrissey Blvd, Quinn Building UL",
+        "city": "Dorchester",
+        "zip": "02152",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/20/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Nauset Construction Corp. (2026 Toys for Tots drop site)",
+        "street_address": "10 Kearney Road",
+        "city": "Needham",
+        "zip": "02494",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/16/2026 - 12/11/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Beacon Bank (2026 Toys for Tots drop site)",
+        "street_address": "902 Highland Avenue",
+        "city": "Needham Heights",
+        "zip": "02494",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/09/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Sea Street Collision (2026 Toys for Tots drop site)",
+        "street_address": "1200 Sea St",
+        "city": "Quincy",
+        "zip": "02169",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 10/19/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "GREATER BOSTON SMILES (2026 Toys for Tots drop site)",
+        "street_address": "300 crown colony drive Ste 203",
+        "city": "Quincy",
+        "zip": "02122",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/01/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Meineke Car Care (2026 Toys for Tots drop site)",
+        "street_address": "662 SOUTHERN ARTERY",
+        "city": "Quincy",
+        "zip": "02169",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/02/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "U-Haul Quincy Ave (2026 Toys for Tots drop site)",
+        "street_address": "438 Quincy Ave",
+        "city": "Quincy",
+        "zip": "02169",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 01/05/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Mattress Firm (2026 Toys for Tots drop site)",
+        "street_address": "45 Newport Avenue Suite 10",
+        "city": "Quincy",
+        "zip": "02171",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/17/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "The Sorcerer's Inn (2026 Toys for Tots drop site)",
+        "street_address": "16 Mazzeo Dr",
+        "city": "Randolph",
+        "zip": "02169",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/01/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Amaya-Bozzuto (2026 Toys for Tots drop site)",
+        "street_address": "50 Salt St",
+        "city": "Revere",
+        "zip": "02151",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/15/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Roslindale Cannabis Co. (2026 Toys for Tots drop site)",
+        "street_address": "886 south st",
+        "city": "Roslindale",
+        "zip": "02131",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/06/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Studio M (2026 Toys for Tots drop site)",
+        "street_address": "4182 Washington Street",
+        "city": "Roslindale",
+        "zip": "02131",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/20/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Ryder Truck Rental (2026 Toys for Tots drop site)",
+        "street_address": "280 West First Street",
+        "city": "South Boston",
+        "zip": "02127",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/02/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Jarvis Appliances, Inc. (2026 Toys for Tots drop site)",
+        "street_address": "958 Worcester St.",
+        "city": "Wellesley",
+        "zip": "02482",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/16/2026 - 12/12/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Beacon Bank (2026 Toys for Tots drop site)",
+        "street_address": "448 Washington St",
+        "city": "Wellesley",
+        "zip": "02482",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/09/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Wellesley College Police (2026 Toys for Tots drop site)",
+        "street_address": "106 Central St",
+        "city": "Wellesley",
+        "zip": "02481",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/21/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Beacon Bank (2026 Toys for Tots drop site)",
+        "street_address": "35 Washington St",
+        "city": "Wellesley Hills",
+        "zip": "02481",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/09/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Beacon Bank (2026 Toys for Tots drop site)",
+        "street_address": "1808 Centre St.",
+        "city": "West Roxbury",
+        "zip": "02132",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/09/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Waves By Kate (2026 Toys for Tots drop site)",
+        "street_address": "557 Shirley Street",
+        "city": "Winthrop",
+        "zip": "02152",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/03/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      },
+      {
+        "name": "Headlines Beauty Suites/ Bloom Y Sana (2026 Toys for Tots drop site)",
+        "street_address": "68 Crest Ave",
+        "city": "Winthrop",
+        "zip": "02152",
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "Registered 2026 collection box; listed collection dates 11/23/2026 - 12/15/2026. Sites change every year. City/zip are as printed on the campaign site (a few entries there show mismatched zips)."
+      }
+    ],
+    "accepts": [
+      "New toys for children (collected in Toys for Tots boxes at registered drop sites)"
+    ],
+    "does_not_accept": null,
+    "condition_required": "new",
+    "methods": [
+      "drop_off",
+      "bin",
+      "drive"
+    ],
+    "seasonal_or_urgent_needs": "2026 campaign: Oct 1 - Dec 23, 2026. Toys had to reach the distribution site by DECEMBER 15, 2026; last distribution day Dec 16; box requests closed Nov 17. The 2026 collection is therefore over as of 2026-12-22 - next collection expected from about mid-October 2027. Off-season donations only by scheduled drop-off when the warehouse reopens.",
+    "status": "active",
+    "source_urls": [
+      "https://boston-ma.toysfortots.org/",
+      "https://boston-ma.toysfortots.org/local-coordinator-sites/lco-sites/donate-toys.aspx",
+      "https://boston-ma.toysfortots.org/local-coordinator-sites/lco-sites/local-contact-us.aspx",
+      "https://boston-ma.toysfortots.org/local-coordinator-sites/lco-sites/local-dates.aspx",
+      "https://boston-ma.toysfortots.org/local-coordinator-sites/lco-sites/local-faq.aspx"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Not previously listed. The campaign site lists 93 registered 2026 drop sites across Norfolk/Suffolk counties (69 in the core metro area are included here; filter by zip on the donate-toys page for the rest). The site says the 2026 distribution/warehouse location was still \"being evaluated\" and warns that phone numbers are switched off in the off-season (email stays active). State Police barracks and fire stations also consolidate toys. This campaign does NOT cover Middlesex County (Cambridge, Somerville, Newton, Medford, Malden, Arlington, Watertown, Waltham) except where a site registered with it (e.g. Cambridge Fire Dept, 175 Cambridge St) - the Middlesex-area campaign was not researched. Accepted-item rules (new/unwrapped etc.) are not spelled out on the local pages read; does_not_accept left null."
+  },
+  {
+    "org_name": "Christmas in the City",
+    "org_type": "nonprofit",
+    "mission": "All-volunteer organization that since 1989 has helped Boston-area families experiencing homelessness and poverty, including a holiday party and the Jake's Toy Mania toy giveaway so all children get gifts at the holidays.",
+    "website": "https://christmasinthecity.org/",
+    "donation_page_url": "https://christmasinthecity.org/drop-off-locations/",
+    "phone": null,
+    "email": "info@christmasinthecity.org",
+    "locations": [
+      {
+        "name": "Christmas in the City HQ",
+        "street_address": "38 Bromfield Street",
+        "city": "Boston",
+        "zip": null,
+        "location_type": "attended_donation_center",
+        "donation_hours": "DROP OFF THROUGH FRIDAY, DECEMBER 18; Daily: 9AM - 5PM",
+        "notes": "2026 toy drop-off ran through Fri Dec 18, 2026."
+      },
+      {
+        "name": "Anna’s Taqueria (Summer Street) (2026 CITC toy drop-off)",
+        "street_address": "84 Summer Street",
+        "city": "Boston",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": "Mon – Fri: 7am – 8pm; Sat – Sun: 11am – 8pm",
+        "notes": "2026 toy collection at this partner site ran through Wed Dec 16, 2026. Hours are the business hours printed on the CITC page."
+      },
+      {
+        "name": "Anna’s Taqueria (Beacon Hill) (2026 CITC toy drop-off)",
+        "street_address": "242 Cambridge Street",
+        "city": "Boston",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": "Daily: 7am – 11pm",
+        "notes": "2026 toy collection at this partner site ran through Wed Dec 16, 2026. Hours are the business hours printed on the CITC page."
+      },
+      {
+        "name": "Anna’s Taqueria (Prudential Center) (2026 CITC toy drop-off)",
+        "street_address": "800 Boylston Street",
+        "city": "Boston",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": "Mon – Fri: 7:30am – 9pm; Sat – Sun: 10am – 9pm",
+        "notes": "2026 toy collection at this partner site ran through Wed Dec 16, 2026. Hours are the business hours printed on the CITC page."
+      },
+      {
+        "name": "Anna’s Taqueria (Southie) (2026 CITC toy drop-off)",
+        "street_address": "437 West Broadway",
+        "city": "Boston",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": "Daily: 10am – 11pm",
+        "notes": "2026 toy collection at this partner site ran through Wed Dec 16, 2026. Hours are the business hours printed on the CITC page."
+      },
+      {
+        "name": "Anna’s Taqueria (Longwood) (2026 CITC toy drop-off)",
+        "street_address": "360 Longwood Ave.",
+        "city": "Boston",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": "Daily: 7am – 10pm",
+        "notes": "2026 toy collection at this partner site ran through Wed Dec 16, 2026. Hours are the business hours printed on the CITC page."
+      },
+      {
+        "name": "Kings (Back Bay) (2026 CITC toy drop-off)",
+        "street_address": "50 Dalton St",
+        "city": "Boston",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": "Monday - Thursday: 3 PM to 12 AM; Friday-Saturday: 11:30 AM to 1 AM; Sunday: 11:30 AM to 12 AM",
+        "notes": "Phone (617) 266-2695. 2026 toy collection at this partner site ran through Wed Dec 16, 2026. Hours are the business hours printed on the CITC page."
+      },
+      {
+        "name": "Ben & Jerry's (Faneuil Hall) (2026 CITC toy drop-off)",
+        "street_address": "8 N Market St.",
+        "city": "Boston",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": "Hours: 12PM-10PM",
+        "notes": "2026 toy collection at this partner site ran through Wed Dec 16, 2026. Hours are the business hours printed on the CITC page."
+      },
+      {
+        "name": "Ben & Jerry’s (Newbury) (2026 CITC toy drop-off)",
+        "street_address": "174 Newbury Street",
+        "city": "Boston",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": "Daily: Noon – 10pm",
+        "notes": "2026 toy collection at this partner site ran through Wed Dec 16, 2026. Hours are the business hours printed on the CITC page."
+      },
+      {
+        "name": "Ben & Jerry’s (Seaport) (2026 CITC toy drop-off)",
+        "street_address": "83 Seaport Blvd.",
+        "city": "Boston",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": "Daily: Noon – 10pm",
+        "notes": "2026 toy collection at this partner site ran through Wed Dec 16, 2026. Hours are the business hours printed on the CITC page."
+      },
+      {
+        "name": "Ben & Jerry’s (Fenway) (2026 CITC toy drop-off)",
+        "street_address": "61 Brookline Ave.",
+        "city": "Boston",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": "Daily: Noon – 10pm",
+        "notes": "2026 toy collection at this partner site ran through Wed Dec 16, 2026. Hours are the business hours printed on the CITC page."
+      },
+      {
+        "name": "Kings (Seaport) (2026 CITC toy drop-off)",
+        "street_address": "60 Seaport Blvd., Suite 225",
+        "city": "Boston",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": "Monday - Thursday: 3 PM to 12 AM; Friday: 11:30 AM to 1 AM; Saturday: 11:00 AM to 1 AM; Sunday: 11:00 AM to 12 AM",
+        "notes": "Phone (617) 401-0025. 2026 toy collection at this partner site ran through Wed Dec 16, 2026. Hours are the business hours printed on the CITC page."
+      },
+      {
+        "name": "Seaport Hotel (2026 CITC toy drop-off)",
+        "street_address": "One Seaport Lane",
+        "city": "Boston",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": "DROP OFF THROUGH FRIDAY, DECEMBER 18; OPEN 24 HOURS; Leave toys in lobby or hand to valet",
+        "notes": "Phone 617-385-4000. 2026 toy drop-off ran through Fri Dec 18, 2026."
+      },
+      {
+        "name": "Fitness & Fuel (2026 CITC toy drop-off)",
+        "street_address": "390 Western Ave.",
+        "city": "Brighton",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": "Sun: 9am – 12pm; Mon/Wed: 6am – 7pm; Tues/Thurs: 7am – 8pm; Fri: 7am – 1pm, 3pm – 5pm; Sat: 8am – 1pm",
+        "notes": "2026 toy collection at this partner site ran through Wed Dec 16, 2026. Hours are the business hours printed on the CITC page."
+      },
+      {
+        "name": "Anna’s Taqueria (Brookline) (2026 CITC toy drop-off)",
+        "street_address": "446 Harvard Street",
+        "city": "Brookline",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": "Daily: 7:30am – 11:30pm",
+        "notes": "2026 toy collection at this partner site ran through Wed Dec 16, 2026. Hours are the business hours printed on the CITC page."
+      },
+      {
+        "name": "Longwood Plastic Surgery (2026 CITC toy drop-off)",
+        "street_address": "235 Cypress Suite Suite 210",
+        "city": "Brookline",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": "Monday-Friday: 8 AM to 5 PM; CLOSED: Saturday and Sunday",
+        "notes": "Phone 617 383 5250. 2026 toy collection at this partner site ran through Wed Dec 16, 2026. Hours are the business hours printed on the CITC page."
+      },
+      {
+        "name": "Anna’s Taqueria (Porter Square) (2026 CITC toy drop-off)",
+        "street_address": "822 Somerville Ave.",
+        "city": "Cambridge",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": "Daily: 10am – 11:30pm",
+        "notes": "2026 toy collection at this partner site ran through Wed Dec 16, 2026. Hours are the business hours printed on the CITC page."
+      },
+      {
+        "name": "Anna’s Taqueria (Legacy Place) (2026 CITC toy drop-off)",
+        "street_address": "708 Legacy Place",
+        "city": "Dedham",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": "Daily: 10am – 10pm",
+        "notes": "2026 toy collection at this partner site ran through Wed Dec 16, 2026. Hours are the business hours printed on the CITC page."
+      },
+      {
+        "name": "Kings (2026 CITC toy drop-off)",
+        "street_address": "600 Legacy Place",
+        "city": "Dedham",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": "Monday-Wednesday: 3 PM to 12 AM; Thursday: 3 PM to 1 AM; Friday-Saturday: 11:30 AM to 1 AM; Sunday: 11:30 AM to 12 AM",
+        "notes": "Phone (781) 329-6000. 2026 toy collection at this partner site ran through Wed Dec 16, 2026. Hours are the business hours printed on the CITC page."
+      },
+      {
+        "name": "Lexington Toyota (2026 CITC toy drop-off)",
+        "street_address": "409 Massachusetts Ave",
+        "city": "Lexington",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": "Monday through Saturday: 8 AM to 6 PM; CLOSED: Sundays",
+        "notes": "Phone (781) 861-7400. 2026 toy collection at this partner site ran through Wed Dec 16, 2026. Hours are the business hours printed on the CITC page."
+      },
+      {
+        "name": "Comella’s (Needham) (2026 CITC toy drop-off)",
+        "street_address": "1095 Great Plain Ave.",
+        "city": "Needham",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": "Sun – Tues: 11:30am – 8pm; Wed – Sat: 11:30am – 9pm",
+        "notes": "2026 toy collection at this partner site ran through Wed Dec 16, 2026. Hours are the business hours printed on the CITC page."
+      },
+      {
+        "name": "Kennedy Brothers PT (2026 CITC toy drop-off)",
+        "street_address": "15 Oak Street - Suite 1",
+        "city": "Needham",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": "Monday through Thursday: 6:30 AM to 7:30 PM; Friday: 10 AM to 6 PM; CLOSED: Saturday & Sunday",
+        "notes": "Phone (781) 444-1614. 2026 toy collection at this partner site ran through Wed Dec 16, 2026. Hours are the business hours printed on the CITC page."
+      },
+      {
+        "name": "Anna’s Taqueria (Newton) (2026 CITC toy drop-off)",
+        "street_address": "27 Lincoln Street",
+        "city": "Newton",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": "Daily: 8am – 11:30pm",
+        "notes": "2026 toy collection at this partner site ran through Wed Dec 16, 2026. Hours are the business hours printed on the CITC page."
+      },
+      {
+        "name": "American Flatbread / Sacco's Bowling Haven (2026 CITC toy drop-off)",
+        "street_address": "45 Day Street",
+        "city": "Somerville",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": "Mon–Fri: 12 PM – 10 PM; Sat–Sun: 10 AM – 10 PM",
+        "notes": "2026 toy collection at this partner site ran through Wed Dec 16, 2026. Hours are the business hours printed on the CITC page."
+      },
+      {
+        "name": "Anna’s Taqueria (Davis Square) (2026 CITC toy drop-off)",
+        "street_address": "236 Elm Street",
+        "city": "Somerville",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": "Sun – Thurs: 10am – 11:30pm; Fri – Sat: 10am – 1:30am",
+        "notes": "2026 toy collection at this partner site ran through Wed Dec 16, 2026. Hours are the business hours printed on the CITC page."
+      },
+      {
+        "name": "Anna’s Taqueria (Woburn) (2026 CITC toy drop-off)",
+        "street_address": "4 Cummings Park Dr.",
+        "city": "Woburn",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": "Daily: 10am – 10pm",
+        "notes": "2026 toy collection at this partner site ran through Wed Dec 16, 2026. Hours are the business hours printed on the CITC page."
+      }
+    ],
+    "accepts": [
+      "Toys from the annual \"Most Wanted Toy List\" (PDF linked from the drop-off page)",
+      "Gift cards (the donate page says toys and gift cards are always needed for Jake's Toy Mania)"
+    ],
+    "does_not_accept": null,
+    "condition_required": "new",
+    "methods": [
+      "drop_off",
+      "drive"
+    ],
+    "seasonal_or_urgent_needs": "Seasonal only. 2026 toy collection is CLOSED as of 2026-12-22: partner sites collected through Wed Dec 16, 2026; CITC HQ (38 Bromfield St) and the Seaport Hotel through Fri Dec 18, 2026; Jordan's Furniture Avon \"Stuff the Sleigh\" was Dec 9 only. Expect a new list of sites in November 2027.",
+    "status": "active",
+    "source_urls": [
+      "https://christmasinthecity.org/drop-off-locations/",
+      "https://christmasinthecity.org/donate/",
+      "https://christmasinthecity.org/contact/",
+      "https://christmasinthecity.org/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Not previously listed. The drop-off page is current for 2026 (\"40 drop-off locations across three states\"), but the /donate/ page still carries last year's text (\"accepting toy donations up until December 20, 2025\"). The 2026 Most Wanted Toy List is a PDF (https://christmasinthecity.org/wp-content/uploads/2026/11/CITC_Most_Wanted_Toys_2026.pdf) that could not be text-extracted, so the exact item rules (new/unwrapped, price limits, exclusions) are NOT confirmed here; condition \"new\" is inferred from the list being Amazon/gift-card links. Zip codes are not printed on the page. Toy-drive contact: rich@christmasinthecity.org. Only metro-area sites are listed (others in Auburn, Avon, Beverly, Burlington, Cohasset, Franklin, Lynnfield, Natick, New Bedford, Norton, Westwood, NH and RI)."
+  },
+  {
+    "org_name": "Massachusetts Coalition for the Homeless - A Bed for Every Child",
+    "org_type": "nonprofit",
+    "mission": "Statewide advocacy nonprofit whose A Bed for Every Child program delivers new twin beds (frame and mattress) and bedding free to children in low-income Massachusetts households, on referral from schools, health centers and caseworkers.",
+    "website": "https://www.mahomeless.org/",
+    "donation_page_url": "https://www.mahomeless.org/get-involved",
+    "phone": "781-595-7570",
+    "email": "tina@mahomeless.org",
+    "locations": [
+      {
+        "name": "Massachusetts Coalition for the Homeless (office)",
+        "street_address": "73 Buffum Street",
+        "city": "Lynn",
+        "zip": "01902",
+        "location_type": "office",
+        "donation_hours": null,
+        "notes": "Do not just show up: the site says to \"Contact Tina for a drop-off location, a community drive flyer, and guidelines for giving.\" Lynn is outside the core metro area."
+      }
+    ],
+    "accepts": [
+      "NEW bedding for \"Sweet Dream Kits\" (brand-new bedding for children's beds)",
+      "NEW pillows",
+      "NEW pajamas"
+    ],
+    "does_not_accept": [
+      "Used items of any kind (\"currently only able to accept new items\")",
+      "Furniture - the Coalition's furniture bank closed in 2021",
+      "Used beds/mattresses (beds are bought new; $350 funds one complete bed)"
+    ],
+    "condition_required": "new",
+    "methods": [
+      "appointment",
+      "drive"
+    ],
+    "seasonal_or_urgent_needs": "Bed waitlist of 45-60 days noted on the contact page; cash ($350 per bed) is the main ask.",
+    "status": "active",
+    "source_urls": [
+      "https://www.mahomeless.org/a-bed-for-every-child",
+      "https://www.mahomeless.org/get-involved",
+      "https://www.mahomeless.org/contact-us",
+      "https://www.mahomeless.org/ways-to-give"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Not previously listed. Important for the directory: this is NOT a place to donate children's beds or furniture - it takes money and new bedding/pillows/pajamas only, and its furniture bank closed in 2021 (the site refers furniture to New Life Furniture Bank, Walpole, and others). The site says \"check our webpage for a complete list of accepted items\" but no fuller list was found. Email shown is a staff contact for bed-build/drive projects."
+  },
+  {
+    "org_name": "Diaper Circle",
+    "org_type": "nonprofit",
+    "mission": "Volunteer diaper bank that collects diapers and wipes, including opened packs and loose diapers, and passes them to social-service agencies working with families in need in Greater Boston.",
+    "website": "https://www.diapercircle.org/",
+    "donation_page_url": "https://www.diapercircle.org/dropoff-locations",
+    "phone": null,
+    "email": null,
+    "locations": [
+      {
+        "name": "Little Lovage Club",
+        "street_address": "485 Harrison Ave.",
+        "city": "Boston",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": null
+      },
+      {
+        "name": "Bright Horizons (Fan Pier)",
+        "street_address": "19 Bond Dr.",
+        "city": "Boston",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": null
+      },
+      {
+        "name": "Boston Paws",
+        "street_address": "313 Belgrade Ave.",
+        "city": "Roslindale",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": null
+      },
+      {
+        "name": "Old South Church (lobby)",
+        "street_address": "645 Boylston St.",
+        "city": "Boston",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": null
+      },
+      {
+        "name": "Flourish Physical Therapy",
+        "street_address": "262 Beacon St. (5th Fl.)",
+        "city": "Boston",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": null
+      },
+      {
+        "name": "Needham Community Council",
+        "street_address": "570 Hillside Ave.",
+        "city": "Needham",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": null
+      },
+      {
+        "name": "Cambridge Public Library (next to the breastfeeding pod)",
+        "street_address": "449 Broadway",
+        "city": "Cambridge",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": null
+      },
+      {
+        "name": "Hair by Christine & Co.",
+        "street_address": "290 Highland Ave.",
+        "city": "Somerville",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": null
+      },
+      {
+        "name": "Smiles By Rosie",
+        "street_address": "6 Kensington Ave.",
+        "city": "Somerville",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": null
+      },
+      {
+        "name": "Tiny Hanger",
+        "street_address": "314 Harvard St.",
+        "city": "Brookline",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": null
+      },
+      {
+        "name": "The Public Library of Brookline (Children's Room)",
+        "street_address": "361 Washington St.",
+        "city": "Brookline",
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": null
+      }
+    ],
+    "accepts": [
+      "New, unopened packs of diapers",
+      "OPENED packs of diapers",
+      "Loose diapers (clean)",
+      "Unopened containers of wipes",
+      "Gift cards to stores that sell diapers (Target, Amazon, etc.)"
+    ],
+    "does_not_accept": null,
+    "condition_required": "any",
+    "methods": [
+      "drop_off",
+      "bin"
+    ],
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://www.diapercircle.org/about",
+      "https://www.diapercircle.org/dropoff-locations",
+      "https://www.diapercircle.org/contact"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Not previously listed. One of the few places that takes opened packs and loose diapers. The site is undated and gives no hours, zip codes, phone or email (contact form only) - host businesses' own hours apply, and the list should be spot-checked. Additional sites listed outside the metro: Stork Ready, 217 Main St, North Reading; porch bin at 19 Linden St, Salem. A Framingham site mentioned in older guides is no longer on the list."
+  },
+  {
+    "org_name": "Beantown Baby Diaper Bank",
+    "org_type": "nonprofit",
+    "mission": "Greater Boston nonprofit dedicated solely to providing free diapers and wipes (about 50 diapers per child per month) to families through partner food pantries and community organizations.",
+    "website": "https://www.beantownbabydiaperbank.org/",
+    "donation_page_url": "https://www.beantownbabydiaperbank.org/donate",
+    "phone": null,
+    "email": "info@beantownbabydiaperbank.org",
+    "locations": [
+      {
+        "name": "Mailing address (checks)",
+        "street_address": "27 Nickerson Road",
+        "city": "Lexington",
+        "zip": "02421",
+        "location_type": "office",
+        "donation_hours": null,
+        "notes": "Listed only as the address for donating by check; the site does not describe it as a diaper drop-off."
+      }
+    ],
+    "accepts": [
+      "Diapers and wipes bought through its Amazon and Target wish lists",
+      "Virtual diaper drives"
+    ],
+    "does_not_accept": null,
+    "condition_required": "new",
+    "methods": [
+      "wishlist_purchase",
+      "drive"
+    ],
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://www.beantownbabydiaperbank.org/",
+      "https://www.beantownbabydiaperbank.org/donate",
+      "https://www.beantownbabydiaperbank.org/contact"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Not previously listed. Older guides mention \"drop-off locations throughout the Commonwealth\"; the current site shows no physical drop-off sites - only wish lists, check, DAF and Venmo."
+  },
+  {
+    "org_name": "Baby Basics, Inc. (Needham/Dedham and South Boston)",
+    "org_type": "nonprofit",
+    "mission": "All-volunteer organization that provides free diapers to babies of working/near-poor families in Dedham and Needham (and a South Boston program started in 1997).",
+    "website": "https://babybasicsinc.org/",
+    "donation_page_url": "https://babybasicsinc.org/donate/",
+    "phone": null,
+    "email": "info@babybasicsinc.org",
+    "locations": [],
+    "accepts": [
+      "Money only - volunteers buy diapers in bulk ($30 buys one month of diapers for one child). Checks to PO Box 920507, Needham, MA 02492"
+    ],
+    "does_not_accept": null,
+    "condition_required": null,
+    "methods": [],
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://babybasicsinc.org/",
+      "https://babybasicsinc.org/donate/",
+      "https://babybasicsinc.org/about-us/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Checked as requested. The donate page offers only financial giving; no in-kind diaper drop-off is described, so this probably does not belong in a physical-goods directory except as a pointer."
+  },
+  {
+    "org_name": "FamilyAid (FamilyAid Boston)",
+    "org_type": "nonprofit",
+    "mission": "Greater Boston nonprofit working with children and parents facing housing instability and homelessness through prevention, temporary shelter, housing placement and long-term two-generation supports.",
+    "website": "https://familyaidboston.org/",
+    "donation_page_url": null,
+    "phone": null,
+    "email": "info@familyaidboston.org",
+    "locations": [],
+    "accepts": [],
+    "does_not_accept": null,
+    "condition_required": null,
+    "methods": [],
+    "seasonal_or_urgent_needs": null,
+    "status": "unclear",
+    "source_urls": [
+      "https://familyaidboston.org/",
+      "https://familyaidboston.org/get-involved/",
+      "https://familyaidboston.org/donate-items/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "The former in-kind page https://familyaidboston.org/donate-items/ now redirects to the home page, and neither the home page, Get Involved nor Ways to Give pages mention item donations (only money, volunteering, advocacy). Treat in-kind donations as not currently offered unless FamilyAid confirms otherwise; group/volunteer contact on site is lydiah@familyaidboston.org."
+  },
+  {
+    "org_name": "Rosie's Place",
+    "org_type": "nonprofit",
+    "mission": "Provides a safe and nurturing environment (meals, shelter, pantry, advocacy and other services) that helps poor and homeless women maintain their dignity, seek opportunity and find security.",
+    "website": "https://www.rosiesplace.org/",
+    "donation_page_url": "https://www.rosiesplace.org/wishlist",
+    "phone": "617-442-9322",
+    "email": "volunteer@rosiesplace.org",
+    "locations": [
+      {
+        "name": "Rosie's Place",
+        "street_address": "889 Harrison Ave.",
+        "city": "Boston",
+        "zip": "02118",
+        "location_type": "attended_donation_center",
+        "donation_hours": "By registered/scheduled drop-off only",
+        "notes": "Donors must register the donation online first to schedule drop-off or delivery."
+      }
+    ],
+    "accepts": [
+      "Travel-size and full-size toiletries (shampoo, conditioner, lotion, toothpaste, deodorant, body wash)",
+      "Toothbrushes, floss, disposable razors, hairbrushes/picks/combs, elastic hair ties",
+      "NEW socks, underwear and sports bras in original packaging",
+      "Paperback and hardcover books (new and like new, no textbooks)",
+      "Unused yarn and crochet hooks",
+      "$25 gift cards (Target, Old Navy, Walmart, CVS, Walgreens)"
+    ],
+    "does_not_accept": [
+      "Children's items (site refers donors to Cradles to Crayons or Room to Grow)",
+      "Furniture, household items or appliances",
+      "Clothing (refers to Goodwill or Solutions at Work)",
+      "Medical supplies, OTC or prescription drugs",
+      "Food products (except via its virtual food drives)"
+    ],
+    "condition_required": "new",
+    "methods": [
+      "appointment",
+      "drop_off",
+      "wishlist_purchase",
+      "drive",
+      "mail"
+    ],
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://www.rosiesplace.org/wishlist",
+      "https://www.rosiesplace.org/drives"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "For this slice the key fact is negative: Rosie's Place does NOT accept children's items. Note its referral to Room to Grow is itself out of date, since Room to Grow Boston has paused item donations."
+  },
+  {
+    "org_name": "Project Just Because",
+    "org_type": "nonprofit",
+    "mission": "Hopkinton-based nonprofit providing food, clothing, new toys/books, back-to-school and birthday items and other basics to Massachusetts families in need.",
+    "website": "https://www.projectjustbecause.org/",
+    "donation_page_url": "https://www.projectjustbecause.org/donate-items/",
+    "phone": "508-435-6511",
+    "email": "office@projectjustbecause.org",
+    "locations": [
+      {
+        "name": "Project Just Because",
+        "street_address": "77 South Street",
+        "city": "Hopkinton",
+        "zip": "01748",
+        "location_type": "attended_donation_center",
+        "donation_hours": "Mon, Tue, Thu 9:30am-3:30pm; Wed 9:30am-6:30pm",
+        "notes": "About 30 miles west of Boston - outside the metro area. Seven small drop boxes around Hopkinton take items off-hours (no large items)."
+      }
+    ],
+    "accepts": [
+      "New and used clothing and coats in excellent condition",
+      "NEW pajamas, undergarments, bathing suits, hats, socks and shoes",
+      "NEW toys and books (given as gifts)",
+      "New housewares",
+      "Unopened, unexpired store-bought food",
+      "Amazon wish lists for back-to-school, birthday and other programs"
+    ],
+    "does_not_accept": [
+      "Furniture and large appliances",
+      "Used toys or books",
+      "Clothing with rips, stains, broken zippers, names in the label, no size tag, musty smell or animal fur",
+      "Most homemade food"
+    ],
+    "condition_required": "like_new",
+    "methods": [
+      "drop_off",
+      "bin",
+      "wishlist_purchase"
+    ],
+    "seasonal_or_urgent_needs": "Current urgent needs listed on site (2026-12-22) include baby clothes 0-24 months, girls' shoes size 2, boys' shoes sizes 9-4, girls' clothes 7-8, gifts and books for children up to 12, and birthday bags.",
+    "status": "active",
+    "source_urls": [
+      "https://www.projectjustbecause.org/donate-items/",
+      "https://www.projectjustbecause.org/contact/drop-off-locations/",
+      "https://www.projectjustbecause.org/contact/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Out of the Boston metro area and offers no pickup or mail-in program; include only if the directory wants MetroWest options (wish-list purchases ship directly). The contact page shows \"office@projectjustbecause.org\" as text but the underlying link points to info@projectjustbecause.org."
+  },
+  {
+    "org_name": "The Children's Room",
+    "org_type": "nonprofit",
+    "mission": "Provides free grief support services for children, teens and families in Massachusetts who are grieving, at its Arlington center and in schools and community organizations.",
+    "website": "https://childrensroom.org/",
+    "donation_page_url": "https://childrensroom.org/donate/wish-list/",
+    "phone": "781-641-4741",
+    "email": "info@childrensroom.org",
+    "locations": [
+      {
+        "name": "The Children's Room",
+        "street_address": "1210 Massachusetts Ave.",
+        "city": "Arlington",
+        "zip": "02476",
+        "location_type": "office",
+        "donation_hours": "Business office hours Mon-Fri 9:30am-5:30pm",
+        "notes": "No donation-specific hours are posted; ask before bringing items."
+      }
+    ],
+    "accepts": [
+      "Gift cards (BJ's, Costco, Home Depot, Target, Michaels, Best Buy, Staples)",
+      "Art supplies: Sharpies, Crayola washable markers, stickers, poster board, scissors, washi tape, cardstock/bright paper, paint brushes, watercolor kits, pipe cleaners, googly eyes, popsicle sticks"
+    ],
+    "does_not_accept": [
+      "Construction paper (specified on the list)"
+    ],
+    "condition_required": "new",
+    "methods": [
+      "drop_off",
+      "drive"
+    ],
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://childrensroom.org/donate/wish-list/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Checked as requested: this is a grief-support center, not a children's goods charity. It only wants program supplies (art materials, gift cards) - not clothing, toys or baby gear. Wish list page last modified 2026-11-17."
+  },
+  {
+    "org_name": "Second Chances",
+    "org_type": "nonprofit",
+    "mission": "In partnership with 30+ local nonprofits, delivers free clothing to more than 1,600 people a year experiencing poverty, crisis and housing instability in Cambridge, Somerville and adjacent communities, and reuses/recycles the rest.",
+    "website": "https://secondchances.org/",
+    "donation_page_url": "https://secondchances.org/donate-clothing/",
+    "phone": null,
+    "email": null,
+    "locations": [
+      {
+        "name": "Bin - Whole Foods Market, Arlington",
+        "street_address": "808 Massachusetts Avenue",
+        "city": "Arlington",
+        "zip": null,
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Bin is in the far corner of the parking lot."
+      },
+      {
+        "name": "Bin - Museum of Science parking garage",
+        "street_address": "One Science Park",
+        "city": "Boston",
+        "zip": null,
+        "location_type": "bin",
+        "donation_hours": "Garage hours Sun-Thu 5:30am-11pm; Fri-Sat 5:30am-midnight",
+        "notes": "Ground level, right-hand wall; 30 minutes free to exit."
+      },
+      {
+        "name": "Bin - Tufts University campus",
+        "street_address": "101 Talbot Avenue",
+        "city": "Medford",
+        "zip": null,
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Back of the driveway, left of the office/house."
+      },
+      {
+        "name": "Bin - Tufts University, Houston Hall side entrance (near Carmichael Hall)",
+        "street_address": null,
+        "city": "Medford",
+        "zip": null,
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": null
+      },
+      {
+        "name": "Bin - TAB parking lot, West Somerville",
+        "street_address": "169 Holland Street",
+        "city": "Somerville",
+        "zip": null,
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Near the exit, left of the attendant booth."
+      },
+      {
+        "name": "Public clothing drive - Fresh Connection, Cambridge",
+        "street_address": "966 Cambridge Street",
+        "city": "Cambridge",
+        "zip": "02141",
+        "location_type": "partner_drop_site",
+        "donation_hours": "Dec 13-31, 2026: Mon-Wed 9am-9pm; Thu-Sat 9am-10pm; Sun 10am-8pm",
+        "notes": "Drop off in lobby. Temporary."
+      },
+      {
+        "name": "Public clothing drive - Elements Massage, Medford",
+        "street_address": "40 High Street",
+        "city": "Medford",
+        "zip": "02155",
+        "location_type": "partner_drop_site",
+        "donation_hours": "Dec 1, 2026 - Jan 31, 2027: 9am-8:45pm daily",
+        "notes": "Drop off in lobby. Temporary."
+      },
+      {
+        "name": "Public clothing drive - Eastern Bank, Somerville",
+        "street_address": "102 Fellsway West",
+        "city": "Somerville",
+        "zip": "02145",
+        "location_type": "partner_drop_site",
+        "donation_hours": "Dec 7-31, 2026: Mon-Thu 9am-4pm; Fri 9am-5pm; Sat 9am-12pm",
+        "notes": "Drop off in lobby. Temporary."
+      },
+      {
+        "name": "Public clothing drive - Fresh Connection, Somerville",
+        "street_address": "690 Broadway",
+        "city": "Somerville",
+        "zip": "02144",
+        "location_type": "partner_drop_site",
+        "donation_hours": "Dec 13-31, 2026: Mon-Wed 9:30am-9pm; Thu-Sat 9am-10pm; Sun 10am-8pm",
+        "notes": "Drop off in lobby. Temporary."
+      }
+    ],
+    "accepts": [
+      "Children's, women's and men's clothing in good or better wearable condition, any size or era",
+      "Footwear (shoes, sandals, sneakers, boots)",
+      "Outerwear (coats and jackets)",
+      "Bathing suits, workout and athletic wear",
+      "Wearable accessories (belts, hats, scarves, gloves)",
+      "Purses and bags",
+      "Costume jewelry"
+    ],
+    "does_not_accept": [
+      "Anything not on the accepted list (no toys, baby gear, books or household goods)",
+      "Donations at its office or warehouse",
+      "Hangers and boxes"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "bin",
+      "drop_off",
+      "drive",
+      "free_pickup"
+    ],
+    "seasonal_or_urgent_needs": "Most needed: men's clothing (all types/sizes), women's larger sizes, men's and women's footwear. Temporary holiday-season public drives run through Dec 31, 2026 (Medford through Jan 31, 2027).",
+    "status": "active",
+    "source_urls": [
+      "https://secondchances.org/donate-clothing/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Checked as requested; takes children's clothing but is mainly an adult-clothing program (likely also covered in the clothing slice). CHANGE: the two Cambridge bins at Fresh Pond / Danehy Park were REMOVED as of October 26, 2026. Pickup is only for corporate/institutional drives of 350+ lb within 30 minutes of Cambridge. A residents-only bin exists at Elevate, One Leighton St, Cambridge. No phone/email published (contact form)."
+  },
+  {
+    "org_name": "Jewish Family & Children's Service (JF&CS)",
+    "org_type": "nonprofit",
+    "mission": "Human-service agency serving more than 15,000 people of all faiths and backgrounds each year across Eastern Massachusetts with integrated services (basic-needs assistance including the Family Table food pantry, services for older adults, people with disabilities, and families).",
+    "website": "https://www.jfcsboston.org/",
+    "donation_page_url": "https://www.jfcsboston.org/give/holiday-gift-card-drive",
+    "phone": "781-647-5327",
+    "email": "info@jfcsboston.org",
+    "locations": [
+      {
+        "name": "JF&CS Waltham Headquarters",
+        "street_address": "1430 Main Street",
+        "city": "Waltham",
+        "zip": "02451",
+        "location_type": "office",
+        "donation_hours": null,
+        "notes": "No public item drop-off hours are posted; collections are arranged through volunteers@jfcsboston.org / 781-693-1243."
+      }
+    ],
+    "accepts": [
+      "Gift cards (annual Holiday Gift Card Drive for low-income families)",
+      "Back-to-school supplies / backpack drives organized as volunteer or mitzvah projects",
+      "Food for the Family Table pantry (collection bins organized through synagogues/schools)"
+    ],
+    "does_not_accept": null,
+    "condition_required": "new",
+    "methods": [
+      "drive",
+      "appointment"
+    ],
+    "seasonal_or_urgent_needs": "Holiday Gift Card Drive is promoted on the home page in December 2026.",
+    "status": "active",
+    "source_urls": [
+      "https://www.jfcsboston.org/give/holiday-gift-card-drive",
+      "https://www.jfcsboston.org/volunteer/mitzvah-projects",
+      "https://www.jfcsboston.org/give/ways-to-give",
+      "https://www.jfcsboston.org/about/contact/contact-locations"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Checked as requested. The site has no general page for donating children's clothing, toys or baby gear; a JF&CS blog post points diaper donors to Diaper Circle. Not a walk-in goods drop-off."
+  },
+  {
+    "org_name": "Belle of the Ball (Caring Partners, Inc. / Anton's Cleaners)",
+    "org_type": "nonprofit",
+    "mission": "Collects, cleans and gives prom dresses and accessories free to high-school juniors and seniors in Massachusetts and New Hampshire who could not otherwise afford to attend prom.",
+    "website": "https://antons.com/belle/",
+    "donation_page_url": "https://antons.com/belle/collection-partners/",
+    "phone": null,
+    "email": null,
+    "locations": [
+      {
+        "name": "All Anton's Cleaners, Jordan's Furniture and Rockland Trust locations (during the collection window)",
+        "street_address": null,
+        "city": null,
+        "zip": null,
+        "location_type": "partner_drop_site",
+        "donation_hours": null,
+        "notes": "See the Anton's store list under Coats for Kids & Families; locators are linked from the Collection Partners page."
+      }
+    ],
+    "accepts": [
+      "Prom gowns / dresses"
+    ],
+    "does_not_accept": null,
+    "condition_required": "gently_used",
+    "methods": [
+      "drop_off",
+      "drive"
+    ],
+    "seasonal_or_urgent_needs": "Seasonal. The site shows \"Collection Dates: February 9 - March 27\" with no year (those weekdays match 2026, so 2027 dates are probably not posted yet); students must be referred by \"March 15th or when we reach capacity\".",
+    "status": "active",
+    "source_urls": [
+      "https://antons.com/belle/",
+      "https://antons.com/belle/collection-partners/",
+      "https://antons.com/belle/about/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Not previously listed. Dress style/age/condition rules are not spelled out on the pages read; re-check in January 2027 for the new collection dates."
+  },
+  {
+    "org_name": "Boston Children's Hospital - Child Life Services",
+    "org_type": "nonprofit",
+    "mission": "Pediatric hospital; its Child Life Services department accepts toy and activity donations for patients.",
+    "website": "https://www.childrenshospital.org/",
+    "donation_page_url": "https://www.childrenshospital.org/services/child-life-services/donations-fundraising",
+    "phone": "617-355-6551",
+    "email": "child.life@childrens.harvard.edu",
+    "locations": [
+      {
+        "name": "Boston Children's Hospital (main campus)",
+        "street_address": "300 Longwood Avenue",
+        "city": "Boston",
+        "zip": "02115",
+        "location_type": "attended_donation_center",
+        "donation_hours": "Jan 7 - mid-Nov only; drop-offs Tue-Thu 9am-4pm, must be coordinated by email first; one carload per visit",
+        "notes": "Main campus address as shown on the hospital site; the donation page itself does not say which entrance receives drop-offs - coordinate by email. Separate Amazon wish lists exist for the Martha Eliot, Weymouth, Dartmouth, Waltham, Needham and Boston sites."
+      }
+    ],
+    "accepts": [
+      "NEW items purchased from the Child Life Amazon Wish List only"
+    ],
+    "does_not_accept": [
+      "Used items",
+      "Handmade/homemade items (cards, knitted goods, blankets)",
+      "Gift cards",
+      "Any drop-off or wish-list items during the holiday blackout (mid-November to January 7)"
+    ],
+    "condition_required": "new",
+    "methods": [
+      "wishlist_purchase",
+      "appointment",
+      "drop_off"
+    ],
+    "seasonal_or_urgent_needs": "NOT accepting in-kind donations right now: closed to item donations from mid-November 2026 until January 7, 2027 (web page says accepted Jan 7 - Nov 16; the 2026 PDF says Jan 7 - Nov 19). A Virtual Toy Drive (cash) is offered instead during the holidays.",
+    "status": "active",
+    "source_urls": [
+      "https://www.childrenshospital.org/services/child-life-services/donations-fundraising",
+      "https://www.childrenshospital.org/sites/default/files/2026-01/child-life-donation-information-2026.pdf"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Not previously listed. Counter-intuitive for a toy directory: the hospital takes nothing at Christmas, and never takes used or off-list toys. Phone is voicemail only. The 2026 PDF was read through an automated extractor with partial text, so the Tue-Thu 9-4 detail should be re-confirmed."
+  },
+  {
+    "org_name": "Mass General for Children (Mass General Brigham) - Child Life",
+    "org_type": "nonprofit",
+    "mission": "Pediatric service of Massachusetts General Hospital; its Child Life department has historically run a holiday toy/gift-card donation window.",
+    "website": "https://www.massgeneralbrigham.org/",
+    "donation_page_url": null,
+    "phone": null,
+    "email": "mghchildlifedonations@mgb.org",
+    "locations": [],
+    "accepts": [
+      "(2025 flyer, unverified for 2026) new, unwrapped, unlabeled items; gift cards preferred; all donations pre-approved by the Donations Coordinator"
+    ],
+    "does_not_accept": null,
+    "condition_required": "new",
+    "methods": [
+      "appointment"
+    ],
+    "seasonal_or_urgent_needs": "2025 flyer said holiday donations were accepted only Dec 15-22 by arrangement; no 2026 dates found.",
+    "status": "unclear",
+    "source_urls": [
+      "https://www.massgeneral.org/children/support/holiday-donations (now redirects to a generic Mass General Brigham page)",
+      "https://www.massgeneral.org/children/support/child-life-department-wish-list (now redirects)"
+    ],
+    "verified": false,
+    "conflicts_or_changes": "Could not verify: the hospital's former donation pages on massgeneral.org now redirect to a general Mass General Brigham 'About' page, so no current rules could be read. Details above come from search-result snippets of a 2025 flyer."
+  },
+  {
+    "org_name": "Franciscan Children's",
+    "org_type": "nonprofit",
+    "mission": null,
+    "website": "https://franciscanchildrens.org/",
+    "donation_page_url": null,
+    "phone": null,
+    "email": null,
+    "locations": [],
+    "accepts": [],
+    "does_not_accept": null,
+    "condition_required": null,
+    "methods": [],
+    "seasonal_or_urgent_needs": null,
+    "status": "unclear",
+    "source_urls": [
+      "https://franciscanchildrens.org/ (not readable: TLS certificate expired on 2026-12-22)"
+    ],
+    "verified": false,
+    "conflicts_or_changes": "Could not verify: the hospital's website returned an expired-certificate error today and the only search hit was a 2016 infographic (Amazon holiday wish list, drop-offs by arrangement at 30 Warren St, Brighton). No fields filled."
+  },
+  {
+    "org_name": "School on Wheels of Massachusetts",
+    "org_type": "nonprofit",
+    "mission": "Supports the education of children impacted by homelessness with tutoring and backpacks filled with school supplies (per third-party sources; own site not readable).",
+    "website": "https://www.sowma.org/",
+    "donation_page_url": null,
+    "phone": null,
+    "email": null,
+    "locations": [],
+    "accepts": [
+      "(unverified) new, unused backpacks and school supplies - pencils, pens, pencil pouches, glue sticks, rulers, washable markers, composition notebooks; virtual donations via an online store"
+    ],
+    "does_not_accept": null,
+    "condition_required": "new",
+    "methods": [
+      "drive"
+    ],
+    "seasonal_or_urgent_needs": "Supply drives are concentrated in summer (past partner drives ran through late August); an official was quoted citing 7,000+ backpack requests.",
+    "status": "unclear",
+    "source_urls": [
+      "https://www.sowma.org/ (blocked: HTTP 403)",
+      "https://patch.com/massachusetts/newton/chestnut-hill-square-hosts-school-supply-drive-school-wheels (search snippet only)",
+      "https://www.mass.gov/news/plymouth-county-probate-family-probation-department-hosts-second-annual-school-supply-drive (search snippet only)"
+    ],
+    "verified": false,
+    "conflicts_or_changes": "Could not verify: sowma.org blocks automated reading (HTTP 403). No address, phone, hours or year-round drop-off could be confirmed; the org is based south of Boston (Brockton area), outside the core metro."
+  },
+  {
+    "org_name": "Solutions at Work - Children's Clothing Exchange",
+    "org_type": "nonprofit",
+    "mission": "Cambridge nonprofit providing clothes, books, accessories and more to low-income and homeless people; its Children's Clothing Exchange lets families trade outgrown children's clothing, books and gear for the next size up.",
+    "website": "https://solutionsatwork.org/",
+    "donation_page_url": "https://solutionsatwork.org/donate/",
+    "phone": "617-576-0039",
+    "email": "contact@solutionsatwork.org",
+    "locations": [
+      {
+        "name": "Solutions at Work / Children's Clothing Exchange (basement of Old Baptist Church Cambridge)",
+        "street_address": "1151 Massachusetts Avenue",
+        "city": "Cambridge",
+        "zip": "02138",
+        "location_type": "attended_donation_center",
+        "donation_hours": "Tue, Wed, Thu 10:30am-3:30pm",
+        "notes": "Call first (ext. 1). Metered street parking only - do not use the church lot. CLOSED Dec 23, 2026 through Jan 12, 2027; reopens Tue Jan 13. Bring a written list of items for a tax receipt."
+      }
+    ],
+    "accepts": [
+      "Children's clothing (shirts, shorts, skirts, dresses, sweaters, jackets, coats)",
+      "Shoes",
+      "School supplies (notebooks, pencils, pens, calculators, rulers, etc.)",
+      "Children's books",
+      "Professional/interview clothing for adults (suits, blazers, dresses, shoes, belts, ties)"
+    ],
+    "does_not_accept": [
+      "Baby products / baby equipment",
+      "Furniture",
+      "Stuffed animals",
+      "Toys",
+      "Mattresses",
+      "Heavily damaged items"
+    ],
+    "condition_required": "like_new",
+    "methods": [
+      "drop_off"
+    ],
+    "seasonal_or_urgent_needs": "Closed for the holidays Dec 23, 2026 - Jan 12, 2027.",
+    "status": "active",
+    "source_urls": [
+      "https://solutionsatwork.org/?p=932",
+      "https://solutionsatwork.org/donate/",
+      "https://solutionsatwork.org/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Not previously listed; good Cambridge option for kids' clothing and school supplies. The donate page says no toys/baby products/stuffed animals, while the Exchange rules page mentions members choosing \"baby equipment\" and \"books and toys\" - the donation rule (no toys, no baby gear) is the one to publish. No home pickup."
+  },
+  {
+    "org_name": "The Home for Little Wanderers - Big Wishes Gift Drive",
+    "org_type": "nonprofit",
+    "mission": "Boston child and family service agency (foster care and adoption, behavioral health and clinical services); its annual Big Wishes Gift Drive collects holiday gifts and essentials for the children, teens, young adults and families it serves.",
+    "website": "https://www.thehome.org/",
+    "donation_page_url": "https://www.thehome.org/events/big-wishes/",
+    "phone": "617-239-5766",
+    "email": "giftdrive@thehome.org",
+    "locations": [
+      {
+        "name": "Big Wishes Toy Room (Roslindale)",
+        "street_address": "780 American Legion Hwy",
+        "city": "Boston (Roslindale)",
+        "zip": "02131",
+        "location_type": "attended_donation_center",
+        "donation_hours": "Dec 1-22, 2026 only: Mon-Fri 11am-6pm, Sat 11am-3pm, closed Sun; extended to 11am-7pm Dec 14-22",
+        "notes": "Seasonal. Last day for 2026 is Dec 22."
+      },
+      {
+        "name": "The Home for Little Wanderers (mail gift cards, Attn: Big Wishes)",
+        "street_address": "72 E. Dedham St.",
+        "city": "Boston",
+        "zip": "02118",
+        "location_type": "office",
+        "donation_hours": null,
+        "notes": "Mailing address for gift cards (requested by Dec 17). Main phone 617-267-3700."
+      }
+    ],
+    "accepts": [
+      "New, unwrapped toys",
+      "Gift cards (T.J. Maxx, Marshalls, Target, Star Market, Market Basket, Stop & Shop, Walmart, Amazon, Visa, Uber)",
+      "Most-needed list: arts and crafts supplies, baby supplies, backpacks, bedding (twin/full/queen), bikes, scooters, skateboards and helmets, clothing and undergarments, duffle bags and suitcases, gifts for teens, household goods, hygiene products, phone accessories, room decorations, sporting equipment, school supplies, shoes/sneakers/boots, museum tickets, winter coats",
+      "Purchases from the online wish list (ship to the Toy Room)"
+    ],
+    "does_not_accept": null,
+    "condition_required": "new",
+    "methods": [
+      "drop_off",
+      "wishlist_purchase",
+      "mail",
+      "drive"
+    ],
+    "seasonal_or_urgent_needs": "2026 Big Wishes Toy Room open Dec 1 - Dec 22, 2026 (today, 2026-12-22, is the final day). Online gifts/gift cards were requested by Dec 17. Gift-card match up to $7,500 in 2026.",
+    "status": "active",
+    "source_urls": [
+      "https://www.thehome.org/events/big-wishes/",
+      "https://www.thehome.org/contact-us/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Not previously listed. Seasonal only - nothing on the page describes year-round item drop-off. Drive contact: Jamille Benson, 617-239-5766."
+  },
+  {
+    "org_name": "Project Smile",
+    "org_type": "nonprofit",
+    "mission": "Donates stuffed animals, coloring books/crayons and children's books for police officers, firefighters, paramedics and social workers to give to children after traumatic events (also runs a men's interview-suit program).",
+    "website": "https://www.projectsmile.org/",
+    "donation_page_url": "https://www.projectsmile.org/donation-guidelines",
+    "phone": "774-232-0000",
+    "email": "cpisacane@projectsmile.org",
+    "locations": [
+      {
+        "name": "Project Smile",
+        "street_address": null,
+        "city": "Hopedale",
+        "zip": "01747",
+        "location_type": "office",
+        "donation_hours": null,
+        "notes": "No street address published; outside the Boston metro area."
+      }
+    ],
+    "accepts": [
+      "(when intake resumes) NEW stuffed animals under 20 inches, no sewn-on years, no sound",
+      "Unused non-religious coloring books; crayons",
+      "Excellent-condition reading books for ages 2-12",
+      "Small toys in original packaging (puzzles, cars, dolls) - no batteries, water or loud noise"
+    ],
+    "does_not_accept": [
+      "Used stuffed animals",
+      "Stuffed animals over 20 inches, with years sewn on, or that make noise",
+      "Toys needing batteries, using water or making loud noises"
+    ],
+    "condition_required": "new",
+    "methods": [],
+    "seasonal_or_urgent_needs": "PAUSED: \"we are temporarily unable to take donations of children's items. Please check back soon for updates.\"",
+    "status": "paused_in_kind_donations",
+    "source_urls": [
+      "https://www.projectsmile.org/",
+      "https://www.projectsmile.org/donation-guidelines",
+      "https://www.projectsmile.org/contact"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Added because stuffed animals are refused almost everywhere else in this slice - but Project Smile takes only NEW ones and has currently paused children's item intake."
+  },
+  {
+    "org_name": "The Little Fox Shop (Fox Branch Library, Arlington)",
+    "org_type": "nonprofit",
+    "mission": "Volunteer-run children's resale shop inside Arlington's Fox Branch Library whose proceeds support the library (per third-party sources; own site not readable).",
+    "website": "https://www.littlefoxshop.com/",
+    "donation_page_url": null,
+    "phone": "781-316-3157",
+    "email": null,
+    "locations": [
+      {
+        "name": "The Little Fox Shop (inside Fox Branch Library)",
+        "street_address": "175 Massachusetts Ave.",
+        "city": "Arlington",
+        "zip": null,
+        "location_type": "store",
+        "donation_hours": null,
+        "notes": "Third-party listings say donations of quality children's goods are accepted while the shop is open, but give conflicting, undated hours. Confirm before going."
+      }
+    ],
+    "accepts": [
+      "(unverified) quality children's clothing, toys, books and gear for resale"
+    ],
+    "does_not_accept": null,
+    "condition_required": "gently_used",
+    "methods": [
+      "drop_off"
+    ],
+    "seasonal_or_urgent_needs": null,
+    "status": "unclear",
+    "source_urls": [
+      "https://www.littlefoxshop.com/ (connection reset - not readable)",
+      "https://www.bostoncentral.com/shopping/little_fox_childrens_resale_shop/p205.php (search snippet only)",
+      "https://iconsofarlington.com/2019/05/11/the-little-fox-shop/ (search snippet only)"
+    ],
+    "verified": false,
+    "conflicts_or_changes": "The brief placed this shop in Somerville; every source found puts it in East Arlington (Fox Branch Library, 175 Massachusetts Ave). It reportedly closed and later reopened under a new town agreement; current donation rules and hours could not be read from its own site."
+  },
+  {
+    "org_name": "Buy Nothing / Everything Is Free groups (neighborhood gifting)",
+    "org_type": "mutual_aid",
+    "mission": "Neighborhood-level gifting groups where residents give items directly to neighbors for free - a fallback for children's items that charities refuse (used toys, stuffed animals, baby gear).",
+    "website": "https://buynothingproject.org/",
+    "donation_page_url": null,
+    "phone": null,
+    "email": null,
+    "locations": [],
+    "accepts": [
+      "Anything a neighbor will take, including toys, baby gear and stuffed animals"
+    ],
+    "does_not_accept": null,
+    "condition_required": "any",
+    "methods": [],
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [],
+    "verified": false,
+    "conflicts_or_changes": "One-line fallback entry as requested; no pages were read and individual town groups (e.g. \"Everything is Free\" Facebook groups) were not checked."
+  }
+]

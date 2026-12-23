@@ -1,0 +1,1718 @@
+[
+  {
+    "org_name": "More Than Words (including Boomerangs by More Than Words)",
+    "org_type": "nonprofit",
+    "mission": "Nonprofit social enterprise that gives paid job training to system-involved youth ages 16-24 (foster care, court-involved, homeless, out of school) by having them run used book, clothing and thrift businesses stocked with donated goods.",
+    "website": "https://mtwyouth.org",
+    "donation_page_url": "https://shop.mtwyouth.org/pages/donate-your-stuff",
+    "phone": "617-674-5565",
+    "email": "info@mtwyouth.org",
+    "locations": [
+      {
+        "name": "More Than Words Boston (South End thrift/book store)",
+        "street_address": "242 East Berkeley St",
+        "city": "Boston",
+        "zip": "02118",
+        "location_type": "store",
+        "donation_hours": "Tue-Fri 11am-7pm, Sat-Sun 10am-6pm, closed Mon (drop-off during open store hours)",
+        "notes": "Ring bell at marked side garage door or bring into store; pull into driveway. 20+ boxes/bags: call ahead. Store page phone 617-674-5565; the donate page lists 617-865-6473 for this location. Also the mail-in address (Attn: Donations)."
+      },
+      {
+        "name": "More Than Words Waltham (thrift/book store)",
+        "street_address": "56 Felton St",
+        "city": "Waltham",
+        "zip": "02453",
+        "location_type": "store",
+        "donation_hours": "Tue-Fri 11am-7pm, Sat-Sun 10am-6pm, closed Mon (drop-off during open store hours)",
+        "notes": "Use the outdoor donation bins or bring through the first garage door. Entrance on Felton St. 20+ boxes/bags: call ahead. Phone 781-314-9330."
+      },
+      {
+        "name": "Boomerangs by More Than Words, Cambridge (Central Square)",
+        "street_address": "563 Massachusetts Ave",
+        "city": "Cambridge",
+        "zip": "02139",
+        "location_type": "store",
+        "donation_hours": "APPOINTMENT REQUIRED: call 617-749-4278 to confirm a drop-off time. Store hours Tue-Sun 10am-6pm, closed Mon",
+        "notes": "Limited space; bring to back door and ring bell, or into the store. Public parking behind storefront."
+      },
+      {
+        "name": "Arlington DPW - Satellite site",
+        "street_address": "33 Ryder St",
+        "city": "Arlington",
+        "zip": "02476",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "More Than Words donation container (hosted site). MTW says some containers are open 24/7 while others are residents-only or on a schedule; the map lists address only, so check with the host before going."
+      },
+      {
+        "name": "BCLA/New Mission High School",
+        "street_address": "655 Metropolitan Ave",
+        "city": "Hyde Park (Boston)",
+        "zip": "02136",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "More Than Words donation container (hosted site). MTW says some containers are open 24/7 while others are residents-only or on a schedule; the map lists address only, so check with the host before going."
+      },
+      {
+        "name": "Thomas A. Edison School",
+        "street_address": "60 Glenmont Rd",
+        "city": "Brighton (Boston)",
+        "zip": "02135",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "More Than Words donation container (hosted site). MTW says some containers are open 24/7 while others are residents-only or on a schedule; the map lists address only, so check with the host before going."
+      },
+      {
+        "name": "Cambridge Recycling Center",
+        "street_address": "147 Hampshire St",
+        "city": "Cambridge",
+        "zip": "02139",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "More Than Words donation container (hosted site). MTW says some containers are open 24/7 while others are residents-only or on a schedule; the map lists address only, so check with the host before going."
+      },
+      {
+        "name": "MIT #1",
+        "street_address": "20 Albany St",
+        "city": "Cambridge",
+        "zip": "02139",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "More Than Words donation container (hosted site). MTW says some containers are open 24/7 while others are residents-only or on a schedule; the map lists address only, so check with the host before going."
+      },
+      {
+        "name": "MIT #2",
+        "street_address": "Vassar St",
+        "city": "Cambridge",
+        "zip": "02139",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "More Than Words donation container (hosted site). MTW says some containers are open 24/7 while others are residents-only or on a schedule; the map lists address only, so check with the host before going."
+      },
+      {
+        "name": "First Parish Church",
+        "street_address": "35 Church St",
+        "city": "Watertown",
+        "zip": "02472",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "More Than Words donation container (hosted site). MTW says some containers are open 24/7 while others are residents-only or on a schedule; the map lists address only, so check with the host before going."
+      },
+      {
+        "name": "Waltham YMCA",
+        "street_address": "725 Lexington St",
+        "city": "Waltham",
+        "zip": "02452",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "More Than Words donation container (hosted site). MTW says some containers are open 24/7 while others are residents-only or on a schedule; the map lists address only, so check with the host before going."
+      },
+      {
+        "name": "Trader Joe's",
+        "street_address": "1121 Washington St",
+        "city": "West Newton",
+        "zip": "02465",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "More Than Words donation container (hosted site). MTW says some containers are open 24/7 while others are residents-only or on a schedule; the map lists address only, so check with the host before going."
+      },
+      {
+        "name": "Quincy DPW",
+        "street_address": "55 Sea St",
+        "city": "Quincy",
+        "zip": "02169",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "More Than Words donation container (hosted site). MTW says some containers are open 24/7 while others are residents-only or on a schedule; the map lists address only, so check with the host before going."
+      },
+      {
+        "name": "Braintree Recycling Center",
+        "street_address": "257 Ivory St",
+        "city": "Braintree",
+        "zip": "02184",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "More Than Words donation container (hosted site). MTW says some containers are open 24/7 while others are residents-only or on a schedule; the map lists address only, so check with the host before going."
+      },
+      {
+        "name": "Lexington Recycling Center",
+        "street_address": "60 Hartwell Ave",
+        "city": "Lexington",
+        "zip": "02421",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "More Than Words donation container (hosted site). MTW says some containers are open 24/7 while others are residents-only or on a schedule; the map lists address only, so check with the host before going."
+      },
+      {
+        "name": "Needham Recycling and Transfer Station",
+        "street_address": "1421 Central Ave",
+        "city": "Needham",
+        "zip": "02492",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "More Than Words donation container (hosted site). MTW says some containers are open 24/7 while others are residents-only or on a schedule; the map lists address only, so check with the host before going."
+      },
+      {
+        "name": "Wellesley Recycling Center",
+        "street_address": "169 Great Plain Ave",
+        "city": "Wellesley",
+        "zip": "02482",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "More Than Words donation container (hosted site). MTW says some containers are open 24/7 while others are residents-only or on a schedule; the map lists address only, so check with the host before going."
+      },
+      {
+        "name": "Weston Transfer Station",
+        "street_address": "195 Church St",
+        "city": "Weston",
+        "zip": "02493",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "More Than Words donation container (hosted site). MTW says some containers are open 24/7 while others are residents-only or on a schedule; the map lists address only, so check with the host before going."
+      },
+      {
+        "name": "Winchester Transfer Station",
+        "street_address": "15 McKay Ave",
+        "city": "Winchester",
+        "zip": "01890",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "More Than Words donation container (hosted site). MTW says some containers are open 24/7 while others are residents-only or on a schedule; the map lists address only, so check with the host before going."
+      },
+      {
+        "name": "Stoneham Library",
+        "street_address": "431 Main St",
+        "city": "Stoneham",
+        "zip": "02180",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "More Than Words donation container (hosted site). MTW says some containers are open 24/7 while others are residents-only or on a schedule; the map lists address only, so check with the host before going."
+      },
+      {
+        "name": "Stoneham Recycling Center",
+        "street_address": "49 Stevens St",
+        "city": "Stoneham",
+        "zip": "02180",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "More Than Words donation container (hosted site). MTW says some containers are open 24/7 while others are residents-only or on a schedule; the map lists address only, so check with the host before going."
+      },
+      {
+        "name": "The District",
+        "street_address": "1200 District Ave",
+        "city": "Burlington",
+        "zip": "01803",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "More Than Words donation container (hosted site). MTW says some containers are open 24/7 while others are residents-only or on a schedule; the map lists address only, so check with the host before going."
+      },
+      {
+        "name": "Dover Transfer Station",
+        "street_address": "211 Powisset St",
+        "city": "Dover",
+        "zip": "02030",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "More Than Words donation container (hosted site). MTW says some containers are open 24/7 while others are residents-only or on a schedule; the map lists address only, so check with the host before going."
+      },
+      {
+        "name": "Natick Recycling Department",
+        "street_address": "75 West St",
+        "city": "Natick",
+        "zip": "01760",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "More Than Words donation container (hosted site). MTW says some containers are open 24/7 while others are residents-only or on a schedule; the map lists address only, so check with the host before going."
+      },
+      {
+        "name": "Winter Street Composting and Recycling Facility",
+        "street_address": "370 Winter St",
+        "city": "Norwood",
+        "zip": "02062",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "More Than Words donation container (hosted site). MTW says some containers are open 24/7 while others are residents-only or on a schedule; the map lists address only, so check with the host before going."
+      }
+    ],
+    "accepts": [
+      "books: most genres, paperback and hardcover, adult, teen and children's",
+      "textbooks 10 years old or newer",
+      "CDs, DVDs and video games in original cases",
+      "vinyl records (LPs) in original sleeves (rock/pop, funk, folk, hip-hop, jazz, R&B most helpful)",
+      "small working home electronics (no kitchen appliances), game consoles and accessories",
+      "clothing (all genders and ages), shoes in pairs, bags, belts, hats, scarves, jewelry",
+      "housewares, picture frames, artwork, lamps, dinnerware, non-electric kitchenware",
+      "decorative pillows, bedding/linens, rugs",
+      "games (complete, in box), unopened puzzles, toys, baby clothing",
+      "sporting goods",
+      "art, craft and office supplies in original packaging",
+      "furniture (photo review and approval required first)"
+    ],
+    "does_not_accept": [
+      "encyclopedias",
+      "textbooks more than 10 years old",
+      "magazines or periodicals",
+      "books with heavy damage, mold or missing pages",
+      "audio cassettes and VHS",
+      "appliances",
+      "underwear, socks, undergarments",
+      "stuffed animals",
+      "opened puzzles",
+      "cribs, car seats, strollers, used pacifiers/bottles",
+      "mattresses, beds, box springs, bedframes",
+      "paint, chemicals, cleaning supplies, hazardous materials",
+      "food",
+      "opened beauty or hygiene products",
+      "broken, stained, torn or odorous items"
+    ],
+    "condition_required": "gently_used",
+    "quantity_limits": "Store drop-off: call ahead for 20+ boxes/bags. Free pickup requires a minimum of 8 boxes/bags.",
+    "methods": [
+      "drop_off",
+      "bin",
+      "appointment",
+      "free_pickup",
+      "mail"
+    ],
+    "seasonal_or_urgent_needs": "In-season clothing preferred but not required.",
+    "status": "active",
+    "source_urls": [
+      "https://shop.mtwyouth.org/pages/donate-your-stuff",
+      "https://shop.mtwyouth.org/pages/donationdropoff",
+      "https://shop.mtwyouth.org/pages/donation-pickups",
+      "https://shop.mtwyouth.org/pages/boomerangsbostonstore",
+      "https://shop.mtwyouth.org/pages/boomerangswalthamstore",
+      "https://shop.mtwyouth.org/pages/boomerangscambridgestore",
+      "https://shop.mtwyouth.org/pages/contact-us",
+      "https://shop.mtwyouth.org/pages/model-impact"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Mostly confirmed, with additions. (1) MTW now takes far more than books: clothing, shoes, housewares, small electronics, toys, approved furniture; yes, it takes clothing. (2) There is a third site: Boomerangs by More Than Words at 563 Massachusetts Ave, Cambridge (opened 2024; donations by appointment only). The Boomerangs name survives only as an MTW brand. (3) Waltham address is 56 Felton St. (4) Textbook rule is 'more than 10 yrs old' not accepted. (5) Pickup is free but needs 8+ boxes/bags, within MA roughly an hour of Boston, scheduled online; drivers cannot enter homes. (6) MTW's container map lists 41 hosted donation containers; the 22 nearest Boston are listed here. Others on the map: Acton (HGRM, 530 Main St), Ayer, Carlisle, Duxbury, Essex, Groton, Haverhill, Hingham (transfer station and Linden Ponds), Hudson, Ipswich, Littleton, Manchester-by-the-Sea, Marblehead (Temple Emanu-El), Salem State, Sherborn, Wareham, West Boylston. The map does not say which containers take books vs clothing or their hours."
+  },
+  {
+    "org_name": "Prison Book Program",
+    "org_type": "nonprofit",
+    "mission": "Volunteer-powered nonprofit that mails free books to individual incarcerated readers across the United States in response to their requests.",
+    "website": "https://prisonbookprogram.org",
+    "donation_page_url": "https://prisonbookprogram.org/donate-books/",
+    "phone": "617-423-3298",
+    "email": "info@prisonbookprogram.org",
+    "locations": [
+      {
+        "name": "Prison Book Program at United First Parish Church",
+        "street_address": "1306 Hancock St (basement of United First Parish Church; entrance at back of building near the Hancock/Coddington traffic light, steps down from street)",
+        "city": "Quincy",
+        "zip": "02169",
+        "location_type": "office",
+        "donation_hours": "Walk-in drop-off during any volunteer session: Tue 6-9pm, Wed 1-4pm, Thu 1-4pm, Thu 6-9pm, Sat 1-4pm. No sign-up needed to drop off, but check prisonbookprogram.org/signup to confirm the session is happening.",
+        "notes": "Look for the PBP banner on a metal railing; there are two basement stairways, use the one toward the traffic light (not the one by the rainbow flag). Across from KC's Sports Cards. Mail to: 1306 Hancock Street, Suite 100, Quincy, MA 02169 (Media Mail, no signature required)."
+      }
+    ],
+    "accepts": [
+      "new and used paperback books in good or better condition",
+      "hardcovers ONLY in highest-demand categories (e.g. trade skills, how-to-draw, coloring books, small business, real estate, investing, exercise, Spanish/ASL dictionaries, Wicca, LGBTQ nonfiction, sci-fi/fantasy, manga, role-playing games)",
+      "blank notebooks and journals",
+      "current-year calendars",
+      "advance reading/review copies",
+      "self-published books written for people in prison",
+      "National Geographic issues",
+      "paperback dictionaries, almanacs, atlases, thesauri",
+      "GED/HiSET study guides and paperback textbooks under 4 years old",
+      "books in Spanish",
+      "legal dictionaries and basic criminal/constitutional law"
+    ],
+    "does_not_accept": [
+      "books in acceptable/fair or worse condition, liquid damage, broken spines, mildew, brittle pages",
+      "hardcovers outside highest-demand categories",
+      "spiral or comb-bound books",
+      "magazines (except National Geographic)",
+      "CDs or DVDs",
+      "10+ copies of any one book (except highest-demand categories)",
+      "true crime",
+      "children's books",
+      "encyclopedia sets and large heavy hardback reference",
+      "computer books over 5 years old",
+      "textbooks over 4 years old, teacher guides, supplements",
+      "law journals, attorney-level or non-criminal law",
+      "diet books, outdated health books",
+      "GRE/grad-school prep, college anthologies, academic journals",
+      "beach reads / books targeted exclusively toward women"
+    ],
+    "condition_required": "gently_used",
+    "quantity_limits": "No stated per-visit limit; no more than 9 copies of one title. Limited storage: review guidelines before bringing or mailing.",
+    "methods": [
+      "drop_off",
+      "mail"
+    ],
+    "seasonal_or_urgent_needs": "Most needed: trade skills (auto mechanics, electrical, CDL, carpentry, plumbing), coloring books, how-to-draw, crochet/origami/card-making, guitar and current music, role-playing games, Spanish and ASL dictionaries, small business/real estate/investing, exercise, Wicca, LGBTQ nonfiction and memoirs, science fiction and fantasy, manga, reentry guides.",
+    "status": "active",
+    "source_urls": [
+      "https://prisonbookprogram.org/donate-books/",
+      "https://prisonbookprogram.org/about/directions/",
+      "https://prisonbookprogram.org/volunteer/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "'Paperbacks only' is slightly too strict: hardcovers are accepted in the bolded highest-demand categories. Not-wanted list is longer than previously noted (no children's books, true crime, CDs/DVDs, spiral-bound, magazines other than National Geographic). No pickups. Drop-off is at the church basement, 1306 Hancock St, during five weekly volunteer sessions."
+  },
+  {
+    "org_name": "Boston Public Library / City-Wide Friends of the Boston Public Library",
+    "org_type": "nonprofit",
+    "mission": "The City-Wide Friends is a volunteer community group that supports the Boston Public Library system through advocacy and bimonthly used-book sales whose proceeds fund museum passes, branch grants and programs.",
+    "website": "https://www.citywidefriendsbpl.org",
+    "donation_page_url": "https://www.bpl.org/faqs/does-the-bpl-take-book-donations",
+    "phone": "617-859-2341",
+    "email": "citywidefriendsbpl@gmail.com",
+    "locations": [
+      {
+        "name": "BPL Central Library, Copley Square (Borrower Services / Circulation Desk)",
+        "street_address": "700 Boylston St",
+        "city": "Boston",
+        "zip": "02116",
+        "location_type": "library",
+        "donation_hours": "Any time during normal library hours (hours not listed on the pages read)",
+        "notes": "One box or one bag. Also accepted at the City-Wide Friends book sales (lower level of the McKim Building, Dartmouth St entrance), first Saturday of even-numbered months 10am-4pm. Neighborhood branches: call the branch ahead of time. Library main line 617-536-5400, ask@bpl.org."
+      }
+    ],
+    "accepts": [
+      "books",
+      "DVDs",
+      "CDs",
+      "empty DVD cases"
+    ],
+    "does_not_accept": [
+      "VHS tapes",
+      "encyclopedias",
+      "out-of-date computer books"
+    ],
+    "condition_required": "gently_used",
+    "quantity_limits": "One box or one bag per drop-off; for larger donations email citywidefriendsbpl@gmail.com with 'Book Donation' in the subject line (BPL FAQ says ask@bpl.org).",
+    "methods": [
+      "drop_off"
+    ],
+    "seasonal_or_urgent_needs": "Upcoming City-Wide Friends book sales: February 6, 2027; April 3, 2027; June 5, 2027 (10am-4pm, Central Library).",
+    "status": "active",
+    "source_urls": [
+      "https://www.bpl.org/faqs/does-the-bpl-take-book-donations",
+      "https://www.bpl.org/city-wide-friends-of-the-boston-public-library-book-sales/",
+      "https://www.citywidefriendsbpl.org/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. Branch Friends groups (Faneuil, Jamaica Plain, Charlestown, Adams Street, Hyde Park, Grove Hall, Parker Hill and others) were not individually checked; BPL says to call a branch before bringing books. Condition wording ('gently used') comes from the Friends' description of sale stock, not an explicit donation rule."
+  },
+  {
+    "org_name": "Cambridge Public Library",
+    "org_type": "government",
+    "mission": "Municipal public library system for the City of Cambridge (main library plus six branches).",
+    "website": "https://www.cambridgema.gov/cpl",
+    "donation_page_url": "https://www.cambridgema.gov/-/media/Files/cambridgepubliclibrary/Policies/donationspolicy_2025.pdf",
+    "phone": null,
+    "email": null,
+    "locations": [
+      {
+        "name": "Any Cambridge Public Library location (Main Library)",
+        "street_address": "449 Broadway",
+        "city": "Cambridge",
+        "zip": "02138",
+        "location_type": "library",
+        "donation_hours": null,
+        "notes": "Policy says qualifying items may be brought to any Cambridge Public Library location; branch addresses not listed in the policy. The 449 Broadway address is as shown on the Friends of the Cambridge Public Library site, not in the policy PDF."
+      }
+    ],
+    "accepts": [
+      "hardcover books in excellent condition that are currently on the Boston Globe or New York Times bestseller lists AND currently have holds for Cambridge patrons",
+      "books by Cambridge authors (submitted for evaluation; not self-published)"
+    ],
+    "does_not_accept": [
+      "general used-book donations",
+      "self-published materials"
+    ],
+    "condition_required": "like_new",
+    "quantity_limits": null,
+    "methods": [
+      "drop_off"
+    ],
+    "seasonal_or_urgent_needs": null,
+    "status": "paused_in_kind_donations",
+    "source_urls": [
+      "https://www.cambridgema.gov/-/media/Files/cambridgepubliclibrary/Policies/donationspolicy_2025.pdf"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. Policy dated 12/2025: effectively closed to ordinary used-book donations; only current bestsellers with holds. No receipts, no returns. The policy links to a list of other area locations that accept books (link target returned 404 when checked). Status marked paused because general donations are not taken."
+  },
+  {
+    "org_name": "Friends of the Cambridge Public Library",
+    "org_type": "nonprofit",
+    "mission": "Volunteer membership nonprofit (founded 1995) that raises funds for Cambridge Public Library programs, museum passes and staff development, including through an occasional used book sale.",
+    "website": "https://www.cambridgepubliclibraryfriends.org",
+    "donation_page_url": "https://www.cambridgepubliclibraryfriends.org/events",
+    "phone": null,
+    "email": null,
+    "locations": [],
+    "accepts": [
+      "gently used children's and adult fiction and nonfiction books (only on announced collection days before a sale)"
+    ],
+    "does_not_accept": [],
+    "condition_required": "gently_used",
+    "quantity_limits": null,
+    "methods": [
+      "drop_off"
+    ],
+    "seasonal_or_urgent_needs": "Collects books only on announced donation days ahead of a used book sale. Last sale listed on the Friends site was June 7-8, 2025 at 20 Holyoke St; no 2026 or 2027 book sale or collection days are posted. Library branches do not take books for the sale.",
+    "status": "unclear",
+    "source_urls": [
+      "https://www.cambridgepubliclibraryfriends.org/events",
+      "https://www.cambridgepubliclibraryfriends.org/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. No standing drop-off; the dedicated used-book-sale page now returns 404, and no upcoming collection dates are posted. Mailing address shown: 449 Broadway, Cambridge, MA 02138."
+  },
+  {
+    "org_name": "Friends of the Somerville Public Library / Somerville Public Library",
+    "org_type": "nonprofit",
+    "mission": "Friends group that funds programs for children, teens, adults and families at the Somerville Public Library.",
+    "website": "https://www.somervillepubliclibrary.org",
+    "donation_page_url": "https://www.somervillepubliclibrary.org/how-do-i/donate-library",
+    "phone": "617-623-5000",
+    "email": null,
+    "locations": [
+      {
+        "name": "Somerville Public Library, Central Library",
+        "street_address": "79 Highland Ave",
+        "city": "Somerville",
+        "zip": "02143",
+        "location_type": "library",
+        "donation_hours": null,
+        "notes": "NOT accepting books or media at any Somerville library location."
+      }
+    ],
+    "accepts": [],
+    "does_not_accept": [
+      "gently used books",
+      "DVDs",
+      "music CDs",
+      "other physical items"
+    ],
+    "condition_required": null,
+    "quantity_limits": null,
+    "methods": [],
+    "seasonal_or_urgent_needs": "Material donations paused: 'At this time, the Friends of the Somerville Public Library are not accepting material donations.'",
+    "status": "paused_in_kind_donations",
+    "source_urls": [
+      "https://www.somervillepubliclibrary.org/how-do-i/donate-library"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. Older guides describe a donation box in the Central Library lobby; the library's own page now says no material donations at any location."
+  },
+  {
+    "org_name": "Friends of the Brookline Public Library (Public Library of Brookline)",
+    "org_type": "nonprofit",
+    "mission": "Friends group that collects donated books for the Friends Book Sale supporting the Public Library of Brookline.",
+    "website": "https://www.brooklinelibrary.org",
+    "donation_page_url": "https://www.brooklinelibrary.org/how/donate-books/",
+    "phone": "617-730-2370",
+    "email": "friendsofbrooklinelibrary@gmail.com",
+    "locations": [
+      {
+        "name": "Brookline Village Library",
+        "street_address": "361 Washington St",
+        "city": "Brookline",
+        "zip": "02445",
+        "location_type": "library",
+        "donation_hours": "Regular library hours (10am-9pm shown on the day checked; see library site for all hours)",
+        "notes": "Designated bins next to the main circulation desk. Loading dock unavailable due to construction."
+      },
+      {
+        "name": "Coolidge Corner Library",
+        "street_address": "31 Pleasant St",
+        "city": "Brookline",
+        "zip": "02446",
+        "location_type": "library",
+        "donation_hours": "Regular library hours",
+        "notes": "Small quantities only: five items or less, at the desk. Phone 617-730-2380."
+      },
+      {
+        "name": "Putterham Library",
+        "street_address": "959 West Roxbury Parkway",
+        "city": "Chestnut Hill (Brookline)",
+        "zip": "02467",
+        "location_type": "library",
+        "donation_hours": "Regular library hours",
+        "notes": "Small quantities only: five items or less, at the desk. Phone 617-730-2385."
+      }
+    ],
+    "accepts": [
+      "books in good condition with no writing in them: fiction, non-fiction, children's, tween, young adult",
+      "CDs",
+      "new, sealed jigsaw puzzles"
+    ],
+    "does_not_accept": [
+      "anything in poor or damaged condition",
+      "dictionaries",
+      "textbooks",
+      "magazines",
+      "DVDs",
+      "vinyl records/LPs",
+      "audiobooks",
+      "video games",
+      "board games",
+      "toys"
+    ],
+    "condition_required": "gently_used",
+    "quantity_limits": "Coolidge Corner and Putterham: five items or less. Brookline Village: no stated limit; email the Friends for larger donations.",
+    "methods": [
+      "drop_off"
+    ],
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://www.brooklinelibrary.org/how/donate-books/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. Unsold books are picked up by Bay State Books. Tax receipts available at all library desks. Note DVDs are NOT accepted here though CDs are."
+  },
+  {
+    "org_name": "Friends of the Newton Free Library",
+    "org_type": "nonprofit",
+    "mission": "Friends group that runs an ongoing book sale and periodic special sales of donated books to support the Newton Free Library.",
+    "website": "https://www.friendsofthenewtonfreelibrary.org",
+    "donation_page_url": "https://www.friendsofthenewtonfreelibrary.org/book-sale",
+    "phone": null,
+    "email": "friendsnewtonfreelibrary@gmail.com",
+    "locations": [
+      {
+        "name": "Newton Free Library, Community Room",
+        "street_address": "330 Homer St",
+        "city": "Newton",
+        "zip": "02459",
+        "location_type": "library",
+        "donation_hours": "Tuesdays 1-3pm, Thursdays 1-3pm, Saturdays 10am-12pm",
+        "notes": "Bring donations to the Friends in the Library Community Room during these hours only."
+      }
+    ],
+    "accepts": [
+      "fiction and non-fiction, hardback or paperback",
+      "classics",
+      "children's books",
+      "CDs and DVDs in original cases with all disks",
+      "jigsaw puzzles and board games"
+    ],
+    "does_not_accept": [
+      "magazines or journals",
+      "spiral bound books or pamphlets",
+      "encyclopedias",
+      "textbooks or computer manuals",
+      "VHS or cassette tapes",
+      "foreign language books",
+      "books with water damage, mildew, odor, markings, torn/missing pages or broken spines"
+    ],
+    "condition_required": "gently_used",
+    "quantity_limits": "No more than 3 shopping bags (or equivalent) per donation; email for larger donations.",
+    "methods": [
+      "drop_off"
+    ],
+    "seasonal_or_urgent_needs": "Annual book sale was held November 7, 2026 in Druker Auditorium; ongoing book sale continues.",
+    "status": "active",
+    "source_urls": [
+      "https://www.friendsofthenewtonfreelibrary.org/book-sale",
+      "https://www.newtonfreelibrary.net/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. Older posts give friends@newtonfreelibrary.net as the contact; the Friends' site now shows friendsnewtonfreelibrary@gmail.com."
+  },
+  {
+    "org_name": "Thomas Crane Public Library / Friends of the Thomas Crane Public Library (Quincy)",
+    "org_type": "nonprofit",
+    "mission": "500+ member nonprofit Friends group that funds Quincy library events and programs through membership dues, cash donations and sales at the Friends Bookstore.",
+    "website": "https://thomascranelibrary.org",
+    "donation_page_url": "https://tcplquincy.org/donate/",
+    "phone": null,
+    "email": null,
+    "locations": [
+      {
+        "name": "Thomas Crane Public Library, Main Library (Atrium donation bin)",
+        "street_address": "40 Washington St",
+        "city": "Quincy",
+        "zip": "02169",
+        "location_type": "library",
+        "donation_hours": "Atrium bin: during library operating hours. Large donations: Shipping & Receiving entrance at rear of Main Library on Spear St, Mon-Fri 9am-5pm (ring bell).",
+        "notes": "40 Washington St is the Friends' mailing address shown on the donate page; the bin is in the Main Library Atrium and the large-donation entrance is at the rear on Spear St."
+      }
+    ],
+    "accepts": [
+      "new or gently used books",
+      "CDs",
+      "DVDs"
+    ],
+    "does_not_accept": [
+      "textbooks",
+      "cassette tapes",
+      "videotapes",
+      "LP records",
+      "magazines (including National Geographic)",
+      "Reader's Digest condensed books",
+      "broken or damaged items, items missing parts",
+      "non-book items (toys, calendars, cards)",
+      "personally recorded audio or video"
+    ],
+    "condition_required": "gently_used",
+    "quantity_limits": "No more than two boxes or bags at one time.",
+    "methods": [
+      "drop_off"
+    ],
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://tcplquincy.org/donate/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. The library's site now redirects to tcplquincy.org. Public email on the page is obfuscated and no phone is shown on the donate page. A letter of acknowledgment is available on request."
+  },
+  {
+    "org_name": "Friends of the Medford Public Library",
+    "org_type": "nonprofit",
+    "mission": "501(c)(3) Friends group that resells donated books at three sales a year to fund Medford Public Library programs and museum passes.",
+    "website": "https://friendsofthemedfordpubliclibrary.wildapricot.org",
+    "donation_page_url": "https://friendsofthemedfordpubliclibrary.wildapricot.org/Donation-Guidelines",
+    "phone": "781-395-7950",
+    "email": "president@friendsofmedfordlibrary.org",
+    "locations": [
+      {
+        "name": "Charlotte and William Bloomberg Medford Public Library (first-floor checkout desk)",
+        "street_address": "111 High St",
+        "city": "Medford",
+        "zip": "02155",
+        "location_type": "library",
+        "donation_hours": "Library hours: Mon-Thu 9am-9pm, Fri 9am-6pm, Sat 9am-5pm, closed Sun",
+        "notes": "Drop off books at the checkout desk on the first floor."
+      }
+    ],
+    "accepts": [
+      "books in good readable condition",
+      "DVDs",
+      "books-on-CD",
+      "CDs",
+      "current computer software",
+      "games and jigsaw puzzles"
+    ],
+    "does_not_accept": [
+      "magazines",
+      "VHS or cassette tapes",
+      "records",
+      "encyclopedias",
+      "textbooks more than 5 years old",
+      "travel guides more than 5 years old",
+      "books with broken spines, missing pages/covers, water damage, mold or mildew odor"
+    ],
+    "condition_required": "gently_used",
+    "quantity_limits": null,
+    "methods": [
+      "drop_off"
+    ],
+    "seasonal_or_urgent_needs": "Three sales a year: April, September (Fri-Sun) and a one-day December sale (most recent: December 5, 2026).",
+    "status": "active",
+    "source_urls": [
+      "https://friendsofthemedfordpubliclibrary.wildapricot.org/Donation-Guidelines",
+      "https://friendsofthemedfordpubliclibrary.wildapricot.org/generalFAQ",
+      "https://friendsofthemedfordpubliclibrary.wildapricot.org/Book-Sales",
+      "https://friendsofthemedfordpubliclibrary.wildapricot.org/Contact",
+      "https://medfordlibrary.org/donate/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. Unsold items go to More Than Words (weekly pickup), Prison Book Program, veterans/military groups and Little Free Libraries."
+  },
+  {
+    "org_name": "Malden Public Library",
+    "org_type": "nonprofit",
+    "mission": "Not-for-profit public library for Malden; donated books not added to the collection may go to other nonprofits or be sold by the Friends of the Malden Public Library.",
+    "website": "https://maldenpubliclibrary.org",
+    "donation_page_url": "https://maldenpubliclibrary.org/participate/make-a-donation/",
+    "phone": "781-324-0218",
+    "email": "info@maldenpubliclibrary.org",
+    "locations": [
+      {
+        "name": "Malden Public Library",
+        "street_address": "36 Salem St",
+        "city": "Malden",
+        "zip": "02148",
+        "location_type": "library",
+        "donation_hours": null,
+        "notes": "Bring donations in bags or boxes. Drop-off hours not stated on the donation page."
+      }
+    ],
+    "accepts": [
+      "books, new or used",
+      "media materials, new or used"
+    ],
+    "does_not_accept": [
+      "encyclopedias",
+      "VHS tapes",
+      "magazines",
+      "textbooks",
+      "materials in poor physical condition"
+    ],
+    "condition_required": "gently_used",
+    "quantity_limits": null,
+    "methods": [
+      "drop_off"
+    ],
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://maldenpubliclibrary.org/participate/make-a-donation/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. The library describes itself as a not-for-profit institution and gives tax acknowledgments."
+  },
+  {
+    "org_name": "Friends of the Robbins Library (Arlington)",
+    "org_type": "nonprofit",
+    "mission": "501(c)(3) volunteer group whose book sales fund the museum pass program and extra materials and equipment for Arlington's Robbins and Fox libraries.",
+    "website": "https://friendsofrobbinslibrary.org",
+    "donation_page_url": "https://friendsofrobbinslibrary.org/services/book-sales/",
+    "phone": "781-316-3200",
+    "email": "info@friendsofrobbinslibrary.org",
+    "locations": [
+      {
+        "name": "Robbins Library (4th-floor Book Sale Room)",
+        "street_address": "700 Massachusetts Ave",
+        "city": "Arlington",
+        "zip": "02476",
+        "location_type": "library",
+        "donation_hours": "Whenever the library is open",
+        "notes": "Large white bin on the fourth floor at the entrance of the book sale room. Before periodic sales (e.g. Town Day in September) a large blue bin is placed in the lobby."
+      }
+    ],
+    "accepts": [
+      "hardcover and paperback books",
+      "books on CD",
+      "music CDs",
+      "DVDs",
+      "dictionaries and language-instruction books"
+    ],
+    "does_not_accept": [
+      "textbooks or encyclopedias",
+      "computer/technology books more than 5 years old",
+      "health books more than 10 years old",
+      "magazines/journals",
+      "audio cassettes",
+      "VHS tapes",
+      "foreign-language books",
+      "travel guidebooks more than 5 years old",
+      "underlined/annotated books",
+      "books without covers or damaged"
+    ],
+    "condition_required": "gently_used",
+    "quantity_limits": "One bag or box per visit.",
+    "methods": [
+      "drop_off"
+    ],
+    "seasonal_or_urgent_needs": "Large Town Day book sale each September; ongoing $2 sale room year-round.",
+    "status": "active",
+    "source_urls": [
+      "https://friendsofrobbinslibrary.org/services/book-sales/",
+      "https://friendsofrobbinslibrary.org/",
+      "https://www.robbinslibrary.org/about/donate/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. robbinslibrary.org blocked direct reading (403) and was read via a fetch tool; the Friends' own site was read directly and matches (one bag/box). Unsold books go to More Than Words and Prison Book Program."
+  },
+  {
+    "org_name": "Watertown Free Public Library",
+    "org_type": "government",
+    "mission": "Municipal public library for Watertown; most donated books are sold in the Library Cafe to raise money for library programs and resources.",
+    "website": "https://www.watertownlib.org",
+    "donation_page_url": "https://www.watertownlib.org/donate-1",
+    "phone": "617-972-6431",
+    "email": null,
+    "locations": [
+      {
+        "name": "Watertown Free Public Library",
+        "street_address": "123 Main St",
+        "city": "Watertown",
+        "zip": "02472",
+        "location_type": "library",
+        "donation_hours": "Library hours: Mon-Thu 9am-9pm, Fri 9am-7pm, Sat 9am-5pm, Sun 1-5pm",
+        "notes": "Check in at the Circulation Desk first, then drop off in the hallway near the Watertown Savings Bank room."
+      }
+    ],
+    "accepts": [
+      "new and gently used fiction and non-fiction books in all languages",
+      "zines (contact zines@watertown-ma.gov)"
+    ],
+    "does_not_accept": [
+      "textbooks",
+      "encyclopedias",
+      "dictionaries",
+      "old computer books",
+      "magazines and periodicals",
+      "DVDs",
+      "CDs",
+      "VHS tapes",
+      "materials in poor condition (musty, moldy)"
+    ],
+    "condition_required": "gently_used",
+    "quantity_limits": "Two boxes per person.",
+    "methods": [
+      "drop_off"
+    ],
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://www.watertownlib.org/donate-1"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. Books are sold by the Library Building Committee (not a Friends group). Takes books in all languages, unlike Newton and Arlington. Donation receipt on request. Page content last modified June 2025."
+  },
+  {
+    "org_name": "Waltham Public Library / Friends of the Waltham Public Library",
+    "org_type": "government",
+    "mission": "Municipal public library for Waltham; its nonprofit Friends group runs an annual book sale that funds programs, museum passes and summer reading.",
+    "website": "https://waltham.lib.ma.us",
+    "donation_page_url": "https://waltham.lib.ma.us/policies/donations/",
+    "phone": "781-314-3425",
+    "email": "waltham@minlib.net",
+    "locations": [
+      {
+        "name": "Waltham Public Library",
+        "street_address": "735 Main St",
+        "city": "Waltham",
+        "zip": "02451",
+        "location_type": "library",
+        "donation_hours": null,
+        "notes": "Drop-off hours and spot not stated in the policy."
+      }
+    ],
+    "accepts": [
+      "books for the Friends book sale in good condition",
+      "for the library collection: only books published in the last year in excellent condition",
+      "magazines only via the leave-one-take-one magazine swap"
+    ],
+    "does_not_accept": [
+      "encyclopedias",
+      "reference materials",
+      "textbooks",
+      "artwork",
+      "magazine collections",
+      "moldy, torn, soiled or water-damaged materials"
+    ],
+    "condition_required": "gently_used",
+    "quantity_limits": "50 items at a time for the book sale.",
+    "methods": [
+      "drop_off"
+    ],
+    "seasonal_or_urgent_needs": "Friends hold an annual book sale (dates not on the policy page).",
+    "status": "active",
+    "source_urls": [
+      "https://waltham.lib.ma.us/policies/donations/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. The policy itself refers donors to other Waltham sites that take books: More Than Words (56 Felton St), The Salvation Army (33 Myrtle St), Community Day Center of Waltham (16 Felton St, 781-392-6311, director@communitydaycenter.org) and Bristol Lodge shelters c/o Middlesex Human Service Agency (50 Prospect St, 781-894-6110, bl@mhsainc.org). Those four were not independently verified."
+  },
+  {
+    "org_name": "Bay State Book Company",
+    "org_type": "for_profit",
+    "mission": "For-profit New England book collector that keeps books out of landfills by reselling them, passing some to literacy projects and Friends of the Library groups, and recycling the rest.",
+    "website": "https://www.baystatebooks.com",
+    "donation_page_url": "https://www.baystatebooks.com/donatebooksbostonma",
+    "phone": "617-203-1797",
+    "email": "libraries@baystatebooks.com",
+    "locations": [
+      {
+        "name": "Temple Hillel B'nai Torah",
+        "street_address": "120 Corey St",
+        "city": "West Roxbury (Boston)",
+        "zip": "02132",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Bay State Book Company outdoor book bin (listed on the company's Boston page as one of 'some of' its Greater Boston bins)."
+      },
+      {
+        "name": "Shell, West Roxbury",
+        "street_address": "145 Spring St",
+        "city": "West Roxbury (Boston)",
+        "zip": "02132",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Bay State Book Company outdoor book bin (listed on the company's Boston page as one of 'some of' its Greater Boston bins)."
+      },
+      {
+        "name": "Canniff Monuments",
+        "street_address": "531 Cummins Hwy",
+        "city": "Boston (Roslindale)",
+        "zip": "02131",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Bay State Book Company outdoor book bin (listed on the company's Boston page as one of 'some of' its Greater Boston bins)."
+      },
+      {
+        "name": "Mobil",
+        "street_address": "264 Neponset Valley Pkwy",
+        "city": "Hyde Park (Boston)",
+        "zip": "02136",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Bay State Book Company outdoor book bin (listed on the company's Boston page as one of 'some of' its Greater Boston bins)."
+      },
+      {
+        "name": "Mass Ave BP",
+        "street_address": "295 Massachusetts Ave",
+        "city": "Arlington",
+        "zip": "02474",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Bay State Book Company outdoor book bin (listed on the company's Boston page as one of 'some of' its Greater Boston bins)."
+      },
+      {
+        "name": "Winchester Transfer Station",
+        "street_address": "15 McKay Ave",
+        "city": "Winchester",
+        "zip": "01890",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Bay State Book Company outdoor book bin (listed on the company's Boston page as one of 'some of' its Greater Boston bins)."
+      },
+      {
+        "name": "VFW Post 2498",
+        "street_address": "20 Junction St",
+        "city": "Needham",
+        "zip": "02492",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Bay State Book Company outdoor book bin (listed on the company's Boston page as one of 'some of' its Greater Boston bins)."
+      },
+      {
+        "name": "Babson College",
+        "street_address": "11 Babson College Dr",
+        "city": "Wellesley",
+        "zip": "02482",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Bay State Book Company outdoor book bin (listed on the company's Boston page as one of 'some of' its Greater Boston bins)."
+      }
+    ],
+    "accepts": [
+      "all books: paperback, hardcover, children's, vintage",
+      "textbooks, academic books, scholarly journals, reference materials",
+      "CDs, DVDs and video games in their cases"
+    ],
+    "does_not_accept": [],
+    "condition_required": "any",
+    "quantity_limits": "Free home pickup minimum: the Massachusetts and town pages say 300 books; the FAQ and home page say 200 books (about 8 boxes). No limit stated for bins.",
+    "methods": [
+      "bin",
+      "free_pickup"
+    ],
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://www.baystatebooks.com/",
+      "https://www.baystatebooks.com/faqs",
+      "https://www.baystatebooks.com/donatebooksma",
+      "https://www.baystatebooks.com/donatebooksbostonma",
+      "https://www.baystatebooks.com/donate",
+      "https://www.baystatebooks.com/about-4",
+      "https://www.baystatebooks.com/donate-books-arlington-ma"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. FOR-PROFIT: the company's FAQ says donations are not tax-deductible. No single charity benefits; it says it supports Prison Book Program, Operation Paperback and Friends of the Library groups (Brookline's Friends confirm Bay State collects their leftovers). Takes textbooks and reference books that most others refuse (encyclopedias are not named explicitly, but 'all books are welcome'). Bin finder: a map on baystatebooks.com (not machine-readable) or call 617-203-1797. The site's own pickup minimum is inconsistent (200 vs 300 books)."
+  },
+  {
+    "org_name": "Better World Books (drop boxes)",
+    "org_type": "for_profit",
+    "mission": "Online used-book seller (a certified B corporation, per Prison Book Program's site) that collects books in drop boxes, resells them and funds literacy nonprofits through its Literacy Fund.",
+    "website": "https://www.betterworldbooks.com",
+    "donation_page_url": "https://www.betterworldbooks.com/go/donate",
+    "phone": null,
+    "email": null,
+    "locations": [],
+    "accepts": [
+      "books in readable condition",
+      "DVDs, Blu-rays and video games (per search results of the company's pages, not read directly)"
+    ],
+    "does_not_accept": [],
+    "condition_required": null,
+    "quantity_limits": null,
+    "methods": [
+      "bin"
+    ],
+    "seasonal_or_urgent_needs": null,
+    "status": "unclear",
+    "source_urls": [
+      "https://prisonbookprogram.org/donate-books/",
+      "https://content-enus.betterworldbooks.com/content/dropbox/images/CommunityFlyer-new.pdf"
+    ],
+    "verified": false,
+    "conflicts_or_changes": "COULD NOT VERIFY: betterworldbooks.com and its support site block automated reading (HTTP 403). The company's drop-box flyer PDF was readable and says donated books are sold online, unsold ones donated or recycled, and part of each sale supports a literacy partner. Search results say donations are not tax-deductible and that the drop-box locator is at betterworldbooks.com/go/donate; no drop box inside Boston, Cambridge, Somerville, Brookline or Newton could be confirmed (only Easton/Taunton turned up). Needs a manual check of the locator."
+  },
+  {
+    "org_name": "Discover Books",
+    "org_type": "for_profit",
+    "mission": "Used-book reseller that historically ran book collection bins; its domain now redirects to a Denver-based online bookseller.",
+    "website": "https://discoverbooks.com",
+    "donation_page_url": null,
+    "phone": null,
+    "email": null,
+    "locations": [],
+    "accepts": [],
+    "does_not_accept": [],
+    "condition_required": null,
+    "quantity_limits": null,
+    "methods": [],
+    "seasonal_or_urgent_needs": null,
+    "status": "unclear",
+    "source_urls": [
+      "https://discoverbooks.com/",
+      "https://shop.dreambooksco.com/pages/about"
+    ],
+    "verified": false,
+    "conflicts_or_changes": "LIKELY NO LONGER A DONATION OPTION UNDER THIS NAME: on 2026-12-22 discoverbooks.com redirected to shop.dreambooksco.com (Dream Books Co., described on its About page as a Denver social enterprise offering consignment and an online marketplace for used books). Neither the home page nor the About page mentions donation bins or a bin locator. For-profit status and old bin addresses (Earth911 listings from 2012 for Cambridge and Quincy) come from third-party pages only. Do not list bin locations without a manual check."
+  },
+  {
+    "org_name": "Got Books",
+    "org_type": "for_profit",
+    "mission": "Former Wilmington, MA company that collected used books in 500+ New England donation containers and resold them through Used Book Superstore.",
+    "website": null,
+    "donation_page_url": null,
+    "phone": null,
+    "email": null,
+    "locations": [],
+    "accepts": [],
+    "does_not_accept": [],
+    "condition_required": null,
+    "quantity_limits": null,
+    "methods": [],
+    "seasonal_or_urgent_needs": null,
+    "status": "closed",
+    "source_urls": [
+      "https://patch.com/massachusetts/wilmington/is-it-the-final-chapter-for-got-books"
+    ],
+    "verified": false,
+    "conflicts_or_changes": "CLOSED. Wilmington Patch (Jan 15, 2014) reported the Wilmington Chamber of Commerce confirmed Got Books had gone out of business. gotbooks.com did not respond on 2026-12-22. Remove from any list of active drop boxes."
+  },
+  {
+    "org_name": "Big Hearted Books & Clothing",
+    "org_type": "for_profit",
+    "mission": "Former Canton, MA for-profit that ran 1,000+ book and clothing donation containers across New England.",
+    "website": null,
+    "donation_page_url": null,
+    "phone": null,
+    "email": null,
+    "locations": [],
+    "accepts": [],
+    "does_not_accept": [],
+    "condition_required": null,
+    "quantity_limits": null,
+    "methods": [],
+    "seasonal_or_urgent_needs": null,
+    "status": "closed",
+    "source_urls": [
+      "https://bookriot.com/big-hearted-books-closed/"
+    ],
+    "verified": false,
+    "conflicts_or_changes": "CLOSED. Book Riot (June 27, 2018) reported the company declared Chapter 7 bankruptcy in spring 2018. bigheartedbooks.com returned a connection-timeout error on 2026-12-22. Any remaining bins with this name are not serviced by the original company."
+  },
+  {
+    "org_name": "Boomerangs (AIDS Action / Fenway Health thrift stores)",
+    "org_type": "nonprofit",
+    "mission": "Former thrift-store chain started by AIDS Action in the mid-1990s to fund HIV care and services; operated by Fenway Health until 2024.",
+    "website": "https://fenwayhealth.org",
+    "donation_page_url": "https://fenwayhealth.org/boomerangs-thrift-stores-closing/",
+    "phone": null,
+    "email": null,
+    "locations": [],
+    "accepts": [],
+    "does_not_accept": [],
+    "condition_required": null,
+    "quantity_limits": null,
+    "methods": [],
+    "seasonal_or_urgent_needs": null,
+    "status": "closed",
+    "source_urls": [
+      "https://fenwayhealth.org/boomerangs-thrift-stores-closing/",
+      "https://shop.mtwyouth.org/pages/boomerangscambridgestore"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "CONFIRMED CLOSED as a Fenway Health operation: Fenway announced on April 30, 2024 that the Jamaica Plain, Central Square and South End stores would close in June 2024 and stopped taking donations. The name was revived by a different nonprofit: 'Boomerangs by More Than Words' opened at 563 Massachusetts Ave, Cambridge in 2024 (see the More Than Words record). The old JP and South End Boomerangs addresses should not be listed."
+  },
+  {
+    "org_name": "Reach Out and Read at Boston Children's Hospital Primary Care Center",
+    "org_type": "nonprofit",
+    "mission": "Pediatric early-literacy program in which clinicians give a new, developmentally appropriate book to children from infancy to age 5 at checkups and coach families on reading aloud.",
+    "website": "https://www.childrenshospital.org/services/primary-care/programs-services/reach-out-and-read",
+    "donation_page_url": "https://www.childrenshospital.org/services/primary-care/programs-services/reach-out-and-read",
+    "phone": "617-355-7701",
+    "email": "ChildrensPrimaryCareROR@childrens.harvard.edu",
+    "locations": [
+      {
+        "name": "Boston Children's Hospital Primary Care Center (Attention: Reach Out and Read Program)",
+        "street_address": "300 Longwood Ave",
+        "city": "Boston",
+        "zip": "02115",
+        "location_type": "office",
+        "donation_hours": null,
+        "notes": "Email the program first to arrange a book donation; books can be sent to this address. Walk-in drop-off hours are not stated."
+      }
+    ],
+    "accepts": [
+      "new children's books (infant to age 5), including books in Spanish, French, Chinese, Arabic, Portuguese, Somali",
+      "gently used children's books for ages 6 and older (given to children outside the program's age range)"
+    ],
+    "does_not_accept": [
+      "books with commercial/media tie-ins",
+      "books containing stereotypes",
+      "books on subjects such as death and religion"
+    ],
+    "condition_required": "new",
+    "quantity_limits": null,
+    "methods": [
+      "mail",
+      "appointment"
+    ],
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://www.childrenshospital.org/services/primary-care/programs-services/reach-out-and-read"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. Condition is 'new' for the core program (ages 0-5); gently used is accepted only for older children. Reach Out and Read's national office is also in Boston (308 Congress St, 6th Floor; 617-455-0600; info@reachoutandread.org) but its Massachusetts affiliate page returned 404 and no public book drop-off is described there; other Reach Out and Read clinic sites (e.g. at Boston Medical Center) were not checked."
+  },
+  {
+    "org_name": "Boston Children's Hospital Child Life Services",
+    "org_type": "nonprofit",
+    "mission": "Hospital department that supports hospitalized children and families through play, activities and coping support.",
+    "website": "https://www.childrenshospital.org/services/child-life-services",
+    "donation_page_url": "https://www.childrenshospital.org/services/child-life-services/donations-fundraising",
+    "phone": "617-355-6551",
+    "email": "child.life@childrens.harvard.edu",
+    "locations": [
+      {
+        "name": "Boston Children's Hospital",
+        "street_address": "300 Longwood Ave",
+        "city": "Boston",
+        "zip": "02115",
+        "location_type": "office",
+        "donation_hours": null,
+        "notes": "Items must be bought from the department's Amazon Wish List; see the downloadable donation guidelines for delivery details. Phone is voicemail only."
+      }
+    ],
+    "accepts": [
+      "new items purchased from the Child Life Amazon Wish List only"
+    ],
+    "does_not_accept": [
+      "used items of any kind (including used books)",
+      "handmade or homemade items (cards, knitted goods, blankets)",
+      "gift cards"
+    ],
+    "condition_required": "new",
+    "quantity_limits": null,
+    "methods": [
+      "mail"
+    ],
+    "seasonal_or_urgent_needs": "In-kind donations accepted only from Jan. 7 to Nov. 16 each year (closed to in-kind donations over the holidays, so paused on 2026-12-22 until Jan. 7).",
+    "status": "active",
+    "source_urls": [
+      "https://www.childrenshospital.org/services/child-life-services/donations-fundraising"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. Not an outlet for used books. Whether books appear on the wish list was not checked."
+  },
+  {
+    "org_name": "Raising A Reader Massachusetts",
+    "org_type": "nonprofit",
+    "mission": "Early-literacy nonprofit that helps families of children from birth to age six in under-resourced Massachusetts communities build home reading routines through rotating book bags and caregiver workshops.",
+    "website": "https://raisingareaderma.org",
+    "donation_page_url": "https://raisingareaderma.org/get-involved/",
+    "phone": "617-292-2665",
+    "email": null,
+    "locations": [
+      {
+        "name": "Raising A Reader MA office",
+        "street_address": "53 State St, Suite 500",
+        "city": "Boston",
+        "zip": "02109",
+        "location_type": "office",
+        "donation_hours": null,
+        "notes": "Office address from the website footer. The site does not say individuals may drop books here; book drives are arranged with staff via the Contact Us page."
+      }
+    ],
+    "accepts": [
+      "new and used picture books for ages newborn to 6 without a lot of text",
+      "children's books in other languages (Spanish, Portuguese, Arabic, French)",
+      "new books from the organization's Amazon wish list"
+    ],
+    "does_not_accept": [
+      "used books with rips or writing",
+      "commercial character books (Disney, Nickelodeon, TV/movie characters)",
+      "religious or holiday books"
+    ],
+    "condition_required": "gently_used",
+    "quantity_limits": null,
+    "methods": [
+      "appointment",
+      "mail"
+    ],
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://raisingareaderma.org/get-involved/",
+      "https://raisingareaderma.org/wp-content/uploads/2023/08/Book-Drive-For-External-Donor.pdf",
+      "https://raisingareaderma.org/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. Donations come through organized book drives (flyer dated August 2023) or the Amazon wish list; no walk-in drop-off hours are published, so confirm before bringing books."
+  },
+  {
+    "org_name": "Horizons for Homeless Children",
+    "org_type": "nonprofit",
+    "mission": "Improves the lives of young homeless children in Massachusetts and helps their families succeed through early education, Playspaces in family shelters and family support services.",
+    "website": "https://horizonschildren.org",
+    "donation_page_url": "https://horizonschildren.org/how-you-can-help-3/fundraise/",
+    "phone": "617-553-5454",
+    "email": "elagno@horizonschildren.org",
+    "locations": [
+      {
+        "name": "Horizons for Homeless Children",
+        "street_address": "1785 Columbus Ave",
+        "city": "Roxbury (Boston)",
+        "zip": "02119",
+        "location_type": "office",
+        "donation_hours": null,
+        "notes": "Goods are donated through Amazon Wishlists or a 'Donate Goods' form; walk-in drop-off is not described."
+      }
+    ],
+    "accepts": [
+      "NEW books, toys and art supplies via the Amazon Wishlist (for Playspaces in shelters)",
+      "diapers and wipes (most needed)"
+    ],
+    "does_not_accept": [
+      "used or gently used items, including used books and toys",
+      "clothing",
+      "food",
+      "stuffed animals",
+      "bikes and ride-on toys",
+      "furniture"
+    ],
+    "condition_required": "new",
+    "quantity_limits": null,
+    "methods": [
+      "mail"
+    ],
+    "seasonal_or_urgent_needs": "Most needed: diapers and wipes.",
+    "status": "active",
+    "source_urls": [
+      "https://horizonschildren.org/how-you-can-help-3/fundraise/",
+      "https://horizonschildren.org/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. Does NOT take used books. General email info@horizonschildren.org."
+  },
+  {
+    "org_name": "Read to a Child",
+    "org_type": "nonprofit",
+    "mission": "Literacy nonprofit whose Read Aloud Mentoring Program pairs adult volunteers with children in under-resourced elementary schools.",
+    "website": "https://readtoachild.org",
+    "donation_page_url": null,
+    "phone": "781-489-5910",
+    "email": "info@readtoachild.org",
+    "locations": [
+      {
+        "name": "Read to a Child office",
+        "street_address": "20 William St, #G25",
+        "city": "Wellesley",
+        "zip": "02481",
+        "location_type": "office",
+        "donation_hours": null,
+        "notes": "Office address only; no book drop-off is described on the site."
+      }
+    ],
+    "accepts": [],
+    "does_not_accept": [],
+    "condition_required": null,
+    "quantity_limits": null,
+    "methods": [],
+    "seasonal_or_urgent_needs": null,
+    "status": "unclear",
+    "source_urls": [
+      "https://readtoachild.org/get-involved/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. Its own Get Involved page lists only corporate partnership, mentoring and money; no physical book donations are mentioned. Third-party pages describe past drives that bought new books from school-specific Amazon wish lists. Treat as not accepting walk-in books unless confirmed."
+  },
+  {
+    "org_name": "826 Boston",
+    "org_type": "nonprofit",
+    "mission": "Youth writing and publishing nonprofit offering tutoring, Writers' Rooms in Boston Public Schools and publishing opportunities for Boston students.",
+    "website": "https://826boston.org",
+    "donation_page_url": null,
+    "phone": "617-442-5400",
+    "email": "info@826boston.org",
+    "locations": [
+      {
+        "name": "826 Boston",
+        "street_address": "3035 Washington St",
+        "city": "Roxbury (Boston)",
+        "zip": "02119",
+        "location_type": "office",
+        "donation_hours": null,
+        "notes": "Office and tutoring center; no book drop-off is described on the site."
+      }
+    ],
+    "accepts": [],
+    "does_not_accept": [],
+    "condition_required": null,
+    "quantity_limits": null,
+    "methods": [],
+    "seasonal_or_urgent_needs": null,
+    "status": "unclear",
+    "source_urls": [
+      "https://826boston.org/get-involved/",
+      "https://826boston.org/donate/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. The Get Involved and Donate pages mention only volunteering and money; no in-kind book donation program is listed. Treat as not accepting walk-in books unless confirmed."
+  },
+  {
+    "org_name": "Wonderfund",
+    "org_type": "nonprofit",
+    "mission": "Massachusetts nonprofit serving children engaged with the Department of Children and Families through emergency aid, enrichment and an annual holiday gift drive (per third-party descriptions).",
+    "website": "https://www.wonderfundma.org",
+    "donation_page_url": "https://www.wonderfundma.org/get-involved/holiday-gift-drive",
+    "phone": null,
+    "email": null,
+    "locations": [],
+    "accepts": [
+      "new gifts via child sponsorship or Amazon wish list for the holiday gift drive (per news coverage)"
+    ],
+    "does_not_accept": [],
+    "condition_required": "new",
+    "quantity_limits": null,
+    "methods": [
+      "mail"
+    ],
+    "seasonal_or_urgent_needs": "Annual holiday gift drive.",
+    "status": "unclear",
+    "source_urls": [
+      "https://www.cbsnews.com/amp/boston/news/wonderfund-collects-thousands-of-gifts-for-kids-involved-in-massachusetts-dcf"
+    ],
+    "verified": false,
+    "conflicts_or_changes": "COULD NOT VERIFY: wonderfundma.org blocks automated reading (HTTP 403). Nothing found suggests it takes used books; news coverage describes new gifts via sponsorship or wish list. No public contact details are recorded here because they could not be read from the organization's own site."
+  },
+  {
+    "org_name": "Boston Book Festival (Shelf Help)",
+    "org_type": "nonprofit",
+    "mission": "Nonprofit that produces the annual Boston Book Festival and, through its Shelf Help program with Wondermore, gives new books to under-resourced Boston-area school libraries (per search results of its own pages).",
+    "website": "https://bostonbookfest.org",
+    "donation_page_url": null,
+    "phone": null,
+    "email": null,
+    "locations": [],
+    "accepts": [
+      "new books bought from a winning school's wish list (per search results)"
+    ],
+    "does_not_accept": [],
+    "condition_required": "new",
+    "quantity_limits": null,
+    "methods": [
+      "mail"
+    ],
+    "seasonal_or_urgent_needs": "Shelf Help donations are tied to the festival each fall; the most recent winner found was the Holmes Innovation School (2025).",
+    "status": "unclear",
+    "source_urls": [],
+    "verified": false,
+    "conflicts_or_changes": "COULD NOT VERIFY: bostonbookfest.org returned HTTP 403 to every read attempt, so nothing here comes from a page actually read. Search snippets indicate the program wants brand-new books via wish lists or at the festival information booth, not used books. Needs a manual check."
+  },
+  {
+    "org_name": "Brattle Book Shop",
+    "org_type": "for_profit",
+    "mission": "Antiquarian and used bookstore in Downtown Crossing that buys books from the public and offers appraisals.",
+    "website": "https://www.brattlebookshop.com",
+    "donation_page_url": "https://www.brattlebookshop.com/sell-books",
+    "phone": "617-542-0210",
+    "email": "info@brattlebookshop.com",
+    "locations": [
+      {
+        "name": "Brattle Book Shop",
+        "street_address": "9 West St",
+        "city": "Boston",
+        "zip": "02111",
+        "location_type": "store",
+        "donation_hours": "Books looked at BY APPOINTMENT ONLY, Mon-Sat 9am-5pm",
+        "notes": "Bring photo ID; sellers must be 18+. House calls for larger collections (usually scheduled 1-2 weeks out). Toll-free 1-800-447-9595."
+      }
+    ],
+    "accepts": [
+      "used, rare and antiquarian books it can resell (bought for cash or store credit)",
+      "current review copies"
+    ],
+    "does_not_accept": [
+      "textbooks and computer manuals",
+      "Reader's Digest condensed books",
+      "romance novels",
+      "books with missing/stripped covers, notes or highlighting, water damage, mold, odor or missing pages",
+      "most encyclopedias after 1911",
+      "some new books and recent best sellers",
+      "ex-library books",
+      "records",
+      "comic books"
+    ],
+    "condition_required": "gently_used",
+    "quantity_limits": null,
+    "methods": [
+      "appointment",
+      "free_pickup"
+    ],
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://www.brattlebookshop.com/sell-books",
+      "https://www.brattlebookshop.com/faq",
+      "https://www.brattlebookshop.com/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "FOR-PROFIT and it BUYS rather than takes donations; its site describes no donation program. Useful for valuable or old books, not for clearing out ordinary paperbacks. 'free_pickup' here means purchase house calls, not charity pickup."
+  },
+  {
+    "org_name": "Harvard Book Store (used book department)",
+    "org_type": "for_profit",
+    "mission": "Independent bookstore in Harvard Square with a used-book department that buys books from the public.",
+    "website": "https://www.harvard.com",
+    "donation_page_url": "https://www.harvard.com/shelves/used_books/",
+    "phone": null,
+    "email": null,
+    "locations": [],
+    "accepts": [],
+    "does_not_accept": [],
+    "condition_required": null,
+    "quantity_limits": null,
+    "methods": [],
+    "seasonal_or_urgent_needs": null,
+    "status": "unclear",
+    "source_urls": [],
+    "verified": false,
+    "conflicts_or_changes": "COULD NOT VERIFY: harvard.com returned HTTP 403 to every read attempt, so nothing here comes from a page read today and no address, hours or phone are recorded. Search results show the store has a used-books page (a 2015 version listed buying hours Tue-Sat 10am-4pm) and that it BUYS used books for cash or credit; it is a for-profit buyer, not a donation site, and no evidence was found that it accepts donated books. Separately, Prison Book Program's site confirms Harvard Book Store hosts a wish list for buying new books for PBP."
+  },
+  {
+    "org_name": "Little Free Library",
+    "org_type": "nonprofit",
+    "mission": "501(c)(3) nonprofit behind the network of volunteer-run neighborhood book-sharing boxes where anyone can take or leave a book.",
+    "website": "https://littlefreelibrary.org",
+    "donation_page_url": "https://littlefreelibrary.org/map/",
+    "phone": null,
+    "email": null,
+    "locations": [],
+    "accepts": [],
+    "does_not_accept": [],
+    "condition_required": null,
+    "quantity_limits": null,
+    "methods": [
+      "bin"
+    ],
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://littlefreelibrary.org/map/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. How to find boxes: the World Map at littlefreelibrary.org/map (search by 'Near Me', city/ZIP, or charter number) or the Little Free Library mobile app. The map page states no rules on what or how much to leave (each box is run by its own volunteer steward), so accepts/condition/limits are left empty. Friends of the Medford Public Library say they also restock local Little Free Libraries. Read through a fetch tool rather than directly."
+  },
+  {
+    "org_name": "Internet Archive (physical donations)",
+    "org_type": "nonprofit",
+    "mission": "Nonprofit digital library that preserves and digitizes books and other media, accepting physical collections for its archive.",
+    "website": "https://archive.org",
+    "donation_page_url": "https://help.archive.org/help/how-do-i-make-a-physical-donation-to-the-internet-archive/",
+    "phone": null,
+    "email": "donations@archive.org",
+    "locations": [],
+    "accepts": [
+      "books and media of research interest, any size collection ('No collection is too large or too small')"
+    ],
+    "does_not_accept": [],
+    "condition_required": null,
+    "quantity_limits": "No minimum. A few boxes or less: mail them. Large collections or special cases: fill out the donation form first.",
+    "methods": [
+      "mail"
+    ],
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://help.archive.org/help/how-do-i-make-a-physical-donation-to-the-internet-archive/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list; mail-in only for Boston donors. Mail to: Internet Archive MISC, 2512 Florida Avenue, Richmond, CA 94804, in sturdy same-size boxes labelled 'MISC Deduped' plus media type; send tracking to donations@archive.org. Donor effectively pays shipping for small donations. The page mentions US drop-off locations (details given only through its form); none in Massachusetts was confirmed. Items that do not fit its collections are passed to other nonprofits. Read through a fetch tool rather than directly."
+  },
+  {
+    "org_name": "Books For Africa",
+    "org_type": "nonprofit",
+    "mission": "Collects, sorts and ships donated books, including textbooks, to students and libraries across Africa.",
+    "website": "https://www.booksforafrica.org",
+    "donation_page_url": "https://www.booksforafrica.org/donate/donate-books.html",
+    "phone": "651-602-9844",
+    "email": "bfa@booksforafrica.org",
+    "locations": [],
+    "accepts": [
+      "children's books",
+      "books 15 years old or newer",
+      "primary, secondary and college textbooks published in the last 15 years",
+      "dictionaries and reference books from the last 10 years (not encyclopedia sets)",
+      "medical, nursing, technical and science books from the last 10 years",
+      "religious primary texts, boxed separately and labelled",
+      "school and office supplies",
+      "French novels and dictionaries"
+    ],
+    "does_not_accept": [
+      "encyclopedia sets",
+      "magazines or journals of any kind",
+      "home decorating or wedding books",
+      "cookbooks",
+      "ethnocentric books (e.g. US state history, American biographies)",
+      "American history or civics",
+      "foreign-language books other than French",
+      "K-12 music books",
+      "murder mysteries"
+    ],
+    "condition_required": "gently_used",
+    "quantity_limits": "Boxes of 50 lb or less; donor pays shipping. Two or more pallets must be arranged ahead.",
+    "methods": [
+      "mail"
+    ],
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://www.booksforafrica.org/donate/donate-books.html"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list; the best mail-in outlet found for textbooks up to 15 years old that local groups refuse. No Massachusetts drop-off. Mail to: Books For Africa Warehouse - Georgia, 1491 Cobb Industrial Drive, Bldg B, Marietta, GA 30066 (do not mail to St. Paul). It asks for about 50 cents per book toward shipping to Africa."
+  },
+  {
+    "org_name": "Darien Book Aid Plan",
+    "org_type": "nonprofit",
+    "mission": "All-volunteer nonprofit that sends hand-selected donated books free to Peace Corps volunteers, schools and libraries worldwide and to US schools, libraries, prisons and hospitals.",
+    "website": "https://darienbookaid.org",
+    "donation_page_url": "https://darienbookaid.org/how-to-donate-books",
+    "phone": null,
+    "email": "darienbookaid@yahoo.com",
+    "locations": [],
+    "accepts": [
+      "children's books for all ages",
+      "classics and simplified/illustrated classics",
+      "children's and picture dictionaries",
+      "short story collections, grammar books, ESL materials, teaching methods",
+      "children's books in Spanish or French",
+      "medical and nursing textbooks up to 10 years old",
+      "high school and college textbooks up to 5 years old (not American history)",
+      "latest computer/IT titles",
+      "business, finance, agriculture, environment, health, international relations",
+      "atlases up to 10 years old, world maps",
+      "National Geographic, Nature, Smithsonian magazines up to 5 years old",
+      "law books suitable for the developing world"
+    ],
+    "does_not_accept": [
+      "books not in great condition (yellowing, broken spine, musty, underlined)",
+      "large coffee-table books",
+      "gourmet cookbooks and diet books",
+      "flower gardening",
+      "hardcover popular fiction",
+      "foreign-language-learning textbooks",
+      "American history textbooks",
+      "calculus and algebra 2 textbooks",
+      "EMT training books",
+      "anything other than books"
+    ],
+    "condition_required": "like_new",
+    "quantity_limits": "Email several days ahead for 5 or more boxes.",
+    "methods": [
+      "drop_off"
+    ],
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://darienbookaid.org/how-to-donate-books",
+      "https://darienbookaid.org/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list, but NOT local: the only drop-off is the lobby at 1926 Post Road, Darien, Connecticut 06820 (open 24 hours; leave books inside). Its donate page does not say whether mailed-in books are accepted, so 'mail' is not listed as a method."
+  },
+  {
+    "org_name": "Hands Across the Sea",
+    "org_type": "nonprofit",
+    "mission": "Raises children's literacy in six Eastern Caribbean island nations by supplying new books to school and community libraries.",
+    "website": "https://handsacrossthesea.org",
+    "donation_page_url": "https://handsacrossthesea.org/get-involved/",
+    "phone": "631-806-4116",
+    "email": "amanda@handsacrossthesea.org",
+    "locations": [],
+    "accepts": [],
+    "does_not_accept": [],
+    "condition_required": null,
+    "quantity_limits": null,
+    "methods": [],
+    "seasonal_or_urgent_needs": null,
+    "status": "unclear",
+    "source_urls": [
+      "https://handsacrossthesea.org/",
+      "https://handsacrossthesea.org/get-involved/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. Its site (now handsacrossthesea.org; the .net address redirects) lists only money, matching gifts, legacy gifts and volunteering as ways to give and describes placing NEW books; no route for individuals to donate used books is shown and no Boston-area address appears. The site is mid leadership transition (the Get Involved page still names the previous executive director as contact while the home page introduces a new one). Do not list as a used-book outlet."
+  },
+  {
+    "org_name": "City of Boston Public Works (recycling rules for books)",
+    "org_type": "government",
+    "mission": "City department that runs curbside trash and recycling for Boston residences under seven units.",
+    "website": "https://www.boston.gov/trash-and-recycling/recycling",
+    "donation_page_url": "https://www.boston.gov/trash-and-recycling/recycling",
+    "phone": "617-635-4500",
+    "email": null,
+    "locations": [],
+    "accepts": [],
+    "does_not_accept": [],
+    "condition_required": null,
+    "quantity_limits": null,
+    "methods": [],
+    "seasonal_or_urgent_needs": null,
+    "status": "unclear",
+    "source_urls": [
+      "https://www.boston.gov/trash-and-recycling/recycling"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "The City's current recycling page (read 2026-12-22) does not mention books at all. Its Paper category lists 'Office paper, newspaper, paper bags, magazines, junk mail'. Older city flyers (2019) listed paperback and telephone books as recyclable and a search summary claimed a 'No books please!' line, but neither appears on the live page. Do not publish a blue-bin rule for books in Boston without confirming with 311 (617-635-4500). For unwanted textbooks and encyclopedias the confirmed outlets are Bay State Book Company bins (takes all books) and, by mail, Books For Africa (textbooks up to 15 years old; no encyclopedia sets)."
+  },
+  {
+    "org_name": "City of Cambridge DPW Recycling Center",
+    "org_type": "government",
+    "mission": "City drop-off center for items not accepted in curbside recycling, open to Cambridge residents and small Cambridge businesses and nonprofits.",
+    "website": "https://www.cambridgema.gov/services/recyclingcenter",
+    "donation_page_url": "https://www.cambridgema.gov/services/recyclingcenter",
+    "phone": null,
+    "email": "recycle@cambridgema.gov",
+    "locations": [
+      {
+        "name": "Cambridge Recycling Center (back right corner of the Public Works yard)",
+        "street_address": "147 Hampshire St",
+        "city": "Cambridge",
+        "zip": "02139",
+        "location_type": "warehouse",
+        "donation_hours": "Tue 4-7:30pm, Thu 4-7:30pm, Sat 9am-4pm",
+        "notes": "Cambridge residents only (plus Cambridge small businesses/nonprofits with 50 or fewer employees). Contact DPW before bringing more than 50 items. More Than Words also lists a donation container at this address."
+      }
+    ],
+    "accepts": [
+      "books (listed among accepted items)"
+    ],
+    "does_not_accept": [],
+    "condition_required": "any",
+    "quantity_limits": "Contact DPW if bringing more than 50 items.",
+    "methods": [
+      "drop_off"
+    ],
+    "seasonal_or_urgent_needs": "Neighborhood pop-up recycle events (same materials) are a pilot program; check the city calendar.",
+    "status": "active",
+    "source_urls": [
+      "https://www.cambridgema.gov/services/recyclingcenter",
+      "https://shop.mtwyouth.org/pages/donationdropoff"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. Page last modified 12/14/2026. It lists 'Books' as accepted without saying whether they are reused or recycled or whether hardcovers need covers removed (a city poster seen only in search results says to rip off hard covers before recycling with paper; not verified)."
+  }
+]

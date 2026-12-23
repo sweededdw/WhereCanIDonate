@@ -1,26 +1,594 @@
 @import "tailwindcss";
 
+/*
+  WhereCanIDonate design system
+  Modeled on america.gov's civic look: plain white page, near-black navy ink,
+  one deep navy for the thing people act on, pale blue-gray panels with big
+  soft corners, wide feathered shadows, and a large serif for page titles
+  over a tight-tracked grotesk for everything else.
+  (Style only: no seals, no "official website" banner, no licensed fonts.)
+*/
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  interpolate-size: allow-keywords;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+@theme static {
+  /* Serif for page titles (america.gov uses Rhymes; Instrument Serif is the free stand-in). */
+  --font-serif: "Instrument Serif", "Times New Roman", Times, serif;
+  /* Sans for section headings and UI (america.gov uses Helvetica Now; Switzer is close). */
+  --font-display: "Switzer", "Helvetica Neue", Arial, sans-serif;
+  --font-sans: "Switzer", "Helvetica Neue", Arial, sans-serif;
+
+  /* Surfaces */
+  --color-paper: #eef4fb;            /* page: pale blue, behind white cards and the search bar */
+  --color-paper-2: #e2ebf6;          /* deeper pale blue: panels and tracks on the page */
+  --color-surface: #ffffff;          /* cards, fields */
+
+  /* Ink: navy-black and its tints (65% / ~55% on white, kept AA-legible) */
+  --color-ink: #000c1f;
+  --color-ink-2: #59616d;
+  --color-ink-3: #6b717b;
+
+  /* Brand */
+  --color-harbor: #002664;           /* navy: primary buttons, focus */
+  --color-harbor-soft: #e6f0f9;      /* link-blue at 10% */
+  --color-primary: #002664;          /* navy: main buttons, links, map pins */
+  --color-primary-hover: #00163b;
+  /* Marigold accent: selected filters, "Open now" when on, active map pin, logo heart.
+     Text on marigold is always ink (navy-black); white on marigold fails contrast. */
+  --color-accent: #ffc233;
+  --color-accent-hover: #f5b014;
+  --color-accent-soft: #fff4d6;
+  --color-signal: #ffc233;           /* active pin / hovered result */
+  --color-flag: #ffc233;             /* logo heart */
+
+  /* Status */
+  --color-yes: #007f26;
+  --color-no: #d80007;
+  --color-warn: #8e5e00;
+
+  /* Lines: navy-900 at 10% and 18% */
+  --color-line: rgb(0 12 31 / 0.1);
+  --color-line-strong: rgb(0 12 31 / 0.18);
+
+  /* Bigger, softer corners across the app */
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-2xl: 1.75rem;
+  --radius-3xl: 2.5rem;
+
+  --shadow-lift: 0 0 0 1px rgb(0 12 31 / 0.04), 0 10px 40px 0 rgb(1 14 36 / 0.08);
+  --shadow-pop: 0 0 0 1px rgb(0 12 31 / 0.05), 0 4px 24px 0 rgb(1 14 36 / 0.16);
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+html {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  letter-spacing: -0.015em;
+  -webkit-font-smoothing: antialiased;
+}
+body {
+  background: var(--color-paper);
+}
+
+/* Base element styles stay in the base layer so .page-title / .hero-title and utilities win. */
+@layer base {
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    font-weight: 500;
+    text-wrap: balance;
+    letter-spacing: -0.025em;
+    line-height: 1.12;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  a {
+    text-underline-offset: 4px;
+  }
+}
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Component classes live in a layer so Tailwind utilities (lg:hidden etc.) can override them. */
+@layer components {
+/* Big serif page title, tight tracking, line-height 1. */
+.page-title {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(2.75rem, 1.9rem + 3.4vw, 4.75rem);
+  letter-spacing: -0.015em;
+  line-height: 1;
+  text-wrap: balance;
+}
+.hero-title {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(3.5rem, 1.6rem + 7.5vw, 8.5rem);
+  letter-spacing: -0.02em;
+  line-height: 0.95;
+  text-wrap: balance;
+}
+.lede {
+  font-size: clamp(1.0625rem, 0.95rem + 0.5vw, 1.375rem);
+  line-height: 1.35;
+  letter-spacing: -0.02em;
+  color: var(--color-ink-2);
+}
+
+/* Buttons, after Watermelon UI (ui.watermelon.sh):
+   - primary: solid navy "raised key" (light top edge, dark bottom edge) that presses in;
+   - quiet: white pill on the page, like Watermelon's inline-action card;
+   - soft: tinted pill with no border, like Watermelon's "Run Action" button, for use inside white cards.
+   Icons inside buttons are 1.1em and follow the text color. */
+.btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 999px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  cursor: pointer;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    scale 150ms var(--ease-out),
+    translate 150ms var(--ease-out),
+    background-color 150ms,
+    box-shadow 150ms,
+    color 150ms;
+}
+.btn > svg {
+  width: 1.1em;
+  height: 1.1em;
+  flex-shrink: 0;
+}
+.btn:active {
+  scale: 0.97;
+}
+.btn:disabled,
+.btn[aria-disabled="true"] {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+/* .btn-accent is the same navy primary (class name kept from the first build). */
+.btn-primary,
+.btn-accent {
+  background: var(--color-primary);
+  color: #fff;
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.2),
+    inset 0 -2px 0 rgb(0 0 0 / 0.25),
+    0 1px 2px rgb(0 12 31 / 0.2),
+    0 8px 20px -8px rgb(0 38 100 / 0.55);
+}
+.btn-primary:hover,
+.btn-accent:hover {
+  background: #0a3373;
+}
+.btn-primary:active,
+.btn-accent:active {
+  background: var(--color-primary-hover);
+  translate: 0 1px;
+  box-shadow:
+    inset 0 2px 4px rgb(0 0 0 / 0.35),
+    0 1px 1px rgb(0 12 31 / 0.15);
+}
+
+.btn-quiet {
+  background: var(--color-surface);
+  color: var(--color-ink);
+  box-shadow:
+    inset 0 0 0 1px var(--color-line),
+    0 1px 2px rgb(0 12 31 / 0.06);
+}
+.btn-quiet > svg {
+  color: var(--color-primary);
+}
+.btn-quiet:hover {
+  background: #f7faff;
+  box-shadow:
+    inset 0 0 0 1px var(--color-line-strong),
+    0 2px 6px -1px rgb(0 12 31 / 0.1);
+}
+.btn-quiet:active {
+  box-shadow: inset 0 0 0 1px var(--color-line-strong);
+}
+
+.btn-soft {
+  background: rgb(0 38 100 / 0.07);
+  color: var(--color-ink);
+}
+.btn-soft > svg {
+  color: var(--color-primary);
+}
+.btn-soft:hover {
+  background: rgb(0 38 100 / 0.12);
+}
+
+/* Interaction, in the site colorway: navy buttons light their icon marigold on hover;
+   icons move in the direction of what the button does (out-arrows go up-right,
+   the phone rings, search pops). Movement is skipped for reduced-motion users. */
+.btn > svg {
+  transition:
+    translate 220ms var(--ease-out),
+    rotate 220ms var(--ease-out),
+    scale 220ms var(--ease-out),
+    color 150ms;
+}
+.btn-primary:hover > svg,
+.btn-accent:hover > svg {
+  color: var(--color-accent);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .btn:hover > .nudge-ne {
+    translate: 2px -2px;
+  }
+  .btn:hover > .nudge-e {
+    translate: 3px 0;
+  }
+  .btn:hover > .nudge-pop {
+    scale: 1.15;
+  }
+  .btn:hover > .nudge-ring {
+    animation: btn-ring 450ms var(--ease-out);
+  }
+  .btn:hover > .nudge-spin {
+    rotate: 90deg;
+  }
+}
+@keyframes btn-ring {
+  0%, 100% { rotate: 0deg; }
+  20% { rotate: -14deg; }
+  45% { rotate: 11deg; }
+  70% { rotate: -6deg; }
+}
+
+/* Example buttons under the search bar: grey pills. Picking one sends a shine
+   across it as it turns white, and it stays white while it's the chosen item. */
+.btn-suggest {
+  overflow: hidden;
+  isolation: isolate;
+  background: #d8dce2;
+  color: var(--color-ink);
+  box-shadow: inset 0 0 0 1px rgb(0 12 31 / 0.06);
+  transition:
+    scale 150ms var(--ease-out),
+    translate 150ms var(--ease-out),
+    background-color 300ms var(--ease-out) 380ms,
+    box-shadow 300ms;
+}
+.btn-suggest:hover {
+  background: #cdd2d9;
+}
+.btn-suggest[aria-pressed="true"] {
+  background: var(--color-surface);
+  box-shadow:
+    inset 0 0 0 1px var(--color-line),
+    0 2px 8px -2px rgb(0 12 31 / 0.14);
+}
+.btn-suggest::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    105deg,
+    transparent 25%,
+    rgb(255 255 255 / 0.9) 42%,
+    rgb(255 255 255) 50%,
+    rgb(255 255 255 / 0.9) 58%,
+    transparent 75%
+  );
+  translate: -110% 0;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .btn-suggest[aria-pressed="true"]::after {
+    animation: btn-shimmer 600ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+@keyframes btn-shimmer {
+  from { translate: -110% 0; }
+  to { translate: 110% 0; }
+}
+
+/* A round icon chip for inline-action rows (icon in a soft circle, then a title). */
+.icon-chip {
+  display: inline-grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  flex-shrink: 0;
+  border-radius: 999px;
+  background: rgb(0 38 100 / 0.07);
+  color: var(--color-primary);
+}
+
+/* Link that underlines on hover, like america.gov's "Learn more" links. */
+.link-quiet {
+  font-weight: 500;
+  text-decoration-line: none;
+  text-underline-offset: 4px;
+}
+.link-quiet:hover {
+  text-decoration-line: underline;
+}
+
+.field {
+  width: 100%;
+  border-radius: 1rem;
+  background: var(--color-surface);
+  box-shadow: inset 0 0 0 1px var(--color-line-strong);
+  padding: 0.75rem 1rem;
+  transition: box-shadow 150ms;
+}
+.field:focus {
+  outline: none;
+  box-shadow: inset 0 0 0 2px var(--color-harbor);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  border-radius: 999px;
+  padding: 0.45rem 0.9rem;
+  font-size: 0.875rem;
+  background: var(--color-surface);
+  box-shadow: inset 0 0 0 1px var(--color-line);
+  transition: box-shadow 150ms, background-color 150ms, scale 150ms var(--ease-out);
+}
+.chip:hover {
+  box-shadow: inset 0 0 0 1px var(--color-line-strong);
+}
+.chip:active {
+  scale: 0.98;
+}
+.chip[aria-pressed="true"] {
+  background: var(--color-accent);
+  color: var(--color-ink);
+  font-weight: 500;
+  box-shadow: inset 0 0 0 1px rgb(0 12 31 / 0.12);
+}
+.chip[aria-pressed="true"]:hover {
+  background: var(--color-accent-hover);
+}
+
+/* Small "New"-style pill badge. */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  height: 1.75rem;
+  border-radius: 0.75rem;
+  padding: 0 0.625rem;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  background: rgb(0 102 197 / 0.1);
+  color: #004ac3;
+}
+
+/* Result rows stagger in by ~30ms. */
+@keyframes rise {
+  from { opacity: 0; transform: translateY(4px) scale(0.99); }
+  to { opacity: 1; transform: none; }
+}
+.rise {
+  animation: rise 240ms var(--ease-out) both;
+}
+
+/* Hero: headline lines blur-rise in, like america.gov's landing. */
+@keyframes reveal {
+  from { opacity: 0; filter: blur(6px); transform: translateY(8px) scale(0.97); }
+  to { opacity: 1; filter: none; transform: none; }
+}
+.reveal {
+  animation: reveal 700ms var(--ease-out) both;
+}
+
+/* Wrong ZIP: one short decaying shake. */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(5px); }
+  60% { transform: translateX(-3px); }
+  80% { transform: translateX(2px); }
+}
+.shake {
+  animation: shake 360ms ease-out;
+}
+
+@keyframes pop {
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: none; }
+}
+.pop {
+  animation: pop 200ms var(--ease-out) both;
+}
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 1ms !important;
+    transition-duration: 1ms !important;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* MapLibre popup restyle */
+.maplibregl-popup-content {
+  border-radius: 1rem !important;
+  padding: 0.6rem 0.8rem !important;
+  box-shadow: var(--shadow-pop) !important;
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+}
+
+/* ---------- Browser surfaces, themed from the palette ---------- */
+::selection {
+  background: var(--color-harbor-soft);
+  color: var(--color-ink);
+}
+html {
+  caret-color: var(--color-harbor);
+  accent-color: var(--color-harbor);
+  scrollbar-color: rgb(0 12 31 / 0.28) transparent;
+}
+/* Focus ring: navy outline with a small gap. */
+:where(a, button, summary, input, textarea, select, [tabindex]):focus-visible {
+  /* Navy, not marigold: a marigold ring on the pale-blue page is under 3:1 and hard to see. */
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+.btn:focus-visible,
+.chip:focus-visible {
+  border-radius: 999px;
+}
+.field:focus-visible {
+  outline: none;
+}
+
+/* Accordion height animation for <details class="faq"> (and .disclose). */
+details.faq::details-content,
+details.disclose::details-content {
+  block-size: 0;
+  overflow: clip;
+  transition:
+    block-size 240ms var(--ease-out),
+    content-visibility 240ms allow-discrete;
+}
+details.faq[open]::details-content,
+details.disclose[open]::details-content {
+  block-size: auto;
+}
+
+/* ---------- Filing cabinet (home page, src/components/FilingCabinet.tsx) ----------
+   Each file's place in the stack comes from one number, --d: 0 is the file
+   facing you, 1, 2, 3 are behind it (higher, smaller, tilted back) and
+   between 0 and -1 it is sliding out toward you. Script only changes --d,
+   --h (hover, 0 to 1) and --lift (pulled out, 0 to 1); everything else is
+   worked out here, so the server-rendered stack is already in place and the
+   sizes follow the breakpoints. Only transform and opacity change. */
+.cab-stage {
+  --step: 54px;      /* how much higher each file behind sits */
+  --depth: 95px;     /* how far back each file behind sits */
+  --tilt: 9;         /* degrees the files behind lean back */
+  --vis: 5;          /* files visible at once */
+  --card-w: min(880px, calc(100% - 3rem));
+  --card-h: 430px;
+  --tab-h: 40px;
+  position: relative;
+  height: 700px;
+  perspective: 1700px;
+  perspective-origin: 50% 30%;
+  overflow-x: clip;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+@media (max-width: 639px) {
+  .cab-stage {
+    --step: 40px;
+    --depth: 80px;
+    --vis: 3;
+    --card-w: calc(100% - 1.5rem);
+    --card-h: 340px;
+    --tab-h: 36px;
+    height: 500px;
+  }
+}
+.cab-file {
+  --dp: max(var(--d, 0), 0);
+  --dn: max(calc(var(--d, 0) * -1), 0);
+  position: absolute;
+  left: 50%;
+  bottom: 20px;
+  width: var(--card-w);
+  height: var(--card-h);
+  transform-origin: 50% 100%;
+  transform:
+    translate3d(
+      -50%,
+      calc((var(--dn) * 2.6 - var(--dp) - var(--h, 0) * 0.3 - var(--lift, 0) * 1.7) * var(--step)),
+      calc((var(--dn) * 1.3 - var(--dp) + var(--h, 0) * 0.3 + var(--lift, 0) * 1.4) * var(--depth))
+    )
+    rotateX(calc((min(var(--dp), 1) * var(--tilt) + var(--dp) * 1.5 - var(--dn) * 12 - var(--h, 0) * 5) * (1 - var(--lift, 0)) * 1deg));
+  opacity: clamp(0, min(calc(1 - var(--dn)), calc(var(--vis) - var(--d, 0))), 1);
+  z-index: calc(1000 - var(--d, 0) * 10);
+  outline-offset: 6px;
+  border-radius: 1.5rem;
+  -webkit-tap-highlight-color: transparent;
+}
+.cab-file:focus-visible { outline: 3px solid var(--color-primary); }
+.cab-body {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 1.5rem;
+  padding: 4.25rem 2.5rem 2rem;
+  box-shadow: 0 -1px 0 rgb(0 12 31 / 0.05), 0 24px 48px -28px rgb(0 12 31 / 0.45);
+}
+.cab-shade {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: var(--color-ink);
+  pointer-events: none;
+  opacity: calc(min(var(--dp) * 0.09, 0.32) * (1 - var(--lift, 0)));
+}
+.cab-tab {
+  position: absolute;
+  bottom: calc(100% - 1px);
+  left: calc(4% + var(--slot, 0) * 23.5%);
+  width: 21%;
+  min-width: 150px;
+  height: var(--tab-h);
+  display: flex;
+  align-items: center;
+  padding: 0 1rem;
+  border-radius: 0.875rem 0.875rem 0 0;
+  font-size: 0.875rem;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.cab-heading {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(2.25rem, 1.4rem + 2.4vw, 3.5rem);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+@media (max-width: 639px) {
+  .cab-body { padding: 3.25rem 1.375rem 1.375rem; }
+  .cab-tab {
+    left: calc(4% + var(--slot-m, 0) * 48%);
+    width: 44%;
+    min-width: 0;
+    padding: 0 0.75rem;
+    font-size: 0.8125rem;
+  }
+  .cab-heading { font-size: 2rem; }
+}
+/* The full-screen sheet the pulled file grows into before the page loads. */
+.cab-sheet {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  transform-origin: 0 0;
+  pointer-events: none;
+  visibility: hidden;
 }

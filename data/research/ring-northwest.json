@@ -1,0 +1,954 @@
+[
+ {
+  "org_name": "Acton Swap Shop (Town of Acton Transfer Station)",
+  "org_type": "government",
+  "mission": "Town-run reuse area where residents give away or adopt gently used household goods, toys, tools and sports gear.",
+  "website": "https://actonma.gov/507/Swap-Shop",
+  "donation_page_url": "https://actonma.gov/507/Swap-Shop",
+  "phone": "978-929-7742",
+  "email": null,
+  "locations": [
+   {
+    "name": "Acton Transfer Station Swap Shop",
+    "street_address": "193 Massachusetts Ave",
+    "city": "Acton",
+    "zip": "01720",
+    "location_type": "swap_shed",
+    "donation_hours": "Seasonal (roughly spring through fall); hours set by Highway Department and posted at the facility",
+    "notes": "Mailing address 14 Forest Rd. Transfer Station access needs a sticker or trip fee per other town pages; not confirmed on this page."
+   }
+  ],
+  "accepts": [
+   "Household items (glassware, silverware, pots and pans, folding chairs)",
+   "Toys, games and puzzles (not broken or missing pieces)",
+   "Tools (garden and mechanical)",
+   "Lawn and garden equipment (bird feeders, hand tools)",
+   "Sports equipment",
+   "Must be clean, dry and in good working condition"
+  ],
+  "does_not_accept": [
+   "Child safety equipment, car seats, cribs",
+   "Sporting and bicycle helmets",
+   "Large or upholstered furniture",
+   "Electronics and televisions",
+   "Appliances and items containing Freon",
+   "Clothing, shoes, bedding (linens, pillows)",
+   "Lawnmowers, snow blowers, motorized equipment",
+   "Mattresses and carpets",
+   "Books",
+   "Household hazardous materials",
+   "Demolition or construction materials",
+   "Food",
+   "Anything broken or missing parts"
+  ],
+  "most_needed": [],
+  "condition_required": "gently_used",
+  "who_can_donate": "Residents",
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://actonma.gov/507/Swap-Shop"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Page gives no specific hours; run by volunteers so open hours depend on staffing. Items must be handed to the attendant inside; items left outside are not accepted. Phone number from a web search snippet, not this page.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Open Table",
+  "org_type": "nonprofit",
+  "mission": "Food pantry and community meal program serving Maynard, Concord and surrounding towns.",
+  "website": "https://opentable.org",
+  "donation_page_url": "https://opentable.org",
+  "phone": "978-369-2275",
+  "email": null,
+  "locations": [
+   {
+    "name": "Open Table Maynard pantry",
+    "street_address": "33 Main St",
+    "city": "Maynard",
+    "zip": "01754",
+    "location_type": "pantry",
+    "donation_hours": "Non-perishables Mon-Thu 8am-4pm, or in donation bins; brown shopping bags and egg cartons in the donation bin any time",
+    "notes": null
+   }
+  ],
+  "accepts": [
+   "Non-perishable food",
+   "Brown paper shopping bags",
+   "Egg cartons"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": "any",
+  "who_can_donate": null,
+  "methods": [
+   "drop_off",
+   "bin",
+   "wishlist_purchase"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://opentable.org/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Page does not list a full accepted-items list or most-needed items (points to a Donate Groceries page not read). A search snippet said to call first for perishables or more than four grocery bags; not confirmed on the page. Mailing address is P.O. Box 42, Concord (not a drop-off).",
+  "route": "donation"
+ },
+ {
+  "org_name": "Lexington Food Pantry",
+  "org_type": "nonprofit",
+  "mission": "Saturday food pantry run from the Church of Our Redeemer, serving Lexington and neighboring towns.",
+  "website": "https://www.lexingtonfoodpantry.org",
+  "donation_page_url": "https://www.lexingtonfoodpantry.org",
+  "phone": "781-861-5060",
+  "email": null,
+  "locations": [
+   {
+    "name": "Church of Our Redeemer donation bin",
+    "street_address": "6 Meriam St",
+    "city": "Lexington",
+    "zip": "02420",
+    "location_type": "pantry",
+    "donation_hours": "No hours listed; bin closed during winter",
+    "notes": "Pantry open Saturdays; page gives both 9am-noon and 9:30-noon."
+   },
+   {
+    "name": "Stop & Shop collection point",
+    "street_address": "36 Bedford St",
+    "city": "Lexington",
+    "zip": "02421",
+    "location_type": "partner_drop_site",
+    "donation_hours": "Whenever the store is open",
+    "notes": null
+   }
+  ],
+  "accepts": [
+   "Non-perishable food",
+   "Monetary donations"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": "any",
+  "who_can_donate": null,
+  "methods": [
+   "drop_off",
+   "bin"
+  ],
+  "seasonal_or_urgent_needs": "Closed Dec 26 and Jan 2",
+  "status": "active",
+  "source_urls": [
+   "https://www.lexingtonfoodpantry.org/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Page does not give donation hours for the bin, notes it is closed in winter (today is Dec 22), and gives conflicting Saturday hours. Closed 12/26 and 1/2. Stop & Shop ZIP not on page (02421 assumed from town knowledge).",
+  "route": "donation"
+ },
+ {
+  "org_name": "Reading Food Pantry",
+  "org_type": "nonprofit",
+  "mission": "Food pantry at Old South United Methodist Church serving Reading residents.",
+  "website": "https://www.readingfoodpantry.org",
+  "donation_page_url": "https://www.readingfoodpantry.org/current-needs",
+  "phone": "781-944-8486",
+  "email": "readingfoodpantry@gmail.com",
+  "locations": [
+   {
+    "name": "Reading Food Pantry",
+    "street_address": "6 Salem St",
+    "city": "Reading",
+    "zip": "01867",
+    "location_type": "pantry",
+    "donation_hours": "Wed 4:30-6:30pm",
+    "notes": null
+   }
+  ],
+  "accepts": [
+   "Non-perishable food",
+   "Monetary donations (Venmo, PayPal)",
+   "Amazon wish list items"
+  ],
+  "does_not_accept": [],
+  "most_needed": [
+   "Laundry detergent",
+   "Baked beans",
+   "Beef stew",
+   "Pancake mix",
+   "Chili"
+  ],
+  "condition_required": "any",
+  "who_can_donate": null,
+  "methods": [
+   "drop_off",
+   "wishlist_purchase"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://www.readingfoodpantry.org/",
+   "https://www.readingfoodpantry.org/current-needs"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Needs list is the December list. Main page lists no drop-off hours; current-needs page says Wed 4:30-6:30pm. Older news coverage gave weekday 9-2; not used.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Woburn Council of Social Concern Food Pantry",
+  "org_type": "nonprofit",
+  "mission": "Social services agency running a food pantry for Woburn and Winchester residents.",
+  "website": "https://www.socialconcern.org",
+  "donation_page_url": "https://www.socialconcern.org",
+  "phone": "781-935-6495",
+  "email": null,
+  "locations": [
+   {
+    "name": "Council of Social Concern",
+    "street_address": "2 Merrimac St",
+    "city": "Woburn",
+    "zip": "01801",
+    "location_type": "pantry",
+    "donation_hours": "Office hours Mon-Fri 9am-5pm; a news article says food can be dropped off then",
+    "notes": null
+   }
+  ],
+  "accepts": [
+   "Non-perishable food (canned food, juice drinks per directory listing)"
+  ],
+  "does_not_accept": [],
+  "most_needed": [
+   "Canned food",
+   "Juice drinks"
+  ],
+  "condition_required": "any",
+  "who_can_donate": null,
+  "methods": [
+   "drop_off",
+   "drive"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://www.socialconcern.org/"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Own page confirms address, phone and Mon-Fri 9-5 office hours but gives no donation details. Drop-off hours and needs come from a Patch article and food-pantry directory, not the org page.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Bedford Food Pantry (Town of Bedford)",
+  "org_type": "government",
+  "mission": "Town-run food pantry (drive-through) serving Bedford, supported by the nonprofit Bedford Community Table/Pantry.",
+  "website": "https://bedfordma.gov/196/Bedford-Food-Bank",
+  "donation_page_url": "https://bedfordma.gov/196/Bedford-Food-Bank",
+  "phone": "781-918-4316",
+  "email": null,
+  "locations": [
+   {
+    "name": "Bedford Food Pantry",
+    "street_address": "12 Mudge Way",
+    "city": "Bedford",
+    "zip": "01730",
+    "location_type": "pantry",
+    "donation_hours": "Distribution Thu 3:30-5:30pm (drive-through); no separate donation hours listed",
+    "notes": "Page directs donors to money gifts and Amazon wish lists rather than walk-in goods."
+   }
+  ],
+  "accepts": [
+   "Monetary donations (online, check payable to Town of Bedford Food Pantry)",
+   "Items from Amazon wish lists (Sharing Good Food, Personal Care Item)"
+  ],
+  "does_not_accept": [],
+  "most_needed": [
+   "Pantry staples",
+   "Fresh produce",
+   "Protein",
+   "Dairy",
+   "Diapers",
+   "Feminine care",
+   "Pet food",
+   "Household products"
+  ],
+  "condition_required": "any",
+  "who_can_donate": null,
+  "methods": [
+   "wishlist_purchase"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://bedfordma.gov/196/Bedford-Food-Bank"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Page does not say whether walk-in food donations are accepted; call first.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Town of Bedford Textile Recycling",
+  "org_type": "government",
+  "mission": "Town textile boxes for clothing and textiles, required by the state textile disposal ban.",
+  "website": "https://www.bedfordma.gov/487/Textile-Recycling",
+  "donation_page_url": "https://www.bedfordma.gov/487/Textile-Recycling",
+  "phone": null,
+  "email": null,
+  "locations": [
+   {
+    "name": "Bedford Recycling Center textile box",
+    "street_address": null,
+    "city": "Bedford",
+    "zip": null,
+    "location_type": "bin",
+    "donation_hours": null,
+    "notes": "Street address not on page."
+   },
+   {
+    "name": "Bedford Public Schools parking lot textile boxes",
+    "street_address": null,
+    "city": "Bedford",
+    "zip": null,
+    "location_type": "bin",
+    "donation_hours": null,
+    "notes": "Individual schools not named on page."
+   }
+  ],
+  "accepts": [
+   "Textiles (an acceptable-items image is on the page but not readable as text)"
+  ],
+  "does_not_accept": [
+   "Textiles in regular household trash or curbside recycling carts are not allowed"
+  ],
+  "most_needed": [],
+  "condition_required": "any",
+  "who_can_donate": null,
+  "methods": [
+   "bin",
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://www.bedfordma.gov/487/Textile-Recycling"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "No street addresses, hours or written accepted list on page; address fields left blank rather than guessed.",
+  "route": "bin_or_textile_program"
+ },
+ {
+  "org_name": "People Helping People (Burlington Community Food Pantry)",
+  "org_type": "nonprofit",
+  "mission": "Burlington nonprofit that runs the Burlington Community Food Pantry and holiday programs.",
+  "website": "https://peoplehelpingpeopleinc.org",
+  "donation_page_url": "https://peoplehelpingpeopleinc.org",
+  "phone": "781-270-6625",
+  "email": "services@peoplehelpingpeopleinc.org",
+  "locations": [
+   {
+    "name": "People Helping People donation bins",
+    "street_address": "21 Murray Ave",
+    "city": "Burlington",
+    "zip": "01803",
+    "location_type": "pantry",
+    "donation_hours": "Daily 6:00am-7:00pm",
+    "notes": "Page lists 21-23 Murray Ave. ZIP 01803 per mailing address; street ZIP not stated on page."
+   }
+  ],
+  "accepts": [
+   "Unexpired, non-perishable food"
+  ],
+  "does_not_accept": [
+   "Perishable food (implied; call first)"
+  ],
+  "most_needed": [],
+  "condition_required": "any",
+  "who_can_donate": null,
+  "methods": [
+   "drop_off",
+   "bin"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://peoplehelpingpeopleinc.org/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "No needs list on page. Older directory said perishables only during office hours Mon-Thu 8-4:30; not confirmed.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Tewksbury Community Pantry",
+  "org_type": "nonprofit",
+  "mission": "Food pantry on the Tewksbury DPW grounds serving Tewksbury residents.",
+  "website": "https://tewksburypantry.org",
+  "donation_page_url": "https://tewksburypantry.org",
+  "phone": "978-858-2273",
+  "email": "info@tewksburypantry.org",
+  "locations": [
+   {
+    "name": "Tewksbury Community Pantry",
+    "street_address": "999 Whipple Rd",
+    "city": "Tewksbury",
+    "zip": "01876",
+    "location_type": "pantry",
+    "donation_hours": "Not listed. Distribution: 2nd Sun 9-11am, following Mon 7-8pm, following Sat 10-11am",
+    "notes": "First building on left after entering DPW site from Pine St."
+   }
+  ],
+  "accepts": [
+   "Non-perishable food (full list in Donation Guidelines, not read)",
+   "Monetary donations via PayPal or mail"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": "any",
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://tewksburypantry.org/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "No donation drop-off hours; call 978-858-2273 or email to arrange.",
+  "route": "donation"
+ },
+ {
+  "org_name": "En Ka Pantry (En Ka Society)",
+  "org_type": "nonprofit",
+  "mission": "Appointment-only food pantry for Winchester residents, offering non-perishable food and personal care items.",
+  "website": "https://enkasociety.wildapricot.org/En-Ka-Food-Pantry",
+  "donation_page_url": "https://enkasociety.wildapricot.org/En-Ka-Food-Pantry",
+  "phone": "781-369-5844",
+  "email": "enkapantry@gmail.com",
+  "locations": [
+   {
+    "name": "En Ka Pantry",
+    "street_address": "1037 Main St",
+    "city": "Winchester",
+    "zip": "01890",
+    "location_type": "pantry",
+    "donation_hours": "Not listed; pantry visits by appointment Sun and Mon",
+    "notes": "Contact before dropping off."
+   }
+  ],
+  "accepts": [
+   "Non-perishable food and personal care items via Amazon and Target wish lists"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": "any",
+  "who_can_donate": null,
+  "methods": [
+   "wishlist_purchase",
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://enkasociety.wildapricot.org/En-Ka-Food-Pantry"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Page lists no accepted-items or drop-off details; confirm by phone/email.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Chelmsford Friends of the Library (Chelmsford Public Library)",
+  "org_type": "library",
+  "mission": "Friends group that runs book sales for the Chelmsford library from donated books and media.",
+  "website": "https://www.chelmsfordlibrary.org",
+  "donation_page_url": "https://www.chelmsfordlibrary.org/about/get-involved/donate",
+  "phone": null,
+  "email": null,
+  "locations": [
+   {
+    "name": "Chelmsford Public Library book drop-box",
+    "street_address": "25 Boston Rd",
+    "city": "Chelmsford",
+    "zip": "01824",
+    "location_type": "library",
+    "donation_hours": "24/7 drop-box; scheduled drop-off days on library event calendar",
+    "notes": "Box is not weatherproof; avoid bad weather. Street address from general knowledge, not on page read."
+   }
+  ],
+  "accepts": [
+   "Books in good condition (fiction, non-fiction, children's, paperbacks)",
+   "Audiobooks, DVDs, CDs, maps, local interest items"
+  ],
+  "does_not_accept": [
+   "VHS tapes",
+   "Audio cassettes",
+   "Blank or personalized CDs",
+   "National Geographic magazines",
+   "Encyclopedias",
+   "Textbooks older than 4 years",
+   "Reader's Digest Condensed Books",
+   "Magazines"
+  ],
+  "most_needed": [],
+  "condition_required": "gently_used",
+  "who_can_donate": null,
+  "methods": [
+   "drop_off",
+   "free_pickup",
+   "event"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://www.chelmsfordlibrary.org/about/get-involved/donate"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Free pickup for large collections (e.g. estates) by arrangement with the Friends.",
+  "route": "donation"
+ },
+ {
+  "org_name": "North Andover Recycle Center",
+  "org_type": "government",
+  "mission": "Town recycling center that takes books and media for reuse alongside textile bins.",
+  "website": "https://northandoverma.gov/739/Donation-Directory-Beyond-the-Bin",
+  "donation_page_url": "https://northandoverma.gov/739/Donation-Directory-Beyond-the-Bin",
+  "phone": null,
+  "email": null,
+  "locations": [
+   {
+    "name": "North Andover Recycle Center",
+    "street_address": "210 Holt Rd",
+    "city": "North Andover",
+    "zip": "01845",
+    "location_type": "city_drop_off",
+    "donation_hours": null,
+    "notes": "ZIP from general knowledge. Textile boxes are Planet Aid (covered elsewhere)."
+   }
+  ],
+  "accepts": [
+   "Books, CDs, DVDs, videos",
+   "Clothing (Planet Aid boxes)"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": "any",
+  "who_can_donate": null,
+  "methods": [
+   "drop_off",
+   "bin"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://northandoverma.gov/739/Donation-Directory-Beyond-the-Bin"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Town page lists no hours. Same page also lists Stevens Memorial Library book donations anytime, Lions eyeglass drop boxes at North Andover Senior Center (120R Main St) and Parrelli Optical (542 Turnpike St), and St. Michael School book box.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Lions Club eyeglass drop boxes (North Andover and Andover)",
+  "org_type": "nonprofit",
+  "mission": "Lions Club collection of used eyeglasses for reuse.",
+  "website": null,
+  "donation_page_url": "https://northandoverma.gov/739/Donation-Directory-Beyond-the-Bin",
+  "phone": "978-975-3435",
+  "email": null,
+  "locations": [
+   {
+    "name": "North Andover Senior Center",
+    "street_address": "120R Main St",
+    "city": "North Andover",
+    "zip": "01845",
+    "location_type": "partner_drop_site",
+    "donation_hours": null,
+    "notes": "ZIP from general knowledge."
+   },
+   {
+    "name": "Parrelli Optical",
+    "street_address": "542 Turnpike St",
+    "city": "North Andover",
+    "zip": "01845",
+    "location_type": "partner_drop_site",
+    "donation_hours": null,
+    "notes": "Phone 978-975-3435."
+   },
+   {
+    "name": "Andover Optical",
+    "street_address": "42 Main St",
+    "city": "Andover",
+    "zip": "01810",
+    "location_type": "partner_drop_site",
+    "donation_hours": null,
+    "notes": "Phone 978-475-6084; page lists as eyeglasses, ZIP from general knowledge."
+   }
+  ],
+  "accepts": [
+   "Used eyeglasses"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": "any",
+  "who_can_donate": null,
+  "methods": [
+   "drop_off",
+   "bin"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://northandoverma.gov/739/Donation-Directory-Beyond-the-Bin"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Read only on the town directory page, not the Lions Club's own site; no hours listed.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Village Food Hub Community Refrigerator & Pantry",
+  "org_type": "nonprofit",
+  "mission": "Open-access community refrigerator and pantry outside Ballardvale United Church in Andover.",
+  "website": null,
+  "donation_page_url": "https://www.andoverma.gov/1623/Food-Resources-for-Andover-Residents",
+  "phone": "978-475-2506",
+  "email": null,
+  "locations": [
+   {
+    "name": "Village Food Hub",
+    "street_address": "23 Clark Rd",
+    "city": "Andover",
+    "zip": "01810",
+    "location_type": "pantry",
+    "donation_hours": "Open 24/7 for clients; call about donations",
+    "notes": "ZIP from general knowledge."
+   }
+  ],
+  "accepts": [
+   "Food donations (call first)"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": "any",
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://www.andoverma.gov/1623/Food-Resources-for-Andover-Residents"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Read only on the Town of Andover page, not the org's own site. Town page also collects unopened non-perishable food at Town Offices (36 Bartlet St) and the Municipal Services Building (5 Campanelli Dr) and delivers it to local nonprofits; page warned hours may change during a federal shutdown.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Andover Thrift Shop",
+  "org_type": "faith_based",
+  "mission": "Charity thrift shop with Christ Church roots in Andover.",
+  "website": null,
+  "donation_page_url": null,
+  "phone": "978-475-0957",
+  "email": null,
+  "locations": [
+   {
+    "name": "Andover Thrift Shop",
+    "street_address": "10 Park St",
+    "city": "Andover",
+    "zip": "01810",
+    "location_type": "store",
+    "donation_hours": "Mon-Fri 10am-4pm (per Patch, undated)",
+    "notes": null
+   }
+  ],
+  "accepts": [
+   "Gently used clothes (in style, in season)",
+   "Bedspreads, linens, sheets, towels"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": "gently_used",
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://andoverma.gov/DocumentCenter/View/11514/Textile-Recovery-Options"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Not read on org's own site (none found). Town textile guide PDF could not be read as text; details come from web-search snippets. A separate Andover Thrift & Gift Shop (26 School St, Andover Service Club) exists; its address/hours conflicted across sources.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Cornerstone Thrift Shop",
+  "org_type": "faith_based",
+  "mission": "Church thrift shop in Acton.",
+  "website": null,
+  "donation_page_url": null,
+  "phone": null,
+  "email": null,
+  "locations": [
+   {
+    "name": "Cornerstone Thrift Shop",
+    "street_address": "12 Concord Rd",
+    "city": "Acton",
+    "zip": "01720",
+    "location_type": "store",
+    "donation_hours": "Sat 10-12; Mon & Fri 10-2; Wed 3-5:30 (per undated Patch article)",
+    "notes": null
+   }
+  ],
+  "accepts": [
+   "Donations in top shape (details unconfirmed)"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": "gently_used",
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://patch.com/massachusetts/concord/donate-and-save-tomorrow-in-concord-depot"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Web-search snippet only; own site not found. Hours conflict across sources; address unconfirmed (some sources place it in Concord/West Concord).",
+  "route": "donation"
+ },
+ {
+  "org_name": "Window Pane Shop (Lexington Senior Center thrift)",
+  "org_type": "government",
+  "mission": "Donation-supported thrift shop whose proceeds support the Lexington Senior Center.",
+  "website": null,
+  "donation_page_url": null,
+  "phone": null,
+  "email": null,
+  "locations": [
+   {
+    "name": "Window Pane Shop",
+    "street_address": "Lexington Senior Center, 39 Marrett Rd",
+    "city": "Lexington",
+    "zip": "02421",
+    "location_type": "store",
+    "donation_hours": "Donations Mon and Fri (per undated Patch article)",
+    "notes": null
+   }
+  ],
+  "accepts": [
+   "Gently used clothing, jewelry, glassware"
+  ],
+  "does_not_accept": [
+   "Shoes",
+   "Underwear"
+  ],
+  "most_needed": [],
+  "condition_required": "gently_used",
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://patch.com/massachusetts/lexington/about-town-window-pane-shop"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Town site blocked automated reading; details from an undated Patch article. Address from general knowledge, unconfirmed.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Lincoln Transfer Station Swap Shed",
+  "org_type": "government",
+  "mission": "Town swap shed at the Lincoln transfer station for giving away or adopting gently used items.",
+  "website": null,
+  "donation_page_url": "https://lincolntown.org/DocumentCenter/View/44799/Swap-Shop-Rules",
+  "phone": null,
+  "email": null,
+  "locations": [
+   {
+    "name": "Lincoln Transfer Station Swap Shed",
+    "street_address": null,
+    "city": "Lincoln",
+    "zip": null,
+    "location_type": "swap_shed",
+    "donation_hours": "7:30am-3:00pm (per search snippet)",
+    "notes": "Lincoln residents only; sticker needed."
+   }
+  ],
+  "accepts": [
+   "Gently used household items",
+   "Books and media (mini swap shed)"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": "gently_used",
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://lincolntown.org/DocumentCenter/View/44799/Swap-Shop-Rules",
+   "https://lincolnsquirrel.com/2020/01/new-swap-shed-opens-its-doors/"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Town rules PDF (Aug 2025) could not be read as text; details from a search snippet. Street address not found. Snippet says furniture goes to Habitat ReStore in Acton.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Wilmington Food Pantry",
+  "org_type": "nonprofit",
+  "mission": "Volunteer food pantry in the Old South School House serving Wilmington families.",
+  "website": null,
+  "donation_page_url": "https://wilmingtonapple.com/2025/11/21/here-is-what-the-wilmington-food-pantry-is-looking-for-in-donations",
+  "phone": "978-658-7425",
+  "email": null,
+  "locations": [
+   {
+    "name": "Wilmington Food Pantry",
+    "street_address": "142 Chestnut St",
+    "city": "Wilmington",
+    "zip": "01887",
+    "location_type": "pantry",
+    "donation_hours": "Food donations Sat 10am-noon",
+    "notes": "Monetary gifts to Wilmington Community Fund, PO Box 147."
+   }
+  ],
+  "accepts": [
+   "Food donations"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": "any",
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://wilmingtonapple.com/2025/11/21/here-is-what-the-wilmington-food-pantry-is-looking-for-in-donations"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Local news article (Nov 2025) only; org site not found.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Billerica Community Food Pantry",
+  "org_type": "nonprofit",
+  "mission": "Monthly food pantry serving Billerica residents.",
+  "website": null,
+  "donation_page_url": null,
+  "phone": "978-357-7560",
+  "email": null,
+  "locations": [
+   {
+    "name": "Billerica Community Food Pantry",
+    "street_address": "11 Concord Rd",
+    "city": "Billerica",
+    "zip": "01821",
+    "location_type": "pantry",
+    "donation_hours": null,
+    "notes": "Older 2017 guide gave a different address (70 Concord Rd)."
+   }
+  ],
+  "accepts": [
+   "Food (unconfirmed)"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": "any",
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://www.uml.edu/community/food-access.aspx"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Directory listing only (UMass Lowell). Donation policy not confirmed; pantry reportedly lacks storage between distributions.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Chelmsford Community Exchange",
+  "org_type": "nonprofit",
+  "mission": "Chelmsford food pantry and resource group providing food, clothing and resources.",
+  "website": null,
+  "donation_page_url": null,
+  "phone": null,
+  "email": null,
+  "locations": [
+   {
+    "name": "Chelmsford Community Exchange",
+    "street_address": "50 Billerica Rd (rear)",
+    "city": "Chelmsford",
+    "zip": "01824",
+    "location_type": "pantry",
+    "donation_hours": null,
+    "notes": "Behind Town Offices near ball fields."
+   }
+  ],
+  "accepts": [
+   "Unconfirmed"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": "any",
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://www.uml.edu/community/food-access.aspx",
+   "https://foodpantries.org/li/chelmsford_community_exchange_01824"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Directory listings only; own site not found.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Open Pantry Community Services (Open Pantry of Lowell)",
+  "org_type": "nonprofit",
+  "mission": "Lowell food pantry run by SMOC.",
+  "website": "https://smoc.org/service/open-pantry-community-services/",
+  "donation_page_url": "https://smoc.org/service/open-pantry-community-services/",
+  "phone": "978-453-6693",
+  "email": null,
+  "locations": [
+   {
+    "name": "Open Pantry of Lowell",
+    "street_address": "13 Hurd St",
+    "city": "Lowell",
+    "zip": "01852",
+    "location_type": "pantry",
+    "donation_hours": null,
+    "notes": "Distribution Mon-Thu about 8:30-11:45am."
+   }
+  ],
+  "accepts": [
+   "Monetary donations via PayPal (in-kind not confirmed)"
+  ],
+  "does_not_accept": [],
+  "most_needed": [],
+  "condition_required": "any",
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://smoc.org/service/open-pantry-community-services/",
+   "https://www.uml.edu/community/food-access.aspx"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Own page has no in-kind donation details.",
+  "route": "donation"
+ }
+]

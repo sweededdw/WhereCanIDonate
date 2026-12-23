@@ -1,0 +1,1967 @@
+[
+  {
+    "org_name": "Habitat for Humanity Greater Boston ReStore",
+    "org_type": "nonprofit",
+    "mission": "Habitat Greater Boston's home-improvement outlet sells donated appliances, furniture and building materials to the public, with proceeds funding affordable homes for local families.",
+    "website": "https://habitatboston.org/restore/",
+    "donation_page_url": "https://habitatbostonrestore.org/donate",
+    "phone": "617-327-1170",
+    "email": "ReStore@habitatboston.org",
+    "locations": [
+      {
+        "name": "Habitat Greater Boston ReStore - West Roxbury",
+        "street_address": "1580 VFW Parkway",
+        "city": "West Roxbury (Boston)",
+        "zip": "02132",
+        "location_type": "store",
+        "donation_hours": "Tue-Sat 9:30am-4:00pm (store open Tue-Sat 9:30am-5pm; closed Sun-Mon)",
+        "notes": "Staff help unload. Store hours are still labelled 'Summer hours' on the page as read 2026-12-22."
+      },
+      {
+        "name": "Habitat Greater Boston ReStore - Watertown (announced, not yet open)",
+        "street_address": "44 Green River Way",
+        "city": "Watertown",
+        "zip": null,
+        "location_type": "store",
+        "donation_hours": null,
+        "notes": "Site says a second ReStore is 'opening soon'; no opening date or donation hours published as of 2026-12-22. Do not list as open."
+      }
+    ],
+    "accepts": [
+      "appliances less than 8 years old (cooktops, dishwashers never installed/lead-free, dryers, microwaves, refrigerators, free-standing stoves, washers, small appliances)",
+      "garden tools, lawn mowers, working snowblowers, power tools with safety guards",
+      "lumber (drop-off only)",
+      "nails/screws/hardware, cabinet and door knobs, hinges, locks, electrical and window hardware",
+      "new shingles (10+ bundles)",
+      "architectural items: columns, mantels, stained glass windows",
+      "doors (new), shutters, windows (new/never installed)",
+      "kitchen cabinets with hardware, bathroom vanities, medicine cabinets",
+      "engineered and hardwood flooring, new linoleum, new rugs, wall/floor tile (100 sq ft minimum)",
+      "bed frames, headboards and footboards",
+      "bureaus, dressers, clothing armoires",
+      "coffee and end tables, tables and chairs",
+      "desks 3'x5' or smaller, file cabinets",
+      "outdoor furniture",
+      "upholstered furniture (not ripped, worn, broken, dated or faded)",
+      "artwork, clocks, framed mirrors, vases, decorative accessories",
+      "dishes, pots, pans, cutlery, glassware",
+      "books (one box only)",
+      "shades/blinds",
+      "ceiling fans and lights, chandeliers, lamps, sconces",
+      "lead-free faucets, pipes, new sinks/tubs/toilets"
+    ],
+    "does_not_accept": [
+      "mattresses and box springs",
+      "sofa beds",
+      "sofas with slip covers",
+      "futons",
+      "platform and trundle beds",
+      "hutches, sideboards, dining buffets, china cabinets",
+      "TV armoires and entertainment centers",
+      "conference tables or dated tables/chairs",
+      "baby items, toys, baby furniture",
+      "clothing, linens, bedding, drapes",
+      "computers and TVs",
+      "CDs/DVDs/DVD players unless new",
+      "countertops",
+      "unbound carpet",
+      "paint",
+      "hazardous materials and chemicals",
+      "furnaces and boilers",
+      "in-wall stoves",
+      "garage doors",
+      "shower doors",
+      "storm or single-pane windows",
+      "non-residential size doors",
+      "unframed glass",
+      "brick, pavers, fencing",
+      "fitness equipment",
+      "medical equipment",
+      "pet items",
+      "light bulbs",
+      "swingsets and playground equipment",
+      "used/unwrapped fiberglass"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "drop_off",
+      "paid_pickup"
+    ],
+    "pickup_details": "Pickups are booked through ReSupply (for-profit partner; donor pays a fee described by Habitat as 'a lower cost to you'). Book at https://resupply.app.link/habitatbostonrestore or email ReStore@habitatboston.org about pick-up for qualifying items. Habitat's page does not state pickup towns, floor rules or minimums. Some listed items are drop-off only (e.g. lumber).",
+    "seasonal_or_urgent_needs": "Wish list on site: electric forklift. Staff may refuse any item based on condition and store need; email for the current accepted list.",
+    "status": "active",
+    "source_urls": [
+      "https://habitatboston.org/restore/",
+      "https://habitatbostonrestore.org/donate"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "CHANGED: the listing said 'free pickup for large items' - the site today routes all pickups through ReSupply, a paid service, and never says free. NEW: a second ReStore at 44 Green River Way, Watertown is announced as opening soon. Address and phone (1580 VFW Parkway; 617-327-1170) confirmed. Note the two Habitat pages differ slightly: the habitatbostonrestore.org list adds 'Computers/TVs' to the refuse list."
+  },
+  {
+    "org_name": "Society of St. Vincent de Paul, Council of Boston",
+    "org_type": "nonprofit",
+    "mission": "Catholic lay charity whose five thrift stores in the Archdiocese of Boston sell donated goods to fund parish-based assistance for neighbors in financial hardship.",
+    "website": "https://www.svdpboston.org/",
+    "donation_page_url": "https://www.svdpboston.org/donate/donate-goods/",
+    "phone": "781-344-3100",
+    "email": null,
+    "locations": [
+      {
+        "name": "Lynn Thrift Store",
+        "street_address": "11-13 Market Square",
+        "city": "Lynn",
+        "zip": "01902",
+        "location_type": "store",
+        "donation_hours": null,
+        "notes": "Store hours Mon-Sat 9am-5pm, closed Sunday. Phone 339-440-5330. Site does not publish separate donation hours."
+      },
+      {
+        "name": "Stoughton Thrift Store (council office)",
+        "street_address": "18 Canton Street",
+        "city": "Stoughton",
+        "zip": "02072",
+        "location_type": "store",
+        "donation_hours": null,
+        "notes": "Store hours Mon-Wed 10am-6pm, Thu 9am-7pm, Fri-Sat 10am-6pm, Sun 10am-5pm. Phone 781-341-4246."
+      },
+      {
+        "name": "Lawrence Thrift Store",
+        "street_address": "42-44 Franklin Street",
+        "city": "Lawrence",
+        "zip": "01840",
+        "location_type": "store",
+        "donation_hours": null,
+        "notes": "Store hours Mon-Sat 9am-5pm, Sun 11am-5pm. Phone 978-655-1248."
+      },
+      {
+        "name": "Lowell Thrift Store",
+        "street_address": "1488 Middlesex Street",
+        "city": "Lowell",
+        "zip": "01851",
+        "location_type": "store",
+        "donation_hours": null,
+        "notes": "Store hours Mon-Wed 10am-6pm, Thu 9am-7pm, Fri-Sat 10am-6pm, Sun 11am-5pm. Phone 978-453-7750."
+      },
+      {
+        "name": "Plainville Thrift Store",
+        "street_address": "173 Washington Street",
+        "city": "Plainville",
+        "zip": "02762",
+        "location_type": "store",
+        "donation_hours": null,
+        "notes": "Store hours Mon-Wed 10am-6pm, Thu 9am-7pm, Fri-Sat 10am-6pm, Sun 11am-5pm. Phone 508-695-5150."
+      }
+    ],
+    "accepts": [
+      "gently used clothing",
+      "shoes and accessories",
+      "linens and bedding",
+      "small household goods",
+      "books",
+      "toys and games",
+      "seasonal items",
+      "furniture (via the ReSupply pickup link only; the site gives no furniture rules of its own)"
+    ],
+    "does_not_accept": null,
+    "condition_required": "gently_used",
+    "methods": [
+      "drop_off",
+      "paid_pickup"
+    ],
+    "pickup_details": "The site's 'Donate furniture now' button goes to ReSupply (https://donate.resupply.com/charity/2/start), a paid pickup service. No free pickup, service area or fee is stated on svdpboston.org.",
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://www.svdpboston.org/donate/donate-goods/",
+      "https://www.svdpboston.org/get-help/locations/",
+      "https://www.svdpboston.org/contact-svdp/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "The listed pickup number 800-675-2882 does not appear anywhere on the pages read; treat it as unconfirmed/outdated. Phones shown are 781-344-3100 and 781-341-4560. Furniture pickup is now a paid ReSupply booking. There is NO store in Boston, Cambridge, Somerville or the inner metro: the five stores are Lynn, Stoughton, Lawrence, Lowell, Plainville. No public email is shown (contact form only). svdpboston.com is a parked domain; the live site is svdpboston.org."
+  },
+  {
+    "org_name": "New Life Furniture Bank of MA",
+    "org_type": "nonprofit",
+    "mission": "Volunteer-driven furniture bank ('like a food bank, but for furniture') that gives donated furniture and household goods, through referring agencies, to people moving out of homelessness in Greater Boston and across Massachusetts.",
+    "website": "https://newlifefb.org/",
+    "donation_page_url": "https://newlifefb.org/give-furniture/",
+    "phone": null,
+    "email": "info@newlifefb.org",
+    "locations": [
+      {
+        "name": "New Life Furniture Bank Distribution Center",
+        "street_address": "102 Elm Street",
+        "city": "Walpole",
+        "zip": "02081",
+        "location_type": "warehouse",
+        "donation_hours": "Saturdays 9:30-11:30am, no appointment; no drop-offs at any other time",
+        "notes": "On Saturdays enter from West Street, not Elm Street. Closed Memorial Day, Independence Day and Labor Day weekends and 'during the December holidays'; weather closings posted on home page. Mailing address is PO Box 573, Medfield, MA 02052 (the Walpole site does not receive mail)."
+      }
+    ],
+    "accepts": [
+      "dressers (6' wide max)",
+      "couches and sectionals (7' max per piece)",
+      "ottomans",
+      "TV stands",
+      "upholstered chairs, recliners, rockers, gliders",
+      "coffee and side tables",
+      "dining tables (5' max excluding leaves), dining/kitchen chairs, counter/bar stools",
+      "desk chairs, small desks (4' wide max)",
+      "bookcases (6' tall max)",
+      "small cabinets",
+      "standing coat racks",
+      "vanities",
+      "rugs (6' wide max)",
+      "microwave-safe plates, bowls, mugs; glass drinking cups",
+      "silverware, knives, pots, pans, bakeware, cooking utensils, mixing bowls",
+      "dish drying racks and small kitchen organizers",
+      "sheets, pillowcases, blankets, comforters, duvet covers, throws",
+      "bath, hand, face, kitchen towels",
+      "new shower curtains and liners",
+      "placemats, tablecloths, pot holders",
+      "small kitchen appliances (coffee makers, toasters, mixers)",
+      "irons",
+      "fans",
+      "lamps",
+      "bagless vacuum cleaners",
+      "small clocks",
+      "mirrors and framed wall art (3'x2' max)",
+      "laundry baskets, hampers, storage bins, indoor trash bins"
+    ],
+    "does_not_accept": [
+      "mattresses, box springs and bed frames of any size",
+      "headboards, footboards, platforms",
+      "futons and air mattresses",
+      "sleeper sofas",
+      "recliner sofas",
+      "wardrobes",
+      "entertainment centers",
+      "display cabinets and hutches",
+      "metal or filing cabinets",
+      "wall-mounted cabinets and shelves",
+      "drafting tables",
+      "outdoor furniture",
+      "baby/children's furniture and equipment (cribs, highchairs)",
+      "beanbags",
+      "bed pillows, mattress toppers, electric blankets, crib bedding, bed skirts, shams, beach towels",
+      "curtains and curtain rods",
+      "plastic containers, fine china, melamine, stemware, barware, items with logos",
+      "large appliances (mini fridges, dryers, built-in microwaves)",
+      "air conditioners, space heaters, humidifiers, dehumidifiers, air purifiers",
+      "sewing machines",
+      "TVs and entertainment electronics, computers and tech",
+      "building materials",
+      "decorative objects, holiday decor",
+      "exercise, sports and outdoor equipment",
+      "medical equipment",
+      "musical instruments",
+      "clothes, toys, food, pet supplies, suitcases, cleaning supplies",
+      "anything stained, worn, damaged or missing parts"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "drop_off",
+      "paid_pickup"
+    ],
+    "pickup_details": "Standard pickup by New Life's own truck, 2-4 week lead time, ONLY in Canton, Dedham, Dover, Easton, Foxboro, Franklin, Mansfield, Medfield, Medway, Millis, Natick, Needham, Norfolk, Norwood, Sharon, Sherborn, Walpole, Wellesley, Westwood. Sliding-scale fee: $95 small outdoor/garage (10 items or fewer), $125 first floor 1-2 items, $175 first floor 3-10 items, $150 large outdoor/garage (10+ items), $295 basement or upper floor (10 or fewer, even with elevator), $400 large indoor (10+). Request form at https://newlifefb.org/give-furniture/pickup/. Outside those towns (i.e. Boston, Cambridge, Somerville, etc.) 'Priority pickup' is by Limitless Moving, a separate for-profit mover charging market rates, any location.",
+    "seasonal_or_urgent_needs": "Drop-off is closed during the December holidays.",
+    "status": "active",
+    "source_urls": [
+      "https://newlifefb.org/",
+      "https://newlifefb.org/give-furniture/what-we-accept/",
+      "https://newlifefb.org/give-furniture/pickup/",
+      "https://newlifefb.org/give-furniture/drop-off-walpole/",
+      "https://newlifefb.org/contact-us/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Location is 102 Elm Street, Walpole (not a Boston-metro address). Acceptance list is dated 'Effective May 2026' and is stricter than older guides: no mattresses, box springs, bed frames, headboards or sleeper sofas at all. No phone number is published; email only. The page lists ironing boards under both 'can accept' and 'cannot accept' (site inconsistency)."
+  },
+  {
+    "org_name": "Household Goods",
+    "org_type": "nonprofit",
+    "mission": "Provides a full range of donated furniture and household items free of charge to about 3,000 families in need each year, referred by social service agencies.",
+    "website": "https://www.householdgoods.org/",
+    "donation_page_url": "https://www.householdgoods.org/donate/donate-goods/donation-guidelines/",
+    "phone": "978-635-1710",
+    "email": "pickup@householdgoods.org",
+    "locations": [
+      {
+        "name": "Household Goods",
+        "street_address": "530 Main Street",
+        "city": "Acton",
+        "zip": "01720",
+        "location_type": "warehouse",
+        "donation_hours": "Tue, Thu, Sat 9am-noon only",
+        "notes": "No donations at any other time; check the calendar for holiday closings. On-site drop boxes for More Than Words (books/media) and Epilepsy Foundation (clothing)."
+      }
+    ],
+    "accepts": [
+      "standard-size mattresses and box springs with no stains or rips of any size",
+      "bed frames and bunk beds with all hardware",
+      "bureaus, dressers, armoires",
+      "couches, sofa beds, futons",
+      "dining/kitchen chairs in sets of 2+",
+      "armchairs, recliners, stools, upholstered chairs",
+      "kitchen, dining, end and coffee tables, nightstands, TV stands",
+      "sideboards, bookcases, cabinets, entertainment centers up to 6.5' tall",
+      "dishes, flatware, drinking glasses, pots, pans, baking dishes, cooking utensils",
+      "sheets, blankets, comforters, unstained bed pillows, mattress pads, towels, washcloths",
+      "listed small appliances only: air fryers, blenders, mixers, coffee makers (drip/K-cup), kettles, microwaves (countertop), rice and slow cookers, toasters, vacuums, irons and ironing boards, fans, space heaters, sewing machines, lamps",
+      "air conditioners up to 18x30x24 in",
+      "flat-screen TVs under 65 in and under 15 years old with base, cord and HDMI; DVD/Blu-ray players, streaming devices, radios",
+      "baby items dated 2019 or later: bassinets, car seats, changing tables, high chairs, pack 'n plays, strollers, safety gates, toddler beds",
+      "curtains and rods, framed art up to 48 in, mirrors up to 36 in, rugs up to 8x10, home decor"
+    ],
+    "does_not_accept": [
+      "mattresses with any stain or rip; air, water, hospital, motorized or Sleep Number beds; loft systems",
+      "desks, secretaries, file cabinets, office furniture, office chairs",
+      "vanities, metal cabinets, wall-mounted items",
+      "items with glass tops or shelves; glass, gaming or drafting tables",
+      "oversized items / anything two people cannot carry",
+      "mattress toppers, electric blankets",
+      "chipped dishes, stemmed wine glasses, items with logos, pressure cookers",
+      "any appliance or electronic not on its list (no large appliances, stereos)",
+      "cribs, crib bumpers, playpens, swings, walkers, jumpers",
+      "blinds, shades, unbound rugs, rug pads",
+      "baskets, candles, vases, picture frames, holiday items",
+      "clothing, food, toys",
+      "books, bicycles, exercise and sports equipment",
+      "medical equipment",
+      "musical instruments",
+      "pet supplies",
+      "suitcases",
+      "outdoor furniture and equipment",
+      "building materials, light and plumbing fixtures",
+      "recalled items"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "drop_off",
+      "paid_pickup"
+    ],
+    "pickup_details": "Volunteer truck picks up only in Acton, Boxborough, Carlisle, Concord, Littleton, Maynard, Stow, Sudbury and Westford; scheduled 4+ weeks ahead; must include at least one essential item (mattress, box spring, dresser, kitchen/dining table, sofa); garage or first floor preferred; minimum $35 donation requested. Book at https://www.householdgoods.org/donate/donate-goods/pickup or call 978-763-1198. Everywhere else (including Boston metro), paid pickups in as little as 2 business days via ReMARKable Donations (Marks Moving & Storage, https://www.remarkabledonations.org/) or ReSupply.",
+    "seasonal_or_urgent_needs": "Continual need for sheets, towels, housewares, pots and pans, lamps and dishes (Amazon and Target wish lists).",
+    "status": "active",
+    "source_urls": [
+      "https://www.householdgoods.org/donate/donate-goods/donation-guidelines/",
+      "https://www.householdgoods.org/donate/donate-goods/pickup/",
+      "https://www.householdgoods.org/contact/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "PHONE: the listed 978-635-1763 is not on the site. The site shows 978-635-1710 (main) and 978-763-1198 (pickup scheduling). Address 530 Main St, Acton confirmed. The guidelines page says 'large appliances' are picked up but the guidelines accept only listed small appliances and ACs. The guidelines page is stamped 'Revised January 2027' although read on 2026-12-22 (the org appears to have pre-dated next year's revision)."
+  },
+  {
+    "org_name": "The Thrift Shop of Boston",
+    "org_type": "nonprofit",
+    "mission": "Nonprofit thrift shop in Roslindale Village whose proceeds support at-risk children and families through The Home for Little Wanderers.",
+    "website": "https://thriftshopofboston.org/",
+    "donation_page_url": "https://thriftshopofboston.org/donate-your-stuff/",
+    "phone": "617-325-5300",
+    "email": "info@thriftshopofboston.org",
+    "locations": [
+      {
+        "name": "The Thrift Shop of Boston",
+        "street_address": "33 Corinth Street",
+        "city": "Roslindale (Boston)",
+        "zip": "02131",
+        "location_type": "store",
+        "donation_hours": "By appointment only, on Tuesdays, Thursdays and Saturdays (shop open Mon-Sat 9:30am-5:00pm)",
+        "notes": "Drop-off area is by the back entrance in the former Bank of America parking lot (enter from Washington St or Cohasset St); ring the service bell or call. Book a slot at https://thriftshopofboston.org/donating-book-a-slot/."
+      }
+    ],
+    "accepts": [
+      "furniture (see refusals: no couches, beds or office furniture)",
+      "antiques and collectibles",
+      "small appliances (blenders, crock pots, food processors, juicers, microwaves, newer toasters)",
+      "kitchen items: china, dishes, glassware, pots and pans, utensils",
+      "housewares and decor: lamps, rugs, mirrors, vases",
+      "linens: bedspreads, blankets, curtains, tablecloths, decorative pillows",
+      "artwork",
+      "electronics: DVD players, smart flat-screen TVs, stereos, speakers, record players, radios",
+      "tools including power tools; gardening tools",
+      "clothing, shoes, accessories, jewelry",
+      "books, records, CDs, DVDs, video games",
+      "bicycles",
+      "musical instruments except pianos",
+      "strollers and high chairs",
+      "board games, puzzles, new and organized toys",
+      "sporting goods (weights, recent equipment)"
+    ],
+    "does_not_accept": [
+      "couches, futons, sleep sofas",
+      "beds: headboards, footboards, frames, mattresses, box springs",
+      "bed linens (sheets, pillowcases, pillows, bed skirts) unless brand new",
+      "chairs with upholstery stains, tears or sun damage",
+      "office furniture including large desks and conference tables",
+      "television armoires",
+      "older TVs, rear-projection and CRT TVs",
+      "computer equipment, printers, monitors",
+      "pianos",
+      "cribs, car seats",
+      "used or unsorted toys, stuffed animals",
+      "humidifiers and filter-based air purifiers",
+      "grills",
+      "hangers",
+      "medical supplies",
+      "textbooks and encyclopedias",
+      "VHS tapes",
+      "vintage exercise equipment",
+      "batteries, chemicals, hazardous materials, tires",
+      "food, opened toiletries, used beauty products",
+      "fire extinguishers, weapons"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "appointment",
+      "paid_pickup"
+    ],
+    "pickup_details": "Pickup for furniture only; fee depends on location and volume, 'usually between $50 and $150'. Email photos, your location and a time frame to thriftshopofboston@gmail.com. Service area not stated.",
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://thriftshopofboston.org/donate-your-stuff/",
+      "https://thriftshopofboston.org/location-hours/",
+      "https://thriftshopofboston.org/contact/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Donations are BY APPOINTMENT ONLY (Tue/Thu/Sat), not walk-in. Despite listing 'furniture', the shop refuses couches, futons, sleeper sofas and all bed parts. Funds The Home for Little Wanderers."
+  },
+  {
+    "org_name": "ReSupply",
+    "org_type": "for_profit",
+    "mission": "Veteran-founded company that sells at-home donation pickups (often next day) and delivers accepted items to local charity partners.",
+    "website": "https://resupply.com/",
+    "donation_page_url": "https://resupply.com/boston/",
+    "phone": "857-342-4937",
+    "email": null,
+    "locations": [],
+    "accepts": [
+      "furniture: tables, chairs, dressers, nightstands, bed frames, headboards, bookcases, TV stands, cabinets",
+      "couches, sectionals, sleeper sofas, recliners, futons",
+      "mattresses and box springs (acceptance depends on condition and the receiving charity; collection does not guarantee donation)",
+      "appliances: refrigerators, washers, dryers, stoves, dishwashers, microwaves, small appliances (clean and working)",
+      "clothing, shoes, linens, towels, lamps, decor, dishes, cookware, books",
+      "office furniture: desks, office chairs, filing cabinets, shelving, conference tables"
+    ],
+    "does_not_accept": null,
+    "condition_required": "gently_used",
+    "methods": [
+      "paid_pickup"
+    ],
+    "pickup_details": "Paid service covering Boston (ZIP check on site). Published starting prices: bags/boxes car pickup from $19, small furniture van pickup from $49, large furniture truck pickup from $99, plus a separate non-refundable booking fee; final quote is given before loading and varies with items, address, stairs and disassembly. Crews collect from inside the home on any floor. Fees may apply for non-donatable items. Book at https://resupply.com/boston/ or call 857-342-4937 (9am-8pm ET, 7 days) or 765-4-DONATE.",
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://resupplyme.com/",
+      "https://resupply.com/boston/",
+      "https://resupply.com/contact/",
+      "https://habitatboston.org/restore/",
+      "https://www.svdpboston.org/donate/donate-goods/",
+      "https://www.householdgoods.org/donate/donate-goods/pickup/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Primary domain is now resupply.com (resupplyme.com still serves the site and links there). Boston-area charities whose own sites send donors to ReSupply, as read today: Habitat for Humanity Greater Boston ReStore, St. Vincent de Paul Council of Boston, Household Goods (Acton). ReSupply's site does not publish a full list of Boston charity partners or say which charity a given pickup goes to. No public email shown."
+  },
+  {
+    "org_name": "Boston Building Resources Reuse Center",
+    "org_type": "nonprofit",
+    "mission": "Nonprofit hardware and home-improvement thrift store that sells donated and overstock building materials at low cost, with extra discounts for income-qualified members.",
+    "website": "https://www.bostonbuildingresources.com/",
+    "donation_page_url": "https://www.bostonbuildingresources.com/pages/donate-building-materials",
+    "phone": "617-442-2262",
+    "email": null,
+    "locations": [
+      {
+        "name": "Boston Building Resources Reuse Center",
+        "street_address": "100 Terrace Street",
+        "city": "Boston (Mission Hill/Roxbury)",
+        "zip": "02120",
+        "location_type": "store",
+        "donation_hours": "Tuesday and Saturday 10:00am-2:00pm, or by appointment",
+        "notes": "Shopping hours Wed 12-5, Thu 10-7, Fri 10-6, Sat 10-5. Holiday hours 2026: Dec 24 and Dec 31 10am-2pm; closed Dec 25 and Jan 1. Donors are encouraged to schedule an appointment."
+      }
+    ],
+    "accepts": [
+      "appliances 7 years old or newer in perfect working order",
+      "cabinet sets and single cabinets in good condition",
+      "complete window units (no old, storm or single-pane windows; no loose sashes)",
+      "solid-core doors in standard residential sizes (custom doors only if brand new)",
+      "lighting fixtures with all hardware (no ceiling fans)",
+      "tile lots of 50 sq ft or more, or a single unopened box",
+      "denailed lumber, trim, molding and plywood 5 ft or longer",
+      "neatly packaged hardware",
+      "other building materials and household items in good condition"
+    ],
+    "does_not_accept": [
+      "upholstered furniture",
+      "damaged, broken, mildewed or rotten materials",
+      "materials with peeling or flaking paint",
+      "paint (used or new)",
+      "liquids or chemicals of any kind",
+      "loose glass panes and loose window sashes",
+      "hollow-core doors",
+      "ceiling fans",
+      "used drywall",
+      "used carpet",
+      "masonry with mortar or adhesive",
+      "flooring with nails or adhesive",
+      "lumber shorter than 6 feet and/or full of fasteners",
+      "loose fasteners and random open boxes of hardware",
+      "smoke/CO detectors",
+      "gas-fired heating systems and water heaters",
+      "propane tanks"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "drop_off",
+      "appointment",
+      "paid_pickup"
+    ],
+    "pickup_details": "Pick-up service with a $150 minimum fee; schedule from the donation page. Service area not stated. Separate fee-based deconstruction service (crew removes cabinets etc.) and a commercial-donations program for businesses.",
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://www.bostonbuildingresources.com/pages/donate-building-materials",
+      "https://www.bostonbuildingresources.com/pages/store-information",
+      "https://www.bostonbuildingresources.com/pages/commercial-donations"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Address and phone confirmed; the site writes the address as Boston, MA 02120. Drop-off is limited to Tue and Sat 10-2 (or appointment), narrower than store hours. Pickup is paid ($150 minimum), not free. The page gives two lumber minimums (5 ft in the accept list, 6 ft in the refuse list). No public email shown."
+  },
+  {
+    "org_name": "Epilepsy Foundation New England Donation Center",
+    "org_type": "nonprofit",
+    "mission": "Collects clothing and small household goods and sells them to Savers; the proceeds fund programs and research for people living with epilepsy in New England.",
+    "website": "https://www.epilepsynewengland.org/",
+    "donation_page_url": "https://www.epilepsynewengland.org/get-involved/donate-clothes",
+    "phone": "888-322-8209",
+    "email": "info@epilepsynewengland.org",
+    "locations": [
+      {
+        "name": "Epilepsy Foundation New England (office)",
+        "street_address": "175 Cabot Street, Suite 301",
+        "city": "Lowell",
+        "zip": "01854",
+        "location_type": "office",
+        "donation_hours": null,
+        "notes": "Office only. Drop-off bins (24/7) and attended sites are found by ZIP at https://www.donatenewengland.org/drop-off-locations (interactive map; individual metro bin addresses could not be read)."
+      }
+    ],
+    "accepts": [
+      "clothing, coats, shoes, accessories, jewelry",
+      "dishware, glassware, pots, pans, silverware, bakeware",
+      "small household appliances (toasters, can openers, mixers)",
+      "knick-knacks",
+      "linens",
+      "books (hardcover and paperback)",
+      "small toys that fit in a box",
+      "lamps (no bulbs)",
+      "flat-screen TVs up to 27 in",
+      "small exercise items such as weights"
+    ],
+    "does_not_accept": [
+      "furniture of any kind",
+      "beds, mattresses, box springs, futons, headboards, frames, mattress pads",
+      "large appliances (refrigerators, stoves, washers, dryers, dishwashers, air conditioners, humidifiers, dehumidifiers)",
+      "construction materials (lumber, cabinets, doors, windows, carpet, toilets, blinds, curtain rods)",
+      "CRT, projection and large TVs, computer monitors",
+      "mirrors of any size",
+      "infant/child products (car seats, cribs, strollers, highchairs)",
+      "treadmills, ellipticals, exercise bikes",
+      "magazines, encyclopedias, textbooks",
+      "hazardous materials, liquids, batteries, paint",
+      "fuel-powered items and grills",
+      "healthcare products and medical equipment",
+      "weapons",
+      "pet items, food",
+      "bikes with missing parts, flat tires or rust"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "free_pickup",
+      "drop_off"
+    ],
+    "pickup_details": "Free curbside pickup scheduled online by address at https://donateclothes.epilepsynewengland.org/schedule-pickup or by phone 888-322-8209. Items must be bagged or boxed (boxes under 50 lb), labelled 'EF', and at the curb by 7am; drivers do not enter homes or carry items over stairs. Trucks visit neighborhoods every 4-6 weeks on average. Towns served are not listed (address-based form).",
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://www.epilepsynewengland.org/get-involved/donate-clothes",
+      "https://www.donatenewengland.org/acceptable-items",
+      "https://donateclothes.epilepsynewengland.org/schedule-pickup",
+      "https://www.donatenewengland.org/drop-off-locations",
+      "https://epilepsynewengland.org/about-us/contact"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "IMPORTANT for this slice: the pickup does NOT take furniture of any kind, beds, mattresses, large appliances or building materials; it is a bags-and-boxes curbside service. Donations are sold to Savers. Office phone is 617-506-6041; donation line is 888-322-8209."
+  },
+  {
+    "org_name": "Mission of Deeds",
+    "org_type": "nonprofit",
+    "mission": "Volunteer-based nonprofit in Reading that gives beds, furniture and basic household items free of charge to people in need, by agency referral.",
+    "website": "https://www.missionofdeeds.org/",
+    "donation_page_url": "https://www.missionofdeeds.org/donate-goods/",
+    "phone": "781-944-9797",
+    "email": "furniture@missionofdeeds.org",
+    "locations": [
+      {
+        "name": "Mission of Deeds",
+        "street_address": "6 Chapin Avenue",
+        "city": "Reading",
+        "zip": "01867",
+        "location_type": "warehouse",
+        "donation_hours": "Mon-Fri 9:00am-3:00pm; also 2nd and 3rd Saturday of each month 9:00-11:00am; closed major holidays",
+        "notes": "Text a photo of furniture to 781-944-9797 before dropping it off. General email info@missionofdeeds.org."
+      }
+    ],
+    "accepts": [
+      "bureaus/dressers (max 5' wide and 5' high, no mirror)",
+      "nightstands",
+      "kitchen/dining tables (max 54 in without leaves)",
+      "kitchen/dining chairs (2 or more matching)",
+      "coffee and end tables",
+      "student desks (max 3' wide)",
+      "TV stands",
+      "sofas (max 3 seats, 84 in) and loveseats",
+      "living room chairs, recliner chairs, lift chairs, gliders, matching ottomans",
+      "NEW linens only: bed pillows, twin/full/queen sheets, blankets, comforters, towels, dish towels",
+      "pots and pans, flatware, knives, everyday dishes, glasses, mugs, baking pans, mixing bowls",
+      "coffee makers, kettles, toasters, toaster ovens, crockpots, rice cookers, blenders, mixers, microwaves, air fryers",
+      "lamps with shades",
+      "upright vacuums",
+      "clocks",
+      "irons and ironing boards"
+    ],
+    "does_not_accept": [
+      "any part of a bed (mattresses, box springs, frames, headboards)",
+      "sleeper sofas and reclining sofas",
+      "entertainment centers",
+      "furniture with glass or marble",
+      "dressers with mirrors",
+      "used linens",
+      "stemware",
+      "Instant Pots",
+      "anything not on the accepted list",
+      "items stained, worn, torn, scratched, chipped, broken, missing parts or with pet fur"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "drop_off",
+      "free_pickup"
+    ],
+    "pickup_details": "Free pickup by appointment (call 781-944-9797) only in Burlington, Lexington, Lynnfield, Melrose, North Reading, Reading, Stoneham, Wakefield, Wilmington, Winchester and Woburn. Mon: North Reading, Lynnfield, Wilmington; Wed: Burlington, Lexington, Winchester, Woburn; Thu: Melrose, Stoneham, Wakefield; Reading on all three days. Volunteers will NOT enter the home: items must be outside (garage, driveway, curb). Some items need a photo first. Each item must be carryable by two people.",
+    "seasonal_or_urgent_needs": "Brand-new towels (drives welcome); Amazon wishlist on site.",
+    "status": "active",
+    "source_urls": [
+      "https://www.missionofdeeds.org/donate-goods/",
+      "https://www.missionofdeeds.org/furniture-program/",
+      "https://www.missionofdeeds.org/household-goods/",
+      "https://www.missionofdeeds.org/contact/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Although Mission of Deeds gives beds to clients, it does not accept any donated bed parts or mattresses. No pickup in Boston, Cambridge, Somerville, Medford, Malden or Arlington; metro donors must drop off in Reading."
+  },
+  {
+    "org_name": "Furnishing Hope of Massachusetts",
+    "org_type": "nonprofit",
+    "mission": "Cambridge-based nonprofit that provides furniture, household goods, moving and set-up services to Boston-area families moving from homeless and domestic-violence shelters into stable housing.",
+    "website": "https://www.furnishinghopema.org/",
+    "donation_page_url": "https://www.furnishinghopema.org/donate-1",
+    "phone": "857-229-7528",
+    "email": "info@furnishinghopema.org",
+    "locations": [
+      {
+        "name": "Furnishing Hope office (home goods only)",
+        "street_address": "131 Mount Auburn Street, Level B",
+        "city": "Cambridge",
+        "zip": "02138",
+        "location_type": "office",
+        "donation_hours": "By appointment, Monday-Friday",
+        "notes": "Home goods only, handed over in person; nothing may be left outside. Schedule with outreachcoordinator@furnishinghopema.org."
+      },
+      {
+        "name": "Furniture drop-off (Acton)",
+        "street_address": null,
+        "city": "Acton",
+        "zip": null,
+        "location_type": "warehouse",
+        "donation_hours": "Tue, Thu, Sat 9am-12pm; other appointments sometimes possible",
+        "notes": "The site says furniture drop-offs are accepted 'in Acton' but gives no street address; photos must be sent and approved first (info@furnishinghopema.org)."
+      }
+    ],
+    "accepts": [
+      "mattresses and box springs",
+      "beds",
+      "night tables, dressers, armoires",
+      "sofas, upholstered chairs",
+      "coffee and end tables",
+      "entertainment centers and TV stands",
+      "kitchen/dining tables and chairs",
+      "buffets/hutches, kitchen carts",
+      "bookcases, cabinets",
+      "sheets (twin-king), pillowcases, blankets, comforters",
+      "curtains and tension rods",
+      "lamps",
+      "plates, glasses, mugs, silverware, pots, pans, utensils, knives, baking pans, mixing bowls",
+      "bath towels, washcloths, bath mats, shower curtains and rings",
+      "children's wall art, play mats, plastic dishes",
+      "full-size unopened toiletries"
+    ],
+    "does_not_accept": [
+      "items with stains, odors or pet hair",
+      "items with major wear and tear, fraying or needing repair"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "appointment",
+      "drop_off",
+      "paid_pickup"
+    ],
+    "pickup_details": "Pickup offered only for donations of at least six substantial furniture items, done by professional movers. No set fee, but a tax-deductible contribution of $250-$400 (by size of donation) is requested. Email info@furnishinghopema.org with photos, pickup address and the date the furniture must be gone. Service area not stated.",
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://www.furnishinghopema.org/",
+      "https://www.furnishinghopema.org/donate-1",
+      "https://www.furnishinghopema.org/contact"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "One of the few programs that says it accepts mattresses and box springs, but only after photo approval. Furniture cannot be dropped at the Cambridge office; furniture drop-off is in Acton (address not published). Pickup is classed as paid because a $250-$400 contribution is requested."
+  },
+  {
+    "org_name": "Fresh Start Furniture Bank",
+    "org_type": "nonprofit",
+    "mission": "Volunteer-run charity that gives donated furniture and housewares free to people in need who are referred by a social service agency, and keeps those items out of the waste stream.",
+    "website": "https://freshstartfurniturebank.org/",
+    "donation_page_url": "https://freshstartfurniturebank.org/wp/donate/donate-items/",
+    "phone": "508-485-2080",
+    "email": null,
+    "locations": [
+      {
+        "name": "Fresh Start Furniture Bank",
+        "street_address": "16 Brent Drive",
+        "city": "Hudson",
+        "zip": "01749",
+        "location_type": "warehouse",
+        "donation_hours": "Furniture: Saturdays 8:30-10:30am only. Bags/boxes of household items: Tue and Thu 9:00am-12:00pm, Sat 8:30am-12:00pm. No appointment needed.",
+        "notes": "Parking-lot entrance near top of hill; furniture is offloaded outdoors by volunteers and inspected."
+      }
+    ],
+    "accepts": [
+      "twin/full/queen mattresses in like-new condition, 8 in minimum thickness (strictly inspected)",
+      "box springs in good condition (no metal-spring foundations)",
+      "air mattresses with pump",
+      "metal bed platforms, twin/full/queen headboards and footboards with rails, bunk beds with hardware and instructions, toddler beds",
+      "dressers, nightstands",
+      "couches, loveseats, small sectionals, recliners, upholstered and rocking chairs, ottomans",
+      "sleeper sofas (drop-off only)",
+      "end tables, small coffee tables, sofa tables, low TV stands",
+      "small student desks (September-May only)",
+      "bookcases under 5 ft",
+      "kitchen tables with removable legs (6 ft max), kitchen chair sets, kitchen carts, baker's racks",
+      "bound rugs, framed art up to 3 ft, small mirrors, lamps with shades",
+      "flat-screen TVs",
+      "dishes, glasses, flatware in sets of 4+, pots, pans, bakeware, utensils, knives",
+      "small microwaves under 5 years old, coffee pots, crock pots, toasters, blenders, mixers, irons, vacuums; fans in summer and electric heaters in cold months",
+      "sheets, blankets, comforters, towels, bathroom rugs, shower curtains, new bed pillows, laundry baskets"
+    ],
+    "does_not_accept": [
+      "mattresses with any stain or regular use; Ikea, Sleep Number or water-bed mattresses",
+      "king-size, antique or platform headboards; platform, day, trundle, adjustable beds; futons",
+      "cribs and baby furniture",
+      "antique furniture",
+      "oversized items (over 6.5 ft tall or wide), large sectionals",
+      "slip-covered upholstered furniture",
+      "Ikea furniture requiring assembly; 'This End Up' style furniture",
+      "large desks, office furniture, office chairs, file cabinets, credenzas",
+      "entertainment centers, tube TVs, stereos",
+      "china cabinets, hutches, sideboards, buffets, curio or glass cabinets, glass-top furniture",
+      "pedestal tables, single chairs, bar stools, folding tables and chairs",
+      "outdoor, wicker or rattan furniture",
+      "wall-mounted furniture, curtain rods, blinds",
+      "shag rugs",
+      "lift chairs",
+      "built-in appliances, air conditioners, dehumidifiers, air purifiers, Keurig machines",
+      "computers, printers, electronics",
+      "electric blankets, used bed pillows, used mattress pads/toppers, bed skirts",
+      "china, crystal, wine glasses, items with logos",
+      "holiday items",
+      "items broken, torn, stained, with pet hair, or smelling of smoke or mold"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "drop_off",
+      "free_pickup"
+    ],
+    "pickup_details": "Volunteer pickups Saturday mornings within about a 25-minute drive of Hudson (e.g. Berlin, Bolton, Hudson, Marlboro, Maynard, Stow, Sudbury, Framingham 01701, Wayland, Concord, Hopkinton, Northboro, Southboro, Westboro; schedule rotates). Requires a dresser, loveseat, sofa or kitchen table with chairs PLUS one other furniture piece; a monetary donation is requested. Not available in Boston metro; the site points out-of-area donors to fee-based haulers (Barry H's Cleanup 508-847-9689, Mighty Movers 978-793-6165) or ReSupply.",
+    "seasonal_or_urgent_needs": "Desks only September-May; fans only in summer; electric heaters only in cold months.",
+    "status": "active",
+    "source_urls": [
+      "https://freshstartfurniturebank.org/wp/donate/donate-items/",
+      "https://freshstartfurniturebank.org/wp/contact-us/",
+      "https://freshstartfurniturebank.org/wp/about-us/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Furniture drop-off window is only two hours a week (Sat 8:30-10:30am). The site returned intermittent server errors on 2026-12-22 but loaded on retry. No general public email is shown in full (staff addresses only)."
+  },
+  {
+    "org_name": "My Brother's Keeper",
+    "org_type": "nonprofit",
+    "mission": "Christian ministry that picks up donated residential furniture and delivers it, free of charge, to local families in need from facilities in Easton and Dartmouth.",
+    "website": "https://www.mybrotherskeeper.org/",
+    "donation_page_url": "https://www.mybrotherskeeper.org/donate-furniture/",
+    "phone": "508-238-7512",
+    "email": null,
+    "locations": [
+      {
+        "name": "Easton facility",
+        "street_address": null,
+        "city": "Easton",
+        "zip": "02356",
+        "location_type": "warehouse",
+        "donation_hours": null,
+        "notes": "NO drop-offs. The organization deliberately does not publish its building addresses; pickups only. Dartmouth facility donations line: 774-305-4577."
+      }
+    ],
+    "accepts": [
+      "dressers and nightstands",
+      "couches, loveseats and chairs no older than 10-12 years",
+      "coffee and end tables",
+      "kitchen tables and chairs",
+      "refrigerators no older than 8 years",
+      "countertop microwaves",
+      "lamps",
+      "comforters and sheets",
+      "pots, pans, dishes, glasses, silverware (sets only)"
+    ],
+    "does_not_accept": [
+      "mattresses, box springs, beds and bed frames, platform beds",
+      "futons",
+      "king-size items",
+      "desks, file cabinets, office furniture",
+      "hutches, buffets",
+      "stoves, washing machines, dryers, air conditioners",
+      "pianos",
+      "patio and wicker furniture",
+      "carpets and rugs",
+      "console TVs, computers",
+      "exercise equipment",
+      "wheelchairs, walkers, hospital beds",
+      "cribs, toys, clothes, books",
+      "Christmas decorations",
+      "upholstery that is ripped, torn, worn, soiled or stained"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "free_pickup"
+    ],
+    "pickup_details": "Weekday pickups only, in 3-hour windows, from businesses, houses and 1st/2nd-floor apartments (no 3rd floor or higher without an elevator). No fee is mentioned. Explicitly 'No Boston or Cape Cod pickups'. Easton-facility towns include Quincy, Milton, Braintree, Weymouth, Dedham, Canton, Norwood, Westwood, Randolph, Holbrook, Hingham, Cohasset, Scituate, Stoughton, Sharon, Brockton, Easton and other South Shore towns; a Dartmouth facility covers the South Coast and nearby RI. Request via the Furniture Donation Form on the donate-furniture page when open.",
+    "seasonal_or_urgent_needs": "PAUSED: the furniture donation program is suspended through the end of 2026 while the Thanksgiving and Christmas programs run; the donation form reopens in January.",
+    "status": "paused_in_kind_donations",
+    "source_urls": [
+      "https://www.mybrotherskeeper.org/donate-furniture/",
+      "https://www.mybrotherskeeper.org/contact/",
+      "https://www.mybrotherskeeper.org/mission/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Currently suspended until January (seasonal pause). Does not serve Boston proper; of the named metro towns only Quincy (plus Milton, Braintree, Dedham) is covered. No drop-off and no published street address. No public email address shown (contact form only)."
+  },
+  {
+    "org_name": "The Wish Project",
+    "org_type": "nonprofit",
+    "mission": "Provides local people in need with clothing, basic home goods and baby goods, requested through caseworkers, while recycling used goods.",
+    "website": "https://www.thewishproject.org/",
+    "donation_page_url": "https://www.thewishproject.org/donation-guidelines",
+    "phone": "866-947-4360",
+    "email": "info@thewishproject.org",
+    "locations": [
+      {
+        "name": "The Wish Project warehouse",
+        "street_address": "166 Middlesex Street",
+        "city": "North Chelmsford",
+        "zip": "01863",
+        "location_type": "warehouse",
+        "donation_hours": "Tue-Thu and Sat 9:00am-2:45pm; Fri 9:00am-5:45pm (fill out the drop-off form first)",
+        "notes": "Behind Hertz Rental, next to Welch's Welding. Closed for the holidays Dec 24 - Jan 1, reopening Jan 2. Do not leave items outside. Mailing address PO Box 8693, Lowell, MA 01853."
+      }
+    ],
+    "accepts": [
+      "small appliances: microwaves, toasters, toaster ovens, blenders, coffee makers, crock pots, food processors, hand mixers, irons",
+      "fans, lamps with shades, clocks; air conditioners in summer and heaters in winter",
+      "dishes, bowls, mugs, glasses, silverware, pots, pans, utensils, baking pans, casserole dishes",
+      "clean sheets, comforters (not down), quilts, blankets, towels, shower curtains",
+      "clothing, shoes, coats for all ages",
+      "new toys, pack-n-plays, strollers, high chairs, diapers",
+      "worn-out textiles bagged and labelled 'Textile Recycle'"
+    ],
+    "does_not_accept": [
+      "furniture of any kind (discontinued July 1, 2024)",
+      "mattresses, mattress toppers, box springs",
+      "picture frames, mirrors, displays and bulky decorations",
+      "washers, dryers, refrigerators, stoves, built-in microwaves",
+      "chandeliers, ceiling fans, wall sconces",
+      "televisions of any kind, computers, monitors, used DVD players",
+      "cribs, used car seats, used toys, baby walkers, jumpers",
+      "single dishes, chipped or rusted items, plastic dishes, used food containers",
+      "large pieces of foam"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "drop_off"
+    ],
+    "pickup_details": "No pickup: 'we have no way to travel to pick up items.'",
+    "seasonal_or_urgent_needs": "Current needs list (read 2026-12-22) includes microwaves, heaters, toasters/toaster ovens, blenders, crockpots, Instant Pots, coffee makers, bread pans, pie plates, chef's knives, shower curtains, towels, strollers, pack & plays, high chairs, adult and children's coats and gloves.",
+    "status": "active",
+    "source_urls": [
+      "https://www.thewishproject.org/donation-guidelines",
+      "https://www.thewishproject.org/current-needs",
+      "https://www.thewishproject.org/contact-us"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "NO LONGER A FURNITURE OPTION: as of July 1, 2024 The Wish Project stopped furniture assistance and stopped accepting furniture and mattresses; it refers furniture donors to Household Goods in Acton. It is located in North Chelmsford, not Lowell (Lowell is only the PO box). Still relevant for small appliances, kitchenware and linens."
+  },
+  {
+    "org_name": "Welcome Home",
+    "org_type": "nonprofit",
+    "mission": "Volunteer-staffed home goods pantry that gives individuals and families experiencing hardship the basic kitchen, bath and bedding items they need, with no documentation, referral or fee required.",
+    "website": "https://www.welcomehomemass.org/",
+    "donation_page_url": "https://www.welcomehomemass.org/donate-goods.html",
+    "phone": "617-454-4795",
+    "email": "WelcomeHomeMass@gmail.com",
+    "locations": [
+      {
+        "name": "Welcome Home (rear of 1191 Washington Street)",
+        "street_address": "29 Dunstan Street (GPS address; entrance and loading dock at rear of 1191 Washington Street)",
+        "city": "West Newton (Newton)",
+        "zip": null,
+        "location_type": "attended_donation_center",
+        "donation_hours": "Reservation required: Mondays 1-2pm, Wednesdays 1-2pm, Thursdays 10:30-11:30am",
+        "notes": "Book a slot via SignUpGenius (https://www.signupgenius.com/go/10c0c45afae2fa5fcc25-donation). Dunstan Street is one-way, entered from Watertown Street. CLOSED weeks of Dec 21 and Dec 28, 2026; reopens Monday Jan 4, 2027. Follows Newton Public Schools weather closures. Mailing address PO Box 590351, Newton Center, MA 02459."
+      }
+    ],
+    "accepts": [
+      "microwaves, coffee makers, toasters, toaster ovens, crock pots, pressure/slow/rice cookers, electric frying pans, blenders, hand mixers",
+      "pots, pans, baking dishes, casserole dishes, mixing bowls, utensils, knives, cutting boards",
+      "silverware, plates, bowls, glasses, mugs, serving bowls, pitchers, food storage containers",
+      "tablecloths, dish towels, oven mitts",
+      "sheets (labelled by size), blankets, comforters, baby blankets, new pillows",
+      "bath, hand and beach towels, washcloths, shower curtains, bath rugs",
+      "lamps, clocks, mirrors, pictures and wall hangings",
+      "rugs no larger than 5x7",
+      "curtains and rods",
+      "mops, brooms, vacuums, irons, ironing boards, waste baskets",
+      "fans, air conditioners"
+    ],
+    "does_not_accept": [
+      "furniture",
+      "rugs larger than 5x7",
+      "used bed pillows and used mattress pads",
+      "bed skirts, duvet covers",
+      "dehumidifiers and humidifiers",
+      "Keurig and espresso makers",
+      "alcohol-related glassware, china with metallic rims, saucers, vases, cloth napkins, place mats",
+      "hangers",
+      "baby items, toys, books, clothing",
+      "computer equipment",
+      "tools",
+      "anything torn, stained, chipped, frayed or not working"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "appointment"
+    ],
+    "pickup_details": null,
+    "seasonal_or_urgent_needs": "Urgent needs listed 2026-12-22: pots, pans, plates and bowls (no china), silverware, glasses and mugs (no logos). Closed for holiday break until Jan 4, 2027.",
+    "status": "active",
+    "source_urls": [
+      "https://www.welcomehomemass.org/donate-goods.html",
+      "https://www.welcomehomemass.org/items-we-accept.html",
+      "https://www.welcomehomemass.org/contact.html",
+      "https://www.welcomehomemass.org/our-mission.html",
+      "https://www.welcomehomemass.org/additional-places-to-donate.html"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Does not take furniture; it is a housewares/linens pantry. Drop-off is by reservation only in three one-hour windows a week. The items-we-accept page lists curtains both as accepted (general home goods) and not accepted (bedroom) - site inconsistency. ZIP not shown on the site."
+  },
+  {
+    "org_name": "Massachusetts Coalition for the Homeless",
+    "org_type": "nonprofit",
+    "mission": "Statewide advocacy organization working to end homelessness; its A Bed for Every Child program delivers new twin beds to children who need them.",
+    "website": "https://www.mahomeless.org/",
+    "donation_page_url": "https://www.mahomeless.org/ways-to-give",
+    "phone": "781-595-7570",
+    "email": null,
+    "locations": [
+      {
+        "name": "Massachusetts Coalition for the Homeless",
+        "street_address": "73 Buffum Street",
+        "city": "Lynn",
+        "zip": "01902",
+        "location_type": "office",
+        "donation_hours": null,
+        "notes": "The furniture bank formerly run here closed in 2021."
+      }
+    ],
+    "accepts": [
+      "NEW bedding",
+      "NEW pillows",
+      "NEW pajamas (for the A Bed for Every Child program)"
+    ],
+    "does_not_accept": [
+      "used furniture",
+      "used household goods"
+    ],
+    "condition_required": "new",
+    "methods": [
+      "drop_off"
+    ],
+    "pickup_details": null,
+    "seasonal_or_urgent_needs": null,
+    "status": "closed",
+    "source_urls": [
+      "https://www.mahomeless.org/contact-us",
+      "https://www.mahomeless.org/ways-to-give",
+      "https://www.mahomeless.org/get-help"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "FURNITURE BANK CLOSED: the Coalition's own FAQ says 'our furniture bank closed down in 2021' and it now accepts only new bedding, pillows and pajamas. Status 'closed' refers to the furniture bank; the organization itself is active. Remove it as a furniture/household drop-off. Its FAQ refers people to New Life, Fresh Start, Household Goods, Mission of Deeds, The Wish Project, AMVETS, Lazarus House and House to Home. How/when to hand over new bedding is not stated on the pages read."
+  },
+  {
+    "org_name": "Heading Home (Up & Out program)",
+    "org_type": "nonprofit",
+    "mission": "Provides emergency shelter, transitional and permanent supportive housing and services, with the mission to prevent and end homelessness.",
+    "website": "https://headinghomeinc.org/",
+    "donation_page_url": "https://headinghomeinc.org/get-involved/volunteer/",
+    "phone": null,
+    "email": "development@headinghomeinc.org",
+    "locations": [],
+    "accepts": [
+      "kits of NEW, unused household items assembled from Heading Home's kit list",
+      "new winter coats (2T to adult 2XL), hats, mittens, scarves via organized drives",
+      "new stocked school backpacks (July-August)"
+    ],
+    "does_not_accept": null,
+    "condition_required": "new",
+    "methods": [
+      "appointment"
+    ],
+    "pickup_details": null,
+    "seasonal_or_urgent_needs": "Winter clothing drives; Backpack Buddies in July-August; holiday gift cards.",
+    "status": "unclear",
+    "source_urls": [
+      "https://headinghomeinc.org/get-involved/volunteer/",
+      "https://headinghomeinc.org/get-involved/",
+      "https://headinghomeinc.org/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Up & Out is NOT a public furniture donation channel. The site describes it as a 'premier volunteer experience' pairing sponsoring volunteers (close partners and major donors) with a family moving out of shelter. No page read invites individuals to donate used furniture or household goods; in-kind giving is limited to new-item kits and drives arranged by email. Status 'unclear' = no used-goods intake found."
+  },
+  {
+    "org_name": "Habitat for Humanity MetroWest/Greater Worcester ReStore (Ashland)",
+    "org_type": "nonprofit",
+    "mission": "Habitat MetroWest/Greater Worcester's ReStores in Ashland and Worcester sell donated building materials, appliances and furniture to fund the affiliate's home building.",
+    "website": "https://www.habitatmwgw.org/restore/",
+    "donation_page_url": "https://www.habitatmwgw.org/restore/donation/",
+    "phone": "508-799-9259",
+    "email": "restore@habitatmwgw.org",
+    "locations": [
+      {
+        "name": "Ashland ReStore",
+        "street_address": "310 Pond Street (Route 126)",
+        "city": "Ashland",
+        "zip": "01721",
+        "location_type": "store",
+        "donation_hours": "Tue-Sat 10am-4pm",
+        "notes": "CLOSED Dec 24, 2026 - Jan 1, 2027. Leaving items outside business hours is treated as illegal dumping. A second store is at 640 Lincoln Street, Suite 100, Worcester 01605."
+      }
+    ],
+    "accepts": [
+      "solid wood furniture, new or gently used",
+      "outdoor furniture in good condition",
+      "washers and dryers 10 years old or newer; refrigerators, stoves/ovens (gas and electric), range hoods, microwaves, small appliances, air conditioners - clean, working, made within the past 8 years",
+      "dishwashers only with original paperwork and lead-free certification",
+      "cabinets and cabinet sets; marble and granite countertops; other countertops 6 ft+ (not formica)",
+      "interior solid doors with jamb, exterior doors in new condition, French/glass doors",
+      "new flooring (10 sq ft+), new carpet (10x10 ft+), like-new area rugs, new boxed tile",
+      "insulation (sealed), intact bricks and blocks, boxed shingles, roofing, gutters, architectural salvage",
+      "new electrical components, usable wire",
+      "garden hand tools and working outdoor power tools",
+      "full-size exercise equipment in good condition"
+    ],
+    "does_not_accept": [
+      "mattresses and box springs",
+      "upholstered or leather furniture",
+      "particle board furniture",
+      "sofa beds, futons",
+      "beds that are not part of a complete bedroom set; motorized and hospital beds",
+      "baby furniture, cribs and baby equipment",
+      "conference tables; executive, metal, glass, hutch or L-shaped desks",
+      "hutches and china cabinets over 4 feet wide",
+      "television armoires and entertainment centers",
+      "medical equipment",
+      "appliances 10 years or older, or with mold or rust",
+      "hollow-core doors, door slabs, garage doors, sliding glass doors",
+      "formica or L-shaped countertops",
+      "used outlets and switches, smoke/CO detectors",
+      "hot tubs, trampolines, swing sets"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "drop_off",
+      "paid_pickup"
+    ],
+    "pickup_details": "The donation page offers only a 'priority pick-up' through ReSupply (paid): call 508-905-4927 or use the ReSupply link on the page. Service area and fees not stated by Habitat.",
+    "seasonal_or_urgent_needs": "Both stores closed 12/24-1/1.",
+    "status": "active",
+    "source_urls": [
+      "https://www.habitatmwgw.org/restore/donation/",
+      "https://www.habitatmwgw.org/restore/",
+      "https://www.habitat.org/local/restore?zip=02139"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Unlike the West Roxbury ReStore, Ashland refuses all upholstered and leather furniture. Phone and email are taken from Habitat International's ReStore finder entry for this store."
+  },
+  {
+    "org_name": "Essex County Habitat for Humanity ReStore (Lawrence)",
+    "org_type": "nonprofit",
+    "mission": "Sells donated appliances, cabinets, building supplies, furniture and housewares to fund the building and repair of affordable homes in Essex County.",
+    "website": "https://www.essexcountyhabitat.org/shop/",
+    "donation_page_url": "https://www.essexcountyhabitat.org/shop/donate/",
+    "phone": "978-686-3323",
+    "email": "donate@essexcountyhabitat.org",
+    "locations": [
+      {
+        "name": "Essex County Habitat ReStore",
+        "street_address": "647 Andover Street",
+        "city": "Lawrence",
+        "zip": "01843",
+        "location_type": "store",
+        "donation_hours": "Store hours Tue-Sat 10am-5pm; drop-offs must be pre-approved through the online Drop Off Approval Request (with photos)",
+        "notes": "Holiday 2026: closed Dec 24-26 and Jan 1; closes 4pm Dec 31. No fee for drop-off. Affiliate office phone 978-681-8858, info@essexcountyhabitat.org."
+      }
+    ],
+    "accepts": [
+      "appliances 10 years old or less, clean and working (no dishwashers)",
+      "new, unused fixtures (toilets, showers, water heaters, boilers)",
+      "kitchen and bathroom cabinets in excellent condition",
+      "building materials, tools, doors and windows in excellent condition",
+      "unused flooring/tile, 200 sq ft minimum",
+      "select hard furniture, complete and without significant wear",
+      "select upholstered furniture in excellent condition from smoke- and pet-free homes",
+      "lighting, small appliances, sporting goods, artwork in excellent condition"
+    ],
+    "does_not_accept": [
+      "mattresses and box springs",
+      "sleeper sofas",
+      "futon frames",
+      "incomplete bed frames",
+      "particleboard furniture",
+      "entertainment centers",
+      "dining tables without chairs",
+      "dishwashers",
+      "exercise machines (since 7/25/24)",
+      "electronics (TVs, stereos)",
+      "linens, curtains, blinds, clothing, shoes",
+      "books, CDs, DVDs, LPs",
+      "ceiling fans",
+      "paint, stain, cleaners, adhesives, pesticides, solvents",
+      "fluorescent lights and fixtures",
+      "stone countertops, single tiles",
+      "used water heaters, window screens"
+    ],
+    "condition_required": "like_new",
+    "methods": [
+      "appointment",
+      "free_pickup"
+    ],
+    "pickup_details": "Pick Up Request form with photos; pre-approved items only; 4-hour window, generally 10am-2pm, Tue-Sat; serves Essex County and parts of Greater Lowell (not Boston/Cambridge/Somerville). No pickup fee is stated on the page (classed here as free_pickup on that basis - confirm). Also offers a cabinet removal service.",
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://www.essexcountyhabitat.org/shop/donate/",
+      "https://www.essexcountyhabitat.org/shop/",
+      "https://www.habitat.org/local/restore?zip=02139"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "This is the ReStore serving the North Shore/Merrimack Valley; the page welcomes 'former Billerica ReStore donors', implying the Billerica ReStore no longer takes donations. No Habitat ReStore named 'North Shore' or 'South Shore' appears in Habitat International's finder for Boston ZIPs. Email comes from the Habitat International finder entry."
+  },
+  {
+    "org_name": "Habitat for Humanity of Greater Plymouth ReStore (Carver)",
+    "org_type": "nonprofit",
+    "mission": "Sells donated furniture, building materials and home goods; all proceeds support Habitat for Humanity of Greater Plymouth's building and repair of homes.",
+    "website": "https://www.hfhplymouth.org/restore/",
+    "donation_page_url": "https://www.hfhplymouth.org/restore/donate.html",
+    "phone": "508-866-4199",
+    "email": "ReStore@hfhplymouth.org",
+    "locations": [
+      {
+        "name": "Greater Plymouth ReStore",
+        "street_address": "160 North Main Street",
+        "city": "Carver",
+        "zip": "02330",
+        "location_type": "store",
+        "donation_hours": "Store hours Tue 10-4, Wed-Thu 10-6, Fri-Sat 10-4, closed Sun-Mon; call before dropping off to confirm the items will be accepted",
+        "notes": "Email photos with name, address and phone to speed approval."
+      }
+    ],
+    "accepts": [
+      "furniture",
+      "lighting (except brass)",
+      "doors and windows",
+      "flooring",
+      "vanities",
+      "hardware",
+      "home goods",
+      "kitchen and bath cabinets (free cabinet removal program)",
+      "appliances up to 12 years old"
+    ],
+    "does_not_accept": [
+      "mattresses and box springs",
+      "sleep sofas",
+      "floral pattern furniture",
+      "furniture with rips, stains, tears, sun fading, smoke/pet odors or pet damage",
+      "pianos and organs",
+      "computer, fax and copy equipment",
+      "bedding, linens, drapes, clothing",
+      "baby items, toys, playground equipment",
+      "used blinds or window treatments",
+      "opened paint, stain, thinners, hazardous materials",
+      "used shower doors, tubs, toilets, hot tubs",
+      "unframed mirrors or glass",
+      "used or broken tiles",
+      "appliances over 12 years old"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "drop_off",
+      "free_pickup"
+    ],
+    "pickup_details": "Free pickups, reserved for large quantities or items that need a truck, and only when the donation is in a garage or on the first floor. Email photos to ReStore@hfhplymouth.org. Towns served are not listed on the page.",
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://www.hfhplymouth.org/restore/donate.html",
+      "https://www.hfhplymouth.org/restore/",
+      "https://www.habitat.org/local/restore?zip=02139"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "This is the nearest ReStore south of Boston listed by Habitat International (Carver is about an hour from Boston). Whether its free pickup reaches Quincy or other inner South Shore towns is not stated."
+  },
+  {
+    "org_name": "More Than Words (Boomerangs thrift stores)",
+    "org_type": "nonprofit",
+    "mission": "Youth-run social enterprise that sells donated books, clothing, home goods and furniture to give paid job training to young adults; it now operates the Boomerangs thrift stores.",
+    "website": "https://shop.mtwyouth.org/",
+    "donation_page_url": "https://shop.mtwyouth.org/pages/donate-your-stuff",
+    "phone": "617-674-5565",
+    "email": "customerservice@mtwyouth.org",
+    "locations": [
+      {
+        "name": "More Than Words / Boomerangs - Boston (South End)",
+        "street_address": "242 East Berkeley Street",
+        "city": "Boston",
+        "zip": "02118",
+        "location_type": "store",
+        "donation_hours": "During store hours: Tue-Fri 11am-7pm, Sat-Sun 10am-6pm, closed Monday",
+        "notes": "Ring bell at marked side garage door or bring items into the store; pull into the driveway. Call ahead for 20+ boxes. Donation page lists 617-865-6473 for drop-offs; store page lists 617-674-5565."
+      },
+      {
+        "name": "Boomerangs by More Than Words - Cambridge (Central Square)",
+        "street_address": "563 Massachusetts Avenue",
+        "city": "Cambridge",
+        "zip": "02139",
+        "location_type": "store",
+        "donation_hours": "APPOINTMENT REQUIRED - call 617-749-4278 to confirm a drop-off time (store open Tue-Sun 10-6, closed Mon)",
+        "notes": "Limited space; bring to back door and ring bell. Paid public lot behind the store."
+      },
+      {
+        "name": "More Than Words / Boomerangs - Waltham",
+        "street_address": "56 Felton Street",
+        "city": "Waltham",
+        "zip": "02453",
+        "location_type": "store",
+        "donation_hours": "During store hours: Tue-Fri 11am-7pm, Sat-Sun 10am-6pm, closed Monday",
+        "notes": "Use the outdoor donation bins or the first garage door. Phone 781-314-9330."
+      }
+    ],
+    "accepts": [
+      "furniture and oversized items - only after photo review, case by case",
+      "housewares: picture frames, artwork, lamps, ceramics, figurines, unused candles, seasonal decorations",
+      "dinnerware, glasses, mugs, serveware, non-electric kitchenware, vintage cookware",
+      "gently used bedding and linens, decorative pillows, clean rugs",
+      "books, CDs, DVDs, video games, vinyl records",
+      "small home electronics and game systems (no kitchen appliances)",
+      "clothing, shoes, jewelry, accessories",
+      "games, unopened puzzles, gently used toys",
+      "sporting goods; exercise equipment when space allows",
+      "office, craft and art supplies"
+    ],
+    "does_not_accept": [
+      "mattresses, beds, box springs, bed frames",
+      "appliances (including kitchen appliances; no large appliances on pickups)",
+      "cribs, car seats, strollers",
+      "furniture that has not been pre-approved",
+      "stuffed animals, undergarments",
+      "encyclopedias, magazines, textbooks over 10 years old",
+      "audio cassettes and VHS",
+      "paint, chemicals, cleaning supplies, hazardous materials",
+      "opened puzzles, opened beauty or hygiene products",
+      "food",
+      "stained, torn, moldy, broken or incomplete items"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "drop_off",
+      "appointment",
+      "free_pickup"
+    ],
+    "pickup_details": "Pickups scheduled online (https://shop.mtwyouth.org/pages/donation-pickups); minimum 8 boxes/bags; Massachusetts only, typically within about an hour of Boston (scheduler checks the address). No fee is mentioned. Drivers CANNOT enter homes or apartments: everything, including furniture, must be on a porch, curb, driveway, open garage or first-floor lobby. Furniture is taken only if pre-approved from photos uploaded in the scheduler. Pickup window usually 10am-3pm; no need to be home.",
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://shop.mtwyouth.org/pages/donate-your-stuff",
+      "https://shop.mtwyouth.org/pages/donation-pickups",
+      "https://shop.mtwyouth.org/pages/boomerangsbostonstore",
+      "https://shop.mtwyouth.org/pages/boomerangscambridgestore",
+      "https://shop.mtwyouth.org/pages/boomerangswalthamstore",
+      "https://shop.mtwyouth.org/pages/contact-us"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "NEW/CHANGED: Boomerangs is now run by More Than Words (shopboomerangs.org redirects to shop.mtwyouth.org; the Cambridge store 'opened in 2024' as the first 'Boomerangs by More Than Words'). Guides that list Boomerangs stores in Jamaica Plain, Central Square and the South End are out of date: the current stores are South End (242 E. Berkeley St), Cambridge (563 Mass Ave, appointment required) and Waltham (56 Felton St); no Jamaica Plain store is listed. Furniture needs photo approval before drop-off (requests go to bookdrives@mtwyouth.org) or pickup."
+  },
+  {
+    "org_name": "ReMARKable Donations (Marks Moving & Storage)",
+    "org_type": "for_profit",
+    "mission": "Donation-pickup service run by a Westborough moving company that collects household items for a fee and delivers them to its charity partner, Household Goods.",
+    "website": "https://www.remarkabledonations.org/",
+    "donation_page_url": "https://www.remarkabledonations.org/donate/",
+    "phone": "508-889-0640",
+    "email": null,
+    "locations": [
+      {
+        "name": "ReMARKable Donations / Marks Moving",
+        "street_address": "111 Milk Street",
+        "city": "Westborough",
+        "zip": "01581",
+        "location_type": "office",
+        "donation_hours": null,
+        "notes": "Office hours Mon-Fri 8am-5pm, Sat 8am-12pm. Pickup service only; not a drop-off site."
+      }
+    ],
+    "accepts": [
+      "household items and furniture meeting Household Goods' donation guidelines",
+      "mattresses (priced as a separate item type in the booking tool)",
+      "bags and boxes"
+    ],
+    "does_not_accept": [
+      "broken, chipped, torn, stained, incomplete, unusable or recalled items",
+      "items too heavy for two people to carry",
+      "anything outside Household Goods' accepted list"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "paid_pickup"
+    ],
+    "pickup_details": "Paid pickup within 40 miles of ZIP 01581 (Westborough); call 508-889-0640 about addresses outside that radius. Often within 24-48 hours; 'as soon as 2 business days (Mon-Sat)'. Crews pick up from any floor and disassemble furniture. Price is built per item size (extra large, large, medium, mattress, bag/box, staircases, disassembly) in the online tool at https://www.remarkabledonations.org/donate/; no price list is published in text.",
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://www.remarkabledonations.org/",
+      "https://www.remarkabledonations.org/donate/",
+      "https://www.remarkabledonations.org/contact/",
+      "https://www.householdgoods.org/donate/donate-goods/pickup/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New addition. Household Goods calls Marks Moving its 'official mover'. A 40-mile radius from Westborough should cover Boston, Cambridge and Somerville but this was not tested (it requires entering an address). No general email shown; staff emails are @marksmoving.com."
+  },
+  {
+    "org_name": "The Furniture Trust",
+    "org_type": "nonprofit",
+    "mission": "Turns corporate and institutional surplus office furniture into workspaces and classrooms for local nonprofits and schools instead of sending it to landfill.",
+    "website": "https://www.thefurnituretrust.org/",
+    "donation_page_url": "https://www.thefurnituretrust.org/contact",
+    "phone": null,
+    "email": "info@thefurnituretrust.org",
+    "locations": [
+      {
+        "name": "The Furniture Trust",
+        "street_address": "54 Mystic Street",
+        "city": "Arlington",
+        "zip": "02474",
+        "location_type": "office",
+        "donation_hours": null,
+        "notes": "Not a drop-off site. Businesses 'hire The Trust' to manage furniture removal."
+      }
+    ],
+    "accepts": [
+      "surplus office and institutional furniture from businesses and institutions",
+      "new, classroom-ready school supplies for its Supplies for Good free store (must be approved in advance; events in August and January)"
+    ],
+    "does_not_accept": null,
+    "condition_required": "gently_used",
+    "methods": [
+      "appointment",
+      "paid_pickup"
+    ],
+    "pickup_details": "Project-based: the site says businesses 'hire The Trust' to manage furniture removal, which implies a fee, but no prices are published. Contact by email. No service for individual households is described.",
+    "seasonal_or_urgent_needs": "Supplies for Good free-store events are held in August and January.",
+    "status": "active",
+    "source_urls": [
+      "https://www.thefurnituretrust.org/",
+      "https://www.thefurnituretrust.org/contact"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "The working domain is thefurnituretrust.org (furnituretrust.org does not resolve; furnituretrust.com is parked). Address on the site is 54 Mystic Street, Arlington - older listings give 308 Congress St, Boston. The site footer says 'WEBSITE UNDER CONSTRUCTION'. For businesses and institutions only, not individual donors. No phone shown."
+  },
+  {
+    "org_name": "IRN Surplus (Institution Recycling Network)",
+    "org_type": "for_profit",
+    "mission": "Matches large inventories of surplus furniture from schools, colleges, hospitals and companies with nonprofits in the U.S. and abroad, and manages the removal and shipping.",
+    "website": "https://www.irnsurplus.com/",
+    "donation_page_url": "https://www.irnsurplus.com/getstarted/",
+    "phone": "603-229-1962",
+    "email": null,
+    "locations": [
+      {
+        "name": "IRN office",
+        "street_address": "26 Pleasant St, Suite 2a",
+        "city": "Concord, NH",
+        "zip": "03301",
+        "location_type": "office",
+        "donation_hours": null,
+        "notes": "Not a drop-off site."
+      }
+    ],
+    "accepts": [
+      "bulk surplus furniture and equipment from organizations: K-12 schools and districts, colleges, healthcare systems, companies"
+    ],
+    "does_not_accept": [
+      "donations from individual households (not a service the site offers)"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "paid_pickup"
+    ],
+    "pickup_details": "Project-managed removals for organizations (IRN hires labor and transport). Start at https://www.irnsurplus.com/getstarted/ or call (603) 496-0749. Fees not published.",
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://www.irnsurplus.com/services/",
+      "https://www.irnsurplus.com/getstarted/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Institutional/commercial channel only; not usable by an individual with a few pieces. The site does not state IRN's legal form; it is classed for_profit here as a fee-for-service surplus manager - confirm before publishing. Footer copyright reads 2010."
+  },
+  {
+    "org_name": "Morgan Memorial Goodwill Industries (furniture rules)",
+    "org_type": "nonprofit",
+    "mission": "Sells donated goods to fund job training, career development and services for people facing barriers to employment.",
+    "website": "https://goodwillmass.org/",
+    "donation_page_url": "https://goodwillmass.org/what-to-donate/",
+    "phone": "617-541-1270",
+    "email": null,
+    "locations": [
+      {
+        "name": "Goodwill Boston store and donation center (headquarters)",
+        "street_address": "1010 Harrison Avenue",
+        "city": "Boston",
+        "zip": "02119",
+        "location_type": "attended_donation_center",
+        "donation_hours": "Monday-Sunday 8:00am-5:00pm",
+        "notes": "Store hours Mon-Thu 9am-6pm, Fri-Sat 9am-7pm, Sun 12-6pm. Other metro Goodwill sites (e.g. Cambridge, 520 Massachusetts Avenue, 617-868-6330) are listed at https://goodwillmass.org/stores/hours-location/ and are covered by the clothing researchers."
+      }
+    ],
+    "accepts": [
+      "small home furnishings - one-person-carry items only",
+      "small kitchen appliances",
+      "cookware, dishes, pots and pans",
+      "housewares and decorative items",
+      "bedspreads, blankets, curtains, tablecloths, decorative pillows",
+      "artwork, antiques, collectibles",
+      "small electronic devices"
+    ],
+    "does_not_accept": [
+      "large furniture, including office and outdoor furniture",
+      "mattresses, box springs, waterbeds, bed frames, futons and futon frames, pillows",
+      "sofa beds",
+      "televisions",
+      "pianos and organs",
+      "plumbing or building supplies (cabinets, doors, etc.)",
+      "exercise equipment",
+      "furnaces or wall heaters",
+      "gas-powered garden tools",
+      "hazardous materials including paint",
+      "used toys"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "drop_off"
+    ],
+    "pickup_details": null,
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://goodwillmass.org/what-to-donate/",
+      "https://goodwillmass.org/stores/hours-location/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "One-line rule for this slice: Goodwill takes only small furnishings one person can carry; no large furniture, beds, mattresses, TVs or building materials. No home pickup is mentioned on the pages read."
+  },
+  {
+    "org_name": "The Salvation Army (furniture rules and pickup)",
+    "org_type": "nonprofit",
+    "mission": "Sells donated goods in its thrift stores to fund Adult Rehabilitation Centers for people struggling with drugs and alcohol.",
+    "website": "https://satruck.org/",
+    "donation_page_url": "https://satruck.org/",
+    "phone": "1-800-728-7825",
+    "email": null,
+    "locations": [],
+    "accepts": [
+      "unbroken furniture: beds (full, queen, king), mattresses, sofas, chairs, coffee and end tables, desks, dining room furniture, cabinets",
+      "working appliances that are not built-in: air conditioners, microwaves, TVs, washing machines, dryers",
+      "household goods: bakeware, dishes, pots and pans, lamps, bedding, bedspreads",
+      "clothing, books, bicycles, sports equipment, toys"
+    ],
+    "does_not_accept": [
+      "built-in appliances (ovens, stoves, dishwashers, built-in microwaves)",
+      "gas appliances of any kind; kerosene and gas heaters",
+      "appliances that are broken, rusty, dirty or missing a cord",
+      "televisions older than 5 years; large console TVs and stereos",
+      "paint or chemicals",
+      "automobile parts"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "free_pickup",
+      "drop_off"
+    ],
+    "pickup_details": "Free pickup scheduled by entering a ZIP code at https://satruck.org/ or calling 1-800-SA-TRUCK (1-800-728-7825). The national site says accepted items vary by location and tells donors to call to confirm what the local center takes. Boston-area availability, floor rules and wait times were not checked (requires submitting the ZIP form).",
+    "seasonal_or_urgent_needs": "Site banner: 'currently in need of' appliances, automobiles, clothing, furniture, household goods.",
+    "status": "active",
+    "source_urls": [
+      "https://satruck.org/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "The accept list is the national 'in general' list; it is the only charity in this set whose own site lists mattresses and king beds as generally accepted, but local centers may differ - not confirmed for Greater Boston."
+  },
+  {
+    "org_name": "Savers / GreenDrop",
+    "org_type": "for_profit",
+    "mission": "For-profit thrift operator (TVI, Inc.) that pays nonprofit partners for donated clothing and household goods; in Massachusetts its GreenDrop site collects for Epilepsy Foundation New England.",
+    "website": "https://www.gogreendrop.com/",
+    "donation_page_url": "https://locations.gogreendrop.com/ma/",
+    "phone": "888-944-3767",
+    "email": null,
+    "locations": [
+      {
+        "name": "GreenDrop Leominster (only Massachusetts GreenDrop listed)",
+        "street_address": "369 Hamilton St",
+        "city": "Leominster",
+        "zip": "01453",
+        "location_type": "attended_donation_center",
+        "donation_hours": "Open daily; Monday shown as 10am-5pm (other days' hours did not render)",
+        "notes": "Behind Ocean State Job Lot. About an hour from Boston - not a practical metro option. Benefits Epilepsy Foundation New England Donation Center."
+      }
+    ],
+    "accepts": [
+      "small furniture",
+      "small appliances",
+      "housewares, bed and bath items",
+      "clothing, shoes, books, media, toys, electronics, sporting goods (bagged or boxed, 50 lb or less)"
+    ],
+    "does_not_accept": [
+      "large furniture",
+      "mattresses and box springs",
+      "sleeper sofas",
+      "large appliances",
+      "construction materials",
+      "tube and projection TVs and monitors, desktop computers",
+      "hazardous waste, flammable products, automobile parts, weapons, food"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "drop_off"
+    ],
+    "pickup_details": null,
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://locations.gogreendrop.com/ma/leominster/greendrop-donation-center-4724.html",
+      "https://locations.gogreendrop.com/ma/",
+      "https://www.epilepsynewengland.org/get-involved/donate-clothes"
+    ],
+    "verified": false,
+    "conflicts_or_changes": "PARTLY UNVERIFIED: savers.com/donate and gogreendrop.com/what-we-take could not be read (script-rendered/blocked), so Savers' own in-store donation rules and metro store list are NOT confirmed; the facts above come from GreenDrop's Leominster location page. GreenDrop lists only one Massachusetts site (Leominster). For metro donors the practical Savers-linked route is the Epilepsy Foundation New England pickup, which takes no furniture."
+  },
+  {
+    "org_name": "City of Boston Public Works - mattress, appliance and furniture disposal",
+    "org_type": "government",
+    "mission": "City trash and recycling service for Boston residents; the fallback for items no charity will take.",
+    "website": "https://www.boston.gov/trash-and-recycling",
+    "donation_page_url": "https://www.boston.gov/trash-and-recycling/special-collection-items",
+    "phone": "617-635-4500",
+    "email": null,
+    "locations": [],
+    "accepts": [
+      "mattresses and box springs (memory foam, innerspring, hybrid, latex): free curbside pickup by appointment, up to 10 a year",
+      "fridges, freezers, mini fridges, water coolers, ice makers, air conditioners, dehumidifiers, TVs and computer monitors: free 'special item pickup' by appointment, 5 items per pickup and 10 a year",
+      "furniture: out with regular trash on pickup day, no appointment (trash page says furniture under 50 lb)",
+      "microwaves and small appliances: Zero Waste Day or trash"
+    ],
+    "does_not_accept": [
+      "mattresses left out without an appointment",
+      "futons, mattress toppers, waterbeds, bed frames through the mattress program (these go in trash)",
+      "commercial-grade items",
+      "mattress pickups for buildings with 7+ units (use the property manager/private hauler)",
+      "excessive amounts of furniture (private hauler required)"
+    ],
+    "condition_required": "any",
+    "methods": [
+      "free_pickup",
+      "appointment"
+    ],
+    "pickup_details": "Book online at boston.gov (mattress page and special collection items page) or call 311 / 617-635-4500. Put items at the curb after 5pm the night before and by 6am; must be on public space. Soiled or bed-bug mattresses must be bagged and sealed. Cancel by noon the day before.",
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://www.boston.gov/trash-and-recycling/special-collection-items/mattress-recycling",
+      "https://www.boston.gov/trash-and-recycling/special-collection-items",
+      "https://www.boston.gov/trash-and-recycling/trash"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Disposal/recycling, not donation. The special-items page does not list stoves, washers or dryers as needing an appointment; use the page's 'search any item' tool for those (not checked)."
+  },
+  {
+    "org_name": "City of Cambridge DPW - mattress, appliance and bulky item disposal",
+    "org_type": "government",
+    "mission": "City curbside collection for Cambridge residents; the fallback for items no charity will take.",
+    "website": "https://www.cambridgema.gov/services/curbsidecollections",
+    "donation_page_url": "https://www.cambridgema.gov/services/mattressrecycling",
+    "phone": "617-349-4800",
+    "email": "recycle@cambridgema.gov",
+    "locations": [
+      {
+        "name": "Cambridge DPW (permit counter)",
+        "street_address": "147 Hampshire Street",
+        "city": "Cambridge",
+        "zip": null,
+        "location_type": "office",
+        "donation_hours": null,
+        "notes": "Permit purchases in person Mon 8:30am-8pm, Tue-Thu 8:30am-5pm, Fri 8:30am-12pm. No mattress drop-off location in Cambridge."
+      }
+    ],
+    "accepts": [
+      "mattresses and box springs: curbside pickup by contractor UTEC, scheduled at utecinc.org/mattress-recycling",
+      "with a paid permit: air conditioners, washers, dryers, dehumidifiers, refrigerators, freezers, stoves, TVs and monitors over 20 in, water heaters, trash compactors, motorized exercise equipment",
+      "with a free permit: small exercise equipment, bicycles, lawnmowers, snow blowers, radiators, metal filing cabinets and desks",
+      "no permit: one piece of furniture (couch, table) per week on trash day; microwaves and small electronics; one toilet or sink"
+    ],
+    "does_not_accept": [
+      "commercial or industrial items",
+      "excessively torn, soiled, moldy or infested mattresses (UTEC exceptions)"
+    ],
+    "condition_required": "any",
+    "methods": [
+      "paid_pickup",
+      "appointment"
+    ],
+    "pickup_details": "Mattress page (modified 7/20/2026): '$45 fee for each mattress and box spring', curb by 7am, crew cannot enter private property; buildings over 12 units ask the property manager first. Large-item permits are applied for online; most items collected Wednesdays or Thursdays. Cambridge's page also lists paid alternatives: Furnishing Hope, ReSupply, HandUp Mattress, Mattress Pro Recycling, Marvin Junk Removal, plus giving away via Buy Nothing Cambridge, Facebook Marketplace or Craigslist.",
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://www.cambridgema.gov/services/mattressrecycling",
+      "https://www.cambridgema.gov/services/furnitureappliancelargeitemdisposal",
+      "https://www.cambridgema.gov/services/curbsidecollections"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "The city's own pages disagree on the mattress fee: the mattress page says $45 per item, while the bulky-items page (modified 8/10/2026) calls mattress collection 'free'. Appliance permit fee amounts are not shown on the pages read."
+  },
+  {
+    "org_name": "City of Somerville DPW - mattress, white goods and bulk disposal",
+    "org_type": "government",
+    "mission": "City trash and recycling service for Somerville residents; the fallback for items no charity will take.",
+    "website": "https://www.somervillema.gov/departments/dpw/recycling-and-waste",
+    "donation_page_url": "https://www.somervillema.gov/mattressrecycling",
+    "phone": "311",
+    "email": null,
+    "locations": [],
+    "accepts": [
+      "mattresses and box springs of any size (foam, spring, latex), with a $55 Disposal Sticker per piece",
+      "large appliances / white goods with a $25 White Goods Sticker",
+      "up to two bulk items per week"
+    ],
+    "does_not_accept": [
+      "futons, mattress pads and toppers through the mattress program",
+      "bed-bug-infested mattresses without special handling (call 311 first)",
+      "buildings with more than 6 units or without City trash service"
+    ],
+    "condition_required": "any",
+    "methods": [
+      "paid_pickup",
+      "appointment"
+    ],
+    "pickup_details": "Starting February 1, 2026 a $55 Disposal Sticker is required for each mattress and each box spring; stickers bought online can take up to ten days to arrive. After the sticker arrives, schedule through 311 by 3:30pm the day before; collection is the day after regular trash day (Friday routes: Friday). Out by 7am, not before 4pm the previous day. Stickers are sold online, at DPW and at City Hall.",
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://www.somervillema.gov/mattressrecycling",
+      "https://www.somervillema.gov/departments/dpw/recycling-and-waste"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Disposal/recycling, not donation. Somerville's rule for ordinary furniture in the trash was not found on the pages read beyond the two-bulk-items-per-week limit."
+  },
+  {
+    "org_name": "UTEC Mattress Recycling",
+    "org_type": "nonprofit",
+    "mission": "Social enterprise of UTEC, a nonprofit serving proven-risk young adults, that picks up, deconstructs and recycles mattresses and box springs for cities and towns.",
+    "website": "https://www.utecinc.org/mattress-recycling/",
+    "donation_page_url": "https://www.utecinc.org/mattress-recycling/",
+    "phone": null,
+    "email": "mattress@utecinc.org",
+    "locations": [
+      {
+        "name": "UTEC mattress facility",
+        "street_address": null,
+        "city": "Lawrence",
+        "zip": null,
+        "location_type": "warehouse",
+        "donation_hours": "Drop-off by advance appointment only, generally Tue and Thu 8:30am-2:30pm",
+        "notes": "Address is sent by email after you book. $30 per mattress or box spring, paid at drop-off."
+      }
+    ],
+    "accepts": [
+      "mattresses and box springs for recycling (not donation)"
+    ],
+    "does_not_accept": [
+      "mattress donations for reuse: 'due to a high volume of donated mattresses we are not accepting further donations'",
+      "excessively torn, punctured, soiled, moldy or infested items"
+    ],
+    "condition_required": "any",
+    "methods": [
+      "paid_pickup",
+      "appointment"
+    ],
+    "pickup_details": "Curbside pickup in contracted municipalities, including Cambridge (weekly), Lexington, Needham and many north/west towns; price and dates shown per town in the online scheduler; 8-piece limit per pickup. Boston and Somerville run their own city programs. Residents of other towns can book a paid drop-off.",
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://www.utecinc.org/mattress-recycling/",
+      "https://www.cambridgema.gov/services/mattressrecycling"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "UTEC is NOT currently accepting mattress donations for reuse - recycling only, for a fee. The site names both Haverhill and Lawrence for drop-off; the FAQ text says Lawrence."
+  },
+  {
+    "org_name": "HandUp Mattress Resale & Recycling",
+    "org_type": "for_profit",
+    "mission": "New Bedford mission-driven business that recycles mattresses and box springs and resells refurbished mattresses at low prices.",
+    "website": "https://handupmattress.com/",
+    "donation_page_url": "https://handupmattress.com/pages/mattress-recycling",
+    "phone": "774-271-8744",
+    "email": "info@handupus.org",
+    "locations": [
+      {
+        "name": "HandUp Mattress Resale",
+        "street_address": "Former Sunbeam Bread Building (street number not shown)",
+        "city": "New Bedford",
+        "zip": "02745",
+        "location_type": "store",
+        "donation_hours": "Mon-Sat 9am-5pm",
+        "notes": "$40 per mattress or box spring dropped off."
+      },
+      {
+        "name": "HandUp Mattress Recycling",
+        "street_address": "100 Duchaine Boulevard",
+        "city": "New Bedford",
+        "zip": "02745",
+        "location_type": "warehouse",
+        "donation_hours": "Mon-Fri 8am-4pm",
+        "notes": "$35 per mattress or box spring dropped off."
+      }
+    ],
+    "accepts": [
+      "mattresses and box springs",
+      "on pickups for extra fees: window air conditioners, computer monitors and CPUs"
+    ],
+    "does_not_accept": null,
+    "condition_required": "any",
+    "methods": [
+      "paid_pickup",
+      "drop_off"
+    ],
+    "pickup_details": "Scheduled curbside service in listed towns plus individual pickup quotes anywhere on request (the City of Cambridge tells residents to select 'Boston' in the scheduler). Fees apply; amounts for Boston-area pickups not shown on the page read.",
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://handupmattress.com/pages/mattress-recycling",
+      "https://www.cambridgema.gov/services/mattressrecycling"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New addition for the mattress question: paid recycling with some resale, not a free donation. Legal form (for-profit vs nonprofit) is not stated on the page - it calls itself a 'mission-driven business' and uses a handupus.org email; confirm org_type."
+  },
+  {
+    "org_name": "Boston University - Goodwill, Not Landfill (college move-out program)",
+    "org_type": "nonprofit",
+    "mission": "BU Sustainability's move-out program that collects students' unwanted clothing, small appliances, furnishings and food and gives them to Morgan Memorial Goodwill and other local charities.",
+    "website": "https://www.bu.edu/sustainability/",
+    "donation_page_url": "https://www.bu.edu/articles/2026/donate-unwanted-goods-move-out/",
+    "phone": null,
+    "email": null,
+    "locations": [
+      {
+        "name": "Drop-off stations inside BU residences (West Campus, Warren Towers, 610 Beacon St, Kilachand Hall and others)",
+        "street_address": null,
+        "city": "Boston",
+        "zip": null,
+        "location_type": "attended_donation_center",
+        "donation_hours": "Seasonal: the 2026 program opened April 26 and ran through May move-out",
+        "notes": "Stations are inside residence halls past security desks - for BU residents, not the general public."
+      }
+    ],
+    "accepts": [
+      "clothing, shoes, accessories",
+      "small appliances",
+      "furnishings (lamps, mirrors)",
+      "bedding and household goods",
+      "unopened food and toiletries",
+      "bikes and scooters"
+    ],
+    "does_not_accept": null,
+    "condition_required": "gently_used",
+    "methods": [
+      "drop_off"
+    ],
+    "pickup_details": null,
+    "seasonal_or_urgent_needs": "Runs only at spring move-out (late April-May).",
+    "status": "active",
+    "source_urls": [
+      "https://www.bu.edu/articles/2026/donate-unwanted-goods-move-out/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Representative example only. College move-out programs are open to that school's students, are seasonal, and are not public drop-off sites. Other schools' programs (Harvard, MIT, Northeastern, Tufts, Boston College's 'BC Clean', Bentley's 'Give N Go') were not read."
+  },
+  {
+    "org_name": "Boston Music Project (instrument donations; pianos)",
+    "org_type": "nonprofit",
+    "mission": "Youth music education nonprofit that accepts new or gently used instruments for its programs.",
+    "website": "https://www.bostonmusicproject.org/",
+    "donation_page_url": "https://www.bostonmusicproject.org/instrumentdonations",
+    "phone": null,
+    "email": "ksherman@bostonmusicproject.org",
+    "locations": [],
+    "accepts": [
+      "violins, violas, cellos, double basses",
+      "digital keyboards and keyboard stands",
+      "percussion, brass, woodwinds",
+      "guitars, ukuleles"
+    ],
+    "does_not_accept": [
+      "acoustic pianos and any other instrument not on its list",
+      "instruments needing significant repair"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "appointment"
+    ],
+    "pickup_details": "No pickup: 'BMP is not responsible for donation transportation.' Fill out the instrument donation form; drop-off is arranged by email.",
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://www.bostonmusicproject.org/instrumentdonations"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "PIANOS: no Boston-area charity that takes acoustic pianos was confirmed. Pianos are explicitly refused by Thrift Shop of Boston, Goodwill, My Brother's Keeper and the Greater Plymouth ReStore; Household Goods and New Life refuse musical instruments. The only piano route found was pianoadoption.com, a free classified site for giving pianos away (not a charity pickup)."
+  },
+  {
+    "org_name": "Give-away networks (Buy Nothing groups, Facebook Marketplace, Craigslist free)",
+    "org_type": "mutual_aid",
+    "mission": "Neighbor-to-neighbor free listings where residents give furniture, mattresses and household goods directly to someone who wants them.",
+    "website": null,
+    "donation_page_url": null,
+    "phone": null,
+    "email": null,
+    "locations": [],
+    "accepts": [
+      "anything a neighbor will take, including items charities refuse (mattresses, sleeper sofas, large furniture, pianos)"
+    ],
+    "does_not_accept": null,
+    "condition_required": "any",
+    "methods": [
+      "appointment"
+    ],
+    "pickup_details": "The taker collects from the giver; no fee.",
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://www.cambridgema.gov/services/mattressrecycling",
+      "https://pianoadoption.com/free-pianos/"
+    ],
+    "verified": false,
+    "conflicts_or_changes": "Not verified on the platforms themselves (Facebook groups cannot be read without an account). Source is the City of Cambridge page, which recommends Buy Nothing Cambridge on Facebook (facebook.com/groups/688123588533685), Facebook Marketplace and Craigslist for mattresses and box springs. Boston- and Somerville-specific group links were not collected."
+  },
+  {
+    "org_name": "Big Brother Big Sister Foundation (furniture rule)",
+    "org_type": "nonprofit",
+    "mission": "Collects donated clothing and small household goods by home pickup to raise funds for mentoring programs for at-risk children.",
+    "website": "https://www.bbbsfoundation.org/",
+    "donation_page_url": "https://www.bbbsfoundation.org/faqs/acceptable-non-acceptable-items/",
+    "phone": null,
+    "email": null,
+    "locations": [],
+    "accepts": [
+      "household items ONLY: knick-knacks, dishware, glassware, pots and pans, small toaster ovens, jewelry and accessories, record albums (boxed)",
+      "clothing and shoes (bagged)",
+      "books and DVDs (up to 3 small boxes each)",
+      "small toys, bicycles",
+      "art and collectibles"
+    ],
+    "does_not_accept": [
+      "furniture of any kind",
+      "mattresses",
+      "lamps",
+      "suitcases",
+      "organs and pianos",
+      "encyclopedias and magazines",
+      "outside or riding toys"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "free_pickup"
+    ],
+    "pickup_details": "Home pickup scheduled at https://www.bbbsfoundation.org/schedule-a-pickup/; drivers leave anything not on the accepted list or not packed as required. Towns served were not read (clothing researchers cover this org).",
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://www.bbbsfoundation.org/faqs/acceptable-non-acceptable-items/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "One-line rule for this slice: no furniture of any kind, no mattresses, no lamps, no pianos. Mailing address on the page is 184 High Street, Boston, MA 02110; page footer copyright reads 2021. No phone for general donations shown on the page read (339-832-7067 is for appraisals of art/collectibles)."
+  },
+  {
+    "org_name": "Friends of the Homeless of the South Shore (former Weymouth furniture bank)",
+    "org_type": "nonprofit",
+    "mission": "Provides shelter, food, clothing, education and advocacy for families experiencing homelessness on the South Shore.",
+    "website": "https://www.friendsofhomeless.org/",
+    "donation_page_url": "https://www.friendsofhomeless.org/",
+    "phone": "781-659-7741",
+    "email": "info@friendsofhomeless.org",
+    "locations": [],
+    "accepts": null,
+    "does_not_accept": [
+      "furniture (furniture bank closed)",
+      "clothing"
+    ],
+    "condition_required": null,
+    "methods": [
+      "appointment"
+    ],
+    "pickup_details": "No pickup ('not equipped to pick up donations'). Other drop-offs by appointment Monday-Friday: call 781-340-1604.",
+    "seasonal_or_urgent_needs": null,
+    "status": "closed",
+    "source_urls": [
+      "https://www.friendsofhomeless.org/",
+      "https://www.friendsofhomeless.org/contact-us"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "FURNITURE BANK CLOSED: the site's FAQ says the furniture bank was closed during the pandemic and the space became shelter/administrative space. Household Goods' referral list still shows it as an active Weymouth furniture bank at 48 Sea St - that is out of date. Status 'closed' refers to the furniture bank; the organization is active. Shelter addresses are not published; what in-kind items it does take was not captured."
+  }
+]

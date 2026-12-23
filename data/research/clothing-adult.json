@@ -1,0 +1,2117 @@
+[
+  {
+    "org_name": "St. Francis House",
+    "org_type": "nonprofit",
+    "mission": "Boston's largest day shelter, offering food, clothing, medical and behavioral health care, workforce development and housing to adults experiencing homelessness and poverty; its clothing program describes itself as the only free clothing distributor for adults in greater Boston.",
+    "website": "https://stfrancishouse.org",
+    "donation_page_url": "https://stfrancishouse.org/get-involved/donate-clothing/",
+    "phone": "617-542-4211 (main); 617-457-1007 (call on arrival for curbside drop-off); 617-457-1090 (Clothing Program, pick-up requests)",
+    "email": "clothingprogram@stfrancishouse.org (clothing); info@stfrancishouse.org (general)",
+    "locations": [
+      {
+        "name": "St. Francis House day shelter",
+        "street_address": "39 Boylston Street",
+        "city": "Boston",
+        "zip": "02116",
+        "location_type": "shelter",
+        "donation_hours": "Mon, Wed, Thu 8:00 AM - 2:00 PM only; no appointment needed",
+        "notes": "Downtown Boston (the site stresses NOT Jamaica Plain). Park on the right side of Boylston St, call 617-457-1007 with car model and color, and staff unload. Mailed donations go to St. Francis House, c/o Clothing Program, 39 Boylston Street, Boston, MA 02116."
+      }
+    ],
+    "accepts": [
+      "Everyday adult clothing, new or gently used ('Fresh Threads'): lightweight pants (jeans, khakis, joggers), shorts, T-shirts and casual tops, long-sleeve shirts, hoodies and light jackets, sneakers and walking shoes, sturdy sandals, belts, baseball caps and sun hats",
+      "New socks and underwear only",
+      "Professional interview attire, new or gently used ('Studio Shine'): men's suits, dress shirts (white and black), dress pants (30W-34W and 48W+), ties, dress socks, dress shoes; women's blazers, suits, blouses, dress shirts, pants, dresses, dress shoes, dress socks/stockings; belts",
+      "All sizes, especially XL+"
+    ],
+    "does_not_accept": [
+      "Bedding or linens",
+      "Towels",
+      "Suitcases",
+      "Hangers",
+      "Children's clothing",
+      "Costumes",
+      "Pajamas, sleepwear",
+      "Household items (kitchenware, small appliances, furniture, rugs, carpets)",
+      "Books",
+      "Damaged or discolored items",
+      "Used socks, underwear, undergarments"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "drop_off",
+      "free_pickup",
+      "mail",
+      "wishlist_purchase"
+    ],
+    "seasonal_or_urgent_needs": "All sizes wanted, especially XL+. The 'items needed' list on the page today is a warm-weather list (shorts, sandals, sun hats, lightweight layers) and does not list winter coats/boots, so it may not have been refreshed for winter. Pick-up only for 6 or more 13- to 20-gallon bags; allow 72 hours for a call back. Donations should be clean, sorted (Fresh Threads vs Studio Shine, men's/women's, tops/bottoms, footwear separate) in tied, labeled 13-20 gallon bags.",
+    "status": "active",
+    "source_urls": [
+      "https://stfrancishouse.org/get-involved/donate-clothing/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Address and Mon/Wed/Thu 8am-2pm drop-off confirmed. 617-542-4211 is the general shelter line, not the donation line: the donation page gives 617-457-1007 (call when you arrive) and 617-457-1090 / clothingprogram@stfrancishouse.org (Clothing Program, pick-ups). New detail: pick-up offered for 6+ bags; mail-in accepted."
+  },
+  {
+    "org_name": "Rosie's Place",
+    "org_type": "nonprofit",
+    "mission": "Provides a safe and nurturing environment that helps poor and homeless women maintain their dignity, seek opportunity and find security in their lives (meals, food pantry, day and overnight shelter, advocacy, education, legal and housing services).",
+    "website": "https://www.rosiesplace.org",
+    "donation_page_url": "https://www.rosiesplace.org/wishlist",
+    "phone": "617-442-9322",
+    "email": "volunteer@rosiesplace.org (in-kind donations / Community Engagement); info@rosiesplace.org (general)",
+    "locations": [
+      {
+        "name": "Rosie's Place",
+        "street_address": "889 Harrison Ave.",
+        "city": "Boston",
+        "zip": "02118",
+        "location_type": "shelter",
+        "donation_hours": "By scheduled drop-off only, Mon-Fri between 9am and 5pm (donation must be registered first via the online form)",
+        "notes": "Donors must register the donation to schedule drop-off or delivery so space and staff are available. More than 100 care packages: email volunteer@rosiesplace.org first."
+      }
+    ],
+    "accepts": [
+      "Travel-size and full-size shampoo, conditioner, lotion, toothpaste, deodorant, body wash",
+      "Toothbrushes, floss",
+      "Chapstick",
+      "Disposable shaving razors",
+      "Hairbrushes, picks and combs",
+      "Elastic hair ties",
+      "Socks (new, in original packaging)",
+      "Underwear (new, in original packaging)",
+      "Sports bras (new, in original packaging)",
+      "Books, paperback and hardcover (new and like new, no textbooks)",
+      "Yarn (unused) and crochet hooks",
+      "$25 gift cards to Target, Old Navy, Walmart, CVS, Walgreens",
+      "Care packages of full-size, new, unexpired toiletries in clear 2-gallon resealable bags (toothpaste, toothbrush, floss, deodorant, soap, body wash, lip balm, face cream, hand lotion, shampoo, conditioner, hand sanitizer, wipes)",
+      "Food only through its virtual food drive",
+      "Amazon Wishlist items"
+    ],
+    "does_not_accept": [
+      "Clothing (refers donors to Goodwill or Solutions at Work)",
+      "Children's items (refers to Cradles to Crayons or Room to Grow)",
+      "Furniture, household items, appliances (refers to Household Goods or Furnishing Hope)",
+      "Medical supplies (equipment, OTC medicine, prescription drugs)",
+      "Food products (except via virtual food drive)",
+      "Textbooks",
+      "Travel-size items inside care packages",
+      "Period products inside pre-made care packages"
+    ],
+    "condition_required": "new",
+    "methods": [
+      "appointment",
+      "drop_off",
+      "mail",
+      "wishlist_purchase"
+    ],
+    "seasonal_or_urgent_needs": "The wishlist is described as 'constantly evolving'; the list above is what is posted today. A 'Holiday Ways to Give' page is linked in the site menu (not read).",
+    "status": "active",
+    "source_urls": [
+      "https://www.rosiesplace.org/wishlist",
+      "https://www.rosiesplace.org/care-packages",
+      "https://www.rosiesplace.org/drives"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Scheduled drop-off confirmed (register first; Mon-Fri 9am-5pm). Important for this slice: Rosie's Place does NOT accept clothing other than new packaged socks, underwear and sports bras; it redirects clothing donors to Goodwill or Solutions at Work."
+  },
+  {
+    "org_name": "Pine Street Inn",
+    "org_type": "nonprofit",
+    "mission": "Works to end homelessness for individuals in Boston through street outreach, emergency shelter, supportive housing and workforce development.",
+    "website": "https://www.pinestreetinn.org",
+    "donation_page_url": "https://www.pinestreetinn.org/get-involved/donate-goods/",
+    "phone": "617-892-9184 (goods donations); 617-892-9100 (main)",
+    "email": "volunteer@pinestreetinn.org (goods donations); info@pinestreetinn.org (general)",
+    "locations": [
+      {
+        "name": "Pine Street Inn",
+        "street_address": "444 Harrison Avenue",
+        "city": "Boston",
+        "zip": "02118",
+        "location_type": "shelter",
+        "donation_hours": "By arrangement only: contact volunteer@pinestreetinn.org or 617-892-9184 and a team member arranges a drop-off",
+        "notes": "The donation page does not state which building receives drop-offs; 444 Harrison Avenue is the contact address shown on the page."
+      }
+    ],
+    "accepts": [
+      "New adult clothing and shoes",
+      "New travel-size and full-size toiletries",
+      "New household items for Welcome Home Baskets",
+      "Shelf-stable food and individually packaged snacks",
+      "Amazon Wishlist items"
+    ],
+    "does_not_accept": [
+      "Used clothing (refers to St. Francis House)",
+      "Used household goods (refers to Welcome Home Mass)",
+      "Furniture (refers to Furnishing Hope)",
+      "Children's items (refers to Cradles to Crayons)",
+      "Prepared or homemade food, extra catering, anything needing refrigeration, bread",
+      "Any food containing tree nuts, peanuts or peanut butter"
+    ],
+    "condition_required": "new",
+    "methods": [
+      "appointment",
+      "wishlist_purchase"
+    ],
+    "seasonal_or_urgent_needs": "Most needed today (all new and unused): winter hats, winter gloves, hand warmers, twin or full sheet sets, bath towels, all-purpose cleaner, disinfectant wipes, laundry detergent, individually packaged snacks, men's and women's socks, men's and women's underwear, men's T-shirts.",
+    "status": "active",
+    "source_urls": [
+      "https://www.pinestreetinn.org/get-involved/donate-goods/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Confirmed: new adult clothing and shoes only; 617-892-9184 is current. Added: email volunteer@pinestreetinn.org and the requirement to arrange drop-off in advance."
+  },
+  {
+    "org_name": "Haley House",
+    "org_type": "nonprofit",
+    "mission": "Uses food and community to break down barriers between people; runs a soup kitchen, food pantry, weekly clothing room, urban farm, housing and a bakery cafe social enterprise in Boston's South End and Roxbury.",
+    "website": "https://haleyhouse.org",
+    "donation_page_url": "https://haleyhouse.org/goods/",
+    "phone": "617-236-8132",
+    "email": "in-kind-donations@haleyhouse.org (goods); info@haleyhouse.org (general)",
+    "locations": [
+      {
+        "name": "Haley House Soup Kitchen / Clothing Room",
+        "street_address": "23 Dartmouth Street",
+        "city": "Boston",
+        "zip": "02116",
+        "location_type": "shelter",
+        "donation_hours": "The Give Goods page says donations 'can be dropped off at any time or shipped directly to 23 Dartmouth Street'; no specific receiving hours are given (office hours shown on contact page: Mon-Fri 9am-5pm)",
+        "notes": "Soup kitchen with a clothing room, not an overnight shelter. Clothing room is open to guests Tuesdays 6:15-9:25am. A second site at 12 Dade Street, Roxbury 02119 (bakery cafe) is listed on the contact page but not as a goods drop-off."
+      }
+    ],
+    "accepts": [
+      "New and gently used clothing (seasonal, weather-appropriate)",
+      "Travel-sized toiletries",
+      "Socks, underwear",
+      "Razors, shaving cream",
+      "Non-perishable food for its Cornerstore Food Pantry (separate program)",
+      "Amazon wishlist items for the Clothing Room"
+    ],
+    "does_not_accept": null,
+    "condition_required": "gently_used",
+    "methods": [
+      "drop_off",
+      "mail",
+      "wishlist_purchase"
+    ],
+    "seasonal_or_urgent_needs": "Emphasis on seasonal clothing; the clothing-room page mentions warm clothing, backpacks, shoes, new undergarments and toiletries. The FAQ says it accepts only 'limited' food and clothing donations; email in-kind-donations@haleyhouse.org if unsure.",
+    "status": "active",
+    "source_urls": [
+      "https://haleyhouse.org/goods/",
+      "https://haleyhouse.org/clothing-room/",
+      "https://haleyhouse.org/clothing/",
+      "https://haleyhouse.org/contact-us/",
+      "https://haleyhouse.org/faq/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Address confirmed. New: dedicated goods email in-kind-donations@haleyhouse.org, phone 617-236-8132, and an online in-kind donation form for tax receipts. The site lists no 'do not accept' items and no fixed drop-off hours."
+  },
+  {
+    "org_name": "Dress for Success Boston",
+    "org_type": "nonprofit",
+    "mission": "Helps women achieve economic independence by providing professional attire, a support network and career development tools.",
+    "website": "https://boston.dressforsuccess.org",
+    "donation_page_url": "https://boston.dressforsuccess.org/get-involved/donate/",
+    "phone": "617-779-2177 (office); 617-352-1350 (donations contact named on donate page)",
+    "email": "inventory@dfsboston.org",
+    "locations": [
+      {
+        "name": "Dress for Success Boston",
+        "street_address": "989 Commonwealth Avenue",
+        "city": "Boston",
+        "zip": "02215",
+        "location_type": "office",
+        "donation_hours": "NOT accepting clothing donations right now. Site says it will resume the second full week of January, January 12-14, 10:00 AM - 1:00 PM, by appointment ONLY",
+        "notes": "Appointments via 617-352-1350 or inventory@dfsboston.org."
+      }
+    ],
+    "accepts": [
+      "Gently used, nearly-new women's professional (interview-appropriate) attire and accessories, in current style and current season",
+      "Items from its Amazon wishlist (accepted at all times)"
+    ],
+    "does_not_accept": [
+      "Donations in trash bags (items must be on hangers)",
+      "Off-season clothing",
+      "Items that are not clean or have odors or pet hair"
+    ],
+    "condition_required": "like_new",
+    "methods": [
+      "appointment",
+      "wishlist_purchase"
+    ],
+    "seasonal_or_urgent_needs": "Clothing donations are paused as of 2026-12-22; next intake window stated on the site is January 12-14 (2027), 10am-1pm, by appointment only. Only current-season clothing is taken.",
+    "status": "paused_in_kind_donations",
+    "source_urls": [
+      "https://boston.dressforsuccess.org/get-involved/donate/",
+      "https://boston.dressforsuccess.org/about-us/faqs/",
+      "https://boston.dressforsuccess.org/contact/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "Address confirmed, but clothing donations are currently paused until the January 12-14 appointment window. Wishlist purchases still accepted. The site's detailed 'Clothing Accepted / Not Accepted' tabs did not render in the fetched page, so the item lists above come from the visible requirements text and FAQ only."
+  },
+  {
+    "org_name": "Morgan Memorial Goodwill Industries",
+    "org_type": "nonprofit",
+    "mission": "Sells donated goods in its thrift stores to fund job training, career services and other programs for people facing barriers to employment in eastern and central Massachusetts.",
+    "website": "https://www.goodwillmass.org",
+    "donation_page_url": "https://www.goodwillmass.org/what-to-donate/",
+    "phone": "888-828-4483 (donation questions); 617-445-1010 (Boston headquarters)",
+    "email": "info@goodwillmass.org",
+    "locations": [
+      {
+        "name": "Goodwill Allston/Brighton store",
+        "street_address": "965 Commonwealth Avenue",
+        "city": "Boston",
+        "zip": "02215",
+        "location_type": "store",
+        "donation_hours": "Mon-Sat 10:00 AM - 7:00 PM; Sun 11:00 AM - 6:00 PM",
+        "notes": "Phone 617-254-0112. Store hours Mon-Thu 10-7, Fri-Sat 10-8, Sun 11-7."
+      },
+      {
+        "name": "Goodwill Boston (Roxbury) store, outlet and headquarters",
+        "street_address": "1010 Harrison Avenue",
+        "city": "Boston",
+        "zip": "02119",
+        "location_type": "store",
+        "donation_hours": "Mon-Sun 8:00 AM - 5:00 PM",
+        "notes": "Phone 617-541-1270. Store Mon-Thu 9-6, Fri-Sat 9-7, Sun 12-6; outlet Mon-Sat 9-5, closed Sun."
+      },
+      {
+        "name": "Goodwill Cambridge store",
+        "street_address": "520 Massachusetts Avenue",
+        "city": "Cambridge",
+        "zip": "02139",
+        "location_type": "store",
+        "donation_hours": "No separate donation hours listed; store hours Mon-Sat 10:00 AM - 7:00 PM, Sun 12:00 PM - 6:00 PM",
+        "notes": "Phone 617-868-6330. Site states all stores accept donations."
+      },
+      {
+        "name": "Goodwill Hyde Park store",
+        "street_address": "892 River Street",
+        "city": "Hyde Park (Boston)",
+        "zip": "02136",
+        "location_type": "store",
+        "donation_hours": "Mon-Sat 9:00 AM - 6:00 PM; Sun 12:00 PM - 5:00 PM",
+        "notes": "Phone 617-752-8500. Store Mon-Sat 9-7, Sun 11-6."
+      },
+      {
+        "name": "Goodwill Jamaica Plain store",
+        "street_address": "678 Centre Street",
+        "city": "Jamaica Plain (Boston)",
+        "zip": "02130",
+        "location_type": "store",
+        "donation_hours": "Mon-Sat 10:00 AM - 7:00 PM; Sun 11:00 AM - 6:00 PM",
+        "notes": "Phone 617-522-1415. Store Mon-Thu 10-7, Fri-Sat 10-8, Sun 11-6."
+      },
+      {
+        "name": "Goodwill South Boston store",
+        "street_address": "470 West Broadway",
+        "city": "South Boston (Boston)",
+        "zip": "02127",
+        "location_type": "store",
+        "donation_hours": "Mon-Sat 10:00 AM - 6:00 PM; Sun 12:00 PM - 6:00 PM",
+        "notes": "Phone 617-307-6367. Store Mon-Thu 10-6, Fri-Sat 10-7, Sun 11-6."
+      },
+      {
+        "name": "Goodwill Somerville store",
+        "street_address": "230 Elm Street",
+        "city": "Somerville",
+        "zip": "02144",
+        "location_type": "store",
+        "donation_hours": "Mon-Sat 10:00 AM - 7:00 PM; Sun 11:00 AM - 6:00 PM",
+        "notes": "Phone 617-628-3618. Store Mon-Fri 10-7, Sat 9-7, Sun 10-6."
+      },
+      {
+        "name": "Goodwill Quincy store",
+        "street_address": "625 Southern Artery",
+        "city": "Quincy",
+        "zip": "02169",
+        "location_type": "store",
+        "donation_hours": "Mon-Sat 10:00 AM - 5:00 PM; Sun 12:00 PM - 5:00 PM",
+        "notes": "Phone 617-745-4144. Store Mon-Sat 9-7, Sun 11-6."
+      },
+      {
+        "name": "Goodwill Arlington attended donation center",
+        "street_address": "905 Massachusetts Avenue",
+        "city": "Arlington",
+        "zip": "02474",
+        "location_type": "attended_donation_center",
+        "donation_hours": "Mon-Sun 8:00 AM - 4:00 PM",
+        "notes": "Donation-only site (no store hours listed)."
+      },
+      {
+        "name": "Goodwill Newton attended donation center",
+        "street_address": "295 California Street",
+        "city": "Newton",
+        "zip": "02458",
+        "location_type": "attended_donation_center",
+        "donation_hours": "Mon-Sun 8:00 AM - 4:00 PM",
+        "notes": "Donation-only site."
+      },
+      {
+        "name": "Goodwill Waltham attended donation center",
+        "street_address": "215 Waverley Oaks Road",
+        "city": "Waltham",
+        "zip": "02452",
+        "location_type": "attended_donation_center",
+        "donation_hours": "Mon-Sun 8:00 AM - 4:00 PM",
+        "notes": "Donation-only site."
+      },
+      {
+        "name": "Goodwill Lexington attended donation center",
+        "street_address": "59 Worthen Road",
+        "city": "Lexington",
+        "zip": "02420",
+        "location_type": "attended_donation_center",
+        "donation_hours": "Mon-Sun 8:00 AM - 4:00 PM",
+        "notes": "Donation-only site."
+      },
+      {
+        "name": "Goodwill Winchester attended donation center",
+        "street_address": "375 Cambridge Street",
+        "city": "Winchester",
+        "zip": "01890",
+        "location_type": "attended_donation_center",
+        "donation_hours": "Mon-Sun 8:00 AM - 4:00 PM",
+        "notes": "Donation-only site."
+      },
+      {
+        "name": "Goodwill at Wellesley municipal recycling center",
+        "street_address": "169 Great Plain Avenue",
+        "city": "Wellesley",
+        "zip": "02482",
+        "location_type": "attended_donation_center",
+        "donation_hours": null,
+        "notes": "Municipal recycling center site; resident sticker required. Phone 781-235-7600 ext. 3345."
+      },
+      {
+        "name": "Goodwill at Weston municipal recycling center",
+        "street_address": "195 Church Street",
+        "city": "Weston",
+        "zip": "02493",
+        "location_type": "attended_donation_center",
+        "donation_hours": null,
+        "notes": "Municipal recycling center site; resident sticker required. Phone 781-786-5140."
+      }
+    ],
+    "accepts": [
+      "Clothing, belts, scarves, ties, pocketbooks",
+      "Shoes and boots",
+      "Jewelry",
+      "Bedspreads, blankets, curtains, tablecloths, decorative pillows",
+      "Books, records, tapes, CDs, DVDs",
+      "Cookware, dishes, pots and pans, housewares and decorative items",
+      "Small kitchen appliances and small electronic devices",
+      "Computers, monitors, printers and peripherals (Dell Reconnect; households only)",
+      "Small home furnishings one person can carry",
+      "Bicycles, sporting goods",
+      "Antiques, collectibles, artwork",
+      "New sealed toys"
+    ],
+    "does_not_accept": [
+      "Used toys",
+      "Mattresses, box springs, waterbeds, bed frames, futons, pillows",
+      "Large furniture including office and outdoor; sofa beds",
+      "Televisions",
+      "Exercise equipment",
+      "Food or beverages",
+      "Hazardous materials (paint, oil, cleaning products, batteries, extinguishers)",
+      "Gas-powered garden tools; camping equipment containing gas, oil or butane",
+      "Furnaces or wall heaters; plumbing or building supplies",
+      "Pianos and organs",
+      "Fish tanks, plants, live animals",
+      "Recyclable consumer materials (aluminum, glass, plastic, cardboard)",
+      "Items from large electronic-waste drives"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "drop_off"
+    ],
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://www.goodwillmass.org/what-to-donate/",
+      "https://www.goodwillmass.org/stores/hours-location/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "No prior specifics to contradict. The site lists 30 locations statewide; the 15 above are in or adjacent to the Boston metro area. Other eastern-MA donation sites on the same page but outside the core area: Reading (1342 Main St), Concord (211 Sudbury Rd), Sudbury (509 Boston Post Rd), Swampscott (450 Paradise Rd), Chelmsford (299 Chelmsford St), all 8am-4pm daily; Danvers store (301 Newbury St); and resident-sticker municipal sites in Hingham, Hanover, Medfield and Southborough. No Goodwill pickup service or unattended bins are mentioned on the site. Staff may decline items based on condition, size or inability to reuse."
+  },
+  {
+    "org_name": "Women's Lunch Place",
+    "org_type": "nonprofit",
+    "mission": "Daytime shelter and advocacy center on Newbury Street providing healthy meals, case management, housing stabilization and healthcare access to women experiencing homelessness or poverty.",
+    "website": "https://womenslunchplace.org",
+    "donation_page_url": "https://womenslunchplace.org/in-kind-donations",
+    "phone": "617-267-1722 (main); 617-449-7185 (Volunteer Coordinator, for drives or donations larger than one box)",
+    "email": "info@womenslunchplace.org (general); averil@womenslunchplace.org (Volunteer Coordinator, large donations/drives)",
+    "locations": [
+      {
+        "name": "Women's Lunch Place",
+        "street_address": "67 Newbury Street",
+        "city": "Boston",
+        "zip": "02116",
+        "location_type": "shelter",
+        "donation_hours": "Mon-Sat 7:00 AM - 2:00 PM",
+        "notes": "Day shelter. Mail or ship to Shelter Manager, Women's Lunch Place, 67 Newbury Street, Boston, MA 02116. Contact the Volunteer Coordinator before bringing more than one box."
+      }
+    ],
+    "accepts": [
+      "New clothing, all sizes (especially 2XL-5XL)",
+      "New and gently used winter coats (water-resistant preferred)",
+      "Long-sleeve shirts, sweatpants, leggings, T-shirts, tank tops, shorts",
+      "Sports bras and cotton underwear",
+      "Socks",
+      "Boots and sneakers (especially sizes 7-9)",
+      "Winter hats, gloves, scarves",
+      "Flip flops, baseball hats, rain ponchos",
+      "New travel-size and regular toiletries: shampoo, conditioner, deodorant, face and body wash, lotion",
+      "Toothpaste, toothbrushes, non-alcoholic mouthwash, floss",
+      "Menstrual products",
+      "Makeup and perfume samples, shaving kits, Fixodent and denture cleaner, compact mirrors, new combs and hairbrushes",
+      "Hand and foot warmers, Band-Aids",
+      "Toiletry and drawstring bags, backpacks",
+      "Books, adult coloring books, small planners, greeting cards",
+      "New reusable face cloths",
+      "Earbuds and charging cords, sunglasses",
+      "Gift cards"
+    ],
+    "does_not_accept": [
+      "Used clothing and shoes (the only exception listed is gently used winter coats)",
+      "Food or pantry items",
+      "Used towels, bedding and linens",
+      "Expired or used beauty and makeup products",
+      "Children's clothing, toys and books",
+      "Used furniture and home goods"
+    ],
+    "condition_required": "new",
+    "methods": [
+      "drop_off",
+      "mail",
+      "wishlist_purchase"
+    ],
+    "seasonal_or_urgent_needs": "Highest need right now per the page: Depends (adult incontinence products), travel-sized toiletries, and new 2XL-5XL clothing. Winter priority list: winter coats, long-sleeve shirts, sweatpants and leggings, sports bras and cotton underwear, boots and sneakers (sizes 7-9), winter hats, gloves, scarves.",
+    "status": "active",
+    "source_urls": [
+      "https://womenslunchplace.org/in-kind-donations"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list."
+  },
+  {
+    "org_name": "Solutions at Work",
+    "org_type": "nonprofit",
+    "mission": "Cambridge nonprofit founded by people who have experienced homelessness; provides clothes, books and accessories to low-income and homeless people through a Children's Item Exchange and a Professional Attire Program for people in job-training programs.",
+    "website": "https://solutionsatwork.org",
+    "donation_page_url": "https://solutionsatwork.org/donate/",
+    "phone": "617-576-0039 (ext. 1)",
+    "email": "contact@solutionsatwork.org",
+    "locations": [
+      {
+        "name": "Solutions at Work office (basement of Old Baptist Church Cambridge)",
+        "street_address": "1151 Massachusetts Avenue",
+        "city": "Cambridge",
+        "zip": "02138",
+        "location_type": "office",
+        "donation_hours": "Tue, Wed, Thu 10:30 AM - 3:30 PM",
+        "notes": "CLOSED Tuesday Dec. 23 through Monday Jan. 12; reopens Tuesday Jan. 13 (per homepage banner). Metered street parking only; do not park in the church lot (towing). Bring a written list of the donation for a tax receipt."
+      }
+    ],
+    "accepts": [
+      "Professional clothing for adults (men's and women's): suits, blazers, coats, dresses, skirts, blouses",
+      "Socks, shoes, belts, ties",
+      "Unused underwear, stockings, undershirts",
+      "Winter hats, gloves, scarves",
+      "Jewelry, purses, watches, wallets, umbrellas, sunglasses",
+      "Perfume/cologne",
+      "Toothbrushes, toothpaste, soap, deodorant, lotion, sunblock",
+      "Children's clothes and footwear, ages 1-16",
+      "Children's books (ages 1-16), parenting books",
+      "School supplies and backpacks",
+      "Blankets and sleeping bags"
+    ],
+    "does_not_accept": [
+      "Baby products",
+      "Furniture",
+      "Stuffed animals",
+      "Toys",
+      "Mattresses"
+    ],
+    "condition_required": "like_new",
+    "methods": [
+      "drop_off"
+    ],
+    "seasonal_or_urgent_needs": "Closed for the holidays Dec. 23 - Jan. 12; next drop-off day is Tuesday Jan. 13. Items must be clean and in new or excellent condition.",
+    "status": "active",
+    "source_urls": [
+      "https://solutionsatwork.org/",
+      "https://solutionsatwork.org/donate/",
+      "https://boston.dressforsuccess.org/about-us/faqs/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. This is the main men's (and women's) professional-clothing program in the area: Dress for Success Boston's FAQ points men's donations to Solutions at Work ('SolutionsWear'), and Rosie's Place refers clothing donors here."
+  },
+  {
+    "org_name": "Boston Rescue Mission",
+    "org_type": "nonprofit",
+    "mission": "Christian nonprofit in downtown Boston offering shelter, meals, recovery and transitional programs that help people at risk achieve healthy, self-sufficient lives.",
+    "website": "https://www.brm.org",
+    "donation_page_url": "https://www.brm.org/copy-of-wish-list",
+    "phone": "617-446-3458 (donation questions); 617-338-9000 (main)",
+    "email": "volunteer@brm.org (donation questions); info@brm.org (general)",
+    "locations": [
+      {
+        "name": "Boston Rescue Mission",
+        "street_address": "39 Kingston St",
+        "city": "Boston",
+        "zip": "02111",
+        "location_type": "shelter",
+        "donation_hours": null,
+        "notes": "Wish-list page says 'Drop off items to 39 Kingston St, downtown Boston' but gives no hours; call 617-446-3458 first."
+      }
+    ],
+    "accepts": [
+      "Winter essentials: hats, gloves, hoodies (sizes L, XL, 2X, 3X)",
+      "Gift cards of $25 or more (Amazon, Roche Bros., Star Market, Target, Walmart, Old Navy)",
+      "Amazon wish-list items shipped directly",
+      "Food from food providers (page cites the Good Samaritan Act)"
+    ],
+    "does_not_accept": null,
+    "condition_required": null,
+    "methods": [
+      "drop_off",
+      "wishlist_purchase"
+    ],
+    "seasonal_or_urgent_needs": "Holiday list: winter hats, gloves and hoodies in sizes L-3X, and $25+ gift cards. The full wish list is a PDF/Amazon list that was not read, so the accepts list here is partial.",
+    "status": "active",
+    "source_urls": [
+      "https://www.brm.org/copy-of-wish-list",
+      "https://www.brm.org/ways-to-give",
+      "https://www.brm.org/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. Site does not state whether used clothing is accepted or what condition is required; its full wish list sits in a PDF and an Amazon list."
+  },
+  {
+    "org_name": "Somerville Homeless Coalition",
+    "org_type": "nonprofit",
+    "mission": "Provides shelter, housing, street outreach, case management and food assistance (Project SOUP) to people facing homelessness, eviction and food insecurity in the Somerville area.",
+    "website": "https://somervillehomelesscoalition.org",
+    "donation_page_url": "https://somervillehomelesscoalition.org/current-client-needs/",
+    "phone": "617-623-6111",
+    "email": "info@shcinc.org",
+    "locations": [
+      {
+        "name": "Project SOUP food pantry",
+        "street_address": "165 Broadway",
+        "city": "Somerville",
+        "zip": null,
+        "location_type": "office",
+        "donation_hours": null,
+        "notes": "Page says Project SOUP donations (food and toiletries) can be dropped off here; no hours given."
+      },
+      {
+        "name": "Somerville Homeless Coalition office",
+        "street_address": "362 Summer Street",
+        "city": "Somerville",
+        "zip": "02144",
+        "location_type": "office",
+        "donation_hours": "Do not drop off without contacting and confirming with staff first (limited storage)",
+        "notes": "Mailing address is P.O. Box 440436. An online donation inquiry form is offered."
+      }
+    ],
+    "accepts": [
+      "For clients living outside: winter coats, winter boots, winter hats, weatherproof gloves, wool socks, raincoats, hand warmers",
+      "Men's boxer briefs, women's underwear",
+      "Sturdy backpacks, sleeping bags, tents and tarps, portable chargers",
+      "Chapstick, lotion, deodorant, body wipes and baby wipes, travel-sized shampoo and conditioner, nail clippers",
+      "Bottled water, Gatorade, electrolyte packets, individually packaged snacks",
+      "For Project SOUP: toothbrushes, shampoo and conditioner, body wash and soap, deodorant, hand soap, adult diapers, baby diapers (sizes 4-6), toilet paper, paper towels, pantry staples"
+    ],
+    "does_not_accept": [
+      "Certain clothing (not specified)",
+      "Dress shoes",
+      "Pillows",
+      "Toys",
+      "School supplies",
+      "Books"
+    ],
+    "condition_required": null,
+    "methods": [
+      "appointment",
+      "drop_off",
+      "wishlist_purchase"
+    ],
+    "seasonal_or_urgent_needs": "Current-needs page (updated 2026-10-20) lists winter outdoor gear for unsheltered clients. All Project SOUP donations must be unopened and unexpired. Refers book and clothing donors to Second Chances or More Than Words.",
+    "status": "active",
+    "source_urls": [
+      "https://somervillehomelesscoalition.org/current-client-needs/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. The page does not state a condition rule for clothing and gear (only that Project SOUP items must be unopened and unexpired), so condition_required is left null. Staff must confirm before any drop-off at the office."
+  },
+  {
+    "org_name": "Bridge Over Troubled Waters",
+    "org_type": "nonprofit",
+    "mission": "Boston agency providing services (street outreach, drop-in, medical van, shelter and transitional housing, education and career help) for homeless, runaway and at-risk youth ages 14-24.",
+    "website": "https://bridgeotw.org",
+    "donation_page_url": "https://bridgeotw.org/get-involved-3/community-engagement/",
+    "phone": "617-423-9575",
+    "email": "kamoro@bridgeotw.org (drives and in-kind donations contact named on the page); bridge@bridgeotw.org (general)",
+    "locations": [
+      {
+        "name": "Bridge Over Troubled Waters headquarters",
+        "street_address": "47 West Street",
+        "city": "Boston",
+        "zip": "02111",
+        "location_type": "shelter",
+        "donation_hours": "Mon-Fri 10 AM - 4 PM",
+        "notes": "Page gives the Mon-Fri 10-4 window for donations; 47 West Street is the headquarters address from the site footer. Contact Katie Amoro before organizing a drive."
+      }
+    ],
+    "accepts": [
+      "New seasonal clothing for youth and young adults (Amazon Seasonal Wish List; socks supplied by Bombas partnership)",
+      "New baby items (Baby Bundles for young parents)",
+      "New household supplies for Welcome Home Baskets",
+      "Gift cards, $25 denominations suggested"
+    ],
+    "does_not_accept": [
+      "Used items (all items must be new)"
+    ],
+    "condition_required": "new",
+    "methods": [
+      "drop_off",
+      "wishlist_purchase"
+    ],
+    "seasonal_or_urgent_needs": "Homepage holiday appeal asks for gifts, warm winter clothing and holiday meals. Seasonal wish list is updated through the year.",
+    "status": "active",
+    "source_urls": [
+      "https://bridgeotw.org/get-involved-3/community-engagement/",
+      "https://bridgeotw.org/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. Specific item lists live on Amazon wish lists that were not read."
+  },
+  {
+    "org_name": "Y2Y Harvard Square",
+    "org_type": "nonprofit",
+    "mission": "Student-run overnight shelter in Harvard Square for young adults ages 18-24 experiencing homelessness, operated seasonally by Y2Y Network.",
+    "website": "https://www.y2ynetwork.org",
+    "donation_page_url": "https://www.y2ynetwork.org/get-involved",
+    "phone": "617-544-7073 (number shown beside the 66 Winthrop St. listing on the Harvard Square page)",
+    "email": "y2yharvardsquare@pbha.org",
+    "locations": [
+      {
+        "name": "Y2Y Harvard Square shelter",
+        "street_address": "66 Winthrop St.",
+        "city": "Cambridge",
+        "zip": null,
+        "location_type": "shelter",
+        "donation_hours": null,
+        "notes": "The site does not offer in-person item drop-off; it asks donors to buy from its Amazon Wishlist. Mailing address for checks: Y2Y Network, 955 Mass Ave, #424, Cambridge, MA 02139."
+      }
+    ],
+    "accepts": [
+      "Items bought from the Y2Y HSQ Amazon Wishlist (site mentions blankets, chapstick, towels)"
+    ],
+    "does_not_accept": null,
+    "condition_required": "new",
+    "methods": [
+      "wishlist_purchase"
+    ],
+    "seasonal_or_urgent_needs": "Site says the shelter is in 'constant need of items, from blankets to chapstick, to towels'. Shelter is seasonal; an off-season contact email is listed.",
+    "status": "active",
+    "source_urls": [
+      "https://www.y2ynetwork.org/get-involved",
+      "https://www.y2ynetwork.org/harvard-square"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. No drop-off of used clothing is advertised; wishlist purchases only. Address/phone were read from a resource table on the Harvard Square page and should be double-checked."
+  },
+  {
+    "org_name": "Bay Cove Human Services (CASPAR)",
+    "org_type": "nonprofit",
+    "mission": "Bay Cove provides mental health, addiction, homelessness, disability and aging services in Greater Boston; its CASPAR programs run the Emergency Services Center shelter in Cambridge and the First Step street outreach team in Cambridge and Somerville.",
+    "website": "https://www.baycovehumanservices.org",
+    "donation_page_url": "https://baycovehumanservices.org/donate",
+    "phone": "617-371-3000 (Bay Cove main); 617-661-0600 (CASPAR Emergency Services Center)",
+    "email": "development@baycove.org",
+    "locations": [
+      {
+        "name": "CASPAR Emergency Services Center (shelter)",
+        "street_address": "240 Albany St.",
+        "city": "Cambridge",
+        "zip": null,
+        "location_type": "shelter",
+        "donation_hours": null,
+        "notes": "Listed as the shelter location; the site does not say whether goods can be dropped here."
+      },
+      {
+        "name": "Bay Cove Human Services headquarters",
+        "street_address": "66 Canal Street",
+        "city": "Boston",
+        "zip": "02114",
+        "location_type": "office",
+        "donation_hours": null,
+        "notes": "Address given for mailed checks only."
+      }
+    ],
+    "accepts": null,
+    "does_not_accept": null,
+    "condition_required": null,
+    "methods": [],
+    "seasonal_or_urgent_needs": "Current campaign 'Give Warmth - Give Hope' is a monetary appeal; a Giving Tuesday packing party was held December 1, 2026.",
+    "status": "unclear",
+    "source_urls": [
+      "https://baycovehumanservices.org/donate",
+      "https://baycovehumanservices.org/caspar",
+      "https://baycovehumanservices.org/contact-us"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. Bay Cove's donate and CASPAR pages describe only monetary giving and volunteering (Cookin' With CASPAR); no in-kind clothing or toiletry guidance is published. Donors would need to ask development@baycove.org before bringing goods."
+  },
+  {
+    "org_name": "Heading Home",
+    "org_type": "nonprofit",
+    "mission": "Works to prevent and end homelessness by providing emergency shelter, transitional and permanent supportive housing and career and financial services to families and individuals in Greater Boston.",
+    "website": "https://headinghomeinc.org",
+    "donation_page_url": "https://headinghomeinc.org/get-involved/volunteer/",
+    "phone": "617-864-8140",
+    "email": "development@headinghomeinc.org (in-kind donations and drives); info@headinghomeinc.org (general)",
+    "locations": [
+      {
+        "name": "Heading Home office",
+        "street_address": "186 Massachusetts Avenue",
+        "city": "Boston",
+        "zip": "02115",
+        "location_type": "office",
+        "donation_hours": null,
+        "notes": "Address from the site footer. No public drop-off hours are posted; in-kind donations and drives are coordinated by email with the development team."
+      }
+    ],
+    "accepts": [
+      "Kits of new, unused items assembled from its kit list (for clients in shelter and those moving into housing)",
+      "Winter clothing drives: winter coats sizes 2T to adult 2XL, hats, mittens, scarves",
+      "New fully stocked school backpacks (Backpack Buddies, July-August)",
+      "Gift cards for parents in shelter (holiday program)"
+    ],
+    "does_not_accept": null,
+    "condition_required": "new",
+    "methods": [
+      "appointment"
+    ],
+    "seasonal_or_urgent_needs": "'Heading Home for the Holidays': gift cards for parents in shelter, and winter clothing drives (coats 2T-adult 2XL, hats, mittens, scarves).",
+    "status": "active",
+    "source_urls": [
+      "https://headinghomeinc.org/get-involved/volunteer/",
+      "https://headinghomeinc.org/get-involved/",
+      "https://headinghomeinc.org/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. The site states kits must be new and unused but does not say whether winter-drive coats must be new. The kit list is a separate document that was not read."
+  },
+  {
+    "org_name": "Uncommon Threads",
+    "org_type": "nonprofit",
+    "mission": "Program of Family Services of the Merrimack Valley that gives low-income women styling sessions and donated clothing to build self-esteem; funded in part by its resale store, Uncommon Closet.",
+    "website": "https://www.uncommonthreads.org",
+    "donation_page_url": "https://www.uncommonthreads.org/wardrobe-donations",
+    "phone": "978-219-9559",
+    "email": "operations@uncommonthreads.org (wardrobe donations); admin@uncommonthreads.org (general)",
+    "locations": [
+      {
+        "name": "Uncommon Threads",
+        "street_address": "60 Island Street, Suite 150",
+        "city": "Lawrence",
+        "zip": "01840",
+        "location_type": "store",
+        "donation_hours": "By appointment only, Tuesdays and Saturdays 10am-2pm",
+        "notes": "OUTSIDE the Boston metro area (Lawrence, about 30 miles north). No pickup or mail-in option is described. Enter side parking lot past Rapscallion Brewery; pink door at top of loading dock."
+      }
+    ],
+    "accepts": [
+      "Women's clothing in new or like-new condition: tops and camisoles, jeans and pants, dresses, blazers and jackets",
+      "Women's shoes and handbags",
+      "Jewelry and belts",
+      "Designer items (sold in its resale store)",
+      "Amazon Wishlist items"
+    ],
+    "does_not_accept": [
+      "Men's clothing",
+      "Children's clothing",
+      "Pajamas",
+      "Wigs",
+      "Anything stained, torn or pilled, or not in new or excellent condition"
+    ],
+    "condition_required": "like_new",
+    "methods": [
+      "appointment",
+      "wishlist_purchase"
+    ],
+    "seasonal_or_urgent_needs": "Seasonal schedule: fall and winter clothes accepted September-February; spring and summer clothes March-July; limited donations in August.",
+    "status": "active",
+    "source_urls": [
+      "https://www.uncommonthreads.org/wardrobe-donations",
+      "https://www.uncommonthreads.org/contact-us"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. Out of the metro area and drop-off only, so it is out of scope for a Boston directory unless a wider radius is wanted."
+  },
+  {
+    "org_name": "Second Chances",
+    "org_type": "nonprofit",
+    "mission": "Collects donated clothing, shoes and accessories and provides them free, through nonprofit service providers, to homeless and lower-income people in Somerville, Cambridge and adjacent communities; items clients cannot use are recycled or sold wholesale to fund the work.",
+    "website": "https://secondchances.org",
+    "donation_page_url": "https://secondchances.org/donate-clothing/",
+    "phone": null,
+    "email": null,
+    "locations": [
+      {
+        "name": "Bin at Whole Foods Market, Arlington",
+        "street_address": "808 Massachusetts Avenue",
+        "city": "Arlington",
+        "zip": null,
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Bin is in the far corner of the parking lot."
+      },
+      {
+        "name": "Bin at Museum of Science parking garage",
+        "street_address": "One Science Park",
+        "city": "Boston",
+        "zip": null,
+        "location_type": "bin",
+        "donation_hours": "Garage hours: Sun-Thu 5:30 a.m.-11:00 p.m.; Fri-Sat 5:30 a.m.-midnight",
+        "notes": "Inside the garage, ground level along the wall parallel to McGrath Highway. Take a ticket; 30 minutes to exit without paying."
+      },
+      {
+        "name": "Bin at Tufts University campus",
+        "street_address": "101 Talbot Avenue",
+        "city": "Medford",
+        "zip": null,
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "At the back of the driveway to the left of the office/house; near the Medford/Somerville line."
+      },
+      {
+        "name": "Bin at Tufts University, Houston Hall",
+        "street_address": "Side entrance to Houston Hall, near Carmichael Hall",
+        "city": "Medford",
+        "zip": null,
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Corner parking space to the right of the green dumpsters."
+      },
+      {
+        "name": "Bin at TAB parking lot, West Somerville",
+        "street_address": "169 Holland Street",
+        "city": "Somerville",
+        "zip": null,
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Near the exit, left of the attendant's booth."
+      },
+      {
+        "name": "Bin at Elevate, Cambridge Crossing (residents only)",
+        "street_address": "One Leighton Street",
+        "city": "Cambridge",
+        "zip": null,
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "For Elevate residents only."
+      },
+      {
+        "name": "Temporary public clothing drive: Fresh Connection, Cambridge",
+        "street_address": "966 Cambridge Street",
+        "city": "Cambridge",
+        "zip": "02141",
+        "location_type": "bin",
+        "donation_hours": "Dec 13-31, 2026: Mon-Wed 9am-9pm, Thu-Sat 9am-10pm, Sun 10am-8pm (Christmas Day 2-8pm)",
+        "notes": "Drop off in lobby. Ends December 31, 2026."
+      },
+      {
+        "name": "Temporary public clothing drive: Elements Massage, Medford",
+        "street_address": "40 High Street",
+        "city": "Medford",
+        "zip": "02155",
+        "location_type": "bin",
+        "donation_hours": "Dec 1, 2026 - Jan 31, 2027: 9am-8:45pm daily (3pm closing Dec 24 and Dec 31; closed Christmas and New Year's Day)",
+        "notes": "Ends January 31, 2027."
+      },
+      {
+        "name": "Temporary public clothing drive: Eastern Bank, Somerville",
+        "street_address": "102 Fellsway West at Mystic Avenue",
+        "city": "Somerville",
+        "zip": "02145",
+        "location_type": "bin",
+        "donation_hours": "Dec 7-31, 2026: Mon-Thu 9am-4pm, Fri 9am-5pm, Sat 9am-noon",
+        "notes": "Ends December 31, 2026."
+      },
+      {
+        "name": "Temporary public clothing drive: Fresh Connection, Somerville",
+        "street_address": "690 Broadway",
+        "city": "Somerville",
+        "zip": "02144",
+        "location_type": "bin",
+        "donation_hours": "Dec 13-31, 2026: Mon-Wed 9:30am-9pm (other days not captured)",
+        "notes": "Ends December 31, 2026."
+      }
+    ],
+    "accepts": [
+      "Clothing from any era, in any size, for any age or gender",
+      "Footwear: shoes, sandals, sneakers, boots",
+      "Outerwear: all kinds of coats and jackets",
+      "Bathing suits, workout clothing, athletic wear",
+      "Wearable accessories: belts, hats, scarves, gloves",
+      "Purses and bags",
+      "Costume jewelry",
+      "Aprons"
+    ],
+    "does_not_accept": [
+      "Anything not on the accepted list",
+      "Hangers and boxes (bag items in small or medium bags)",
+      "Donations at its office or warehouse"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "bin",
+      "drop_off"
+    ],
+    "seasonal_or_urgent_needs": "Most needed: men's clothing of all types and sizes; women's clothing, especially larger sizes; footwear in good condition for men and women. Several pop-up public clothing drives run through December 31, 2026 (Medford through January 31, 2027).",
+    "status": "active",
+    "source_urls": [
+      "https://secondchances.org/donate-clothing/",
+      "https://secondchances.org/contact/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. IMPORTANT CHANGE: the long-standing Cambridge bins at Fresh Pond/Danehy Park were REMOVED as of October 26, 2026 and should be deleted from any older listing. Pick-up only for corporate/institutional drives of 350+ lb within 30 minutes of its Cambridge warehouse. Contact is by web form (no public phone/email captured); mailing address P.O. Box 441328, Somerville, MA 02144-1328."
+  },
+  {
+    "org_name": "Epilepsy Foundation New England (Donation Center)",
+    "org_type": "nonprofit",
+    "mission": "Supports people with epilepsy and seizure disorders in New England through education, advocacy, programs and research; its Donation Center collects used clothing and household goods and sells them to the for-profit thrift chain Savers, with proceeds funding the Foundation.",
+    "website": "https://epilepsynewengland.org",
+    "donation_page_url": "https://www.donatenewengland.org/acceptable-items",
+    "phone": "888-322-8209",
+    "email": null,
+    "locations": [
+      {
+        "name": "EFNE bin at Whole Foods, Brighton",
+        "street_address": "15 Washington St.",
+        "city": "Brighton (Boston)",
+        "zip": "02135",
+        "location_type": "bin",
+        "donation_hours": "Bins described as available 24/7",
+        "notes": null
+      },
+      {
+        "name": "EFNE bin at Octagon Properties, Brighton",
+        "street_address": "7 Sutherland Rd.",
+        "city": "Brighton (Boston)",
+        "zip": "02135",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "On residential property; the site's own data flags this location as having missing coordinates, so it may not appear on the public map."
+      },
+      {
+        "name": "EFNE bin at Octagon Properties, Boston",
+        "street_address": "829 Beacon Street",
+        "city": "Boston",
+        "zip": "02215",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "On residential property; public access not confirmed."
+      },
+      {
+        "name": "EFNE bin at Whole Foods, Jamaica Plain",
+        "street_address": "20 Perkins Street",
+        "city": "Jamaica Plain (Boston)",
+        "zip": "02130",
+        "location_type": "bin",
+        "donation_hours": "Bins described as available 24/7",
+        "notes": null
+      },
+      {
+        "name": "EFNE bin at MIT Sidney-Pacific dorm",
+        "street_address": "70 Pacific St",
+        "city": "Cambridge",
+        "zip": "02139",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "On a university dorm site; public access not confirmed."
+      },
+      {
+        "name": "EFNE bin at MIT Westgate Lot",
+        "street_address": "Vassar Street",
+        "city": "Cambridge",
+        "zip": "02139",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Newly added row in the site's location data; type not filled in."
+      },
+      {
+        "name": "EFNE bin at Whole Foods, Medford",
+        "street_address": "2151 Mystic Valley Pkwy",
+        "city": "Medford",
+        "zip": "02155",
+        "location_type": "bin",
+        "donation_hours": "Bins described as available 24/7",
+        "notes": null
+      },
+      {
+        "name": "EFNE bin at Lasell Village",
+        "street_address": "120 Seminary Ave",
+        "city": "Newton",
+        "zip": "02466",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "On a senior-living campus; public access not confirmed."
+      },
+      {
+        "name": "EFNE bin at First Parish Waltham / Waltham Clothing Exchange",
+        "street_address": "50 Church St",
+        "city": "Waltham",
+        "zip": "02451",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": null
+      },
+      {
+        "name": "EFNE bin at Whole Foods, Melrose",
+        "street_address": "880 Main Street",
+        "city": "Melrose",
+        "zip": "02176",
+        "location_type": "bin",
+        "donation_hours": "Bins described as available 24/7",
+        "notes": null
+      },
+      {
+        "name": "EFNE bin at Sun & Ski / Hogan Tire, Woburn",
+        "street_address": "406 Washington St.",
+        "city": "Woburn",
+        "zip": "01801",
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": null
+      }
+    ],
+    "accepts": [
+      "All clothing including coats, hats, socks, outerwear, costumes, tops, bottoms, suits",
+      "All shoes, sandals, boots, snow boots",
+      "Hats, scarves, gloves, belts, purses, jewelry and other accessories",
+      "Linens and drapes",
+      "Books (hardcover and paperback)",
+      "Small household items: dishware, glassware, pots, pans, silverware, small kitchen appliances",
+      "Small toys with all pieces",
+      "Collectibles and memorabilia",
+      "Flat-screen TVs under 27 inches in working order",
+      "Lamps (no bulbs)",
+      "Bins take clothing, shoes, linens, drapes and books only"
+    ],
+    "does_not_accept": [
+      "Damaged or unusable clothing; wet items",
+      "Toiletries of any kind, eyeglasses and healthcare products (shower chairs, commodes, wheelchairs, hospital beds)",
+      "Furniture of any kind, beds, mattresses, futons, frames",
+      "Large appliances",
+      "Magazines, newspapers, encyclopedias, textbooks",
+      "Infant/child products: car seats, cribs, strollers, high chairs, diapers, bottles",
+      "Hazardous materials, batteries, paints, chemicals, any liquids",
+      "Weapons",
+      "Construction materials and anything that must be installed",
+      "CRT, projection or large TVs and monitors",
+      "Anything that runs on fuel (grills, mowers, camp stoves)",
+      "Swimming pools and marine vessels",
+      "Large exercise equipment (treadmills, ellipticals)",
+      "Any single box or item over 50 pounds"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "free_pickup",
+      "bin",
+      "drop_off"
+    ],
+    "seasonal_or_urgent_needs": "Curbside pickups run 7am to dusk; routes reach most neighborhoods every 4-6 weeks. Bags and boxes must be labeled 'EF' or 'Epilepsy Foundation' and left within 100 feet of the road by 7am. Text DONATE to 334455 is also offered.",
+    "status": "active",
+    "source_urls": [
+      "https://epilepsynewengland.org/get-involved/donate-clothes",
+      "https://www.donatenewengland.org/acceptable-items",
+      "https://www.donatenewengland.org/drop-off-locations",
+      "https://stores.savers.com/ma/westroxbury/community-donation-center-cdc1065.html"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. Donations are sold to Savers (for-profit); the Foundation states 100% of its profit from that sale supports its mission. The donation site has moved to donatenewengland.org (old donateclothes.epilepsynewengland.org links redirect). Bin list was read from the location data file that feeds the site's map (84 rows New England-wide); listed here are the rows in the Boston metro area. Savers stores in West Roxbury and Saugus also take donations on its behalf (see Savers record)."
+  },
+  {
+    "org_name": "Boomerangs (Fenway Health / AIDS Action)",
+    "org_type": "nonprofit",
+    "mission": "Former chain of thrift stores started by AIDS Action (now Fenway Health's Public Health Division) to fund HIV care and services.",
+    "website": "https://fenwayhealth.org",
+    "donation_page_url": "https://fenwayhealth.org/boomerangs-thrift-stores-closing/",
+    "phone": null,
+    "email": null,
+    "locations": [],
+    "accepts": [],
+    "does_not_accept": [],
+    "condition_required": null,
+    "methods": [],
+    "seasonal_or_urgent_needs": null,
+    "status": "closed",
+    "source_urls": [
+      "https://fenwayhealth.org/boomerangs-thrift-stores-closing/",
+      "https://shop.mtwyouth.org/pages/boomerangscambridgestore"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "CONFIRMED CLOSED as a Fenway Health operation: Fenway Health announced its Jamaica Plain, Central Square and South End Boomerangs stores would close in June (2024) and stopped accepting donations. The Boomerangs NAME lives on under a different nonprofit: More Than Words now runs 'Boomerangs by More Than Words' thrift stores in Cambridge (563 Massachusetts Ave), Boston and Waltham. See the More Than Words record; any old Boomerangs addresses in Jamaica Plain or the South End should be removed."
+  },
+  {
+    "org_name": "More Than Words (Boomerangs by More Than Words)",
+    "org_type": "nonprofit",
+    "mission": "Youth-run social enterprise that empowers young adults who are in foster care, court-involved, homeless or out of school to take charge of their lives by running a business selling donated books, clothing and home goods.",
+    "website": "https://shop.mtwyouth.org",
+    "donation_page_url": "https://shop.mtwyouth.org/pages/donate-your-stuff",
+    "phone": "617-674-5565 (Boston store page); 617-865-6473 (Boston number on donation page)",
+    "email": "info@mtwyouth.org (general); bookdrives@mtwyouth.org (furniture drop-off review)",
+    "locations": [
+      {
+        "name": "More Than Words Boston thrift store",
+        "street_address": "242 East Berkeley St.",
+        "city": "Boston",
+        "zip": "02118",
+        "location_type": "store",
+        "donation_hours": "During open store hours: Tue-Fri 11AM-7PM, Sat-Sun 10AM-6PM, closed Mon",
+        "notes": "Ring bell at marked side garage door or bring into store. Call ahead for 20+ boxes/bags. Also the mail-in address (Attn: Donations)."
+      },
+      {
+        "name": "Boomerangs by More Than Words, Cambridge",
+        "street_address": "563 Massachusetts Ave.",
+        "city": "Cambridge",
+        "zip": "02139",
+        "location_type": "store",
+        "donation_hours": "APPOINTMENT REQUIRED: call 617-749-4278 to confirm a drop-off time. Store hours Tue-Sun 10-6, closed Mon",
+        "notes": "Limited space. Bring to back door and ring bell, or into the store. Paid public lot behind building."
+      },
+      {
+        "name": "More Than Words Waltham thrift store",
+        "street_address": "56 Felton St.",
+        "city": "Waltham",
+        "zip": "02453",
+        "location_type": "store",
+        "donation_hours": "During open store hours: Tue-Fri 11AM-7PM, Sat-Sun 10AM-6PM, closed Mon",
+        "notes": "Phone 781-314-9330. Use the outdoor donation bins or bring through the first garage door. Call ahead for 20+ boxes/bags."
+      }
+    ],
+    "accepts": [
+      "Clothing, all genders and ages: clean, gently used, free of stains or excessive wear (in-season preferred, not required)",
+      "Shoes in pairs, gently used, all genders and sizes",
+      "Bags, backpacks, handbags, belts, hats, scarves, jewelry",
+      "Books (adult, teen, children's), CDs, DVDs, video games, vinyl records",
+      "Small working home electronics and game systems",
+      "Housewares, dinnerware, non-electric kitchenware, lamps, decor",
+      "Gently used bedding and linens, decorative pillows, clean rugs",
+      "Games, unopened puzzles, gently used toys, baby clothing",
+      "Sporting goods, office, craft and art supplies",
+      "Furniture and oversized items only after photo review"
+    ],
+    "does_not_accept": [
+      "Underwear, socks and other undergarments",
+      "Clothing with rips, heavy fading, stains or strong odors",
+      "Opened beauty or hygiene products",
+      "Stuffed animals",
+      "Appliances",
+      "Mattresses, beds, box springs, bed frames",
+      "Cribs, car seats, strollers; used pacifiers or bottles",
+      "Encyclopedias, magazines, periodicals, textbooks over 10 years old",
+      "Audio cassettes and VHS",
+      "Food, cleaning supplies, chemicals, paint, hazardous materials",
+      "Opened puzzles",
+      "Broken, damaged, incomplete or moldy items"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "drop_off",
+      "bin",
+      "free_pickup",
+      "mail",
+      "appointment"
+    ],
+    "seasonal_or_urgent_needs": "Pickups require a minimum of 8 boxes/bags, are booked online, and cover Massachusetts addresses within roughly an hour of Boston; drivers cannot enter homes. The pickup page does not state a fee. Donation containers are hosted at partner sites (map on the site; some are residents-only or scheduled).",
+    "status": "active",
+    "source_urls": [
+      "https://shop.mtwyouth.org/pages/donate-your-stuff",
+      "https://shop.mtwyouth.org/pages/donation-pickups",
+      "https://shop.mtwyouth.org/pages/donationdropoff",
+      "https://shop.mtwyouth.org/pages/boomerangsbostonstore",
+      "https://shop.mtwyouth.org/pages/boomerangscambridgestore",
+      "https://shop.mtwyouth.org/pages/boomerangswalthamstore",
+      "https://shop.mtwyouth.org/pages/contact-us"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list; successor to the Boomerangs name. Two different phone numbers appear for the Boston store (617-674-5565 on the store page, 617-865-6473 on the donation page). The list of outdoor donation-container sites is in an interactive map that could not be read."
+  },
+  {
+    "org_name": "City of Boston textile recycling program",
+    "org_type": "government",
+    "mission": "City of Boston Zero Waste program that lets any Boston resident recycle or donate clothes, shoes, linens and accessories through drop-off bins, free home pickup booked with a partner, and Zero Waste Day events; about 45% of collected material is resold as second-hand clothing.",
+    "website": "https://www.boston.gov",
+    "donation_page_url": "https://www.boston.gov/trash-and-recycling/special-collection-items/clothing-and-textiles",
+    "phone": "617-635-4500 (Boston 311)",
+    "email": "dispatch@cmrkne.com (to report an overflowing bin)",
+    "locations": [
+      {
+        "name": "Bin, Allston",
+        "street_address": "115 Harvard Ave (parking lot behind the buildings)",
+        "city": "Boston (Allston)",
+        "zip": null,
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": null
+      },
+      {
+        "name": "Bins, Brighton",
+        "street_address": "2-4 Fidelis Way; 35 Fidelis Way (Commonwealth Development); 398 Market Street; Baldwin Early Learning Center, 121 Corey Road; Boston Green Academy, 20 Warren Street; Mary Lyon Pilot High School, 95 Beechcroft Street",
+        "city": "Boston (Brighton)",
+        "zip": null,
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Six separate bin sites."
+      },
+      {
+        "name": "Bins, Charlestown",
+        "street_address": "50 Monument Street (by basketball courts); 162 Medford Street; Warren Prescott K-8, 8 Pearl Street (inside playground gates; white bin)",
+        "city": "Boston (Charlestown)",
+        "zip": null,
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Three bin sites."
+      },
+      {
+        "name": "Bin, Chinatown",
+        "street_address": "Tai Tung Village, 240 Hudson Street (pathway off Hudson St)",
+        "city": "Boston (Chinatown)",
+        "zip": null,
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": null
+      },
+      {
+        "name": "Bins, Dorchester",
+        "street_address": "Mather Elementary, 1 Parish Street; Boston International Newcomers Academy, 100 Maxwell Street; PA Shaw Elementary, 429 Norfolk Street; Thomas J Kenny School, 19 Oakton Avenue; UP Academy Holland, 85 Olney Street",
+        "city": "Boston (Dorchester)",
+        "zip": null,
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Five bin sites."
+      },
+      {
+        "name": "Bins, East Boston",
+        "street_address": "Municipal Parking Lot #05, 166 London Street; Dante Alighieri Montessori School, 37 Gove Street (white bin)",
+        "city": "Boston (East Boston)",
+        "zip": null,
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Two bin sites."
+      },
+      {
+        "name": "Bins, Fenway and Mission Hill",
+        "street_address": "McKinley Middle School, 50 St. Mary's Street; Edward M. Kennedy Academy for Health Careers, 10 Fenwood Road; Boston Building Resources, 100 Terrace Street",
+        "city": "Boston (Fenway / Mission Hill)",
+        "zip": null,
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Three bin sites."
+      },
+      {
+        "name": "Bins, Hyde Park",
+        "street_address": "Bow Street (by basketball courts); 420 West St. (George Wright Golf Course parking lot); 1234 Hyde Park Ave (parking lot)",
+        "city": "Boston (Hyde Park)",
+        "zip": null,
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Three bin sites."
+      },
+      {
+        "name": "Bins, Jamaica Plain",
+        "street_address": "125 South Street; James Hennigan School, 200 Heath Street",
+        "city": "Boston (Jamaica Plain)",
+        "zip": null,
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Two bin sites."
+      },
+      {
+        "name": "Bin, North End",
+        "street_address": "Nazzaro Center parking lot, 30 North Bennet Street",
+        "city": "Boston (North End)",
+        "zip": null,
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": null
+      },
+      {
+        "name": "Bins, Roslindale",
+        "street_address": "10 Taft Hill Terrace; 128 Brookway Road",
+        "city": "Boston (Roslindale)",
+        "zip": null,
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Two bin sites."
+      },
+      {
+        "name": "Bins, Roxbury",
+        "street_address": "Across from 30 Annunciation Road (Alice Taylor Development); Boston Latin Academy, 205 Townsend Street (Warren St side; white bin); Rafael Hernandez School, 61 School Street; Municipal Lot 33, 3042 Washington St.",
+        "city": "Boston (Roxbury)",
+        "zip": null,
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Four bin sites."
+      },
+      {
+        "name": "Bin, South Boston",
+        "street_address": "400 Frontage Road, Public Works Central Facility",
+        "city": "Boston (South Boston)",
+        "zip": null,
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": null
+      },
+      {
+        "name": "Bin, South End",
+        "street_address": "Across from 1 Chandler St. (Animal Rescue League of Boston)",
+        "city": "Boston (South End)",
+        "zip": null,
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": null
+      },
+      {
+        "name": "Bins, West Roxbury",
+        "street_address": "315 Gardner Street (Millennium Park); 39-41 Corey Street; 1205 Centre St (Sophie Snow Place); 20 Mt Vernon St (Patrick Lyndon Pilot School)",
+        "city": "Boston (West Roxbury)",
+        "zip": null,
+        "location_type": "bin",
+        "donation_hours": null,
+        "notes": "Four bin sites."
+      }
+    ],
+    "accepts": [
+      "Clothes: tops, sweaters, dresses, coats and jackets, pants, jeans, skirts, shorts, suits, socks, pajamas, underwear, bras, baby clothes",
+      "All shoes including boots, sneakers, sandals, slippers, cleats",
+      "Linens: sheets, pillowcases, blankets, comforters, quilts, towels, curtains, tablecloths",
+      "Hats, bags, belts, gloves, ties, scarves, bathrobes, jewelry",
+      "Stuffed animals",
+      "Home pickup only: small household items, dishes, pots and pans, small appliances, books, CDs and DVDs, musical instruments, bikes, luggage, area rugs up to 4x4 feet"
+    ],
+    "does_not_accept": [
+      "Wet, moldy or dirty items",
+      "Furniture and mattresses, mattress covers, air mattresses",
+      "Sleeping pillows",
+      "Bulky items such as microwaves",
+      "Pianos and organs",
+      "Magazines",
+      "Anything with bedbugs, moths or signs of infestation"
+    ],
+    "condition_required": "any",
+    "methods": [
+      "bin",
+      "free_pickup",
+      "drop_off"
+    ],
+    "seasonal_or_urgent_needs": "Page last updated 12/18/26. Zero Waste Day drop-off events listed for May 15, Jun 26, Aug 14 and Sep 25 (Boston residents). Items must be clean and dry in a closed plastic bag; avoid soiled, severely stained or ripped items.",
+    "status": "active",
+    "source_urls": [
+      "https://www.boston.gov/trash-and-recycling/special-collection-items/clothing-and-textiles"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. This is a recycling/reuse program, not a charity: material is sorted for resale, wiping cloths and fiber, and the page does not name a nonprofit beneficiary or the pickup partner. Bins are grouped by neighborhood above (41 individual sites in all)."
+  },
+  {
+    "org_name": "Father Bill's & MainSpring",
+    "org_type": "nonprofit",
+    "mission": "Provides emergency shelter, housing and support to individuals and families facing a housing crisis on the South Shore and across Southern Massachusetts.",
+    "website": "https://helpfbms.org",
+    "donation_page_url": "https://helpfbms.org/in-kind-giving/",
+    "phone": "508-427-6448 (Development office, to schedule drop-offs); 617-770-3314 (Yawkey Housing Resource Center, Quincy)",
+    "email": "info@helpfbms.org",
+    "locations": [
+      {
+        "name": "FBMS Distribution Center / administrative office",
+        "street_address": "430 Belmont St",
+        "city": "Brockton",
+        "zip": "02301",
+        "location_type": "warehouse",
+        "donation_hours": "Mon-Fri 9:30 am - 4:00 pm, scheduled in advance",
+        "notes": "Main in-kind drop-off site; outside the Boston metro area (Brockton)."
+      },
+      {
+        "name": "FBMS Plymouth drop-off",
+        "street_address": "32 Court St, Unit B",
+        "city": "Plymouth",
+        "zip": null,
+        "location_type": "office",
+        "donation_hours": "Weekdays 9:30 am - 4 pm, scheduled in advance",
+        "notes": "Outside the Boston metro area."
+      },
+      {
+        "name": "Yawkey Housing Resource Center",
+        "street_address": "39 Broad Street",
+        "city": "Quincy",
+        "zip": "02169",
+        "location_type": "shelter",
+        "donation_hours": null,
+        "notes": "FBMS's Quincy site. The in-kind page does NOT list Quincy as a drop-off location; confirm by phone before bringing anything here."
+      }
+    ],
+    "accepts": [
+      "Brand-new undergarments and socks",
+      "New flip-flops and shower shoes",
+      "New hooded sweatshirts, sweatpants, T-shirts, gym shorts",
+      "New adult backpacks and drawstring bags",
+      "Toiletries: individual-size shaving cream, soap, deodorant, toothbrushes, toothpaste",
+      "Sunscreen and travel-size mosquito repellent",
+      "Brand-new bedding sets, towels, sheet sets and blankets (queen, full, twin XL)",
+      "Kitchen and household: dishes, pots and pans, flatware, utensils, dish soap, disinfecting wipes, shower curtains, cleaning supplies, paper towels, toilet tissue",
+      "Baby products: diapers, wipes, pull-ups, new onesies",
+      "Gift cards ($10-$25): Walmart, Target, grocery, gas, CharlieCards and bus/commuter rail passes",
+      "Amazon wish list items"
+    ],
+    "does_not_accept": [
+      "Used items of any kind (new items only, for hygiene)",
+      "Books, used clothing, food, furniture and medical equipment (page refers donors to local partners)"
+    ],
+    "condition_required": "new",
+    "methods": [
+      "appointment",
+      "wishlist_purchase"
+    ],
+    "seasonal_or_urgent_needs": "The page's 'urgent items' section still lists summer essentials (sunscreen, travel-size mosquito repellent), which suggests it has not been refreshed for winter.",
+    "status": "active",
+    "source_urls": [
+      "https://helpfbms.org/in-kind-giving/",
+      "https://helpfbms.org/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. The organization's own page was read through a fetch tool that summarizes rather than returns raw text (direct fetch was blocked), so wording is paraphrased. Key point for a Boston-metro directory: published drop-off points are Brockton and Plymouth, not Quincy."
+  },
+  {
+    "org_name": "Boston Health Care for the Homeless Program",
+    "org_type": "nonprofit",
+    "mission": "Provides health care to people experiencing homelessness in Boston at more than 30 clinical sites.",
+    "website": "https://www.bhchp.org",
+    "donation_page_url": "https://www.bhchp.org/events/2026-sox-for-socks/",
+    "phone": "857-654-1000",
+    "email": "developmentteam@bhchp.org (drive planning, per site search result); donorservices@bhchp.org (donors); info@bhchp.org (general)",
+    "locations": [
+      {
+        "name": "BHCHP Jean Yawkey Place (main site)",
+        "street_address": "780 Albany Street",
+        "city": "Boston",
+        "zip": "02118",
+        "location_type": "office",
+        "donation_hours": null,
+        "notes": "General address only. The site does not publish a drop-off address or hours for socks or other goods; contact the development team first."
+      }
+    ],
+    "accepts": [
+      "New white cotton socks (the only in-kind item the site currently asks for)"
+    ],
+    "does_not_accept": null,
+    "condition_required": "new",
+    "methods": [
+      "appointment"
+    ],
+    "seasonal_or_urgent_needs": "'Sox for Socks' campaign with the Red Sox ran in July 2026 (corporate drives through August 31); the site calls new white cotton socks an 'evergreen need'.",
+    "status": "unclear",
+    "source_urls": [
+      "https://www.bhchp.org/events/2026-sox-for-socks/",
+      "https://www.bhchp.org/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. BHCHP has no general in-kind donation page; older newsletters (2014) listed toiletries, underwear and sneakers but nothing current confirms those. Pages were read through a summarizing fetch tool (direct fetch blocked). Treat as socks-only, by arrangement."
+  },
+  {
+    "org_name": "The Salvation Army (Boston Adult Rehabilitation Center family stores)",
+    "org_type": "nonprofit",
+    "mission": "Evangelical Christian charity; goods donated to its family thrift stores are sold to fund Adult Rehabilitation Centers that offer residential recovery programs for people struggling with substance use.",
+    "website": "https://bostonarc.salvationarmy.org",
+    "donation_page_url": "https://bostonarc.salvationarmy.org/bostonarc/donate-goods/",
+    "phone": "1-800-728-7825 (1-800-SA-TRUCK: pickups and drop-off information); 781-231-0803 (Boston ARC, Saugus)",
+    "email": null,
+    "locations": [
+      {
+        "name": "Salvation Army Somerville Store",
+        "street_address": "487 Broadway (national locator shows 483 Broadway)",
+        "city": "Somerville",
+        "zip": "02145",
+        "location_type": "store",
+        "donation_hours": null,
+        "notes": "Hours are not published on either Salvation Army page ('Hours not available'); call 1-800-728-7825."
+      },
+      {
+        "name": "Salvation Army Saugus Store / Boston Adult Rehabilitation Center",
+        "street_address": "209 Broadway",
+        "city": "Saugus",
+        "zip": "01906",
+        "location_type": "store",
+        "donation_hours": null,
+        "notes": "ARC address; the national locator lists a 'Saugus Store' with phone 781-231-0803 but no separate address or hours."
+      }
+    ],
+    "accepts": [
+      "Men's and women's clothing: outerwear, sleepwear, shirts, shoes, suits, skirts, pants, jeans",
+      "Children's clothing",
+      "Household goods: bakeware, bedding, bedspreads, lamps, dishes, pots and pans",
+      "Unbroken furniture including beds, sofas, tables, desks, mattresses",
+      "Working appliances that are not built in",
+      "Bicycles, books, computers, mobile phones, sports equipment, toys",
+      "Vehicles (call first)"
+    ],
+    "does_not_accept": [
+      "Appliances that do not work, are rusty or dirty, or lack a power cord; any gas appliances",
+      "Built-in appliances (ovens, stoves, dishwashers)",
+      "Large console televisions and stereos; televisions older than 5 years",
+      "Automobile parts (tires, wheels, batteries, seats)",
+      "Paint or chemicals of any kind",
+      "Kerosene and gas heaters"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "drop_off",
+      "free_pickup"
+    ],
+    "seasonal_or_urgent_needs": "Boston ARC homepage: 'The Greatest Need right now is new and gently used clothing'. Accepted items vary by location; the organization says to call 800-SA-TRUCK to confirm.",
+    "status": "active",
+    "source_urls": [
+      "https://bostonarc.salvationarmy.org/",
+      "https://bostonarc.salvationarmy.org/bostonarc/donate-goods/",
+      "https://satruck.org/",
+      "https://www.salvationarmyusa.org/ma/somerville/",
+      "https://www.salvationarmyusa.org/ma/saugus/",
+      "https://www.salvationarmyusa.org/ma/cambridge/",
+      "https://www.salvationarmyusa.org/ma/boston/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "The only Salvation Army thrift/donation stores its own sites list near Boston are Somerville and Saugus (others: Lynn, 10 Munroe Street; Haverhill; Salem NH). Its own two sites disagree on the Somerville street number (487 vs 483 Broadway). The Cambridge (402 Massachusetts Avenue) and Boston (1500 Washington Street) sites are community centers, not listed as thrift or goods drop-offs. Free pickup is booked by ZIP code at satruck.org or 1-800-SA-TRUCK; the ZIP-based drop-off finder could not be read without submitting a search, so store hours remain unconfirmed."
+  },
+  {
+    "org_name": "Savers (TVI, Inc.)",
+    "org_type": "for_profit",
+    "mission": "For-profit thrift retailer. Shopping there supports no nonprofit; goods donated at its Community Donation Centers are bought from a partner nonprofit, which in Massachusetts is Epilepsy Foundation New England.",
+    "website": "https://www.savers.com",
+    "donation_page_url": "https://stores.savers.com/ma/",
+    "phone": "617-340-2256 (West Roxbury donation center); 857-353-6430 (Saugus donation center)",
+    "email": null,
+    "locations": [
+      {
+        "name": "Savers Community Donation Center, West Roxbury",
+        "street_address": "1230 VFW Pkwy",
+        "city": "West Roxbury (Boston)",
+        "zip": "02132",
+        "location_type": "attended_donation_center",
+        "donation_hours": "Mon-Sat 7:30 a.m. - 9:00 p.m.; Sun 9:30 a.m. - 7:00 p.m. (page shows Friday Dec. 25 closed for the holiday)",
+        "notes": "Benefits Epilepsy Foundation New England. Store phone 617-323-9213."
+      },
+      {
+        "name": "Savers Community Donation Center, Saugus",
+        "street_address": "1160 Broadway",
+        "city": "Saugus",
+        "zip": "01906",
+        "location_type": "attended_donation_center",
+        "donation_hours": "Mon-Sat 9:00 a.m. - 9:00 p.m.; Sun 10:00 a.m. - 7:00 p.m.",
+        "notes": "In Sherman Plaza next to DSW. Benefits Epilepsy Foundation New England. Store phone 781-231-1232."
+      }
+    ],
+    "accepts": [
+      "Clothing and shoes",
+      "Backpacks and purses",
+      "Bed and bath items",
+      "Books and media",
+      "Housewares",
+      "Small appliances",
+      "Electronics",
+      "Games and toys",
+      "Exercise and sporting goods",
+      "Small furniture"
+    ],
+    "does_not_accept": null,
+    "condition_required": null,
+    "methods": [
+      "drop_off"
+    ],
+    "seasonal_or_urgent_needs": "Donors get a 20% off coupon for their next purchase when they drop off items.",
+    "status": "active",
+    "source_urls": [
+      "https://stores.savers.com/ma/",
+      "https://stores.savers.com/ma/westroxbury/community-donation-center-cdc1065.html",
+      "https://stores.savers.com/ma/saugus/community-donation-center-cdc1211.html"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "FOR-PROFIT. Savers states it is 'a for profit paid fundraiser accepting donations of secondhand clothing and household goods on behalf of Epilepsy Foundation New England' and pays that nonprofit for donated goods; the amount paid is not disclosed on the store pages. Other Massachusetts Savers near but outside the core area: Norwood (560 Boston Providence Highway), Danvers (139 Endicott Street), Wilmington (235 Main St), Framingham (500 Cochituate Road)."
+  },
+  {
+    "org_name": "Global Thrift Store",
+    "org_type": "for_profit",
+    "mission": null,
+    "website": null,
+    "donation_page_url": null,
+    "phone": "781-891-5577 (from third-party listings)",
+    "email": null,
+    "locations": [
+      {
+        "name": "Global Thrift",
+        "street_address": "322 Moody St.",
+        "city": "Waltham",
+        "zip": null,
+        "location_type": "store",
+        "donation_hours": null,
+        "notes": "Address and phone come from a search summary of a City of Newton donation guide and a BBB listing, not from the store."
+      }
+    ],
+    "accepts": null,
+    "does_not_accept": null,
+    "condition_required": null,
+    "methods": [],
+    "seasonal_or_urgent_needs": null,
+    "status": "unclear",
+    "source_urls": [
+      "https://www.globalthriftstore.com/"
+    ],
+    "verified": false,
+    "conflicts_or_changes": "Could not verify. The domain globalthriftstore.com now shows a 'DOMAIN FOR SALE' placeholder, and no other official site was found (an Instagram account is referenced by a local events listing). Whether the store is for-profit and whether any charity benefits from donations is unconfirmed; org_type here is an assumption carried from the task brief. Needs a phone call or in-person check before listing."
+  },
+  {
+    "org_name": "Circle Thrift",
+    "org_type": "for_profit",
+    "mission": null,
+    "website": null,
+    "donation_page_url": null,
+    "phone": null,
+    "email": null,
+    "locations": [],
+    "accepts": null,
+    "does_not_accept": null,
+    "condition_required": null,
+    "methods": [],
+    "seasonal_or_urgent_needs": null,
+    "status": "unclear",
+    "source_urls": [],
+    "verified": false,
+    "conflicts_or_changes": "No thrift store named 'Circle Thrift' could be found in the Boston area; two web searches surfaced only a Circle Thrift in Philadelphia. The name may be a mix-up with Circle of Hope (Needham clothing nonprofit, recorded separately) or with Thrifty Threads in Brookline, whose site uses the phrase 'circle of thrift'. org_type is a placeholder. Recommend dropping this entry unless someone can supply an address."
+  },
+  {
+    "org_name": "Circle of Hope",
+    "org_type": "nonprofit",
+    "mission": "Needham-based nonprofit that provides people experiencing homelessness and housing insecurity with clothing and hygiene essentials, delivering to 43 shelters, clinics, schools and community organizations in Boston and MetroWest.",
+    "website": "https://www.circleofhopeonline.org",
+    "donation_page_url": "https://www.circleofhopeonline.org/donateclothing",
+    "phone": "781-449-3700",
+    "email": null,
+    "locations": [
+      {
+        "name": "Circle of Hope",
+        "street_address": "1329 Highland Avenue, Suite 3",
+        "city": "Needham",
+        "zip": "02492",
+        "location_type": "warehouse",
+        "donation_hours": "Mon-Thu 10am-12pm; Saturdays (September-June) 10am-12pm",
+        "notes": "CLOSED Wednesday Dec. 23 through Sunday Jan. 3. Use kitchen-size or smaller bags. Look for the purple and white donation sign on Highland Ave."
+      }
+    ],
+    "accepts": [
+      "NEW ONLY: hygiene essentials (hand soap, hand sanitizer, shampoo, conditioner, body wash, body lotion, deodorant, pads, tampons, toothpaste, toothbrushes, floss)",
+      "NEW ONLY: underwear and socks",
+      "NEW ONLY: shoes (winter boots, sneakers, flip flops)",
+      "NEW ONLY: sheets, comforters, blankets, towels",
+      "NEW ONLY: assembled kits (hygiene kits, emergency clothing kits, period pouches, Welcome Baby Bags, postpartum care kits)",
+      "New or like-new casual tops for all ages, sizes and genders (T-shirts, sweaters, flannels, sweatshirts)",
+      "New or like-new casual pants (jeans, khakis, leggings, sweats)",
+      "New or like-new jackets and coats",
+      "New or like-new shorts (spring/summer), athletic wear including sports bras",
+      "New or like-new infant clothing and maternity clothes"
+    ],
+    "does_not_accept": [
+      "Used (not new) hygiene items, underwear, socks, shoes, bedding and towels: these categories are new only",
+      "Other items not on its lists (the site links to a separate page of organizations that may take them)"
+    ],
+    "condition_required": "like_new",
+    "methods": [
+      "drop_off"
+    ],
+    "seasonal_or_urgent_needs": "Holiday closure Dec. 23 - Jan. 3. The site says its partner waitlist quadrupled this year.",
+    "status": "active",
+    "source_urls": [
+      "https://www.circleofhopeonline.org/",
+      "https://www.circleofhopeonline.org/donateclothing",
+      "https://www.circleofhopeonline.org/contact-us"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. Needham borders Newton, so it is on the edge of the area. The posted donation hours read as walk-in windows; no general email address is shown, only individual staff addresses."
+  },
+  {
+    "org_name": "The Thrift Shop of Boston",
+    "org_type": "nonprofit",
+    "mission": "Nonprofit thrift shop founded in 1926 whose proceeds all benefit The Home for Little Wanderers, a child and family service agency.",
+    "website": "https://thriftshopofboston.org",
+    "donation_page_url": "https://thriftshopofboston.org/donate-your-stuff/",
+    "phone": "617-325-5300",
+    "email": "info@thriftshopofboston.org",
+    "locations": [
+      {
+        "name": "The Thrift Shop of Boston",
+        "street_address": "33 Corinth Street",
+        "city": "Roslindale (Boston)",
+        "zip": null,
+        "location_type": "store",
+        "donation_hours": "By appointment only, on Tuesdays, Thursdays and Saturdays (book a slot online). Shop hours Mon-Sat 9:30am-5:00pm",
+        "notes": "Drop-off area is in the parking lot behind the shop (entrances from Washington Street or Cohasset Street); ring the service bell at the back entrance or call."
+      }
+    ],
+    "accepts": [
+      "Clothing: women's, men's and children's, gently used with no stains or tears",
+      "Shoes: athletic footwear, boots, sneakers",
+      "Accessories: belts, gloves, handbags, hats, scarves, ties, wallets",
+      "Jewelry",
+      "Linens: bedspreads, blankets, curtains, tablecloths, decorative pillows",
+      "Housewares, kitchen items, small appliances",
+      "Furniture, antiques and collectibles, artwork",
+      "Books and current magazines",
+      "Board games and puzzles, bicycles, gardening tools",
+      "Some electronics (DVD players, smart flat-screen TVs, radios, stereos)"
+    ],
+    "does_not_accept": [
+      "Opened toiletries; opened or used beauty products",
+      "Hangers",
+      "Used bed linens: sheets, pillowcases, pillows (brand new is acceptable)",
+      "Beds, mattresses, box springs, couches, futons, sleep sofas",
+      "Car seats and cribs",
+      "Stuffed animals; used or unsorted toys",
+      "Computer equipment, older televisions",
+      "Textbooks and encyclopedias, VHS tapes",
+      "Food, medical supplies, hazardous materials, chemical cleaning products, batteries",
+      "Office furniture, pianos, grills, tires"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "appointment",
+      "paid_pickup"
+    ],
+    "seasonal_or_urgent_needs": "Pickup is for furniture only and carries a fee, usually $50-$150 depending on location and volume; email photos first to thriftshopofboston@gmail.com.",
+    "status": "active",
+    "source_urls": [
+      "https://thriftshopofboston.org/",
+      "https://thriftshopofboston.org/donate-your-stuff/",
+      "https://thriftshopofboston.org/location-hours/",
+      "https://thriftshopofboston.org/donating-book-a-slot/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list."
+  },
+  {
+    "org_name": "Hope & Comfort",
+    "org_type": "nonprofit",
+    "mission": "Works to eliminate hygiene insecurity in Massachusetts by collecting and distributing essential hygiene products (soap, toothpaste, deodorant and more) to partner organizations serving children and adults in need.",
+    "website": "https://www.hopeandcomfort.org",
+    "donation_page_url": "https://www.hopeandcomfort.org/product-donations",
+    "phone": null,
+    "email": "info@hopeandcomfort.org",
+    "locations": [
+      {
+        "name": "Hope & Comfort Hygiene Hub (warehouse)",
+        "street_address": "33 Fourth Ave",
+        "city": "Needham",
+        "zip": "02494",
+        "location_type": "warehouse",
+        "donation_hours": "By appointment only; email info@hopeandcomfort.org to schedule a drop-off",
+        "notes": "Individuals are steered toward hosting a product drive; bulk corporate product donations are handled by inquiry form."
+      }
+    ],
+    "accepts": [
+      "Soap and body wash",
+      "Toothpaste and toothbrushes",
+      "Shampoo and conditioner",
+      "Deodorant / antiperspirant",
+      "Laundry detergent sheets",
+      "Menstrual products",
+      "Full-size preferred; travel-size also welcome"
+    ],
+    "does_not_accept": [
+      "Used, opened or expired hygiene products"
+    ],
+    "condition_required": "new",
+    "methods": [
+      "appointment"
+    ],
+    "seasonal_or_urgent_needs": null,
+    "status": "active",
+    "source_urls": [
+      "https://www.hopeandcomfort.org/product-donations",
+      "https://www.hopeandcomfort.org/product-drive",
+      "https://www.hopeandcomfort.org/contact",
+      "https://www.hopeandcomfort.org/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list (toiletries only, no clothing). Needham is on the edge of the area."
+  },
+  {
+    "org_name": "Big Brother Big Sister Foundation",
+    "org_type": "nonprofit",
+    "mission": "Collects used clothing and small household goods, converts them to cash, and distributes the proceeds to mentoring programs supporting more than 20,000 'Littles' and 'Bigs' across Massachusetts.",
+    "website": "https://www.bbbsfoundation.org",
+    "donation_page_url": "https://www.bbbsfoundation.org/schedule-a-pickup/",
+    "phone": "339-832-7067 (listed only for appraisal of art and collectibles)",
+    "email": "info@bbbsfoundation.org (missed pickups); steve@cmrkne.com (questions)",
+    "locations": [
+      {
+        "name": "Big Brother Big Sister Foundation (mailing address)",
+        "street_address": "184 High Street, 3rd Floor",
+        "city": "Boston",
+        "zip": "02110",
+        "location_type": "office",
+        "donation_hours": null,
+        "notes": "Mailing address only; not a drop-off site. Donations are collected by curbside home pickup."
+      }
+    ],
+    "accepts": [
+      "All clothing, all sizes, all seasons, including night clothes and robes",
+      "Shoes, boots, slippers, sneakers",
+      "Jewelry and accessories",
+      "Household items: knick-knacks, dishware, glassware, pots and pans, small toaster ovens, record albums",
+      "Books (up to 3 small boxes)",
+      "DVDs in cases (up to 3 boxes)",
+      "Small toys; bicycles",
+      "Musical instruments",
+      "Art, collectibles, coins, sports memorabilia"
+    ],
+    "does_not_accept": [
+      "Furniture of any kind",
+      "Mattresses",
+      "Lamps",
+      "Suitcases",
+      "Encyclopedias and magazines",
+      "Loose DVDs",
+      "Outdoor or riding toys",
+      "Organs and pianos",
+      "Sharp objects"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "free_pickup"
+    ],
+    "seasonal_or_urgent_needs": "Curbside only: bag clothing in plastic bags labeled 'BBBSF' and leave at the curb by 7 am; pickups run 7 am to dusk.",
+    "status": "active",
+    "source_urls": [
+      "https://www.bbbsfoundation.org/",
+      "https://www.bbbsfoundation.org/faqs/acceptable-non-acceptable-items/",
+      "https://www.bbbsfoundation.org/faqs/pickup-day-information/",
+      "https://www.bbbsfoundation.org/about-us2/contact-us-2/",
+      "https://www.bbbsfoundation.org/thrift-stores/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. Caution: the site looks dated (footer copyright 2021, pandemic-era wording) and its pickup form and contact email are run by a contractor, CMRK (cmrkne.com), the same company whose dispatch address appears on the City of Boston textile-bin page. The pickup service area is determined by the scheduling form and was not read. Its thrift-store page says a new store is 'coming soon' with no address."
+  },
+  {
+    "org_name": "On The Rise",
+    "org_type": "nonprofit",
+    "mission": "Cambridge day program (Safe Haven) providing safety, community and advocacy for homeless and formerly homeless women, transgender and nonbinary people.",
+    "website": "https://www.ontherise.org",
+    "donation_page_url": "https://www.ontherise.org/ways-to-give",
+    "phone": "617-497-7887 (Resource and Volunteer Coordinator, goods donations); 617-497-7968 (main)",
+    "email": "jenna.warren@ontherise.org (Resource and Volunteer Coordinator, goods donations); info@ontherise.org (general)",
+    "locations": [
+      {
+        "name": "On The Rise Safe Haven",
+        "street_address": "341 Broadway",
+        "city": "Cambridge",
+        "zip": "02139",
+        "location_type": "shelter",
+        "donation_hours": "By scheduled drop-off time only (contact first)",
+        "notes": "Day drop-in program, not an overnight shelter; drop-in hours for participants are Mon-Sat 9am-1pm."
+      }
+    ],
+    "accepts": [
+      "Gently used or new casual seasonal clothing for adults of all genders, free of stains, odors and unintentional rips",
+      "New bras, underwear and socks",
+      "Clean shoes; boots",
+      "Accessories: belts, hats, scarves, sunglasses, jewelry",
+      "Handbags, totes, backpacks, luggage, utility carts",
+      "Fall/winter: winter coats, hats, gloves, scarves, hand warmers, emergency thermal blankets, blankets, disposable face masks",
+      "Spring/summer: umbrellas, ponchos, raincoats, sleeping bags, tents, bug spray, sunscreen, hats, water bottles",
+      "New, unopened toiletries of any size (travel size preferred, name brands appreciated): shampoo, conditioner, products for textured hair, brushes, combs, hair ties, body wash, deodorant, lotion, cleansing wipes, tissues, chapstick, razors, makeup and skincare, toothpaste, toothbrushes, floss, alcohol-free mouthwash",
+      "Amazon Wishlist items",
+      "Homemade meals (separate sign-up)"
+    ],
+    "does_not_accept": [
+      "Opened or used toiletries",
+      "Used bras, underwear or socks",
+      "Linens (blankets, towels, bedding) without contacting first: accepted only on a limited basis"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "appointment",
+      "wishlist_purchase"
+    ],
+    "seasonal_or_urgent_needs": "Current season list (fall/winter): hand warmers, emergency thermal blankets, winter coats, winter hats, gloves and scarves, boots, blankets, disposable medical face masks.",
+    "status": "active",
+    "source_urls": [
+      "https://www.ontherise.org/ways-to-give",
+      "https://www.ontherise.org/contact",
+      "https://www.ontherise.org/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. One of the few Cambridge programs that takes gently used adult clothing as well as new toiletries."
+  },
+  {
+    "org_name": "Thrifty Threads (United Parish in Brookline)",
+    "org_type": "nonprofit",
+    "mission": "Volunteer-run thrift shop inside United Parish in Brookline; sells low-priced clothing and housewares to fund the church's outreach and passes more than half of donations to nonprofits serving people in need (including Second Chances, Solutions at Work and Health Care for the Homeless).",
+    "website": "https://www.unitedparishbrookline.org/thriftythreads/",
+    "donation_page_url": "https://www.unitedparishbrookline.org/thriftythreads/",
+    "phone": "617-277-6860 (church office; ext. 7 for Thrifty Threads)",
+    "email": "thriftythreads@upbrookline.org",
+    "locations": [
+      {
+        "name": "Thrifty Threads at United Parish in Brookline",
+        "street_address": "210 Harvard Street (donations at the 15 Marion St. entrance)",
+        "city": "Brookline",
+        "zip": null,
+        "location_type": "store",
+        "donation_hours": "Tue-Fri 11am-5pm; Sat 12-3pm",
+        "notes": "Do not leave items outside. Limited indoor storage. Store open Wed 5-7pm, Fri 12-3pm, Sat 12-3pm; closed major holiday weekends."
+      }
+    ],
+    "accepts": [
+      "Gently used or new clothing, all ages, seasons and sizes",
+      "Footwear in good condition",
+      "New socks and undergarments in original packaging",
+      "Lightly worn bras (may be accepted)",
+      "Small quantities of clean, working kitchenware, cookware and decorative housewares"
+    ],
+    "does_not_accept": [
+      "Tattered, torn or stained clothing",
+      "Used socks or underwear",
+      "Baby gear, toys and games",
+      "Electronics and screens",
+      "Disposable plasticware; Tupperware and other plastic containers",
+      "Hangers",
+      "Books",
+      "Furniture"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "drop_off"
+    ],
+    "seasonal_or_urgent_needs": "Closed major holiday weekends; the site says to check its Facebook/Instagram for holiday or weather closures.",
+    "status": "active",
+    "source_urls": [
+      "https://www.unitedparishbrookline.org/thriftythreads/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. Zip code not captured from the page."
+  },
+  {
+    "org_name": "Soles4Souls",
+    "org_type": "nonprofit",
+    "mission": "National nonprofit that collects new and gently worn shoes and clothing and redistributes them to people in need and to micro-enterprise programs that fight poverty around the world.",
+    "website": "https://soles4souls.org",
+    "donation_page_url": "https://soles4souls.org/give-shoes/",
+    "phone": null,
+    "email": "communitypartnerships@soles4souls.org",
+    "locations": [],
+    "accepts": [
+      "New or gently worn shoes, all styles and sizes: sneakers, sandals, formal shoes, boots",
+      "Mismatched and single shoes from individuals",
+      "Clothing with 'life left' in it"
+    ],
+    "does_not_accept": [
+      "Shoes or clothing with holes or mold, or otherwise unwearable"
+    ],
+    "condition_required": "gently_used",
+    "methods": [
+      "mail",
+      "drop_off"
+    ],
+    "seasonal_or_urgent_needs": "Donors are asked to fill in an online donor form before dropping off. For mailed shoes, Soles4Souls provides a tax acknowledgment of the shipping cost if the receipt is emailed to communitypartnerships@soles4souls.org.",
+    "status": "active",
+    "source_urls": [
+      "https://soles4souls.org/give-shoes/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. NO Boston-area drop-off could be confirmed: the drop-off locator only shows sites after a donor form is filled in, and the December 2026 warehouse list is a PDF that could not be opened here. Listed as a mail-in option (ship at your own cost to the nearest Soles4Souls warehouse). The page also mentions 'participating retail locations' for small donations without naming them."
+  },
+  {
+    "org_name": "Dignity Matters",
+    "org_type": "nonprofit",
+    "mission": "Massachusetts nonprofit that collects and provides menstrual products, bras and underwear to women and girls in hardship.",
+    "website": "https://www.dignity-matters.org",
+    "donation_page_url": "https://www.dignity-matters.org/donate-products/",
+    "phone": null,
+    "email": "karen@dignity-matters.org",
+    "locations": [],
+    "accepts": [
+      "Menstrual pads, tampons, pantyliners, menstrual cups (individually wrapped items may come from opened packages)",
+      "Incontinence underwear",
+      "New underwear in original packaging; new reusable period underwear",
+      "New or like-new bras, all sizes and styles, including sports and maternity bras"
+    ],
+    "does_not_accept": null,
+    "condition_required": "new",
+    "methods": [
+      "bin",
+      "mail",
+      "wishlist_purchase",
+      "appointment"
+    ],
+    "seasonal_or_urgent_needs": "Most requested: sanitary pads and incontinence underwear. Large quantities: email to arrange a warehouse drop-off.",
+    "status": "active",
+    "source_urls": [
+      "https://www.dignity-matters.org/",
+      "https://www.dignity-matters.org/donate-products/",
+      "https://www.dignity-matters.org/drop-off-spots/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list. Mail-in address: Dignity Matters, PO Box 1262, Westborough, MA 01581. Its permanent drop-off bins ('mostly available 24/7', some at private homes) are shown only in an interactive locator that did not load, so no Boston-area bin addresses are recorded. Pages were read through a summarizing fetch tool."
+  },
+  {
+    "org_name": "New England Center and Home for Veterans",
+    "org_type": "nonprofit",
+    "mission": "Downtown Boston center that houses and serves veterans who are homeless or at risk of homelessness.",
+    "website": "https://nechv.org",
+    "donation_page_url": "https://nechv.org/give-nechv/in-kind-donations/",
+    "phone": "617-371-1749 (in-kind donations); 617-371-1800 (main)",
+    "email": "community.support@nechv.org",
+    "locations": [
+      {
+        "name": "New England Center and Home for Veterans",
+        "street_address": "17 Court Street",
+        "city": "Boston",
+        "zip": "02108",
+        "location_type": "shelter",
+        "donation_hours": null,
+        "notes": "Organization address; the in-kind page does not state drop-off hours or procedure, so contact community.support@nechv.org or 617-371-1749 first."
+      }
+    ],
+    "accepts": [
+      "New clothing (greater need for men's items in sizes XL-4XL)",
+      "New sneakers and work boots, sizes 9-13",
+      "New shower shoes",
+      "New toiletries",
+      "New household essentials: twin-size blankets, bath towels, plastic laundry baskets (about 1.5 bushel)",
+      "Gift cards: CVS, Walgreens, Stop & Shop, Roche Bros., Star Market, Target, TJ Maxx/Marshalls, Macy's, Visa (email first)"
+    ],
+    "does_not_accept": [
+      "Used items (all donated items must be new and unused)"
+    ],
+    "condition_required": "new",
+    "methods": [
+      "appointment"
+    ],
+    "seasonal_or_urgent_needs": "Limited storage: currently accepting only new clothing, toiletries and household essentials. Larger men's sizes (XL-4XL) most needed.",
+    "status": "active",
+    "source_urls": [
+      "https://nechv.org/give-nechv/in-kind-donations/",
+      "https://www.nechv.org/"
+    ],
+    "verified": true,
+    "conflicts_or_changes": "New to the list; a men's-focused option for new clothing and work boots. Page was read through a summarizing fetch tool (direct fetch blocked)."
+  }
+]

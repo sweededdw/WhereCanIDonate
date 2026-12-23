@@ -1,0 +1,2145 @@
+{
+ "laptops_working": {
+  "best_reuse": [
+   "Computers 4 People",
+   "World Computer Exchange",
+   "TEK Collaborative",
+   "Micro Center recycling and Compudopt donation program (Cambridge)"
+  ],
+  "also_accepts": [
+   "Human-I-T",
+   "Digitunity",
+   "911 Cell Phone Bank",
+   "The Salvation Army",
+   "Replay'd"
+  ],
+  "recycling_fallback": [
+   "Dell Reconnect at Goodwill (computer recycling drop-off)",
+   "Staples in-store recycling",
+   "Best Buy electronics recycling",
+   "Apple Trade In and free recycling",
+   "City of Boston Zero Waste Day drop-offs",
+   "City of Cambridge Recycling Center",
+   "City of Somerville DPW drop-offs and disposal",
+   "City of Quincy DPW Yard and curbside electronics collection",
+   "Town of Arlington Reuse & Recycling Center",
+   "Town of Brookline Household Hazardous Waste / electronics drop-off",
+   "City of Newton Resource Recovery Center",
+   "Watertown Recycling Center"
+  ],
+  "note": "Computers 4 People and World Computer Exchange both offer free prepaid mail-in; TEK Collaborative is in Amesbury by appointment; Micro Center/Compudopt is unverified. Replay'd buys rather than takes donations."
+ },
+ "desktops_working": {
+  "best_reuse": [
+   "TEK Collaborative",
+   "World Computer Exchange",
+   "Micro Center recycling and Compudopt donation program (Cambridge)"
+  ],
+  "also_accepts": [
+   "Human-I-T",
+   "Digitunity",
+   "The Salvation Army",
+   "Computers 4 People"
+  ],
+  "recycling_fallback": [
+   "Dell Reconnect at Goodwill (computer recycling drop-off)",
+   "Staples in-store recycling",
+   "Best Buy electronics recycling",
+   "Apple Trade In and free recycling",
+   "City of Boston Zero Waste Day drop-offs",
+   "City of Cambridge Recycling Center",
+   "City of Somerville DPW drop-offs and disposal",
+   "City of Quincy DPW Yard and curbside electronics collection",
+   "Town of Arlington Reuse & Recycling Center",
+   "Town of Brookline Household Hazardous Waste / electronics drop-off",
+   "City of Newton Resource Recovery Center",
+   "Watertown Recycling Center"
+  ],
+  "note": "Computers 4 People takes desktops only from businesses/organizations, not through its individual mail-in program. 911 Cell Phone Bank refuses desktop towers."
+ },
+ "laptops_desktops_broken_or_old": {
+  "best_reuse": "no_confirmed_reuse_option",
+  "also_accepts": [
+   "Human-I-T",
+   "Dell Reconnect at Goodwill (computer recycling drop-off)",
+   "The BYTE Shop"
+  ],
+  "recycling_fallback": [
+   "Staples in-store recycling",
+   "Best Buy electronics recycling",
+   "Apple Trade In and free recycling",
+   "Surplus Technology Solutions (STS)",
+   "City of Boston Zero Waste Day drop-offs",
+   "City of Cambridge Recycling Center",
+   "City of Somerville DPW drop-offs and disposal",
+   "City of Quincy DPW Yard and curbside electronics collection",
+   "Town of Arlington Reuse & Recycling Center",
+   "Town of Brookline Household Hazardous Waste / electronics drop-off",
+   "City of Newton Resource Recovery Center",
+   "Watertown Recycling Center"
+  ],
+  "note": "Human-I-T and Dell Reconnect take computers in any condition and refurbish or recycle them; The BYTE Shop restores vintage/retro machines and offers e-waste drop-off. No local nonprofit was found that promises reuse of broken machines."
+ },
+ "chromebooks": {
+  "best_reuse": [
+   "TEK Collaborative"
+  ],
+  "also_accepts": [
+   "Computers 4 People",
+   "World Computer Exchange",
+   "Human-I-T",
+   "Micro Center recycling and Compudopt donation program (Cambridge)"
+  ],
+  "recycling_fallback": [
+   "Dell Reconnect at Goodwill (computer recycling drop-off)",
+   "Staples in-store recycling",
+   "Best Buy electronics recycling",
+   "City of Boston Zero Waste Day drop-offs",
+   "City of Cambridge Recycling Center",
+   "City of Somerville DPW drop-offs and disposal",
+   "City of Quincy DPW Yard and curbside electronics collection",
+   "Town of Arlington Reuse & Recycling Center",
+   "Town of Brookline Household Hazardous Waste / electronics drop-off",
+   "City of Newton Resource Recovery Center",
+   "Watertown Recycling Center"
+  ],
+  "note": "Only TEK Collaborative names Chromebooks. The others accept 'laptops' without naming Chromebooks; expired auto-update dates may make older ones unusable for reuse (not addressed on any page read)."
+ },
+ "tablets_and_e_readers": {
+  "best_reuse": [
+   "Computers 4 People",
+   "TEK Collaborative",
+   "World Computer Exchange",
+   "Cell Phones for Soldiers",
+   "Secure the Call",
+   "911 Cell Phone Bank"
+  ],
+  "also_accepts": [
+   "The Salvation Army",
+   "Human-I-T",
+   "Replay'd",
+   "Micro Center recycling and Compudopt donation program (Cambridge)",
+   "Morgan Memorial Goodwill Industries"
+  ],
+  "recycling_fallback": [
+   "Staples in-store recycling",
+   "Best Buy electronics recycling",
+   "Apple Trade In and free recycling",
+   "City of Boston Zero Waste Day drop-offs",
+   "Town of Arlington Reuse & Recycling Center",
+   "Watertown Recycling Center"
+  ],
+  "note": "E-readers are named only by The Salvation Army (reuse) and Staples (recycling). Goodwill's state listing self-reports 'cell phones & small tablets'."
+ },
+ "smartphones": {
+  "best_reuse": [
+   "Cell Phones for Soldiers",
+   "Secure the Call",
+   "911 Cell Phone Bank",
+   "Computers 4 People",
+   "World Computer Exchange"
+  ],
+  "also_accepts": [
+   "TEK Collaborative",
+   "Human-I-T",
+   "The Salvation Army",
+   "The Thrift Shop of Boston",
+   "Replay'd",
+   "Morgan Memorial Goodwill Industries",
+   "Micro Center recycling and Compudopt donation program (Cambridge)"
+  ],
+  "recycling_fallback": [
+   "Dell Reconnect at Goodwill (computer recycling drop-off)",
+   "Staples in-store recycling",
+   "Best Buy electronics recycling",
+   "Apple Trade In and free recycling",
+   "City of Boston Zero Waste Day drop-offs",
+   "City of Cambridge Recycling Center",
+   "Town of Arlington Reuse & Recycling Center",
+   "Watertown Recycling Center"
+  ],
+  "note": "Cell Phones for Soldiers has 13 local drop boxes listed in its own map; the others are mail-in."
+ },
+ "basic_phones": {
+  "best_reuse": [
+   "Cell Phones for Soldiers",
+   "Secure the Call",
+   "911 Cell Phone Bank"
+  ],
+  "also_accepts": [
+   "The Salvation Army",
+   "The Thrift Shop of Boston"
+  ],
+  "recycling_fallback": [
+   "Dell Reconnect at Goodwill (computer recycling drop-off)",
+   "Staples in-store recycling",
+   "Best Buy electronics recycling",
+   "City of Boston Zero Waste Day drop-offs",
+   "City of Cambridge Recycling Center",
+   "Town of Arlington Reuse & Recycling Center",
+   "Watertown Recycling Center"
+  ],
+  "note": "Cell Phones for Soldiers explicitly takes flip phones and older models."
+ },
+ "monitors": {
+  "best_reuse": [
+   "TEK Collaborative"
+  ],
+  "also_accepts": [
+   "Human-I-T",
+   "The Salvation Army",
+   "Micro Center recycling and Compudopt donation program (Cambridge)"
+  ],
+  "recycling_fallback": [
+   "Dell Reconnect at Goodwill (computer recycling drop-off)",
+   "Staples in-store recycling",
+   "Best Buy electronics recycling",
+   "City of Boston Special Item Pickup (TVs and computer monitors, curbside)",
+   "City of Cambridge curbside TV, monitor and electronics collection",
+   "City of Somerville DPW drop-offs and disposal",
+   "City of Quincy DPW Yard and curbside electronics collection",
+   "Town of Arlington Reuse & Recycling Center",
+   "Town of Brookline Household Hazardous Waste / electronics drop-off",
+   "City of Newton Resource Recovery Center",
+   "Surplus Technology Solutions (STS)"
+  ],
+  "note": "Fees: Staples $29.99, Best Buy $29.99, Arlington $20, Cambridge paid permit over 20 inches; Boston special item pickup and Dell Reconnect are free. The Thrift Shop of Boston refuses monitors."
+ },
+ "tvs_flat_panel": {
+  "best_reuse": [
+   "The Thrift Shop of Boston",
+   "The Salvation Army"
+  ],
+  "also_accepts": [
+   "Replay'd"
+  ],
+  "recycling_fallback": [
+   "Best Buy electronics recycling",
+   "City of Boston Special Item Pickup (TVs and computer monitors, curbside)",
+   "City of Boston Zero Waste Day drop-offs",
+   "City of Cambridge curbside TV, monitor and electronics collection",
+   "City of Somerville DPW drop-offs and disposal",
+   "City of Quincy DPW Yard and curbside electronics collection",
+   "Town of Arlington Reuse & Recycling Center",
+   "Town of Brookline Household Hazardous Waste / electronics drop-off",
+   "City of Newton Resource Recovery Center",
+   "Surplus Technology Solutions (STS)"
+  ],
+  "note": "Thrift Shop of Boston takes smart flat-screen TVs only; Salvation Army takes working TVs under 5 years old. Goodwill refuses televisions; Staples does not list TVs; TEK refuses most TVs."
+ },
+ "tvs_crt": {
+  "best_reuse": "no_confirmed_reuse_option",
+  "also_accepts": [],
+  "recycling_fallback": [
+   "City of Boston Special Item Pickup (TVs and computer monitors, curbside)",
+   "City of Boston Zero Waste Day drop-offs",
+   "Best Buy electronics recycling",
+   "City of Cambridge curbside TV, monitor and electronics collection",
+   "City of Somerville DPW drop-offs and disposal",
+   "City of Quincy DPW Yard and curbside electronics collection",
+   "Town of Arlington Reuse & Recycling Center",
+   "Town of Brookline Household Hazardous Waste / electronics drop-off",
+   "Surplus Technology Solutions (STS)"
+  ],
+  "note": "No reuse option found. Boston says Massachusetts bans these from household trash. Best Buy takes tube TVs 31 inches and smaller for $29.99; STS charges $25-$50 per TV; Boston curbside pickup is free."
+ },
+ "printers_and_scanners": {
+  "best_reuse": [
+   "TEK Collaborative"
+  ],
+  "also_accepts": [
+   "Human-I-T",
+   "The Salvation Army"
+  ],
+  "recycling_fallback": [
+   "Dell Reconnect at Goodwill (computer recycling drop-off)",
+   "Staples in-store recycling",
+   "Best Buy electronics recycling",
+   "City of Boston Zero Waste Day drop-offs",
+   "City of Cambridge curbside TV, monitor and electronics collection",
+   "City of Somerville DPW drop-offs and disposal",
+   "City of Quincy DPW Yard and curbside electronics collection",
+   "Town of Arlington Reuse & Recycling Center"
+  ],
+  "note": "TEK names network printers and scanners. Staples charges $9.99 per printer in Massachusetts (scanners free). Thrift Shop of Boston refuses printers."
+ },
+ "ink_and_toner_cartridges": {
+  "best_reuse": "no_confirmed_reuse_option",
+  "also_accepts": [],
+  "recycling_fallback": [
+   "Staples in-store recycling",
+   "City of Cambridge Recycling Center",
+   "City of Somerville DPW drop-offs and disposal",
+   "Town of Arlington Reuse & Recycling Center"
+  ],
+  "note": "Recycling only."
+ },
+ "keyboards_mice_webcams": {
+  "best_reuse": [
+   "TEK Collaborative"
+  ],
+  "also_accepts": [
+   "More Than Words",
+   "Human-I-T"
+  ],
+  "recycling_fallback": [
+   "Dell Reconnect at Goodwill (computer recycling drop-off)",
+   "Staples in-store recycling",
+   "Best Buy electronics recycling",
+   "City of Boston Zero Waste Day drop-offs",
+   "Town of Arlington Reuse & Recycling Center"
+  ],
+  "note": "More Than Words lists keyboards among gently used game/computer accessories. Webcams are named only by Staples (recycling)."
+ },
+ "cables_chargers_power_adapters": {
+  "best_reuse": [
+   "Cell Phones for Soldiers",
+   "911 Cell Phone Bank"
+  ],
+  "also_accepts": [
+   "The Freecycle Network"
+  ],
+  "recycling_fallback": [
+   "Dell Reconnect at Goodwill (computer recycling drop-off)",
+   "Staples in-store recycling",
+   "Best Buy electronics recycling",
+   "City of Boston Zero Waste Day drop-offs",
+   "City of Somerville DPW drop-offs and disposal",
+   "Town of Arlington Reuse & Recycling Center"
+  ],
+  "note": "The phone charities welcome chargers with phones. Thrift Shop of Boston refuses random cables."
+ },
+ "routers_and_networking_gear": {
+  "best_reuse": [
+   "Human-I-T"
+  ],
+  "also_accepts": [
+   "Micro Center recycling and Compudopt donation program (Cambridge)",
+   "The Freecycle Network"
+  ],
+  "recycling_fallback": [
+   "Staples in-store recycling",
+   "City of Boston Zero Waste Day drop-offs",
+   "City of Somerville DPW drop-offs and disposal"
+  ],
+  "note": "Human-I-T is the only reuse organization naming networking equipment (ship at own cost or qualifying pickup)."
+ },
+ "external_drives_and_storage": {
+  "best_reuse": [
+   "Human-I-T"
+  ],
+  "also_accepts": [
+   "911 Cell Phone Bank",
+   "The Freecycle Network"
+  ],
+  "recycling_fallback": [
+   "Dell Reconnect at Goodwill (computer recycling drop-off)",
+   "Staples in-store recycling",
+   "City of Boston Zero Waste Day drop-offs",
+   "Town of Arlington Reuse & Recycling Center",
+   "Surplus Technology Solutions (STS)"
+  ],
+  "note": "Drives are generally wiped or destroyed rather than passed on; STS offers shredding. Thrift Shop of Boston refuses hard drives."
+ },
+ "game_consoles": {
+  "best_reuse": [
+   "More Than Words"
+  ],
+  "also_accepts": [
+   "Micro Center recycling and Compudopt donation program (Cambridge)",
+   "Gamers Outreach",
+   "Child's Play Charity (hospital wish lists)"
+  ],
+  "recycling_fallback": [
+   "Staples in-store recycling",
+   "Best Buy electronics recycling"
+  ],
+  "note": "More Than Words takes working consoles for resale funding youth job training. Child's Play takes new items only; Gamers Outreach in-kind terms are unclear. Salvation Army's guide does not list game systems."
+ },
+ "video_games_and_controllers": {
+  "best_reuse": [
+   "More Than Words"
+  ],
+  "also_accepts": [
+   "Replay'd",
+   "Child's Play Charity (hospital wish lists)"
+  ],
+  "recycling_fallback": [
+   "Staples in-store recycling"
+  ],
+  "note": "Games must be in original cases. Staples recycles controllers; Best Buy refuses software and discs."
+ },
+ "cameras_and_lenses": {
+  "best_reuse": [
+   "911 Cell Phone Bank"
+  ],
+  "also_accepts": [
+   "Savers",
+   "The Freecycle Network"
+  ],
+  "recycling_fallback": [
+   "Staples in-store recycling",
+   "Best Buy electronics recycling",
+   "City of Boston Zero Waste Day drop-offs"
+  ],
+  "note": "911 Cell Phone Bank lists cameras. No organization read names lenses."
+ },
+ "headphones": {
+  "best_reuse": [
+   "911 Cell Phone Bank"
+  ],
+  "also_accepts": [
+   "Replay'd"
+  ],
+  "recycling_fallback": [
+   "Staples in-store recycling"
+  ],
+  "note": "911 Cell Phone Bank takes headsets and earphones as phone accessories; Replay'd buys bluetooth headphones."
+ },
+ "speakers_and_stereo_equipment": {
+  "best_reuse": [
+   "The Thrift Shop of Boston",
+   "The Salvation Army",
+   "The Record Co."
+  ],
+  "also_accepts": [
+   "Morgan Memorial Goodwill Industries",
+   "More Than Words",
+   "TEK Collaborative",
+   "Replay'd",
+   "ZUMIX"
+  ],
+  "recycling_fallback": [
+   "Staples in-store recycling",
+   "City of Cambridge curbside TV, monitor and electronics collection",
+   "City of Somerville DPW drop-offs and disposal",
+   "Town of Arlington Reuse & Recycling Center"
+  ],
+  "note": "The Record Co. considers studio/audio gear case by case; ZUMIX in-kind donations are paused. Salvation Army refuses console-model stereos."
+ },
+ "turntables": {
+  "best_reuse": [
+   "The Thrift Shop of Boston"
+  ],
+  "also_accepts": [
+   "The Record Co.",
+   "More Than Words",
+   "The Salvation Army"
+  ],
+  "recycling_fallback": [
+   "City of Somerville DPW drop-offs and disposal",
+   "Town of Arlington Reuse & Recycling Center"
+  ],
+  "note": "Thrift Shop of Boston names record players; More Than Words takes working small home electronics and vinyl records."
+ },
+ "smartwatches_and_fitness_trackers": {
+  "best_reuse": "no_confirmed_reuse_option",
+  "also_accepts": [
+   "Replay'd"
+  ],
+  "recycling_fallback": [
+   "Staples in-store recycling",
+   "Best Buy electronics recycling",
+   "Apple Trade In and free recycling"
+  ],
+  "note": "No nonprofit reuse option found. Replay'd buys smart watches; Apple recycles Apple Watch free."
+ },
+ "graphing_calculators": {
+  "best_reuse": "no_confirmed_reuse_option",
+  "also_accepts": [
+   "The Freecycle Network"
+  ],
+  "recycling_fallback": [
+   "Staples in-store recycling"
+  ],
+  "note": "No reuse organization names calculators; Staples recycles them free. Schools were not confirmed to accept them."
+ },
+ "projectors": {
+  "best_reuse": "no_confirmed_reuse_option",
+  "also_accepts": [
+   "TEK Collaborative"
+  ],
+  "recycling_fallback": [
+   "Staples in-store recycling",
+   "Best Buy electronics recycling",
+   "City of Boston Zero Waste Day drop-offs",
+   "City of Somerville DPW drop-offs and disposal"
+  ],
+  "note": "TEK Collaborative lists 'A/V equipment' but does not name projectors - ask first."
+ },
+ "vr_headsets": {
+  "best_reuse": "no_confirmed_reuse_option",
+  "also_accepts": [
+   "The Freecycle Network"
+  ],
+  "recycling_fallback": [
+   "City of Quincy DPW Yard and curbside electronics collection",
+   "City of Somerville DPW drop-offs and disposal"
+  ],
+  "note": "Not named on any page read. Quincy takes 'all home, entertainment and business electronics'; Somerville takes most small plug-in items."
+ },
+ "3d_printers_and_maker_equipment": {
+  "best_reuse": "no_confirmed_reuse_option",
+  "also_accepts": [
+   "Artisans Asylum",
+   "The Freecycle Network"
+  ],
+  "recycling_fallback": [],
+  "note": "Artisans Asylum accepts unspecified 'gifts in kind' (status unclear). Parts and Crafts and Boston Makers could not be confirmed."
+ },
+ "lab_and_scientific_equipment": {
+  "best_reuse": [
+   "BosLab"
+  ],
+  "also_accepts": [
+   "Artisans Asylum"
+  ],
+  "recycling_fallback": [
+   "City of Somerville DPW drop-offs and disposal",
+   "Surplus Technology Solutions (STS)"
+  ],
+  "note": "BosLab accepts lab equipment and will pick up; contact by email (no public address)."
+ },
+ "servers_and_office_it_lots": {
+  "best_reuse": [
+   "Computers 4 People",
+   "Human-I-T",
+   "TEK Collaborative",
+   "World Computer Exchange"
+  ],
+  "also_accepts": [
+   "Digitunity",
+   "Micro Center recycling and Compudopt donation program (Cambridge)",
+   "Surplus Technology Solutions (STS)"
+  ],
+  "recycling_fallback": [
+   "Surplus Technology Solutions (STS)",
+   "Staples in-store recycling",
+   "City of Somerville DPW drop-offs and disposal"
+  ],
+  "note": "Computers 4 People: free pickup for 50+ devices. STS: business pickup with fees. City drop-offs are residents only."
+ },
+ "software_and_licenses": {
+  "best_reuse": "no_confirmed_reuse_option",
+  "also_accepts": [],
+  "recycling_fallback": [],
+  "note": "No option found. Best Buy refuses software; Child's Play takes only new software bought from hospital wish lists."
+ },
+ "small_kitchen_and_household_electronics": {
+  "best_reuse": [
+   "Morgan Memorial Goodwill Industries",
+   "The Thrift Shop of Boston",
+   "Habitat for Humanity Greater Boston ReStore"
+  ],
+  "also_accepts": [
+   "The Salvation Army",
+   "Savers",
+   "More Than Words"
+  ],
+  "recycling_fallback": [
+   "City of Cambridge Recycling Center",
+   "City of Somerville DPW drop-offs and disposal",
+   "Town of Arlington Reuse & Recycling Center",
+   "Town of Brookline Household Hazardous Waste / electronics drop-off",
+   "City of Cambridge curbside TV, monitor and electronics collection",
+   "Staples in-store recycling",
+   "Best Buy electronics recycling"
+  ],
+  "note": "More Than Words takes small home electronics but not kitchen appliances. Best Buy refuses most small kitchen appliances."
+ },
+ "batteries_rechargeable_and_lithium": {
+  "best_reuse": "no_confirmed_reuse_option",
+  "also_accepts": [],
+  "recycling_fallback": [
+   "The Battery Network (formerly Call2Recycle) battery drop-off sites",
+   "City of Boston Zero Waste Day drop-offs",
+   "City of Cambridge Recycling Center",
+   "City of Quincy DPW Yard and curbside electronics collection",
+   "Town of Arlington Reuse & Recycling Center",
+   "Watertown Recycling Center",
+   "Staples in-store recycling",
+   "Micro Center recycling and Compudopt donation program (Cambridge)"
+  ],
+  "note": "Disposal only. Staples charges $2.99 per visit in Massachusetts. Somerville handles these as hazardous waste, not at the e-waste yard. Goodwill, Thrift Shop of Boston and Best Buy refuse loose batteries."
+ },
+ "batteries_alkaline": {
+  "best_reuse": "no_confirmed_reuse_option",
+  "also_accepts": [],
+  "recycling_fallback": [
+   "City of Cambridge Recycling Center",
+   "The Battery Network (formerly Call2Recycle) battery drop-off sites",
+   "Staples in-store recycling"
+  ],
+  "note": "Disposal only. Boston and Arlington tell residents to put alkaline batteries in the trash; Cambridge Recycling Center accepts them sorted; Battery Network takes single-use at select sites only."
+ },
+ "rakes": {
+  "best_reuse": [
+   "Habitat for Humanity Greater Boston ReStore"
+  ],
+  "free_exchange": [
+   "Town of Needham Re-Use-It Swap Shop (Recycling and Transfer Station)",
+   "Town of Arlington Reuse & Recycling Center",
+   "City of Watertown Swap Shop (Recycle Center)",
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "City of Cambridge Recycling Center"
+  ],
+  "note": "ReStore lists 'garden tools'. Needham, Arlington and Watertown swap shops list tools (residents only). Metal tools past use: scrap metal at the Cambridge Recycling Center (Cambridge residents).",
+  "confirmed_reuse_org": true
+ },
+ "shovels": {
+  "best_reuse": [
+   "Habitat for Humanity Greater Boston ReStore"
+  ],
+  "free_exchange": [
+   "Town of Needham Re-Use-It Swap Shop (Recycling and Transfer Station)",
+   "Town of Arlington Reuse & Recycling Center",
+   "City of Watertown Swap Shop (Recycle Center)",
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "City of Cambridge Recycling Center"
+  ],
+  "note": "Same as rakes: ReStore 'garden tools'; resident swap shops; scrap metal when broken.",
+  "confirmed_reuse_org": true
+ },
+ "hoses": {
+  "best_reuse": [],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": "No organization lists hoses. Needham's swap shop refuses hoses unless new in package. Free exchange is the only confirmed route.",
+  "confirmed_reuse_org": false
+ },
+ "garden hand tools": {
+  "best_reuse": [
+   "Habitat for Humanity Greater Boston ReStore",
+   "Make & Mend"
+  ],
+  "free_exchange": [
+   "Town of Needham Re-Use-It Swap Shop (Recycling and Transfer Station)",
+   "Town of Arlington Reuse & Recycling Center",
+   "City of Watertown Swap Shop (Recycle Center)",
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "City of Cambridge Recycling Center"
+  ],
+  "note": "ReStore 'garden tools'; Make & Mend takes 'small gardening supplies'; resident swap shops take tools.",
+  "confirmed_reuse_org": true
+ },
+ "lawn mowers (gas, electric, reel)": {
+  "best_reuse": [
+   "Habitat for Humanity Greater Boston ReStore"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "City of Cambridge Recycling Center",
+   "Town of Arlington Reuse & Recycling Center"
+  ],
+  "note": "ReStore lists 'lawn mowers' (working order; page does not say whether gas must be drained). Goodwill refuses gas-powered garden tools. Dead mowers: scrap metal for residents at Cambridge Recycling Center or Arlington's center (fluids removed; Cambridge takes no sealed containers).",
+  "confirmed_reuse_org": true
+ },
+ "snow blowers": {
+  "best_reuse": [
+   "Habitat for Humanity Greater Boston ReStore"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "City of Cambridge Recycling Center",
+   "Town of Arlington Reuse & Recycling Center"
+  ],
+  "note": "ReStore lists 'snowblowers (in working condition)'.",
+  "confirmed_reuse_org": true
+ },
+ "string trimmers": {
+  "best_reuse": [
+   "Habitat for Humanity Greater Boston ReStore"
+  ],
+  "free_exchange": [
+   "City of Watertown Swap Shop (Recycle Center)",
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "City of Cambridge Recycling Center"
+  ],
+  "note": "Not named by any organization. ReStore takes 'garden tools' and 'power tools (with safety guards)'; confirm by email. Watertown swap shop takes working corded power tools only (no rechargeable batteries). Goodwill refuses gas-powered garden tools.",
+  "confirmed_reuse_org": true
+ },
+ "leaf blowers": {
+  "best_reuse": [
+   "Habitat for Humanity Greater Boston ReStore"
+  ],
+  "free_exchange": [
+   "City of Watertown Swap Shop (Recycle Center)",
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "City of Cambridge Recycling Center"
+  ],
+  "note": "Same as string trimmers: not named anywhere; ReStore by confirmation; Watertown corded only.",
+  "confirmed_reuse_org": true
+ },
+ "wheelbarrows": {
+  "best_reuse": [
+   "Habitat for Humanity Greater Boston ReStore"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "City of Cambridge Recycling Center"
+  ],
+  "note": "Not named anywhere; falls under ReStore 'garden tools' only by inference, so confirm first. Metal ones can go to scrap metal.",
+  "confirmed_reuse_org": true
+ },
+ "planters and pots": {
+  "best_reuse": [
+   "Make & Mend"
+  ],
+  "free_exchange": [
+   "Town of Needham Re-Use-It Swap Shop (Recycling and Transfer Station)",
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "The Home Depot plastic plant pot recycling"
+  ],
+  "note": "Make & Mend accepts clean planters and small gardening supplies. Needham swap shop lists planters (metal items). Plastic nursery pots: Home Depot garden-center take-back (local participation unconfirmed).",
+  "confirmed_reuse_org": true
+ },
+ "soil/compost": {
+  "best_reuse": [],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": "No organization or city program that takes soil or finished compost from individuals was found. Boston's leaf and yard waste page says dirt, soil, mulch and sod are 'Not collected - use a private hauler or landscaper' and names a fee-based commercial drop-off (Landscape Express - SiteOne). Free exchange is the only no-cost route.",
+  "confirmed_reuse_org": false
+ },
+ "seeds": {
+  "best_reuse": [
+   "Boston Public Library Seed Library",
+   "Somerville Public Library Seed Library",
+   "City of Cambridge Free Seed Library"
+  ],
+  "free_exchange": [
+   "Cambridge Public Library Seed, Plant and Garden Swap (O'Neill Branch)",
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": "All three seed libraries say they welcome seeds back from gardeners; none publishes detailed rules.",
+  "confirmed_reuse_org": true
+ },
+ "live plants and houseplants": {
+  "best_reuse": [],
+  "free_exchange": [
+   "Cambridge Public Library Seed, Plant and Garden Swap (O'Neill Branch)",
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": "Only seasonal swap events were found (spring/summer); no year-round intake. Goodwill refuses plants. Community gardens and urban farms checked publish no plant-donation intake.",
+  "confirmed_reuse_org": false
+ },
+ "garden furniture": {
+  "best_reuse": [
+   "Habitat for Humanity Greater Boston ReStore"
+  ],
+  "free_exchange": [
+   "Town of Needham Re-Use-It Swap Shop (Recycling and Transfer Station)",
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "City of Watertown Swap Shop (Recycle Center)"
+  ],
+  "note": "ReStore lists 'outdoor furniture'. Needham swap shop lists patio furniture (metal, good condition). Goodwill refuses outdoor furniture. Watertown's Recycle Center recycles hard-plastic resin outdoor furniture for residents.",
+  "confirmed_reuse_org": true
+ },
+ "grills": {
+  "best_reuse": [],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "City of Cambridge Recycling Center",
+   "Town of Arlington Reuse & Recycling Center",
+   "Blue Rhino propane tank exchange"
+  ],
+  "note": "No organization lists full-size grills (Household Goods takes only countertop 'George Foreman type' grills). Remove the propane tank (exchange or hazardous-waste day) and recycle the grill as scrap metal where residents have access.",
+  "confirmed_reuse_org": false
+ },
+ "fencing": {
+  "best_reuse": [],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": "Habitat ReStore explicitly refuses fencing; Boston Building Resources does not list it. Free exchange only.",
+  "confirmed_reuse_org": false
+ },
+ "firewood": {
+  "best_reuse": [],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": "No organization found. Free exchange only.",
+  "confirmed_reuse_org": false
+ },
+ "Christmas trees": {
+  "best_reuse": [],
+  "free_exchange": [],
+  "disposal_fallback": [
+   "City of Boston special item collection and Christmas tree pickup",
+   "City of Cambridge Household Hazardous Waste Collection Days",
+   "City of Somerville DPW drop-offs and disposal"
+  ],
+  "note": "Boston: curbside on trash day for two weeks after Christmas. Cambridge: curbside seasonally, or bare trees at the Recycling Center through January 31. Somerville: curbside through January.",
+  "confirmed_reuse_org": false
+ },
+ "hand tools": {
+  "best_reuse": [
+   "Habitat for Humanity Greater Boston ReStore",
+   "Make & Mend"
+  ],
+  "free_exchange": [
+   "Town of Needham Re-Use-It Swap Shop (Recycling and Transfer Station)",
+   "Town of Arlington Reuse & Recycling Center",
+   "City of Watertown Swap Shop (Recycle Center)",
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "City of Cambridge Recycling Center"
+  ],
+  "note": "ReStore takes tools; Make & Mend lists 'hand tools' among art and craft supplies; Watertown, Arlington and Needham swap shops take tools from residents. Somerville Tool Library and Artisans Asylum could not be confirmed as intakes.",
+  "confirmed_reuse_org": true
+ },
+ "power tools": {
+  "best_reuse": [
+   "Habitat for Humanity Greater Boston ReStore"
+  ],
+  "free_exchange": [
+   "City of Watertown Swap Shop (Recycle Center)",
+   "Town of Arlington Reuse & Recycling Center",
+   "Town of Needham Re-Use-It Swap Shop (Recycling and Transfer Station)",
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "City of Cambridge Recycling Center"
+  ],
+  "note": "ReStore: 'power tools (with safety guards)', working order. Watertown swap shop: working corded power tools, no rechargeable batteries. Artisans Asylum says it accepts gifts in kind but lists nothing specific.",
+  "confirmed_reuse_org": true
+ },
+ "ladders": {
+  "best_reuse": [],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "City of Cambridge Recycling Center"
+  ],
+  "note": "Not listed by any organization read (ReStore and Boston Building Resources do not name ladders). Ask the ReStore by email; otherwise free exchange. Metal ladders can be scrap metal.",
+  "confirmed_reuse_org": false
+ },
+ "workbenches": {
+  "best_reuse": [],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": "Not listed by any organization read. Free exchange, or ask the ReStore.",
+  "confirmed_reuse_org": false
+ },
+ "hardware (nails, screws)": {
+  "best_reuse": [
+   "Habitat for Humanity Greater Boston ReStore",
+   "Boston Building Resources Reuse Center"
+  ],
+  "free_exchange": [
+   "Town of Needham Re-Use-It Swap Shop (Recycling and Transfer Station)",
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "City of Cambridge Recycling Center"
+  ],
+  "note": "ReStore lists 'nails, screws, etc.' and door/cabinet/window hardware. Boston Building Resources takes hardware only if neatly packaged (no loose or random open boxes of fasteners).",
+  "confirmed_reuse_org": true
+ },
+ "leftover paint and stain": {
+  "best_reuse": [
+   "RECOLOR Paints (latex paint recycling and take-back)"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)",
+   "City of Newton Resource Recovery Center"
+  ],
+  "disposal_fallback": [
+   "City of Boston Zero Waste Day drop-offs",
+   "City of Cambridge Household Hazardous Waste Collection Days",
+   "City of Somerville DPW drop-offs and disposal",
+   "Clean Harbors household hazardous waste facility, Braintree",
+   "MassDEP guidance: household hazardous products, waste bans and medication kiosk locator"
+  ],
+  "note": "Latex/water-based: RECOLOR take-back (fee) or dry out and trash; Cambridge HHW days also take latex. Oil-based paint and stain: HHW day only. Habitat ReStore and Boston Building Resources both refuse paint. Newton residents can leave or take usable latex paint at Newton's Latex Paint Exchange, May-October (cans under 10 years old, more than half full, never frozen).",
+  "confirmed_reuse_org": true
+ },
+ "lumber and scrap wood": {
+  "best_reuse": [
+   "Boston Building Resources Reuse Center",
+   "Habitat for Humanity Greater Boston ReStore"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": "Boston Building Resources: wood 5-6 ft or longer, denailed. ReStore: lumber, drop-off only. Short scraps: free exchange only (BBR refuses short pieces).",
+  "confirmed_reuse_org": true
+ },
+ "sewing machines": {
+  "best_reuse": [
+   "Household Goods",
+   "The Sewing Machine Project"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": "Household Goods (Acton) lists sewing machines among accepted small appliances. The Sewing Machine Project takes working portable machines by mail (Wisconsin). Make & Mend refuses sewing machines in any condition.",
+  "confirmed_reuse_org": true
+ },
+ "shop vacs": {
+  "best_reuse": [],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": "Not listed anywhere. Household Goods accepts household vacuum cleaners (shop vacs not specified); ReStore might take one as a tool, by confirmation.",
+  "confirmed_reuse_org": false
+ },
+ "camping gear": {
+  "best_reuse": [
+   "Solutions at Work",
+   "Morgan Memorial Goodwill Industries"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": "Solutions at Work lists sleeping bags, blankets and backpacks; Goodwill takes 'sporting goods' but not camping equipment containing gas, oil or butane. No Boston gear library with a public donation intake was confirmed (AMC, Scouts unverified).",
+  "confirmed_reuse_org": true
+ },
+ "tents": {
+  "best_reuse": [
+   "Morgan Memorial Goodwill Industries"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": "No nonprofit names tents; Goodwill's 'sporting goods' category is the only confirmed-by-category route.",
+  "confirmed_reuse_org": true
+ },
+ "sleeping bags": {
+  "best_reuse": [
+   "Solutions at Work"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "MassDEP guidance: household hazardous products, waste bans and medication kiosk locator"
+  ],
+  "note": null,
+  "confirmed_reuse_org": true
+ },
+ "backpacks": {
+  "best_reuse": [
+   "Solutions at Work",
+   "Women's Lunch Place"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "MassDEP guidance: household hazardous products, waste bans and medication kiosk locator"
+  ],
+  "note": null,
+  "confirmed_reuse_org": true
+ },
+ "skis/snowboards": {
+  "best_reuse": [
+   "Youth Enrichment Services (YES)",
+   "Belmont High School Ski Team - Annual Ski Sale",
+   "Play It Again Sports"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)",
+   "Town of Arlington Reuse & Recycling Center"
+  ],
+  "disposal_fallback": [],
+  "note": "YES currently accepts only gently used snowboards (<10 years old) by inquiry; skis go to the November consignment sale or for-profit resale. Arlington's Swap Shed takes in-season skis, skates and sleds from November (Arlington residents).",
+  "confirmed_reuse_org": true
+ },
+ "skates": {
+  "best_reuse": [
+   "Morgan Memorial Goodwill Industries",
+   "Leveling the Playing Field",
+   "Play It Again Sports"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)",
+   "Town of Arlington Reuse & Recycling Center"
+  ],
+  "disposal_fallback": [],
+  "note": "No Boston nonprofit with a skate intake was confirmed. Leveling the Playing Field takes hockey skates by mail only (no MA site). Cradles to Crayons and Good Sports refuse. Arlington's Swap Shed takes in-season skates from November (Arlington residents).",
+  "confirmed_reuse_org": true
+ },
+ "kayaks/canoes": {
+  "best_reuse": [
+   "Piers Park Sailing Center"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": "No program that explicitly lists kayaks or canoes was found; Piers Park says it accepts 'gently used boats' and life jackets on inquiry. Community Boating's wish list is sailboats only.",
+  "confirmed_reuse_org": true
+ },
+ "fishing gear": {
+  "best_reuse": [
+   "Morgan Memorial Goodwill Industries"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": "Only route is Goodwill's general 'sporting goods' category; no youth fishing program with a published gear intake was confirmed.",
+  "confirmed_reuse_org": true
+ },
+ "golf clubs": {
+  "best_reuse": [
+   "Morgan Memorial Goodwill Industries",
+   "Leveling the Playing Field",
+   "First Tee - Massachusetts",
+   "Play It Again Sports"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": "First Tee route is unverified; Leveling the Playing Field is mail-only.",
+  "confirmed_reuse_org": true
+ },
+ "exercise equipment (treadmills, weights)": {
+  "best_reuse": [],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "City of Boston special item collection and Christmas tree pickup",
+   "City of Cambridge Household Hazardous Waste Collection Days",
+   "City of Somerville DPW drop-offs and disposal"
+  ],
+  "note": "No nonprofit confirmed. Habitat ReStore refuses fitness equipment. Boston says donate or hire a private hauler; Cambridge takes large equipment with a bulky-waste permit or at the Recycling Center; Somerville's pages conflict (bulk waste vs private disposal).",
+  "confirmed_reuse_org": false
+ },
+ "strollers": {
+  "best_reuse": [
+   "Community Giving Tree"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": "Cradles to Crayons refuses strollers; Room to Grow Boston has paused item donations. Community Giving Tree (Boxford/Lawrence, drop sites in Peabody/Danvers) takes non-jogging strollers.",
+  "confirmed_reuse_org": true
+ },
+ "car seats": {
+  "best_reuse": [
+   "Community Giving Tree"
+  ],
+  "free_exchange": [],
+  "disposal_fallback": [
+   "Target Car Seat Trade-In"
+  ],
+  "note": "No nonprofit accepting used car seats confirmed in this slice; otherwise trash (Cambridge, Somerville). Community Giving Tree (Boxford, with North Shore drop sites; outside the core metro) lists convertible car seats that are unexpired, within 5 years of manufacture and never in an accident. Wellesley and Newton swap areas refuse car seats; Needham refuses seats over five years old.",
+  "confirmed_reuse_org": true
+ },
+ "scooters": {
+  "best_reuse": [],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": "No confirmed nonprofit: Bikes Not Bombs and Cradles to Crayons explicitly refuse kick scooters/ride-on toys. Goodwill 'sporting goods' may take them but does not say so.",
+  "confirmed_reuse_org": false
+ },
+ "moving boxes and packing materials": {
+  "best_reuse": [
+   "U-Haul Take a Box, Leave a Box and Box Exchange",
+   "Make & Mend"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "Craigslist Boston (free section)",
+   "BoxCycle"
+  ],
+  "disposal_fallback": [
+   "City of Cambridge 'Get Rid of It Right' lookup"
+  ],
+  "note": "Make & Mend takes shipping boxes, bubble mailers and packing supplies but not styrofoam peanuts; Creative Chaos Emporium refuses packing material. Cambridge: bubble wrap to plastic-film drop-off, peanuts to trash.",
+  "confirmed_reuse_org": true
+ },
+ "hangers": {
+  "best_reuse": [],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "City of Cambridge 'Get Rid of It Right' lookup"
+  ],
+  "note": "No organization confirmed as accepting hangers: Make & Mend, St. Francis House and Interfaith's thrift shop all explicitly refuse them. Free exchange only. Cambridge: metal hangers to the Recycling Center, plastic/wood to trash.",
+  "confirmed_reuse_org": false
+ },
+ "picture frames": {
+  "best_reuse": [
+   "More Than Words",
+   "Creative Chaos Emporium",
+   "Habitat for Humanity Greater Boston ReStore"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": "Interfaith's Bureau Drawer refuses picture frames.",
+  "confirmed_reuse_org": true
+ },
+ "holiday decorations": {
+  "best_reuse": [
+   "More Than Words",
+   "Morgan Memorial Goodwill Industries"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "Craigslist Boston (free section)",
+   "Town of Arlington Reuse & Recycling Center"
+  ],
+  "disposal_fallback": [
+   "City of Cambridge 'Get Rid of It Right' lookup"
+  ],
+  "note": "Make & Mend refuses non-craft holiday decorations. Cambridge: string lights to Recycling Center, broken decorations to trash. Arlington's Swap Shed takes Christmas decor in season only, starting in November (Arlington residents).",
+  "confirmed_reuse_org": true
+ },
+ "candles": {
+  "best_reuse": [
+   "More Than Words"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "City of Cambridge 'Get Rid of It Right' lookup"
+  ],
+  "note": "More Than Words takes unused candles only; used candles have no confirmed route (Cambridge: trash).",
+  "confirmed_reuse_org": true
+ },
+ "craft supplies": {
+  "best_reuse": [
+   "Make & Mend",
+   "Creative Chaos Emporium",
+   "More Than Words"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "Craigslist Boston (free section)",
+   "Town of Arlington Reuse & Recycling Center",
+   "City of Watertown Swap Shop (Recycle Center)"
+  ],
+  "disposal_fallback": [],
+  "note": null,
+  "confirmed_reuse_org": true
+ },
+ "fabric": {
+  "best_reuse": [
+   "Make & Mend",
+   "Creative Chaos Emporium",
+   "More Than Words",
+   "Project Linus (local chapters)"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "MassDEP guidance: household hazardous products, waste bans and medication kiosk locator"
+  ],
+  "note": "Make & Mend: pieces larger than 10x10 in. Project Linus: new washable cotton only, ask the chapter first. Scraps go to textile recovery.",
+  "confirmed_reuse_org": true
+ },
+ "yarn": {
+  "best_reuse": [
+   "Make & Mend",
+   "Creative Chaos Emporium",
+   "More Than Words",
+   "Project Linus (local chapters)"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "MassDEP guidance: household hazardous products, waste bans and medication kiosk locator"
+  ],
+  "note": "No tangled yarn at Make & Mend or Creative Chaos.",
+  "confirmed_reuse_org": true
+ },
+ "buttons": {
+  "best_reuse": [
+   "Make & Mend",
+   "Creative Chaos Emporium"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": null,
+  "confirmed_reuse_org": true
+ },
+ "office supplies": {
+  "best_reuse": [
+   "Creative Chaos Emporium",
+   "More Than Words",
+   "Make & Mend",
+   "Mass Teacher Resources"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "Craigslist Boston (free section)",
+   "Town of Arlington Reuse & Recycling Center",
+   "City of Watertown Swap Shop (Recycle Center)"
+  ],
+  "disposal_fallback": [],
+  "note": "More Than Words needs original packaging and full reams; Make & Mend refuses binders and large office supplies; MTR is unverified. Arlington and Watertown swap shops take like-new office supplies from residents.",
+  "confirmed_reuse_org": true
+ },
+ "school supplies": {
+  "best_reuse": [
+   "Creative Chaos Emporium",
+   "Make & Mend",
+   "Mass Teacher Resources",
+   "Cradles to Crayons"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": "MTR unverified (its website is compromised).",
+  "confirmed_reuse_org": true
+ },
+ "party supplies": {
+  "best_reuse": [
+   "Birthday Wishes"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": "New supplies only and by arrangement; used or opened party supplies have free exchange only.",
+  "confirmed_reuse_org": true
+ },
+ "greeting cards": {
+  "best_reuse": [
+   "Make & Mend",
+   "Creative Chaos Emporium"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "City of Cambridge 'Get Rid of It Right' lookup"
+  ],
+  "note": "Make & Mend lists 'cards' and stationery; Creative Chaos takes blank cards and used cards only from the 1980s or earlier. St. Jude's Ranch Recycled Card Program is CLOSED. Otherwise paper recycling.",
+  "confirmed_reuse_org": true
+ },
+ "wrapping paper": {
+  "best_reuse": [],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "City of Cambridge 'Get Rid of It Right' lookup"
+  ],
+  "note": "No organization confirmed (Creative Chaos explicitly refuses it). Free exchange; paper-only wrap goes in curbside recycling, foil wrap in trash (Cambridge rule).",
+  "confirmed_reuse_org": false
+ },
+ "vases": {
+  "best_reuse": [
+   "Habitat for Humanity Greater Boston ReStore",
+   "Morgan Memorial Goodwill Industries",
+   "More Than Words"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": "Goodwill 'housewares and decorative items' and More Than Words 'ceramics' are general categories, not vases by name.",
+  "confirmed_reuse_org": true
+ },
+ "trophies": {
+  "best_reuse": [
+   "Lamb Awards & Engraving trophy recycling",
+   "Creative Chaos Emporium",
+   "Nationwide Trophy Recycling Program"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": "Lamb: mail at your own cost after emailing. Creative Chaos: small vintage trophies only. Nationwide program unverified.",
+  "confirmed_reuse_org": true
+ },
+ "magazines": {
+  "best_reuse": [
+   "MagLiteracy (Magazine Literacy)",
+   "Make & Mend",
+   "Creative Chaos Emporium"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "City of Cambridge 'Get Rid of It Right' lookup"
+  ],
+  "note": "MagLiteracy is mail-in at donor cost after a form; Make & Mend and Creative Chaos take craft magazines only. More Than Words refuses magazines. Otherwise curbside paper recycling.",
+  "confirmed_reuse_org": true
+ },
+ "VHS tapes/cassettes": {
+  "best_reuse": [
+   "Morgan Memorial Goodwill Industries"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "GreenDisk",
+   "City of Cambridge 'Get Rid of It Right' lookup"
+  ],
+  "note": "Goodwill lists 'tapes'; More Than Words refuses cassettes and VHS. GreenDisk is paid mail-in recycling; Cambridge says trash.",
+  "confirmed_reuse_org": true
+ },
+ "records": {
+  "best_reuse": [
+   "More Than Words",
+   "Morgan Memorial Goodwill Industries"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "Craigslist Boston (free section)",
+   "Town of Arlington Reuse & Recycling Center",
+   "City of Watertown Swap Shop (Recycle Center)"
+  ],
+  "disposal_fallback": [
+   "City of Cambridge 'Get Rid of It Right' lookup"
+  ],
+  "note": "More Than Words wants LPs in original sleeves. Used record stores (for-profit buyers) were not researched. Arlington and Watertown swap shops take vinyl from residents.",
+  "confirmed_reuse_org": true
+ },
+ "photos and albums": {
+  "best_reuse": [
+   "Creative Chaos Emporium"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "City of Cambridge 'Get Rid of It Right' lookup"
+  ],
+  "note": "Only old/vintage photographs, postcards, slides and filmstrips at Creative Chaos Emporium (Wakefield). No confirmed route for ordinary personal photos or albums; Cambridge says trash.",
+  "confirmed_reuse_org": true
+ },
+ "maps": {
+  "best_reuse": [
+   "Make & Mend",
+   "Creative Chaos Emporium"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": "Make & Mend lists maps and vintage maps; Creative Chaos lists vintage maps.",
+  "confirmed_reuse_org": true
+ },
+ "stamps and coins": {
+  "best_reuse": [
+   "Stamps for the Wounded",
+   "Coinstar Coins That Count",
+   "UNICEF USA Change for Good"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": "Stamps: mail to Stamps for the Wounded. Spare U.S. change: Coinstar charity option. Foreign coins: UNICEF Change for Good is unverified (site blocked). No route confirmed for collectible coins.",
+  "confirmed_reuse_org": true
+ },
+ "LEGO and puzzles": {
+  "best_reuse": [
+   "LEGO Replay",
+   "More Than Words",
+   "Creative Chaos Emporium"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "Craigslist Boston (free section)",
+   "Town of Arlington Reuse & Recycling Center",
+   "City of Watertown Swap Shop (Recycle Center)"
+  ],
+  "disposal_fallback": [],
+  "note": "LEGO: free mail-in label. Puzzles: More Than Words takes unopened puzzles only; opened puzzles have free exchange only (Goodwill refuses used toys). Arlington and Watertown swap shops take complete puzzles from residents.",
+  "confirmed_reuse_org": true
+ },
+ "board games": {
+  "best_reuse": [
+   "More Than Words"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "Craigslist Boston (free section)",
+   "Town of Arlington Reuse & Recycling Center",
+   "City of Watertown Swap Shop (Recycle Center)"
+  ],
+  "disposal_fallback": [],
+  "note": "Intact, in original box. Creative Chaos takes loose game pieces and dice for upcycling. Arlington and Watertown swap shops take complete games and puzzles from residents.",
+  "confirmed_reuse_org": true
+ },
+ "costumes": {
+  "best_reuse": [
+   "Interfaith Social Services (Quincy)"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "MassDEP guidance: household hazardous products, waste bans and medication kiosk locator"
+  ],
+  "note": "Interfaith (Quincy): new costumes for the fall drive, used costumes to its thrift shop by appointment. St. Francis House refuses costumes.",
+  "confirmed_reuse_org": true
+ },
+ "wigs": {
+  "best_reuse": [
+   "EBeauty Community (wig exchange)"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": "Mail-in. Locks of Love cannot use wigs. No Boston drop-off confirmed. Mail-in only; no Boston-area wig bank confirmed as taking public donations (fork C may have more).",
+  "confirmed_reuse_org": true
+ },
+ "crayons": {
+  "best_reuse": [
+   "The Crayon Initiative",
+   "Make & Mend",
+   "Creative Chaos Emporium"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": "Any Staples store collects crayons for The Crayon Initiative. National Crayon Recycle Program unverified.",
+  "confirmed_reuse_org": true
+ },
+ "bras": {
+  "best_reuse": [
+   "I Support the Girls",
+   "Solutions at Work",
+   "The Bra Recyclers"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "MassDEP guidance: household hazardous products, waste bans and medication kiosk locator"
+  ],
+  "note": "I Support the Girls and The Bra Recyclers are mail-in. Solutions at Work lists bras under children's clothes (ages 1-16). Rosie's Place and Women's Lunch Place take NEW sports bras only. Free the Girls is not collecting.",
+  "confirmed_reuse_org": true
+ },
+ "used towels and blankets": {
+  "best_reuse": [
+   "MSPCA-Angell (Boston Adoption Center)",
+   "Animal Rescue League of Boston",
+   "Morgan Memorial Goodwill Industries",
+   "Solutions at Work"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "MassDEP guidance: household hazardous products, waste bans and medication kiosk locator"
+  ],
+  "note": "MSPCA takes towels, washcloths, flat sheets, blankets in fair condition. Goodwill takes blankets; Solutions at Work takes blankets in excellent condition. Human shelters (Pine Street Inn, Women's Lunch Place, St. Francis House) do not take used towels or bedding.",
+  "confirmed_reuse_org": true
+ },
+ "pillows": {
+  "best_reuse": [],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "MassDEP guidance: household hazardous products, waste bans and medication kiosk locator"
+  ],
+  "note": "No reuse option confirmed: Animal Rescue League, Goodwill (except decorative pillows) and MSPCA all exclude pillows. Confirm with fork B's textile record whether bed pillows are accepted for textile recovery.",
+  "confirmed_reuse_org": false
+ },
+ "mattress toppers": {
+  "best_reuse": [],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "City of Boston Public Works - mattress, appliance and furniture disposal",
+   "City of Cambridge Household Hazardous Waste Collection Days",
+   "City of Somerville DPW drop-offs and disposal"
+  ],
+  "note": "Not accepted by mattress recyclers. Boston and Cambridge: trash. Somerville's tool routes mattress toppers to its free textile-recycling pickup.",
+  "confirmed_reuse_org": false
+ },
+ "cosmetics (unopened)": {
+  "best_reuse": [
+   "Give n' Glow",
+   "Women's Lunch Place"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": null,
+  "confirmed_reuse_org": true
+ },
+ "perfume": {
+  "best_reuse": [
+   "Give n' Glow",
+   "Solutions at Work",
+   "Women's Lunch Place"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": "Give n' Glow: sealed fragrance only. Solutions at Work lists perfume/cologne. Women's Lunch Place: perfume samples.",
+  "confirmed_reuse_org": true
+ },
+ "hotel toiletries": {
+  "best_reuse": [
+   "Pine Street Inn",
+   "Rosie's Place",
+   "Women's Lunch Place",
+   "Give n' Glow",
+   "I Support the Girls"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": "All require new, unused, sealed travel-size items.",
+  "confirmed_reuse_org": true
+ },
+ "hair (for wigs)": {
+  "best_reuse": [
+   "Wigs for Kids",
+   "Locks of Love",
+   "Children With Hair Loss"
+  ],
+  "free_exchange": [],
+  "disposal_fallback": [],
+  "note": "All mail-in; minimum length 12 in (Wigs for Kids), 10 in (Locks of Love), 8 in (Children With Hair Loss). Only Locks of Love and CWHL accept colored hair.",
+  "confirmed_reuse_org": true
+ },
+ "wedding dresses": {
+  "best_reuse": [
+   "Brides Across America",
+   "Morgan Memorial Goodwill Industries"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "MassDEP guidance: household hazardous products, waste bans and medication kiosk locator"
+  ],
+  "note": "Brides Across America only takes gowns under 3 years old after an online review; older gowns go to general clothing resale.",
+  "confirmed_reuse_org": true
+ },
+ "uniforms": {
+  "best_reuse": [
+   "Morgan Memorial Goodwill Industries"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "MassDEP guidance: household hazardous products, waste bans and medication kiosk locator"
+  ],
+  "note": "No organization explicitly lists uniforms; general clothing resale only. Scout uniform exchange at the local council could not be verified.",
+  "confirmed_reuse_org": true
+ },
+ "scrubs": {
+  "best_reuse": [
+   "Morgan Memorial Goodwill Industries"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "MassDEP guidance: household hazardous products, waste bans and medication kiosk locator"
+  ],
+  "note": "No organization explicitly lists scrubs; general clothing donation only.",
+  "confirmed_reuse_org": true
+ },
+ "work boots": {
+  "best_reuse": [
+   "Morgan Memorial Goodwill Industries",
+   "Women's Lunch Place"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "MassDEP guidance: household hazardous products, waste bans and medication kiosk locator"
+  ],
+  "note": "Goodwill lists 'shoes and boots'. Women's Lunch Place wants boots (sizes 7-9) but does not accept used shoes. St. Francis House lists walking shoes and dress shoes, not work boots.",
+  "confirmed_reuse_org": true
+ },
+ "umbrellas": {
+  "best_reuse": [
+   "Solutions at Work"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": null,
+  "confirmed_reuse_org": true
+ },
+ "cars": {
+  "best_reuse": [
+   "Good News Garage (Ascentria Community Services)",
+   "Habitat for Humanity Greater Boston - Cars for Homes",
+   "GBH Vehicle Donation Program",
+   "WBUR Vehicle Donation (Car Talk Vehicle Donation Program)",
+   "MSPCA-Angell and Animal Rescue League of Boston vehicle donation (CarEasy / CARS)"
+  ],
+  "free_exchange": [],
+  "disposal_fallback": [],
+  "note": null,
+  "confirmed_reuse_org": true
+ },
+ "motorcycles": {
+  "best_reuse": [
+   "Good News Garage (Ascentria Community Services)",
+   "Habitat for Humanity Greater Boston - Cars for Homes",
+   "GBH Vehicle Donation Program",
+   "WBUR Vehicle Donation (Car Talk Vehicle Donation Program)",
+   "MSPCA-Angell and Animal Rescue League of Boston vehicle donation (CarEasy / CARS)"
+  ],
+  "free_exchange": [
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": null,
+  "confirmed_reuse_org": true
+ },
+ "boats": {
+  "best_reuse": [
+   "Courageous Sailing",
+   "Piers Park Sailing Center",
+   "Community Boating, Inc.",
+   "Good News Garage (Ascentria Community Services)",
+   "Habitat for Humanity Greater Boston - Cars for Homes",
+   "GBH Vehicle Donation Program",
+   "WBUR Vehicle Donation (Car Talk Vehicle Donation Program)",
+   "MSPCA-Angell and Animal Rescue League of Boston vehicle donation (CarEasy / CARS)"
+  ],
+  "free_exchange": [
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": null,
+  "confirmed_reuse_org": true
+ },
+ "RVs": {
+  "best_reuse": [
+   "Good News Garage (Ascentria Community Services)",
+   "Habitat for Humanity Greater Boston - Cars for Homes",
+   "GBH Vehicle Donation Program",
+   "WBUR Vehicle Donation (Car Talk Vehicle Donation Program)",
+   "MSPCA-Angell and Animal Rescue League of Boston vehicle donation (CarEasy / CARS)"
+  ],
+  "free_exchange": [],
+  "disposal_fallback": [],
+  "note": null,
+  "confirmed_reuse_org": true
+ },
+ "pianos and organs": {
+  "best_reuse": [
+   "Pianos for Education",
+   "Harvard University Department of Music (Piano Technical Services)"
+  ],
+  "free_exchange": [
+   "Piano Adoption (pianoadoption.com)",
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [],
+  "note": "Pianos only; no confirmed option for organs. Cambridge and Somerville do not take pianos or organs in city trash (private hauler required). Boston Music Project takes digital keyboards only.",
+  "confirmed_reuse_org": true
+ },
+ "pool tables": {
+  "note": "no_confirmed_option"
+ },
+ "hot tubs": {
+  "note": "no_confirmed_option"
+ },
+ "medical beds": {
+  "best_reuse": [
+   "SMD-HELP (Masonic Hospital Equipment Loan Program)"
+  ],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "City of Somerville DPW drop-offs and disposal"
+  ],
+  "note": "Electric beds only at SMD-HELP, scheduled by phone. REquipment does not accept beds. Somerville residents can call 311 for pickup or Council on Aging donation.",
+  "confirmed_reuse_org": true
+ },
+ "unused medications (take-back only)": {
+  "best_reuse": [],
+  "free_exchange": [],
+  "disposal_fallback": [
+   "Boston Public Health Commission medication kiosks and sharps drop-off",
+   "City of Cambridge medication, sharps and ammunition disposal (Police and Public Health)",
+   "City of Somerville sharps and medication kiosks",
+   "MassDEP guidance: household hazardous products, waste bans and medication kiosk locator",
+   "City of Cambridge Household Hazardous Waste Collection Days"
+  ],
+  "note": null,
+  "confirmed_reuse_org": false
+ },
+ "sharps": {
+  "best_reuse": [],
+  "free_exchange": [],
+  "disposal_fallback": [
+   "Boston Public Health Commission medication kiosks and sharps drop-off",
+   "City of Cambridge medication, sharps and ammunition disposal (Police and Public Health)",
+   "City of Somerville sharps and medication kiosks"
+  ],
+  "note": null,
+  "confirmed_reuse_org": false
+ },
+ "propane tanks": {
+  "best_reuse": [],
+  "free_exchange": [],
+  "disposal_fallback": [
+   "Blue Rhino propane tank exchange",
+   "City of Boston Zero Waste Day drop-offs",
+   "City of Cambridge Household Hazardous Waste Collection Days",
+   "Clean Harbors household hazardous waste facility, Braintree",
+   "Town of Arlington Reuse & Recycling Center"
+  ],
+  "note": "Arlington residents: Reuse & Recycling Center takes one- and twenty-pound propane tanks, by appointment.",
+  "confirmed_reuse_org": false
+ },
+ "fire extinguishers": {
+  "best_reuse": [],
+  "free_exchange": [],
+  "disposal_fallback": [
+   "City of Boston Zero Waste Day drop-offs",
+   "City of Cambridge Household Hazardous Waste Collection Days",
+   "City of Somerville DPW drop-offs and disposal",
+   "Town of Arlington Reuse & Recycling Center"
+  ],
+  "note": "Arlington residents: Reuse & Recycling Center takes fire extinguishers for $5, by appointment.",
+  "confirmed_reuse_org": false
+ },
+ "ammunition": {
+  "best_reuse": [],
+  "free_exchange": [],
+  "disposal_fallback": [
+   "City of Cambridge medication, sharps and ammunition disposal (Police and Public Health)"
+  ],
+  "note": "Cambridge: police pickup by appointment (617-349-6009). Boston's hazardous-items page says only 'Call 911' for explosives, ammunition, fireworks and flares. Nothing found for Somerville or other towns; never accepted at HHW days.",
+  "confirmed_reuse_org": false
+ },
+ "cooking oil": {
+  "best_reuse": [],
+  "free_exchange": [],
+  "disposal_fallback": [
+   "City of Cambridge Household Hazardous Waste Collection Days",
+   "City of Somerville DPW drop-offs and disposal"
+  ],
+  "note": "No confirmed recycling drop-off in Boston, Cambridge or Somerville. Cambridge and Somerville tools say pour into a can or jar with a lid and put in the trash. A search result suggests Newton's Resource Recovery Center takes used vegetable oil (not verified today).",
+  "confirmed_reuse_org": false
+ },
+ "tires": {
+  "best_reuse": [],
+  "free_exchange": [],
+  "disposal_fallback": [
+   "City of Boston Zero Waste Day drop-offs",
+   "City of Cambridge Household Hazardous Waste Collection Days",
+   "City of Somerville DPW drop-offs and disposal"
+  ],
+  "note": null,
+  "confirmed_reuse_org": false
+ },
+ "scrap metal": {
+  "best_reuse": [],
+  "free_exchange": [
+   "Buy Nothing Project",
+   "Everything Is Free (Greater Boston Facebook groups)",
+   "The Freecycle Network",
+   "Trash Nothing",
+   "Craigslist Boston (free section)"
+  ],
+  "disposal_fallback": [
+   "City of Cambridge Recycling Center",
+   "City of Boston special item collection and Christmas tree pickup",
+   "City of Somerville DPW drop-offs and disposal",
+   "Town of Arlington Reuse & Recycling Center",
+   "City of Watertown Swap Shop (Recycle Center)"
+  ],
+  "note": "Cambridge Recycling Center, 147 Hampshire St, takes scrap metal (no sealed containers, no appliances). Boston and Somerville pages describe appliance pickup only, no general scrap-metal drop-off. Arlington (by appointment) and Watertown (Tue/Fri/Sat) resident drop-off centers also take metal.",
+  "confirmed_reuse_org": false
+ },
+ "flags": {
+  "best_reuse": [],
+  "free_exchange": [],
+  "disposal_fallback": [
+   "VA Bedford Healthcare System U.S. flag retirement drop box",
+   "Town of Belmont flag retirement drop boxes"
+  ],
+  "note": "No confirmed drop box inside Boston/Cambridge/Somerville; local American Legion/VFW posts are the customary route but unverified.",
+  "confirmed_reuse_org": false
+ },
+ "mattresses": {
+  "best_reuse": [],
+  "free_exchange": [],
+  "disposal_fallback": [
+   "City of Boston Public Works - mattress, appliance and furniture disposal",
+   "UTEC Mattress Recycling",
+   "City of Somerville DPW drop-offs and disposal"
+  ],
+  "note": null,
+  "confirmed_reuse_org": false
+ }
+}

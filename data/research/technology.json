@@ -1,0 +1,2892 @@
+{
+ "records": [
+  {
+   "org_name": "911 Cell Phone Bank",
+   "org_type": "nonprofit",
+   "route": "reuse_for_people",
+   "mission": "Initiative of the Charitable Recycling Foundation that collects donated phones and devices, erases them, and supplies emergency phones to law enforcement and victim-service agencies for victims of domestic violence and human trafficking.",
+   "website": "https://www.911cellphonebank.org",
+   "donation_page_url": "https://www.911cellphonebank.org/donate-devices",
+   "phone": "866-290-7864",
+   "email": "requests@911cellphonebank.org",
+   "locations": [
+    {
+     "name": "Mail-in: 911 Cell Phone Bank",
+     "street_address": "2750 E Silver Springs Blvd., Suite 300",
+     "city": "Ocala, FL",
+     "zip": "34470",
+     "location_type": "warehouse",
+     "donation_hours": null,
+     "notes": "Print a free prepaid shipping label on the website"
+    }
+   ],
+   "accepts": [
+    "smartphones and cell phones (working or broken)",
+    "tablets",
+    "laptop computers",
+    "cameras",
+    "chargers, headsets, earphones, rechargeable batteries",
+    "hard drives removed from desktop computers (for secure erasure)"
+   ],
+   "does_not_accept": [
+    "desktop CPUs and towers"
+   ],
+   "device_requirements": "Apple devices: sign out of iCloud to disable Activation Lock before factory reset. Working or non-working accepted.",
+   "data_wiping": "Guaranteed data erasure with software certified to DOD 5220.22-M, verified at least three times; damaged items go to an ISO 14001 / R2 certified recycler.",
+   "methods": [
+    "mail"
+   ],
+   "fees": "Free, including shipping",
+   "tax_receipt": "yes",
+   "minimum_quantity": "For more than 10 devices, contact them to arrange shipping",
+   "status": "active",
+   "source_urls": [
+    "https://www.911cellphonebank.org/donate-devices",
+    "https://www.911cellphonebank.org/faq",
+    "https://www.911cellphonebank.org/shipping-label"
+   ],
+   "verified": true,
+   "notes": "No Massachusetts drop-off point; mail-in only."
+  },
+  {
+   "org_name": "Artisans Asylum",
+   "org_type": "nonprofit",
+   "route": "reuse_for_people",
+   "mission": "Nonprofit makerspace with shared workshops, tools and training for artists, inventors, students and entrepreneurs.",
+   "website": "https://www.artisansasylum.com",
+   "donation_page_url": "https://www.artisansasylum.com/donate",
+   "phone": null,
+   "email": "front-desk@artisansasylum.com",
+   "locations": [
+    {
+     "name": "Artisans Asylum",
+     "street_address": "96 Holton Street",
+     "city": "Boston (Brighton)",
+     "zip": "02135",
+     "location_type": "office",
+     "donation_hours": null,
+     "notes": "No in-kind drop-off hours published; contact first"
+    }
+   ],
+   "accepts": [
+    "gifts in kind (not itemized on the site; has an Electronics & Robotics shop)"
+   ],
+   "does_not_accept": [],
+   "device_requirements": "Not stated; contact before bringing equipment.",
+   "data_wiping": null,
+   "methods": [
+    "appointment"
+   ],
+   "fees": "Free",
+   "tax_receipt": "yes",
+   "minimum_quantity": null,
+   "status": "unclear",
+   "source_urls": [
+    "https://www.artisansasylum.com/donate"
+   ],
+   "verified": true,
+   "notes": "The donate page says it accepts 'gifts in kind' and that all donations are tax deductible, but gives no list of wanted tools or equipment and no process."
+  },
+  {
+   "org_name": "BosLab",
+   "org_type": "nonprofit",
+   "route": "reuse_for_people",
+   "mission": "Community biology lab that provides DIYbio lab space, equipment and classes so people in Greater Boston can learn and practice biotechnology.",
+   "website": "https://www.boslab.org",
+   "donation_page_url": "https://www.boslab.org/donate",
+   "phone": null,
+   "email": "homosapiens@boslab.org",
+   "locations": [],
+   "accepts": [
+    "laboratory equipment",
+    "lab supplies"
+   ],
+   "does_not_accept": [],
+   "device_requirements": "Contact by email first.",
+   "data_wiping": null,
+   "methods": [
+    "free_pickup",
+    "appointment"
+   ],
+   "fees": "Free",
+   "tax_receipt": "yes",
+   "minimum_quantity": null,
+   "status": "active",
+   "source_urls": [
+    "https://www.boslab.org/donate",
+    "https://www.boslab.org/other-ways-to-get-involved"
+   ],
+   "verified": true,
+   "notes": "Site says: 'get rid of those lab equipments you don't use anymore, we'll pick them up!' No street address or list of wanted equipment is published on the pages read."
+  },
+  {
+   "org_name": "Cell Phones for Soldiers",
+   "org_type": "nonprofit",
+   "route": "reuse_for_people",
+   "mission": "Takes donated phones and tablets and either refurbishes them for homeless veterans or recycles them to fund phone service that keeps veterans connected.",
+   "website": "https://cellphonesforsoldiers.com",
+   "donation_page_url": "https://cellphonesforsoldiers.com/donate-a-phone",
+   "phone": "1-800-982-0972",
+   "email": null,
+   "locations": [
+    {
+     "name": "Mail-in: Cell Phones for Soldiers (The Valor Vault)",
+     "street_address": "4120 Commercial Center Drive, Suite 250",
+     "city": "Austin, TX",
+     "zip": "78744",
+     "location_type": "warehouse",
+     "donation_hours": null,
+     "notes": "Prepaid label by email; free label for 10+ devices, small donation requested for 1-9 devices, or self-paid shipping"
+    },
+    {
+     "name": "Drop-off box: Watertown Savings Bank",
+     "street_address": "739 Main St",
+     "city": "Watertown",
+     "zip": "02472",
+     "location_type": "bin",
+     "donation_hours": null,
+     "notes": "Listed as active in the Cell Phones for Soldiers drop-off map; call ahead to confirm hours - (617) 928-9000"
+    },
+    {
+     "name": "Drop-off box: Lasell College",
+     "street_address": "1844 Commonwealth Ave",
+     "city": "Auburndale",
+     "zip": "02466",
+     "location_type": "bin",
+     "donation_hours": null,
+     "notes": "Listed as active in the Cell Phones for Soldiers drop-off map; call ahead to confirm hours - (617) 243-2000"
+    },
+    {
+     "name": "Drop-off box: City of Newton",
+     "street_address": "City Hall Auditorium, 1000 Commonwealth Ave",
+     "city": "Newton Centre",
+     "zip": "02459",
+     "location_type": "bin",
+     "donation_hours": null,
+     "notes": "Listed as active in the Cell Phones for Soldiers drop-off map; call ahead to confirm hours - (617) 796-1000"
+    },
+    {
+     "name": "Drop-off box: SERVPRO of Malden/Melrose",
+     "street_address": "177 W Foster St Rear",
+     "city": "Melrose",
+     "zip": "02176",
+     "location_type": "bin",
+     "donation_hours": null,
+     "notes": "Listed as active in the Cell Phones for Soldiers drop-off map; call ahead to confirm hours - (781) 665-6396"
+    },
+    {
+     "name": "Drop-off box: South Coastal Bank",
+     "street_address": "77 Granite St",
+     "city": "Quincy",
+     "zip": "02169",
+     "location_type": "bin",
+     "donation_hours": null,
+     "notes": "Listed as active in the Cell Phones for Soldiers drop-off map; call ahead to confirm hours"
+    },
+    {
+     "name": "Drop-off box: Interfaith Social Services",
+     "street_address": "105 Adams St",
+     "city": "Quincy",
+     "zip": "02169",
+     "location_type": "bin",
+     "donation_hours": null,
+     "notes": "Listed as active in the Cell Phones for Soldiers drop-off map; call ahead to confirm hours - (617) 773-6203"
+    },
+    {
+     "name": "Drop-off box: Medford Elks",
+     "street_address": "19 Washington St",
+     "city": "Medford",
+     "zip": "02155",
+     "location_type": "bin",
+     "donation_hours": null,
+     "notes": "Listed as active in the Cell Phones for Soldiers drop-off map; call ahead to confirm hours"
+    },
+    {
+     "name": "Drop-off box: Paul Buonfiglio & Sons - Bruno Funeral Home",
+     "street_address": "128 Revere St",
+     "city": "Revere",
+     "zip": "02151",
+     "location_type": "bin",
+     "donation_hours": null,
+     "notes": "Listed as active in the Cell Phones for Soldiers drop-off map; call ahead to confirm hours"
+    },
+    {
+     "name": "Drop-off box: Richard T Mallon Jr Law Office",
+     "street_address": "1 Centre St",
+     "city": "Malden",
+     "zip": "02148",
+     "location_type": "bin",
+     "donation_hours": null,
+     "notes": "Listed as active in the Cell Phones for Soldiers drop-off map; call ahead to confirm hours - (781) 321-2233"
+    },
+    {
+     "name": "Drop-off box: AJ PROFESSIONAL",
+     "street_address": "1638 Commonwealth Ave #3",
+     "city": "Boston",
+     "zip": "02135",
+     "location_type": "bin",
+     "donation_hours": null,
+     "notes": "Listed as active in the Cell Phones for Soldiers drop-off map; call ahead to confirm hours"
+    },
+    {
+     "name": "Drop-off box: Parkway Real Estate",
+     "street_address": "2064 Centre St",
+     "city": "West Roxbury",
+     "zip": "02132",
+     "location_type": "bin",
+     "donation_hours": null,
+     "notes": "Listed as active in the Cell Phones for Soldiers drop-off map; call ahead to confirm hours - (857) 400-9098"
+    },
+    {
+     "name": "Drop-off box: IBEW",
+     "street_address": "1137 Washington St fl 2",
+     "city": "Boston",
+     "zip": "02124",
+     "location_type": "bin",
+     "donation_hours": null,
+     "notes": "Listed as active in the Cell Phones for Soldiers drop-off map; call ahead to confirm hours"
+    },
+    {
+     "name": "Drop-off box: Boston Police VFW Post 1018",
+     "street_address": "500 Morton St",
+     "city": "Boston",
+     "zip": "02124",
+     "location_type": "bin",
+     "donation_hours": null,
+     "notes": "Listed as active in the Cell Phones for Soldiers drop-off map; call ahead to confirm hours - (617) 282-4055"
+    }
+   ],
+   "accepts": [
+    "smartphones (iPhone, Android - any brand, any carrier)",
+    "cell phones incl. flip phones and older models",
+    "tablets (iPads and Android)",
+    "MP3 players",
+    "broken or outdated devices",
+    "chargers and accessories (welcome, not required)"
+   ],
+   "does_not_accept": [],
+   "device_requirements": "Sign out of iCloud/Google and factory reset if you can; devices are accepted even if you can't. Lithium-battery devices must be powered off for shipping.",
+   "data_wiping": "All donated devices are securely wiped of user data before refurbishing or recycling.",
+   "methods": [
+    "bin",
+    "mail",
+    "drop_off"
+   ],
+   "fees": "Drop-off free. Mail-in: free prepaid label for 10 or more devices; for 1-9 devices a small donation is requested to cover the label, or pay your own postage.",
+   "tax_receipt": "yes",
+   "minimum_quantity": null,
+   "status": "active",
+   "source_urls": [
+    "https://cellphonesforsoldiers.com/donate-a-phone",
+    "https://cellphonesforsoldiers.com/map/",
+    "https://cellphonesforsoldiers.com/wp-json/cpfs/v1/map?sw_lat=42.20&sw_lng=-71.30&ne_lat=42.46&ne_lng=-70.95"
+   ],
+   "verified": true,
+   "notes": "Local drop-off boxes are hosted by third parties (banks, funeral homes, VFW/Elks posts, Newton City Hall) and were pulled from the organization's own map data on 2026-12-22; two map entries with inconsistent addresses were left out. Drop-off sites take phones, tablets and MP3 players."
+  },
+  {
+   "org_name": "Child's Play Charity (hospital wish lists)",
+   "org_type": "nonprofit",
+   "route": "reuse_for_people",
+   "mission": "Charity that gets games, consoles and toys to children in a network of 190+ partner hospitals, mainly through each hospital's wish list.",
+   "website": "https://childsplaycharity.org",
+   "donation_page_url": "https://childsplaycharity.org/get-involved",
+   "phone": null,
+   "email": null,
+   "locations": [],
+   "accepts": [
+    "NEW gaming equipment, hardware and software bought from a partner hospital's online wish list or offered through the in-kind form"
+   ],
+   "does_not_accept": [
+    "used consoles and games (the site asks for new gaming equipment)"
+   ],
+   "device_requirements": "New items only.",
+   "data_wiping": null,
+   "methods": [
+    "mail"
+   ],
+   "fees": null,
+   "tax_receipt": null,
+   "minimum_quantity": null,
+   "status": "active",
+   "source_urls": [
+    "https://childsplaycharity.org/get-involved"
+   ],
+   "verified": true,
+   "notes": "Which Boston hospitals are in the network could not be read (interactive map). Not an outlet for used consoles."
+  },
+  {
+   "org_name": "Computers 4 People",
+   "org_type": "nonprofit",
+   "route": "reuse_for_people",
+   "mission": "Nonprofit that collects donated computers and devices, sanitizes and refurbishes them, and gives them to people in need to close the digital divide; serves New Jersey, New York City and Massachusetts.",
+   "website": "https://www.computers4people.org",
+   "donation_page_url": "https://www.computers4people.org/donate/individual",
+   "phone": "(201) 669-3062",
+   "email": "info@computers4people.org",
+   "locations": [
+    {
+     "name": "Mail-in via any FedEx or Walgreens location (prepaid QR code)",
+     "street_address": null,
+     "city": null,
+     "zip": null,
+     "location_type": "bin",
+     "donation_hours": null,
+     "notes": "Individuals fill out the online form, receive a QR code that acts as a prepaid shipping label, box the device and hand it over at any FedEx or Walgreens location. No walk-in Massachusetts drop-off site is listed on the C4P website as of 2026-12-22 (a Waltham office opened in 2024 per a press item, but no address, hours or drop-off instructions are published; Digitunity's refurbisher list gives 87 Beaver Street, Waltham, MA 02453)."
+    }
+   ],
+   "accepts": [
+    "laptops",
+    "smartphones",
+    "tablets",
+    "(businesses/organizations via corporate program) desktops, IT equipment and e-waste"
+   ],
+   "does_not_accept": [
+    "desktops, monitors and printers from individuals through the free mail-in program (site points individuals to third-party e-waste drop-offs for these)"
+   ],
+   "device_requirements": "Individual program is for fewer than 50 devices. Device must be boxed with the QR code. No stated age or working-condition limit.",
+   "data_wiping": "C4P sanitizes every device following NIST 800-88 guidelines; donor does not need to wipe first. Donor portal tracks devices by serial number; certificates of data destruction available.",
+   "methods": [
+    "mail",
+    "free_pickup"
+   ],
+   "fees": "Free",
+   "tax_receipt": "yes",
+   "minimum_quantity": "Free pickup for 50+ devices (corporate program); under 50 devices use mail-in",
+   "status": "active",
+   "source_urls": [
+    "https://www.computers4people.org/donate",
+    "https://www.computers4people.org/donate/individual",
+    "https://www.computers4people.org/static/js/main.7e818285.js",
+    "https://digitunity.org/get-involved/give-equipment/individuals-donate-your-used-technology/"
+   ],
+   "verified": true,
+   "notes": "Site is a JavaScript app; facts were read from the site's own published script bundle on 2026-12-22. Contact hours Mon-Fri 9am-5pm ET. HQ: 321 Newark Street, Suite #32, Hoboken, NJ 07030."
+  },
+  {
+   "org_name": "Digitunity",
+   "org_type": "nonprofit",
+   "route": "reuse_for_people",
+   "mission": "National nonprofit working to make computer ownership possible for everyone; it connects technology donors with nonprofits and refurbishers rather than taking devices itself.",
+   "website": "https://digitunity.org",
+   "donation_page_url": "https://digitunity.org/get-involved/give-equipment/individuals-donate-your-used-technology/",
+   "phone": null,
+   "email": null,
+   "locations": [],
+   "accepts": [
+    "gently used computers and devices (matched to local nonprofits; each sets its own criteria)",
+    "laptops, smartphones and tablets (shipped free through partner Computers 4 People)"
+   ],
+   "does_not_accept": [
+    "outdated, broken or unusable devices (site advises recycling these via Best Buy, Staples or manufacturer take-back)"
+   ],
+   "device_requirements": "Each receiving nonprofit sets its own acceptance criteria.",
+   "data_wiping": "Not done by Digitunity; partner Computers 4 People wipes devices using industry-standard data erasure.",
+   "methods": [
+    "mail"
+   ],
+   "fees": "Free",
+   "tax_receipt": null,
+   "minimum_quantity": "Business/large-volume program is for 10 or more computers",
+   "status": "active",
+   "source_urls": [
+    "https://digitunity.org/get-involved/give-equipment/individuals-donate-your-used-technology/",
+    "https://docs.google.com/spreadsheets/d/1nuD0D8qBXFqe6SG1ICIiO_Vt0WBkpGwUuaDAD6gz6_o/edit?usp=sharing"
+   ],
+   "verified": true,
+   "notes": "Matching service only, no Boston location. As of 2026-12-22 the page says its location-based search tool 'is currently unavailable' and links a spreadsheet of refurbishers; the Massachusetts entries are Computers 4 People (87 Beaver Street, Waltham) and TEK Collaborative (Amesbury)."
+  },
+  {
+   "org_name": "Freecycle and Buy Nothing groups (neighbor-to-neighbor giving)",
+   "org_type": "mutual_aid",
+   "route": "reuse_for_people",
+   "mission": "Freecycle is 'a grassroots & entirely nonprofit movement of people who are giving and getting stuff for free in their own Towns'; the Buy Nothing Project is a 'global community for giving and getting stuff, completely for free'.",
+   "website": "https://www.freecycle.org",
+   "donation_page_url": "https://buynothingproject.org/",
+   "phone": null,
+   "email": null,
+   "locations": [],
+   "accepts": [
+    "any item a neighbor wants (members post a 'give'); useful for tech that no charity lists, e.g. cables, calculators, VR headsets, 3D printers, lenses"
+   ],
+   "does_not_accept": [],
+   "device_requirements": "Free membership; Freecycle is organized by Town, Buy Nothing by local group in its app or on Facebook. Local group rules were not read.",
+   "data_wiping": "None - the giver must wipe devices before handing them over.",
+   "methods": [],
+   "fees": "Free",
+   "tax_receipt": "no",
+   "minimum_quantity": null,
+   "status": "active",
+   "source_urls": [
+    "https://www.freecycle.org/",
+    "https://buynothingproject.org/"
+   ],
+   "verified": true,
+   "notes": "Not an organization that receives donations: the giver posts the item and arranges hand-off with another member. Individual Boston-area Town/group pages were not read. No tax receipt (gifts go to individuals)."
+  },
+  {
+   "org_name": "Gamers Outreach",
+   "org_type": "nonprofit",
+   "route": "reuse_for_people",
+   "mission": "Charity that provides video games and gaming equipment to hospitalized children.",
+   "website": "https://gamersoutreach.org",
+   "donation_page_url": "https://gamersoutreach.org/donate",
+   "phone": null,
+   "email": "contact@gamersoutreach.org",
+   "locations": [],
+   "accepts": [
+    "gaming hardware (in-kind gifts; details by email)"
+   ],
+   "does_not_accept": [],
+   "device_requirements": "Not stated; contact first.",
+   "data_wiping": null,
+   "methods": [
+    "mail"
+   ],
+   "fees": null,
+   "tax_receipt": null,
+   "minimum_quantity": null,
+   "status": "unclear",
+   "source_urls": [
+    "https://gamersoutreach.org/donate"
+   ],
+   "verified": true,
+   "notes": "The page only says 'In-Kind Gifts: Have some hardware you'd like to pass on? Donate it!' with no list, condition rules or address. Not Boston-based."
+  },
+  {
+   "org_name": "Human-I-T",
+   "org_type": "nonprofit",
+   "route": "reuse_for_people",
+   "mission": "Nonprofit that turns donated end-of-life technology into refurbished devices for people without access to technology, with responsible data handling and recycling of what cannot be reused.",
+   "website": "https://www.human-i-t.org",
+   "donation_page_url": "https://www.human-i-t.org/donate-technology/",
+   "phone": null,
+   "email": null,
+   "locations": [
+    {
+     "name": "Human-I-T warehouse (ship-to / drop-off)",
+     "street_address": null,
+     "city": "Bell, CA",
+     "zip": null,
+     "location_type": "warehouse",
+     "donation_hours": null,
+     "notes": "No Massachusetts location. Outside Los Angeles, pickups are done by a contracted carrier; smaller donations are shipped at the donor's own cost."
+    }
+   ],
+   "accepts": [
+    "laptops",
+    "desktops",
+    "tablets",
+    "smartphones",
+    "monitors",
+    "printers",
+    "networking equipment",
+    "servers",
+    "hard drives",
+    "'almost anything with a plug except appliances', working or broken"
+   ],
+   "does_not_accept": [
+    "appliances"
+   ],
+   "device_requirements": "Working or broken accepted. Pickups must 'qualify'; plan about two weeks to schedule.",
+   "data_wiping": "NIST SP 800-88 overwrite verified by erasure software at a NAID AAA-certified facility; drives that fail are shredded; small media physically destroyed. Donation Report includes a Data Sanitization Summary.",
+   "methods": [
+    "mail",
+    "free_pickup",
+    "paid_pickup"
+   ],
+   "fees": "Free pickup for qualifying donations; any fees confirmed in writing up front. Smaller donations are shipped at the donor's cost.",
+   "tax_receipt": "yes",
+   "minimum_quantity": "No set minimum, but pickup must qualify",
+   "status": "active",
+   "source_urls": [
+    "https://www.human-i-t.org/donate-technology/"
+   ],
+   "verified": true,
+   "notes": "National mail-in/pickup option; mainly practical for offices and larger lots from Boston."
+  },
+  {
+   "org_name": "Micro Center recycling and Compudopt donation program (Cambridge)",
+   "org_type": "for_profit",
+   "route": "reuse_for_people",
+   "mission": "Computer retailer whose stores take electronics for recycling and pass working laptops and desktops to the nonprofit Compudopt, which refurbishes them for people without a computer.",
+   "website": "https://www.microcenter.com",
+   "donation_page_url": "https://www.microcenter.com/site/service/recycling-program.aspx",
+   "phone": null,
+   "email": null,
+   "locations": [
+    {
+     "name": "Micro Center Cambridge",
+     "street_address": "730 Memorial Dr",
+     "city": "Cambridge",
+     "zip": "02139",
+     "location_type": "store",
+     "donation_hours": null,
+     "notes": "Drop-off time is scheduled online"
+    }
+   ],
+   "accepts": [
+    "desktops",
+    "laptops",
+    "tablets",
+    "phones",
+    "monitors",
+    "game consoles",
+    "servers",
+    "networking gear",
+    "batteries (free battery recycling)"
+   ],
+   "does_not_accept": [
+    "appliances",
+    "vacuums",
+    "TV tubes and CRT monitors",
+    "car batteries"
+   ],
+   "device_requirements": "Working laptops and desktops can be donated to Compudopt instead of recycled; drop-off is scheduled online.",
+   "data_wiping": "Micro Center says devices are handled 'with strict data security measures'; specifics not confirmed.",
+   "methods": [
+    "appointment",
+    "drop_off"
+   ],
+   "fees": "Not confirmed (battery recycling is described as free)",
+   "tax_receipt": "yes",
+   "minimum_quantity": null,
+   "status": "active",
+   "source_urls": [
+    "https://www.microcenter.com/site/service/recycling-program.aspx",
+    "https://www.microcenter.com/site/mc-news/article/micro-center-recycling-donation-programs-compudopt.aspx",
+    "https://www.microcenter.com/site/stores/cambridge.aspx"
+   ],
+   "verified": false,
+   "notes": "microcenter.com blocked direct reads (HTTP 403 / connection reset) on 2026-12-22; these facts are from search-engine summaries of Micro Center's own pages, some one to two years old. Confirm fees, appointment rules and that the Cambridge store participates before publishing. Tax receipt applies to Compudopt donations."
+  },
+  {
+   "org_name": "Secure the Call",
+   "org_type": "nonprofit",
+   "route": "reuse_for_people",
+   "mission": "Collects used phones and tablets, resets them, and distributes free 911-only emergency phones through community partners to people who lack ready access to emergency services.",
+   "website": "https://securethecall.org",
+   "donation_page_url": "https://securethecall.org/donate-a-device/",
+   "phone": null,
+   "email": "info@securethecall.org",
+   "locations": [
+    {
+     "name": "Mail-in via USPS label from the website",
+     "street_address": null,
+     "city": null,
+     "zip": null,
+     "location_type": "warehouse",
+     "donation_hours": null,
+     "notes": "Free USPS return label or self-paid label generated on the donation page"
+    }
+   ],
+   "accepts": [
+    "cell phones and smartphones",
+    "tablets"
+   ],
+   "does_not_accept": [],
+   "device_requirements": "Remove personal accounts and, if possible, the iCloud or Google account lock; remove the SIM card if possible.",
+   "data_wiping": "All devices are reset to original factory settings on arrival.",
+   "methods": [
+    "mail"
+   ],
+   "fees": "Free shipping label available (or pay your own)",
+   "tax_receipt": "yes",
+   "minimum_quantity": null,
+   "status": "active",
+   "source_urls": [
+    "https://securethecall.org/donate-a-device/"
+   ],
+   "verified": true,
+   "notes": "No Massachusetts drop-off point found on the site; mail-in only."
+  },
+  {
+   "org_name": "TEK Collaborative",
+   "org_type": "nonprofit",
+   "route": "reuse_for_people",
+   "mission": "Massachusetts nonprofit that takes donated technology, sanitizes and refurbishes it, and distributes devices to families, individuals and nonprofits who need them, to close the digital divide.",
+   "website": "https://www.tekcollaborative.org",
+   "donation_page_url": "https://www.tekcollaborative.org/donate/donate-tech",
+   "phone": "978-378-4660",
+   "email": "Info@TEKCollaborative.org",
+   "locations": [
+    {
+     "name": "TEK Collaborative",
+     "street_address": "11 Oakland Street (mail: P.O. Box 140)",
+     "city": "Amesbury",
+     "zip": "01913",
+     "location_type": "office",
+     "donation_hours": "By appointment only - no regular open hours",
+     "notes": "About 40 miles north of Boston; on-site pickup is offered for organizational donations"
+    }
+   ],
+   "accepts": [
+    "desktop computers, workstations, all-in-ones",
+    "laptops and Chromebooks",
+    "iPads and Android tablets",
+    "smartphones",
+    "monitors",
+    "keyboards and accessories",
+    "network printers",
+    "scanners",
+    "A/V equipment"
+   ],
+   "does_not_accept": [
+    "most TVs (logistics and storage restrictions)"
+   ],
+   "device_requirements": "Donor fills out the online donation form describing what is being donated.",
+   "data_wiping": "'We offer data destruction and format every SSD and hard drive we receive'; donors are advised to remove data they want to keep beforehand.",
+   "methods": [
+    "appointment",
+    "free_pickup"
+   ],
+   "fees": "Free",
+   "tax_receipt": "yes",
+   "minimum_quantity": null,
+   "status": "active",
+   "source_urls": [
+    "https://www.tekcollaborative.org/donate/donate-tech",
+    "https://www.tekcollaborative.org/donate/donate-tech/device-donation-program",
+    "https://www.tekcollaborative.org/about-us/contact-us"
+   ],
+   "verified": true,
+   "notes": "Outside the core Boston metro (Amesbury); listed because it is one of only two Massachusetts refurbishers on Digitunity's list. Pickup terms for individual donors are not stated."
+  },
+  {
+   "org_name": "The Record Co.",
+   "org_type": "nonprofit",
+   "route": "reuse_for_people",
+   "mission": "Boston nonprofit that keeps recording studio and rehearsal space affordable for local musicians.",
+   "website": "https://therecordco.org",
+   "donation_page_url": "https://therecordco.org/donate/",
+   "phone": null,
+   "email": "development@therecordco.org",
+   "locations": [
+    {
+     "name": "The Record Co.",
+     "street_address": "960 Massachusetts Ave",
+     "city": "Boston",
+     "zip": "02118",
+     "location_type": "office",
+     "donation_hours": null,
+     "notes": "Email first with a list of gear; no drop-off hours published"
+    }
+   ],
+   "accepts": [
+    "studio gear",
+    "audio gear"
+   ],
+   "does_not_accept": [],
+   "device_requirements": "Email what you have before bringing anything.",
+   "data_wiping": null,
+   "methods": [
+    "appointment"
+   ],
+   "fees": "Free",
+   "tax_receipt": null,
+   "minimum_quantity": null,
+   "status": "active",
+   "source_urls": [
+    "https://therecordco.org/donate/"
+   ],
+   "verified": true,
+   "notes": "The page only says 'Gear donations: Have studio or audio gear? Let us know what you have.' Acceptance is case by case."
+  },
+  {
+   "org_name": "World Computer Exchange",
+   "org_type": "nonprofit",
+   "route": "reuse_for_people",
+   "mission": "Nonprofit whose mission is to help international schools and NGOs gain access to technology; volunteers refurbish donated computers for reuse.",
+   "website": "https://worldcomputerexchange.org",
+   "donation_page_url": "https://worldcomputerexchange.org/get-involved/give-computers/",
+   "phone": null,
+   "email": "info@worldcomputerexchange.org",
+   "locations": [
+    {
+     "name": "WCE Boston chapter (coordinator Pamela Cooney)",
+     "street_address": null,
+     "city": "Boston",
+     "zip": null,
+     "location_type": "office",
+     "donation_hours": null,
+     "notes": "WCE's site lists Massachusetts chapters in Boston, Andover and Franklin but publishes no street address or hours; arrange drop-off by email (Boston@WorldComputerExchange.org appears on its MassDEP listing)."
+    },
+    {
+     "name": "World Computer Exchange (address from MassDEP Beyond the Bin listing, not on WCE's own site)",
+     "street_address": "936 Nantasket Avenue",
+     "city": "Hull",
+     "zip": "02045",
+     "location_type": "office",
+     "donation_hours": "Listing says Saturday 10:00am-3:00pm",
+     "notes": "Self-reported listing last modified 2022-10-26 - confirm before travelling"
+    },
+    {
+     "name": "Free mail-in program (prepaid shipping label)",
+     "street_address": null,
+     "city": null,
+     "zip": null,
+     "location_type": "warehouse",
+     "donation_hours": null,
+     "notes": "Nationwide, for laptops and smartphones"
+    }
+   ],
+   "accepts": [
+    "reusable laptops",
+    "desktops",
+    "phones/smartphones",
+    "tablets"
+   ],
+   "does_not_accept": [
+    "non-functional or obsolete devices (WCE is a reuse organization, not a recycler)"
+   ],
+   "device_requirements": "Working equipment; functional devices under seven years old generally have reuse value. Mail-in: functional laptop less than seven years old, or smartphone.",
+   "data_wiping": "WCE securely erases all donated devices with data-erasure software and records a certificate in each device's digital product passport; donors may also wipe with KillDisk first.",
+   "methods": [
+    "mail",
+    "drop_off",
+    "appointment",
+    "free_pickup"
+   ],
+   "fees": "Generally free ('in most cases' collection, transportation and data wiping are free)",
+   "tax_receipt": "yes",
+   "minimum_quantity": null,
+   "status": "active",
+   "source_urls": [
+    "https://worldcomputerexchange.org/",
+    "https://worldcomputerexchange.org/get-involved/give-computers/",
+    "https://worldcomputerexchange.org/who-we-are/chapters/",
+    "https://recyclesmartma.org/location/world-computer-exchange/"
+   ],
+   "verified": true,
+   "notes": "WCE's own pages were read via an automated fetch on 2026-12-22 (the site refused direct connections). The Hull street address and Saturday hours are NOT on WCE's site today and come only from an old self-reported state listing. On-site pickup is described for businesses."
+  },
+  {
+   "org_name": "ZUMIX",
+   "org_type": "nonprofit",
+   "route": "reuse_for_people",
+   "mission": "East Boston nonprofit providing music and creative technology programs for young people.",
+   "website": "https://www.zumix.org",
+   "donation_page_url": "https://www.zumix.org/in-kind-donations/",
+   "phone": "(617) 568-9777",
+   "email": "info@zumix.org",
+   "locations": [
+    {
+     "name": "ZUMIX",
+     "street_address": "260 Sumner Street",
+     "city": "East Boston",
+     "zip": "02128",
+     "location_type": "office",
+     "donation_hours": null,
+     "notes": "Donations currently paused"
+    }
+   ],
+   "accepts": [
+    "musical instruments (brass, digital keyboards and stands, guitars, percussion, strings, ukuleles, woodwinds)",
+    "electronics equipment (when donations reopen)"
+   ],
+   "does_not_accept": [
+    "instruments needing significant repair"
+   ],
+   "device_requirements": "New or gently used. ZUMIX does not provide transportation for donations.",
+   "data_wiping": null,
+   "methods": [
+    "drop_off"
+   ],
+   "fees": "Free",
+   "tax_receipt": "yes",
+   "minimum_quantity": null,
+   "status": "paused_in_kind_donations",
+   "source_urls": [
+    "https://www.zumix.org/in-kind-donations/"
+   ],
+   "verified": true,
+   "notes": "Page states: 'Due to the high volume of donations, we are temporarily pausing acceptance of in-kind donations.' Mission sentence is a summary; the in-kind page itself does not state the mission."
+  },
+  {
+   "org_name": "Habitat for Humanity Greater Boston ReStore",
+   "org_type": "nonprofit",
+   "route": "refurbish_resale",
+   "mission": "Habitat Greater Boston's home improvement outlet; sales of donated appliances, furniture and building materials support building affordable homes for local families.",
+   "website": "https://habitatboston.org/restore/",
+   "donation_page_url": "https://habitatboston.org/restore/",
+   "phone": "617-327-1170",
+   "email": null,
+   "locations": [
+    {
+     "name": "Habitat Greater Boston ReStore",
+     "street_address": "1580 VFW Parkway",
+     "city": "West Roxbury",
+     "zip": null,
+     "location_type": "store",
+     "donation_hours": "Donations accepted Tue-Sat 9:30am-4:00pm",
+     "notes": "Store closed Sun and Mon. A second ReStore at 44 Green River Way, Watertown is announced as 'opening soon'."
+    }
+   ],
+   "accepts": [
+    "small appliances (working)",
+    "microwaves",
+    "power tools with safety guards",
+    "major appliances less than eight years old",
+    "lighting, ceiling fans, lamps",
+    "electrical hardware"
+   ],
+   "does_not_accept": [
+    "CDs/DVDs/DVD players (unless new)",
+    "medical equipment",
+    "fitness equipment",
+    "lightbulbs",
+    "hazardous materials",
+    "TV armoires/entertainment centers"
+   ],
+   "device_requirements": "All donations must be in working order; staff have right of refusal. Computers, TVs and consumer electronics are not on the accepted list.",
+   "data_wiping": null,
+   "methods": [
+    "drop_off",
+    "paid_pickup"
+   ],
+   "fees": "Drop-off free; home pickup is arranged through ReSupply (paid service)",
+   "tax_receipt": "yes",
+   "minimum_quantity": null,
+   "status": "active",
+   "source_urls": [
+    "https://habitatboston.org/restore/"
+   ],
+   "verified": true,
+   "notes": "Relevant to small household/kitchen electronics and power tools only."
+  },
+  {
+   "org_name": "More Than Words",
+   "org_type": "nonprofit",
+   "route": "refurbish_resale",
+   "mission": "Nonprofit social enterprise whose youth-run bookstores and thrift shops give paid job training to young adults; donated goods are sold to fund the program.",
+   "website": "https://mtwyouth.org",
+   "donation_page_url": "https://mtwyouth.org/pages/donate-books-and-clothes",
+   "phone": "617-865-6473 (Boston store)",
+   "email": null,
+   "locations": [
+    {
+     "name": "More Than Words Boston",
+     "street_address": "242 E. Berkeley St.",
+     "city": "Boston",
+     "zip": null,
+     "location_type": "store",
+     "donation_hours": "During store open hours",
+     "notes": "Ring bell at the marked side garage door or bring donations into the store; 617-865-6473"
+    },
+    {
+     "name": "More Than Words Waltham",
+     "street_address": "56 Felton St.",
+     "city": "Waltham",
+     "zip": null,
+     "location_type": "store",
+     "donation_hours": "During store open hours",
+     "notes": "Outdoor donation bins or first garage door; 781-314-9330"
+    },
+    {
+     "name": "More Than Words Cambridge",
+     "street_address": "563 Massachusetts Ave.",
+     "city": "Cambridge",
+     "zip": null,
+     "location_type": "store",
+     "donation_hours": "Appointment required - call ahead to confirm a drop-off time",
+     "notes": "617-749-4278"
+    }
+   ],
+   "accepts": [
+    "video games (in original cases, resalable)",
+    "game systems/consoles (working)",
+    "game accessories such as joysticks, controllers or keyboards (gently used)",
+    "small home electronics (working)",
+    "CDs and DVDs in original cases",
+    "vinyl records in original sleeves",
+    "lamps and items with electrical components (working)"
+   ],
+   "does_not_accept": [
+    "kitchen appliances",
+    "items that are not working, clean, complete and resalable"
+   ],
+   "device_requirements": "Gently used, clean, complete, resalable and in working condition. Call ahead for 20+ boxes/bags.",
+   "data_wiping": null,
+   "methods": [
+    "drop_off",
+    "appointment",
+    "free_pickup",
+    "bin"
+   ],
+   "fees": "Free",
+   "tax_receipt": "yes",
+   "minimum_quantity": "Pickup is for donations of 8 or more boxes/bags",
+   "status": "active",
+   "source_urls": [
+    "https://mtwyouth.org/donate-books/book-donation-faqs/",
+    "https://mtwyouth.org/pages/donate-books-and-clothes"
+   ],
+   "verified": true,
+   "notes": "Store open hours and ZIP codes are on separate store pages that were not read. Pickup cost was not checked."
+  },
+  {
+   "org_name": "Morgan Memorial Goodwill Industries (stores and donation centers)",
+   "org_type": "nonprofit",
+   "route": "refurbish_resale",
+   "mission": "Sells donated goods in its thrift stores to fund job training, career development and services for people facing barriers to employment.",
+   "website": "https://goodwillmass.org",
+   "donation_page_url": "https://goodwillmass.org/what-to-donate/",
+   "phone": "617-445-1010",
+   "email": null,
+   "locations": [
+    {
+     "name": "Goodwill Boston (Roxbury) HQ",
+     "street_address": "1010 Harrison Avenue",
+     "city": "Boston",
+     "zip": "02119",
+     "location_type": "attended_donation_center",
+     "donation_hours": "Mon-Sun 8:00am-5:00pm",
+     "notes": "Phone 617-541-1270"
+    },
+    {
+     "name": "Goodwill Allston/Brighton",
+     "street_address": "965 Commonwealth Avenue",
+     "city": "Boston",
+     "zip": "02215",
+     "location_type": "attended_donation_center",
+     "donation_hours": "Mon-Sat 10:00am-7:00pm; Sun 11:00am-6:00pm",
+     "notes": "Phone 617-254-0112"
+    },
+    {
+     "name": "Goodwill South Boston",
+     "street_address": "470 West Broadway",
+     "city": "South Boston",
+     "zip": "02127",
+     "location_type": "attended_donation_center",
+     "donation_hours": "Mon-Sat 10:00am-6:00pm; Sun 12:00pm-6:00pm",
+     "notes": "Phone 617-307-6367"
+    },
+    {
+     "name": "Goodwill Jamaica Plain",
+     "street_address": "678 Centre Street",
+     "city": "Jamaica Plain",
+     "zip": "02130",
+     "location_type": "attended_donation_center",
+     "donation_hours": "Mon-Sat 10:00am-7:00pm; Sun 11:00am-6:00pm",
+     "notes": "Phone 617-522-1415"
+    },
+    {
+     "name": "Goodwill Hyde Park",
+     "street_address": "892 River Street",
+     "city": "Hyde Park",
+     "zip": "02136",
+     "location_type": "attended_donation_center",
+     "donation_hours": "Mon-Sat 9:00am-6:00pm; Sun 12:00pm-5:00pm",
+     "notes": "Phone 617-752-8500"
+    },
+    {
+     "name": "Goodwill Cambridge",
+     "street_address": "520 Massachusetts Avenue",
+     "city": "Cambridge",
+     "zip": "02139",
+     "location_type": "attended_donation_center",
+     "donation_hours": null,
+     "notes": "Phone 617-868-6330"
+    },
+    {
+     "name": "Goodwill Somerville",
+     "street_address": "230 Elm Street",
+     "city": "Somerville",
+     "zip": "02144",
+     "location_type": "attended_donation_center",
+     "donation_hours": "Mon-Sat 10:00am-7:00pm; Sun 11:00am-6:00pm",
+     "notes": "Phone 617-628-3618"
+    },
+    {
+     "name": "Goodwill Quincy",
+     "street_address": "625 Southern Artery",
+     "city": "Quincy",
+     "zip": "02169",
+     "location_type": "attended_donation_center",
+     "donation_hours": "Mon-Sat 10:00am-5:00pm; Sun 12:00pm-5:00pm",
+     "notes": "Phone 617-745-4144"
+    },
+    {
+     "name": "Goodwill Arlington (donation center only)",
+     "street_address": "905 Massachusetts Avenue",
+     "city": "Arlington",
+     "zip": "02474",
+     "location_type": "attended_donation_center",
+     "donation_hours": "Mon-Sun 8:00am-4:00pm",
+     "notes": null
+    },
+    {
+     "name": "Goodwill Newton (donation center only)",
+     "street_address": "295 California Street",
+     "city": "Newton",
+     "zip": "02458",
+     "location_type": "attended_donation_center",
+     "donation_hours": "Mon-Sun 8:00am-4:00pm",
+     "notes": null
+    },
+    {
+     "name": "Goodwill Waltham (donation center only)",
+     "street_address": "215 Waverley Oaks Road",
+     "city": "Waltham",
+     "zip": "02452",
+     "location_type": "attended_donation_center",
+     "donation_hours": "Mon-Sun 8:00am-4:00pm",
+     "notes": null
+    },
+    {
+     "name": "Goodwill Lexington (donation center only)",
+     "street_address": "59 Worthen Road",
+     "city": "Lexington",
+     "zip": "02420",
+     "location_type": "attended_donation_center",
+     "donation_hours": "Mon-Sun 8:00am-4:00pm",
+     "notes": null
+    },
+    {
+     "name": "Goodwill Winchester (donation center only)",
+     "street_address": "375 Cambridge Street",
+     "city": "Winchester",
+     "zip": "01890",
+     "location_type": "attended_donation_center",
+     "donation_hours": "Mon-Sun 8:00am-4:00pm",
+     "notes": null
+    }
+   ],
+   "accepts": [
+    "small electronic devices (radios, DVD players, VCRs, etc.)",
+    "small kitchen appliances (blenders, coffee pots, etc.)",
+    "records, tapes, CDs, DVDs"
+   ],
+   "does_not_accept": [
+    "televisions",
+    "batteries and other hazardous materials",
+    "exercise equipment",
+    "items staff decline for condition, size or inability to reuse"
+   ],
+   "device_requirements": "Items must be clean and in good, usable condition; staff may decline items. Computers are not named on the accepted list; they are taken through the Dell Reconnect program at participating stores (see separate record).",
+   "data_wiping": null,
+   "methods": [
+    "drop_off"
+   ],
+   "fees": "Free",
+   "tax_receipt": "yes",
+   "minimum_quantity": null,
+   "status": "active",
+   "source_urls": [
+    "https://goodwillmass.org/what-to-donate/",
+    "https://goodwillmass.org/stores/hours-location/",
+    "https://recyclesmartma.org/location/goodwill-boston/"
+   ],
+   "verified": true,
+   "notes": "Cambridge store lists store hours only (Mon-Sat 10am-7pm, Sun 12pm-6pm), no separate donation-center hours. Site's impact calculator lists 'Desktop Computer', 'Stereo' and 'Video Game' as donation categories. Goodwill's self-reported MassDEP Beyond the Bin listing for 1010 Harrison Ave (modified 2026-08-26) lists 'Cell Phones & Small Tablets', 'Computers & Home Electronics', 'CDs/DVDs' and 'Small Appliances' as accepted and says to call ahead to confirm."
+  },
+  {
+   "org_name": "Replay'd",
+   "org_type": "for_profit",
+   "route": "refurbish_resale",
+   "mission": "Allston shop that buys, repairs and resells used electronics and video games.",
+   "website": "https://replayd.com",
+   "donation_page_url": "https://replayd.com/sell-us-your-electronics",
+   "phone": "(617) 202-5817",
+   "email": null,
+   "locations": [
+    {
+     "name": "Replay'd",
+     "street_address": "252 Brighton Avenue",
+     "city": "Boston (Allston)",
+     "zip": "02134",
+     "location_type": "store",
+     "donation_hours": null,
+     "notes": "Hours not captured from the page"
+    }
+   ],
+   "accepts": [
+    "laptops",
+    "cell phones",
+    "iPads",
+    "smart watches",
+    "bluetooth speakers and headphones",
+    "televisions",
+    "video games"
+   ],
+   "does_not_accept": [],
+   "device_requirements": "This is a buy-back (cash for used electronics), not a donation program; what they buy depends on resale value.",
+   "data_wiping": null,
+   "methods": [
+    "drop_off"
+   ],
+   "fees": "They pay cash for items they buy",
+   "tax_receipt": "no",
+   "minimum_quantity": null,
+   "status": "active",
+   "source_urls": [
+    "https://replayd.com/sell-us-your-electronics"
+   ],
+   "verified": true,
+   "notes": "Resale route for working devices with market value."
+  },
+  {
+   "org_name": "Savers West Roxbury Community Donation Center",
+   "org_type": "for_profit",
+   "route": "refurbish_resale",
+   "mission": "For-profit thrift retailer that accepts donated goods on behalf of Epilepsy Foundation New England and pays the nonprofit for them; store sales do not benefit any nonprofit.",
+   "website": "https://www.savers.com",
+   "donation_page_url": "https://stores.savers.com/ma/westroxbury/community-donation-center-cdc1065.html",
+   "phone": "(617) 323-9213 (store)",
+   "email": null,
+   "locations": [
+    {
+     "name": "Savers Community Donation Center",
+     "street_address": "1230 VFW Pkwy",
+     "city": "West Roxbury",
+     "zip": "02132",
+     "location_type": "attended_donation_center",
+     "donation_hours": "Mon-Sat 7:30am-9:00pm; Sun 9:30am-7:00pm",
+     "notes": "Only Savers location inside the Boston metro core"
+    }
+   ],
+   "accepts": [
+    "electronics (listed as a donation category; no item detail given)",
+    "clothing and household goods"
+   ],
+   "does_not_accept": [],
+   "device_requirements": "Not itemized; reusable condition implied.",
+   "data_wiping": null,
+   "methods": [
+    "drop_off"
+   ],
+   "fees": "Free",
+   "tax_receipt": "yes",
+   "minimum_quantity": null,
+   "status": "active",
+   "source_urls": [
+    "https://stores.savers.com/ma/westroxbury/savers-thrift-store-1065.html",
+    "https://stores.savers.com/ma/westroxbury/community-donation-center-cdc1065.html"
+   ],
+   "verified": true,
+   "notes": "The page offers a tax receipt ('Need a tax receipt?'). Savers' company-wide accepted-items page could not be read (JavaScript only), so which electronics are refused is unknown."
+  },
+  {
+   "org_name": "The BYTE Shop",
+   "org_type": "for_profit",
+   "route": "refurbish_resale",
+   "mission": "Community-focused electronics repair, resale and recycling shop in Jamaica Plain that also restores vintage computers.",
+   "website": "https://byteshop.io",
+   "donation_page_url": "https://byteshop.io/",
+   "phone": "857-293-1245",
+   "email": "info@byteshop.io",
+   "locations": [
+    {
+     "name": "The BYTE Shop",
+     "street_address": "48 South St",
+     "city": "Jamaica Plain",
+     "zip": "02130",
+     "location_type": "store",
+     "donation_hours": "Tue 10-5; Wed 10-5; Thu 12-8; Fri 10-5; Sat 10-5; closed Sun and Mon",
+     "notes": "Electronics recycling drop-off during shop hours; email to arrange pickup of larger items or lots. ZIP from the City of Boston directory."
+    }
+   ],
+   "accepts": [
+    "electronics for recycling (drop-off during shop hours; no itemized list published)",
+    "vintage/retro computers and electronics (the shop repairs, restores and collects these)"
+   ],
+   "does_not_accept": [],
+   "device_requirements": "None stated.",
+   "data_wiping": null,
+   "methods": [
+    "drop_off",
+    "appointment"
+   ],
+   "fees": "Not stated on the site",
+   "tax_receipt": "no",
+   "minimum_quantity": null,
+   "status": "active",
+   "source_urls": [
+    "https://byteshop.io/",
+    "https://www.boston.gov/sites/default/files/file/2025/02/Boston's%20Circular%20Economy%20Directory_1.pdf"
+   ],
+   "verified": true,
+   "notes": "The site does not list accepted items, fees or what happens to data. Listed in Boston's Circular Economy Directory as 'Electronics for repair, resale, and recycling'."
+  },
+  {
+   "org_name": "The Salvation Army (Family Stores / donation pickup)",
+   "org_type": "nonprofit",
+   "route": "refurbish_resale",
+   "mission": "Donated goods are sold in Salvation Army Family Stores to fund its rehabilitation programs for people recovering from addiction.",
+   "website": "https://satruck.org",
+   "donation_page_url": "https://satruck.org/Home/DonationValueGuide",
+   "phone": "1-800-SA-TRUCK",
+   "email": null,
+   "locations": [
+    {
+     "name": "Nearest Family Store / drop-off found by ZIP code on satruck.org",
+     "street_address": null,
+     "city": null,
+     "zip": null,
+     "location_type": "store",
+     "donation_hours": null,
+     "notes": "Boston-area store addresses were not confirmed"
+    }
+   ],
+   "accepts": [
+    "computer systems",
+    "computer monitors",
+    "computer printers",
+    "tablets and e-readers",
+    "cell phones",
+    "TVs (color, working)",
+    "stereos, radios",
+    "DVD players/VCRs, DVDs",
+    "copiers, answering machines"
+   ],
+   "does_not_accept": [
+    "televisions older than 5 years",
+    "large console-model televisions and stereos"
+   ],
+   "device_requirements": "'Not all items are accepted at every location' - call 1-800-SA-TRUCK to confirm. Items should be working.",
+   "data_wiping": null,
+   "methods": [
+    "drop_off",
+    "free_pickup"
+   ],
+   "fees": "Free",
+   "tax_receipt": "yes",
+   "minimum_quantity": null,
+   "status": "active",
+   "source_urls": [
+    "https://satruck.org/Home/DonationValueGuide",
+    "https://easternusa.salvationarmy.org/massachusetts/ways-to-give"
+   ],
+   "verified": true,
+   "notes": "Accepted list is taken from the national donation value guide; game systems do not appear in it. Local acceptance varies."
+  },
+  {
+   "org_name": "The Thrift Shop of Boston",
+   "org_type": "nonprofit",
+   "route": "refurbish_resale",
+   "mission": "Roslindale thrift shop that raises funds to support at-risk children and families through The Home for Little Wanderers.",
+   "website": "https://thriftshopofboston.org",
+   "donation_page_url": "https://thriftshopofboston.org/donate-your-stuff/",
+   "phone": "617-325-5300",
+   "email": "info@thriftshopofboston.org",
+   "locations": [
+    {
+     "name": "The Thrift Shop of Boston (drop-off area in the lot behind the shop)",
+     "street_address": "33 Corinth Street",
+     "city": "Roslindale",
+     "zip": "02131",
+     "location_type": "store",
+     "donation_hours": "By appointment on Tuesdays, Thursdays and Saturdays (book a slot online)",
+     "notes": "Ring the service bell at the back entrance or call on arrival"
+    }
+   ],
+   "accepts": [
+    "smart flat-screen TVs",
+    "DVD players and VHS players",
+    "stereos, speakers, tape decks, record players",
+    "radios",
+    "phones",
+    "surge protectors",
+    "hairdryers/curlers/straighteners",
+    "small appliances (blenders, crock pots, food processors, juicers, microwaves, newer toasters)"
+   ],
+   "does_not_accept": [
+    "computer equipment - laptops, hard drives, printers, fax machines and monitors",
+    "televisions - older models, rear projection TVs, CRTs",
+    "batteries",
+    "random cables",
+    "VHS tapes",
+    "humidifiers and filter-based air purifiers"
+   ],
+   "device_requirements": "Appointment required for drop-off; review the donation guidelines first.",
+   "data_wiping": null,
+   "methods": [
+    "appointment",
+    "drop_off",
+    "paid_pickup"
+   ],
+   "fees": "Drop-off free. Pickup is offered for furniture only, usually $50-$150 depending on location and volume.",
+   "tax_receipt": null,
+   "minimum_quantity": null,
+   "status": "active",
+   "source_urls": [
+    "https://thriftshopofboston.org/donate-your-stuff/"
+   ],
+   "verified": true,
+   "notes": null
+  },
+  {
+   "org_name": "Apple Trade In and free recycling",
+   "org_type": "for_profit",
+   "route": "recycling",
+   "mission": "Apple gives credit for eligible devices (Apple and some third-party phones) and recycles any Apple device and accessories for free, online or at Apple Stores.",
+   "website": "https://www.apple.com/reuse-recycle/",
+   "donation_page_url": "https://www.apple.com/shop/trade-in",
+   "phone": "1-800-692-7753",
+   "email": null,
+   "locations": [
+    {
+     "name": "Any Apple Store, or online mail-in",
+     "street_address": null,
+     "city": null,
+     "zip": null,
+     "location_type": "store",
+     "donation_hours": "Store hours",
+     "notes": null
+    }
+   ],
+   "accepts": [
+    "iPhone, iPad, Mac, Apple Watch and other Apple devices (any model or condition for free recycling)",
+    "accessories you no longer use",
+    "third-party devices including Samsung and Google smartphones (for trade-in credit)"
+   ],
+   "does_not_accept": [],
+   "device_requirements": "Trade-in value depends on device, model and condition; devices with no value are recycled free.",
+   "data_wiping": "Donor erases personal data; Apple provides instructions.",
+   "methods": [
+    "drop_off",
+    "mail"
+   ],
+   "fees": "Free",
+   "tax_receipt": "no",
+   "minimum_quantity": null,
+   "status": "active",
+   "source_urls": [
+    "https://www.apple.com/shop/trade-in",
+    "https://www.apple.com/reuse-recycle/"
+   ],
+   "verified": true,
+   "notes": null
+  },
+  {
+   "org_name": "Best Buy electronics recycling",
+   "org_type": "for_profit",
+   "route": "recycling",
+   "mission": "Electronics retailer that accepts most consumer electronics for recycling at its stores, with fees for TVs and monitors, plus a trade-in program for devices with resale value.",
+   "website": "https://www.bestbuy.com",
+   "donation_page_url": "https://www.bestbuy.com/site/services/recycling/pcmcat149900050025.c?id=pcmcat149900050025",
+   "phone": null,
+   "email": null,
+   "locations": [
+    {
+     "name": "Any Best Buy store (use store locator)",
+     "street_address": null,
+     "city": null,
+     "zip": null,
+     "location_type": "store",
+     "donation_hours": "Store hours",
+     "notes": null
+    }
+   ],
+   "accepts": [
+    "desktops, all-in-ones, laptops/netbooks (up to 5 per day)",
+    "tablets",
+    "printers",
+    "mobile phones, smartwatches, chargers",
+    "digital cameras, drones",
+    "video game consoles",
+    "DVD/Blu-ray players, projectors, remotes, streaming devices",
+    "in-dash GPS and car electronics",
+    "computer accessories",
+    "vacuums, fans, personal space heaters, pod-only coffee machines",
+    "tube TVs 31 inches and smaller, portable TVs, flat-panel TVs 50 inches and smaller (fee)",
+    "monitors 50 inches and smaller (fee)"
+   ],
+   "does_not_accept": [
+    "software",
+    "stand-alone batteries",
+    "DVDs/CDs/Blu-ray discs, tapes, records, VHS",
+    "microwaves, air fryers, blenders, toasters, air conditioners, dehumidifiers and many other small appliances",
+    "e-bikes, scooters, hoverboards",
+    "TVs larger than the stated sizes",
+    "products from businesses or organizations",
+    "recalled or hazardous items"
+   ],
+   "device_requirements": "Up to 10 items per household per day; most categories 3 per day; TVs and monitors 2 per day; laptops 5 per day.",
+   "data_wiping": "Donor responsibility; Best Buy offers tips on wiping drives before drop-off.",
+   "methods": [
+    "drop_off",
+    "paid_pickup"
+   ],
+   "fees": "Most items free. TVs and monitors $29.99 each (Insignia/Dynex brand free). Standalone haul-away $199.99 for up to 2 large products plus select smaller ones; $49.99 haul-away with delivery of a replacement.",
+   "tax_receipt": "no",
+   "minimum_quantity": null,
+   "status": "active",
+   "source_urls": [
+    "https://www.bestbuy.com/site/services/recycling/pcmcat149900050025.c?id=pcmcat149900050025"
+   ],
+   "verified": true,
+   "notes": "Read via an automated page fetch on 2026-12-22; the page lists no Massachusetts-specific exception, so the standard fees apply."
+  },
+  {
+   "org_name": "City of Boston Special Item Pickup (TVs and computer monitors, curbside)",
+   "org_type": "government",
+   "route": "recycling",
+   "mission": "Free scheduled curbside collection by Boston Public Works of items banned from trash, including televisions and computer monitors, for Boston residents with city trash service.",
+   "website": "https://www.boston.gov/trash-and-recycling",
+   "donation_page_url": "https://www.boston.gov/trash-and-recycling/special-collection-items",
+   "phone": "617-635-4500 (Boston 311)",
+   "email": null,
+   "locations": [],
+   "accepts": [
+    "televisions (CRT and flat, 'even without CRT')",
+    "computer monitors",
+    "items with cathode ray tubes",
+    "refrigerators, freezers, mini fridges, water coolers, ice makers",
+    "air conditioners, dehumidifiers"
+   ],
+   "does_not_accept": [
+    "computers and small electronics (take to a Zero Waste Day or a store)",
+    "commercial-grade items",
+    "anything without an appointment"
+   ],
+   "device_requirements": "Appointment required (online scheduler on the page or 311). Put out after 5pm the night before and by 6am, where trash usually goes, in public space. Must be in one piece, not smashed, not in a box. Up to 5 items per appointment, 10 items per year.",
+   "data_wiping": "Donor must wipe: 'Wipe your data from computers'.",
+   "methods": [
+    "free_pickup",
+    "appointment"
+   ],
+   "fees": "Free",
+   "tax_receipt": "no",
+   "minimum_quantity": null,
+   "status": "active",
+   "source_urls": [
+    "https://www.boston.gov/trash-and-recycling/special-collection-items"
+   ],
+   "verified": true,
+   "notes": "Page last updated 12/22/26. Cancel by noon the day before via the confirmation email link; missed pickups must be reported to 311 within 24 hours."
+  },
+  {
+   "org_name": "City of Boston Zero Waste Days (electronics drop-off)",
+   "org_type": "government",
+   "route": "recycling",
+   "mission": "Free drop-off days where Boston residents bring household hazardous waste, electronics, papers to shred, and clothes and household items; electronics are collected for recycling by Good Point Recycling.",
+   "website": "https://www.boston.gov/trash-and-recycling",
+   "donation_page_url": "https://www.boston.gov/trash-and-recycling/zero-waste-boston/zero-waste-days",
+   "phone": "617-635-4500 (Boston 311)",
+   "email": "zerowaste@boston.gov",
+   "locations": [
+    {
+     "name": "Central DPW Facility",
+     "street_address": "200 Frontage Road (enter via 400 Frontage Road, not West Fourth Street)",
+     "city": "Boston (Lower Roxbury)",
+     "zip": "02118",
+     "location_type": "city_drop_off",
+     "donation_hours": "Sat May 15, 2027 and Sat Sep 25, 2027, 8:30am-12:00pm",
+     "notes": "Event dates listed on boston.gov as of 2026-12-22; gates open 8:30, do not arrive before 8:15, no items taken after noon"
+    },
+    {
+     "name": "West Roxbury DPW / Millennium Park",
+     "street_address": "315 Gardner Street",
+     "city": "Boston (West Roxbury)",
+     "zip": "02132",
+     "location_type": "city_drop_off",
+     "donation_hours": "Sat Jun 26, 2027 and Sat Aug 14, 2027, 8:30am-12:00pm",
+     "notes": "Event dates listed on boston.gov as of 2026-12-22"
+    }
+   ],
+   "accepts": [
+    "cell phones",
+    "tablets",
+    "computers and laptops",
+    "computer monitors and TVs (CRT, LED, plasma, LCD) - city suggests booking a special item pickup instead",
+    "cords, chargers, wires and power supplies",
+    "keyboards and mice",
+    "printers, scanners, fax and copy machines",
+    "microwaves",
+    "VCR and DVD players, set top boxes",
+    "hard drives and external drives",
+    "routers, switches, modems and hubs",
+    "servers and UPS units",
+    "docking stations",
+    "projectors (overhead, slide)",
+    "telephone systems",
+    "cameras/surveillance equipment",
+    "lithium and rechargeable (nickel-cadmium) batteries (hazardous waste station, collected by Clean Harbors)",
+    "car batteries"
+   ],
+   "does_not_accept": [
+    "regular alkaline batteries (put in trash)",
+    "business, commercial or industrial waste",
+    "liquid-bearing items or refrigerators at the electronics station",
+    "explosives, ammunition, radioactive material, asbestos, construction debris, medical waste"
+   ],
+   "device_requirements": "Boston residents only; bring proof of residency (photo ID, utility bill or lease). Any condition; items are recycled, not reused.",
+   "data_wiping": "Not stated for Zero Waste Days; the City tells residents to wipe data from computers before special item pickup.",
+   "methods": [
+    "event",
+    "drop_off"
+   ],
+   "fees": "Free",
+   "tax_receipt": "no",
+   "minimum_quantity": null,
+   "status": "active",
+   "source_urls": [
+    "https://www.boston.gov/trash-and-recycling/zero-waste-boston/zero-waste-days",
+    "https://www.boston.gov/sites/default/files/file/2025/06/ZERO%20WASTE%20DAY%20EVENT%20Good%20Point%20Recycling.pdf",
+    "https://www.boston.gov/calendar/zero-waste-day-drop",
+    "https://www.boston.gov/calendar/zero-waste-day-drop-3",
+    "https://www.boston.gov/calendar/zero-waste-day-drop-0",
+    "https://www.boston.gov/calendar/zero-waste-day-drop-2",
+    "https://www.boston.gov/trash-and-recycling/hazardous-items"
+   ],
+   "verified": true,
+   "notes": "Page last updated 12/1/26. Only four 2027 dates were posted when read; no winter dates. Walk-in/bike-in allowed (check in with front entrance staff)."
+  },
+  {
+   "org_name": "City of Cambridge curbside TV, monitor and electronics collection",
+   "org_type": "government",
+   "route": "recycling",
+   "mission": "Cambridge Public Works collects TVs, computer monitors and other electronics at the curb from households with city trash service; larger screens need a paid disposal permit.",
+   "website": "https://www.cambridgema.gov/services/furnitureappliancelargeitemdisposal",
+   "donation_page_url": "https://www.cambridgema.gov/services/furnitureappliancelargeitemdisposal",
+   "phone": "617-349-4800",
+   "email": null,
+   "locations": [
+    {
+     "name": "Permit counter, Cambridge Public Works",
+     "street_address": "147 Hampshire Street",
+     "city": "Cambridge",
+     "zip": null,
+     "location_type": "office",
+     "donation_hours": "Mon 8:30am-8pm; Tue-Thu 8:30am-5pm; Fri 8:30am-12pm",
+     "notes": "Permits can also be bought online"
+    }
+   ],
+   "accepts": [
+    "small TVs and computer monitors, 20 inches or less diagonal (no permit; may include the hard drive, keyboard, mouse and small printer or fax machine)",
+    "microwaves, stereos, box fans, small printers and fax machines (no permit)",
+    "TVs and computer monitors over 20 inches (paid permit)",
+    "copiers and printers over 40 lbs (paid permit)"
+   ],
+   "does_not_accept": [
+    "commercial or industrial items"
+   ],
+   "device_requirements": "Place at curb edge by 7am on regular collection day (or after 6pm the night before). Permit items are mostly scheduled for Wednesdays or Thursdays.",
+   "data_wiping": null,
+   "methods": [
+    "free_pickup",
+    "paid_pickup"
+   ],
+   "fees": "Free for screens 20 inches or less and small electronics; TVs/monitors over 20 inches require a permit and payment of a fee (amount not shown on the page)",
+   "tax_receipt": "no",
+   "minimum_quantity": null,
+   "status": "active",
+   "source_urls": [
+    "https://www.cambridgema.gov/services/furnitureappliancelargeitemdisposal"
+   ],
+   "verified": true,
+   "notes": "Page last modified 8/10/2026."
+  },
+  {
+   "org_name": "City of Cambridge Recycling Center",
+   "org_type": "government",
+   "route": "recycling",
+   "mission": "City drop-off center for items not accepted in curbside recycling, including electronics, batteries and printer cartridges; open to Cambridge residents and to Cambridge small businesses and nonprofits with 50 or fewer employees.",
+   "website": "https://www.cambridgema.gov/services/recyclingcenter",
+   "donation_page_url": "https://www.cambridgema.gov/services/recyclingcenter",
+   "phone": "617-349-4800 (Public Works)",
+   "email": "recycle@cambridgema.gov",
+   "locations": [
+    {
+     "name": "Cambridge Recycling Center (back right corner of the Public Works yard)",
+     "street_address": "147 Hampshire St",
+     "city": "Cambridge",
+     "zip": null,
+     "location_type": "city_drop_off",
+     "donation_hours": "Tue 4:00pm-7:30pm; Thu 4:00pm-7:30pm; Sat 9:00am-4:00pm",
+     "notes": "Neighborhood pop-up recycle events accept the same materials; none remain in 2026, returning spring 2027"
+    }
+   ],
+   "accepts": [
+    "computers",
+    "cell phones",
+    "small appliances",
+    "string lights and other small electronics",
+    "batteries (sort alkaline from other batteries)",
+    "printer cartridges",
+    "fluorescent bulbs",
+    "mercury items",
+    "scrap metal",
+    "solar panels",
+    "books"
+   ],
+   "does_not_accept": [
+    "propane tanks",
+    "fire extinguishers",
+    "chemical liquids, paints, waste fuels",
+    "trash",
+    "appliances as scrap metal"
+   ],
+   "device_requirements": "Cambridge residents (and Cambridge businesses/nonprofits with 50 employees or fewer). Contact DPW before bringing more than 50 items. Use the city's 'Get Rid of It Right' tool to confirm a specific electronic item.",
+   "data_wiping": null,
+   "methods": [
+    "drop_off"
+   ],
+   "fees": "Free",
+   "tax_receipt": "no",
+   "minimum_quantity": null,
+   "status": "active",
+   "source_urls": [
+    "https://www.cambridgema.gov/services/recyclingcenter"
+   ],
+   "verified": true,
+   "notes": "Page last modified 12/14/2026. Whether TVs/monitors are taken at the center is not stated on the page; see the curbside record for TVs and monitors."
+  },
+  {
+   "org_name": "City of Newton Resource Recovery Center",
+   "org_type": "government",
+   "route": "recycling",
+   "mission": "Newton's drop-off site where residents recycle electronics and other materials not collected at the curb, with a resident swap shop.",
+   "website": "https://www.newtonma.gov/recycling",
+   "donation_page_url": "https://www.newtonma.gov/government/public-works/sustainable-materials-management/recycle-at-the-resource-recovery-center",
+   "phone": "617-796-1000 (Customer Service)",
+   "email": "recycling@newtonma.gov",
+   "locations": [
+    {
+     "name": "Newton Resource Recovery Center",
+     "street_address": "115 Rumford Ave",
+     "city": "Newton (Auburndale)",
+     "zip": null,
+     "location_type": "city_drop_off",
+     "donation_hours": "Winter hours (Nov 1 - Mar 27) reported as Mon-Fri 7:00am-2:30pm, Sat 9:00am-1:00pm; closed Sundays and holidays",
+     "notes": "Some city pages say by appointment only; call to confirm"
+    }
+   ],
+   "accepts": [
+    "computers and other home electronics (reported free)",
+    "TVs and monitors (with proof of payment of a fee)"
+   ],
+   "does_not_accept": [],
+   "device_requirements": "Newton residents. TVs/monitors need proof of payment.",
+   "data_wiping": null,
+   "methods": [
+    "drop_off"
+   ],
+   "fees": "Computers and other electronics reported free; TVs/monitors carry a fee (amount not confirmed)",
+   "tax_receipt": "no",
+   "minimum_quantity": null,
+   "status": "unclear",
+   "source_urls": [
+    "https://www.newtonma.gov/government/public-works/sustainable-materials-management/recycle-at-the-resource-recovery-center"
+   ],
+   "verified": false,
+   "notes": "newtonma.gov returned HTTP 403 to direct reads on 2026-12-22; facts are from search-engine summaries of city pages, which conflicted on hours and on whether an appointment is required. Re-check before publishing."
+  },
+  {
+   "org_name": "City of Quincy DPW Yard and curbside electronics collection",
+   "org_type": "government",
+   "route": "recycling",
+   "mission": "Quincy residents can bring electronics, rechargeable batteries and other recyclables to the DPW rear yard, or schedule curbside pickup of computers, monitors and TVs.",
+   "website": "https://www.quincyma.gov/departments/public_works/waste___recycle/index.php",
+   "donation_page_url": "https://www.quincyma.gov/departments/public_works/waste___recycle/the_dpw_yard.php",
+   "phone": "(617) 376-1957 (DPW Yard); (855) 533-3400 (curbside pickup scheduling)",
+   "email": null,
+   "locations": [
+    {
+     "name": "Quincy DPW Yard (rear yard behind the administrative offices)",
+     "street_address": "55 Sea St",
+     "city": "Quincy",
+     "zip": null,
+     "location_type": "city_drop_off",
+     "donation_hours": "Mon-Fri 7:30am-3:00pm; Saturdays 7:30am-2:30pm only April 4 - December 5, 2026 (mid-April to mid-December)",
+     "notes": "Enter from the Sea St. parking lot next to the Police Station; valid MA driver's license required; no commercial plates without written approval"
+    }
+   ],
+   "accepts": [
+    "all home, entertainment and business electronics",
+    "computers, keyboards, printers and computer monitors (also collected curbside by appointment)",
+    "TVs and CRT monitors (curbside by appointment)",
+    "rechargeable batteries incl. NiCad, button, zinc and lithium",
+    "DVDs, CDs, books",
+    "mercury-containing items, fluorescent bulbs",
+    "appliances and scrap metal"
+   ],
+   "does_not_accept": [
+    "refrigerators or dishwashers at the yard",
+    "car batteries (except on household hazardous waste days)",
+    "solar panels",
+    "household trash and construction debris"
+   ],
+   "device_requirements": "Quincy residents only. Curbside: call (855) 533-3400 by 3pm one full business day before your trash day for computers/monitors/printers; at least 2 full business days ahead for TVs/CRTs.",
+   "data_wiping": null,
+   "methods": [
+    "drop_off",
+    "free_pickup",
+    "appointment"
+   ],
+   "fees": "No fee stated",
+   "tax_receipt": "no",
+   "minimum_quantity": null,
+   "status": "active",
+   "source_urls": [
+    "https://www.quincyma.gov/departments/public_works/waste___recycle/the_dpw_yard.php",
+    "https://www.quincyma.gov/departments/public_works/waste___recycle/how_can_i_get_rid_of.php"
+   ],
+   "verified": true,
+   "notes": "Alkaline batteries made after 1994 go in the trash. For cell phones the city points residents to Cell Phones for Soldiers and the Battery Network (Call2Recycle) locator. Saturday hours had ended for the season when read; 2027 Saturday dates not yet posted. ZIP 02169 is not printed on the page."
+  },
+  {
+   "org_name": "City of Somerville Electronic Waste Recycling Program (DPW Yard)",
+   "org_type": "government",
+   "route": "recycling",
+   "mission": "Somerville residents can drop off electronic waste for recycling at the Department of Public Works yard on weekdays.",
+   "website": "https://www.somervillema.gov/trash-and-recycling",
+   "donation_page_url": "https://www.somervillema.gov/departments/dpw/programs/electronic-waste-recycling-program",
+   "phone": "(617) 666-3311 (Somerville 311)",
+   "email": null,
+   "locations": [
+    {
+     "name": "Somerville DPW Yard",
+     "street_address": "1 Franey Rd",
+     "city": "Somerville",
+     "zip": "02145",
+     "location_type": "city_drop_off",
+     "donation_hours": "Mon-Fri 8:30am-12:00pm and 1:00pm-3:30pm",
+     "notes": "Show proof of residency at the guard shack"
+    }
+   ],
+   "accepts": [
+    "desktop computers and laptops (with keyboard and mouse)",
+    "TVs and monitors (no broken glass)",
+    "electronic cables",
+    "servers and server racks",
+    "networking equipment",
+    "electronic instrumentation",
+    "printers, copiers and scanners",
+    "telephones",
+    "projectors",
+    "battery backups",
+    "electronic and audio equipment",
+    "toner and ink cartridges",
+    "DVDs, CDs, VHS players",
+    "blenders, microwave ovens, irons, toasters, coffee makers and most small household items that plug in",
+    "laptop battery packs"
+   ],
+   "does_not_accept": [
+    "TVs or monitors with broken glass",
+    "items from contractors/non-residents",
+    "rechargeable, button cell and lithium batteries (handled as hazardous waste)"
+   ],
+   "device_requirements": "Somerville residents only; proof of residency (driver's license or utility bill) required. The City reserves the right to refuse drop-off.",
+   "data_wiping": null,
+   "methods": [
+    "drop_off"
+   ],
+   "fees": "Free (no fee stated)",
+   "tax_receipt": "no",
+   "minimum_quantity": null,
+   "status": "active",
+   "source_urls": [
+    "https://www.somervillema.gov/departments/dpw/programs/electronic-waste-recycling-program",
+    "https://www.somervillema.gov/trash-and-recycling"
+   ],
+   "verified": true,
+   "notes": "The city's trash page gives slightly different hours in one place ('any weekday at DPW, One Franey Road, 8 a.m. to 4 p.m.'). Alkaline batteries go in regular trash."
+  },
+  {
+   "org_name": "Dell Reconnect at Goodwill (computer recycling drop-off)",
+   "org_type": "for_profit",
+   "route": "recycling",
+   "mission": "Dell's free consumer recycling program run with Goodwill: any brand of used computer equipment in any condition is dropped at participating Goodwill sites, then refurbished, resold or recycled, supporting Goodwill's mission.",
+   "website": "https://www.dellreconnect.com",
+   "donation_page_url": "https://www.dell.com/en-us/lp/dt/dell-reconnect",
+   "phone": null,
+   "email": null,
+   "locations": [
+    {
+     "name": "Goodwill Boston HQ (Dell Reconnect hub)",
+     "street_address": "1010 Harrison Ave",
+     "city": "Boston (Roxbury)",
+     "zip": "02119",
+     "location_type": "attended_donation_center",
+     "donation_hours": "Locator shows 'Mon - Friday' (no times)",
+     "notes": "(617) 541-1419"
+    },
+    {
+     "name": "Goodwill South Boston",
+     "street_address": "470 West Broadway",
+     "city": "South Boston",
+     "zip": "02127",
+     "location_type": "store",
+     "donation_hours": "Locator: Mon-Sat 10:00am-5:00pm",
+     "notes": "(617) 307-6367"
+    },
+    {
+     "name": "Goodwill Cambridge",
+     "street_address": "520 Massachusetts Avenue",
+     "city": "Cambridge",
+     "zip": "02139",
+     "location_type": "store",
+     "donation_hours": "Locator: Mon-Sat 11:00am-6:00pm",
+     "notes": "(617) 868-6330"
+    },
+    {
+     "name": "Goodwill Allston/Brighton",
+     "street_address": "965 Commonwealth Avenue",
+     "city": "Boston (Brighton)",
+     "zip": "02135",
+     "location_type": "store",
+     "donation_hours": "Locator: Mon-Sat 10:00am-6:00pm",
+     "notes": "(617) 254-0112; Goodwill's own site gives ZIP 02215"
+    },
+    {
+     "name": "Goodwill Jamaica Plain",
+     "street_address": "687 Centre Street (locator) / 678 Centre Street (Goodwill site)",
+     "city": "Jamaica Plain",
+     "zip": "02130",
+     "location_type": "store",
+     "donation_hours": "Locator: Mon-Sat 10:00am-6:00pm",
+     "notes": "(617) 522-1415"
+    },
+    {
+     "name": "Goodwill Somerville",
+     "street_address": "230 Elm Street",
+     "city": "Somerville",
+     "zip": "02144",
+     "location_type": "store",
+     "donation_hours": "Locator: Mon-Sat 10:00am-6:00pm",
+     "notes": "(617) 628-3618"
+    },
+    {
+     "name": "Goodwill Hyde Park",
+     "street_address": "892 River St",
+     "city": "Hyde Park",
+     "zip": "02136",
+     "location_type": "store",
+     "donation_hours": "Locator: Mon-Sat 9:00am-6:00pm",
+     "notes": "(617) 752-8500"
+    },
+    {
+     "name": "Goodwill Quincy",
+     "street_address": "625 Southern Artery",
+     "city": "Quincy",
+     "zip": "02169",
+     "location_type": "store",
+     "donation_hours": "Locator: Mon-Sat 10:00am-7:00pm",
+     "notes": "(617) 745-4144"
+    }
+   ],
+   "accepts": [
+    "computers (desktops and laptops), any brand, any condition including non-working",
+    "monitors",
+    "printers",
+    "scanners",
+    "hard drives",
+    "keyboards",
+    "mice",
+    "speakers",
+    "cables",
+    "cell phones"
+   ],
+   "does_not_accept": [],
+   "device_requirements": "Any brand, any condition. Accepted items can vary by location; Dell advises confirming with the site.",
+   "data_wiping": "Donor is responsible for removing passwords, files and personal data before drop-off; the program does not provide confirmation of hard-drive destruction.",
+   "methods": [
+    "drop_off"
+   ],
+   "fees": "Free",
+   "tax_receipt": null,
+   "minimum_quantity": null,
+   "status": "active",
+   "source_urls": [
+    "https://www.dellreconnect.com/",
+    "https://www.dellreconnect.com/store/index!ajaxSearch.do?sort=byDistance&address=02118&radius=25",
+    "https://www.dell.com/en-us/lp/dt/dell-reconnect",
+    "https://goodwillmass.org/stores/hours-location/"
+   ],
+   "verified": true,
+   "notes": "Location list comes from the Dell Reconnect locator queried for ZIP 02118 on 2026-12-22 (9 Goodwill sites incl. Danvers). Goodwill's own site links to Dell Reconnect in its footer but does not describe the program; its 'unable to accept' list still names televisions. Hours in the locator differ slightly from Goodwill's own posted donation hours."
+  },
+  {
+   "org_name": "Staples in-store recycling",
+   "org_type": "for_profit",
+   "route": "recycling",
+   "mission": "Office-supply retailer that takes back electronics, ink and toner and other items for recycling at its stores.",
+   "website": "https://www.staples.com",
+   "donation_page_url": "https://www.staples.com/stores/recycling",
+   "phone": null,
+   "email": null,
+   "locations": [
+    {
+     "name": "Any Staples store (use store locator)",
+     "street_address": null,
+     "city": null,
+     "zip": null,
+     "location_type": "store",
+     "donation_hours": "Store hours",
+     "notes": "Boston's 2025 Circular Economy Directory lists Staples at 1 Washington St, Boston 02108; not re-verified"
+    }
+   ],
+   "accepts": [
+    "computers, Macs, laptops and MacBooks",
+    "tablets, iPads and e-readers",
+    "mobile phones",
+    "smart watches",
+    "keyboards and mice",
+    "webcams",
+    "hard drives and flash drives",
+    "routers and modems",
+    "small servers",
+    "scanners",
+    "fax machines",
+    "digital and video cameras",
+    "digital projectors",
+    "gaming consoles and controllers",
+    "headphones, headsets, earbuds",
+    "computer speakers, smart speakers",
+    "stereo receivers",
+    "streaming devices",
+    "MP3 players",
+    "GPS devices",
+    "calculators",
+    "CD/DVD/Blu-ray discs and players",
+    "cable/satellite receivers",
+    "USB and Lightning cables, car and wall chargers, adapters and hubs",
+    "battery backup devices",
+    "shredders, laminators, label makers",
+    "coffee brewers under 40 lb",
+    "ink cartridges, toner cartridges and drum units",
+    "printers and multifunction devices (fee)",
+    "monitors up to 49 inches (fee)",
+    "rechargeable and single-use batteries (fee)"
+   ],
+   "does_not_accept": [
+    "TVs (not on the accepted list)",
+    "monitors over 49 inches"
+   ],
+   "device_requirements": "Any condition implied; no brand limits stated.",
+   "data_wiping": null,
+   "methods": [
+    "drop_off"
+   ],
+   "fees": "Most tech free. In Massachusetts: printers and multifunction devices $9.99 each; monitors up to 49 inches $29.99 each; rechargeable and single-use batteries $2.99 per visit.",
+   "tax_receipt": "no",
+   "minimum_quantity": null,
+   "status": "active",
+   "source_urls": [
+    "https://www.staples.com/stores/recycling"
+   ],
+   "verified": true,
+   "notes": "Fee waivers listed on the page apply to other states (not Massachusetts)."
+  },
+  {
+   "org_name": "Surplus Technology Solutions (STS)",
+   "org_type": "for_profit",
+   "route": "recycling",
+   "mission": "Woman-owned electronics recycler and data destruction company in Waltham serving Boston-area businesses and residents since 2006; equipment is evaluated for reuse, remarketing or certified recycling.",
+   "website": "https://surplustechnologysolutions.com",
+   "donation_page_url": "https://surplustechnologysolutions.com/computer-recycling-center",
+   "phone": "(617) 835-3208",
+   "email": null,
+   "locations": [
+    {
+     "name": "STS Waltham computer recycling center",
+     "street_address": "155 Berkley Street",
+     "city": "Waltham",
+     "zip": "02451",
+     "location_type": "warehouse",
+     "donation_hours": "Mon-Fri 8am-6pm; Sat 9am-2pm; residential drop-off by appointment",
+     "notes": null
+    }
+   ],
+   "accepts": [
+    "household electronics (residential drop-off by appointment)",
+    "computers, laptops, servers and IT equipment",
+    "hard drives, phones and tablets (shredding available)",
+    "televisions and CRT monitors (per-unit fee)"
+   ],
+   "does_not_accept": [],
+   "device_requirements": "Residents must book an appointment for drop-off.",
+   "data_wiping": "Data destruction aligned with NIST SP 800-88; hard drive shredding with a Certificate of Destruction (paid service).",
+   "methods": [
+    "appointment",
+    "drop_off",
+    "paid_pickup"
+   ],
+   "fees": "Residential drop-off of household electronics free by appointment. Televisions under 55 inches $25 each, over 55 inches $50 each; CRT monitors $10 each. Pickup $100 flat rate in Massachusetts. Hard drive shredding $5/drive off-site, $8 on-site; phone shredding $5; tablet shredding $6.",
+   "tax_receipt": "no",
+   "minimum_quantity": null,
+   "status": "active",
+   "source_urls": [
+    "https://surplustechnologysolutions.com/computer-recycling-center",
+    "https://surplustechnologysolutions.com/pricing"
+   ],
+   "verified": true,
+   "notes": null
+  },
+  {
+   "org_name": "The Battery Network (formerly Call2Recycle) battery drop-off sites",
+   "org_type": "nonprofit",
+   "route": "recycling",
+   "mission": "Battery stewardship program (Call2Recycle renamed The Battery Network) that runs a network of retail and municipal drop-off sites for safe battery recycling.",
+   "website": "https://batterynetwork.org",
+   "donation_page_url": "https://batterynetwork.org/locator/",
+   "phone": "1-877-723-1297 (customer service); 1-877-2-RECYCLE (drop-off locator)",
+   "email": null,
+   "locations": [
+    {
+     "name": "Drop-off sites found by ZIP code in the online locator",
+     "street_address": null,
+     "city": null,
+     "zip": null,
+     "location_type": "bin",
+     "donation_hours": null,
+     "notes": "Individual Boston-area sites could not be listed: the locator is an interactive map. Check each site's accepted battery types before visiting."
+    }
+   ],
+   "accepts": [
+    "rechargeable batteries: lithium-ion, Ni-Cd, NiMH, small sealed lead acid (from phones, cordless tools, vacuums, power banks, drones)",
+    "single-use batteries (alkaline AAA/AA/C/D/9V, lithium primary, coin/button cells) at select sites only",
+    "e-bike batteries from participating brands (dedicated program, select sites)"
+   ],
+   "does_not_accept": [
+    "recalled batteries",
+    "damaged/defective lithium batteries without special handling"
+   ],
+   "device_requirements": "Bag each lithium-ion, Ni-Cd, NiMH or SSLA battery or tape its terminals. Swollen, leaking or punctured lithium batteries need special handling.",
+   "data_wiping": null,
+   "methods": [
+    "bin",
+    "drop_off"
+   ],
+   "fees": null,
+   "tax_receipt": "no",
+   "minimum_quantity": null,
+   "status": "active",
+   "source_urls": [
+    "https://batterynetwork.org/locator/",
+    "https://batterynetwork.org/battery-basics/what-to-recycle/"
+   ],
+   "verified": true,
+   "notes": "www.call2recycle.org/locator now redirects to batterynetwork.org. In Massachusetts alkaline batteries may go in household trash (per City of Boston); Boston takes lithium and rechargeable batteries at Zero Waste Days."
+  },
+  {
+   "org_name": "Town of Arlington Reuse & Recycling Center",
+   "org_type": "government",
+   "route": "recycling",
+   "mission": "Arlington's by-appointment drop-off center where residents recycle electronic waste, batteries and other hard-to-recycle items.",
+   "website": "https://www.arlingtonma.gov/departments/public-works/recycling-trash-composting/recycling-center",
+   "donation_page_url": "https://www.arlingtonma.gov/departments/public-works/recycling-trash-composting/recycling-center",
+   "phone": "781-316-3108",
+   "email": "recycle@town.arlington.ma.us",
+   "locations": [
+    {
+     "name": "Arlington Reuse & Recycle Center",
+     "street_address": "33 Ryder Street",
+     "city": "Arlington",
+     "zip": null,
+     "location_type": "city_drop_off",
+     "donation_hours": "By appointment",
+     "notes": "Arlington residents only"
+    }
+   ],
+   "accepts": [
+    "TVs and computer monitors (fee)",
+    "laptops",
+    "stereo equipment",
+    "printers",
+    "phones and tablets",
+    "cords and chargers",
+    "hard drives, keyboards",
+    "small appliances (toasters, irons, coffee makers, air fryers, etc.)",
+    "ink and toner cartridges",
+    "rechargeable, button, NiCad, lithium and lead acid batteries",
+    "string lights"
+   ],
+   "does_not_accept": [
+    "alkaline batteries (trash)",
+    "appliances such as A/C units, dishwashers, water heaters, microwaves"
+   ],
+   "device_requirements": "Arlington residents only, by appointment.",
+   "data_wiping": null,
+   "methods": [
+    "appointment",
+    "drop_off"
+   ],
+   "fees": "TVs and computer monitors $20 each; one passage on the page also lists $5 for laptops; all other electronic waste free",
+   "tax_receipt": "no",
+   "minimum_quantity": null,
+   "status": "active",
+   "source_urls": [
+    "https://www.arlingtonma.gov/departments/public-works/recycling-trash-composting/recycling-center"
+   ],
+   "verified": true,
+   "notes": "Read from a copy of the town page captured on 2026-12-22. The page gives the laptop fee in one place and 'all other electronic waste is free' in another."
+  },
+  {
+   "org_name": "Town of Brookline Household Hazardous Waste / electronics drop-off",
+   "org_type": "government",
+   "route": "recycling",
+   "mission": "Brookline DPW runs a seasonal drop-off for residents' household hazardous waste, electronics and small appliances at the Transfer Station, plus fee-based curbside bulky pickup of electronics.",
+   "website": "https://www.brooklinema.gov",
+   "donation_page_url": "https://www.brooklinema.gov/3764/Hazardous-Waste-Drop-Off-Programs",
+   "phone": "617-879-4908 (Transfer Station)",
+   "email": null,
+   "locations": [
+    {
+     "name": "Brookline Household Hazardous Waste facility at the Transfer Station",
+     "street_address": "815 Newton Street",
+     "city": "Brookline",
+     "zip": null,
+     "location_type": "city_drop_off",
+     "donation_hours": "Seasonal: Tuesdays 7:30am-12:30pm, May through October (2026 season ran through Oct 27, 2026); closed for winter",
+     "notes": "Residents only; proof of residency required"
+    }
+   ],
+   "accepts": [
+    "TVs and CRTs",
+    "computers and other electronics",
+    "small appliances"
+   ],
+   "does_not_accept": [
+    "waste from businesses"
+   ],
+   "device_requirements": "Brookline residents only with proof of residency.",
+   "data_wiping": null,
+   "methods": [
+    "drop_off",
+    "paid_pickup",
+    "event"
+   ],
+   "fees": "Drop-off free; curbside bulky pickup of electronics carries a $30 fee",
+   "tax_receipt": "no",
+   "minimum_quantity": null,
+   "status": "active",
+   "source_urls": [
+    "https://www.brooklinema.gov/3764/Hazardous-Waste-Drop-Off-Programs",
+    "https://www.brooklinema.gov/3758/Bulky-Items-Overflow-Waste"
+   ],
+   "verified": false,
+   "notes": "brooklinema.gov returned HTTP 403 to direct reads on 2026-12-22; these facts come from search-engine summaries of the town's own pages and must be re-checked. No 2027 season dates were found. The town has also held a spring electronics collection with Good Point Recycling at the Centre Street West Lot (April 26, 2026)."
+  },
+  {
+   "org_name": "Watertown Recycling Center",
+   "org_type": "government",
+   "route": "recycling",
+   "mission": "Watertown's residents-only recycling center, which collects electronics, batteries and other materials.",
+   "website": "https://www.watertown-ma.gov/742/Recycle-Center",
+   "donation_page_url": "https://www.watertown-ma.gov/742/Recycle-Center",
+   "phone": null,
+   "email": "dpwdept@watertown-ma.gov",
+   "locations": [
+    {
+     "name": "Watertown Recycling Center",
+     "street_address": "44 Green River Way (one-way entrance from Green River Way)",
+     "city": "Watertown",
+     "zip": "02472",
+     "location_type": "city_drop_off",
+     "donation_hours": "Tue, Fri and Sat 9:00am-4:00pm year-round",
+     "notes": "Watertown residents only, ID required; no businesses"
+    }
+   ],
+   "accepts": [
+    "computers and home electronics",
+    "cell phones and small tablets",
+    "batteries incl. button batteries",
+    "CDs/DVDs/VHS tapes"
+   ],
+   "does_not_accept": [],
+   "device_requirements": "Watertown residents with ID.",
+   "data_wiping": null,
+   "methods": [
+    "drop_off"
+   ],
+   "fees": null,
+   "tax_receipt": "no",
+   "minimum_quantity": null,
+   "status": "active",
+   "source_urls": [
+    "https://recyclesmartma.org/location/44-green-river-way-watertown-ma-02472-usa-watertown-recycling-center/"
+   ],
+   "verified": false,
+   "notes": "From the town's self-reported MassDEP Beyond the Bin listing (last modified 2025-03-31), not the town's own page. Fees for TVs/monitors not stated."
+  }
+ ],
+ "item_routing": {
+  "laptops_working": {
+   "best_reuse": [
+    "Computers 4 People",
+    "World Computer Exchange",
+    "TEK Collaborative",
+    "Micro Center recycling and Compudopt donation program (Cambridge)"
+   ],
+   "also_accepts": [
+    "Human-I-T",
+    "Digitunity",
+    "911 Cell Phone Bank",
+    "The Salvation Army (Family Stores / donation pickup)",
+    "Replay'd"
+   ],
+   "recycling_fallback": [
+    "Dell Reconnect at Goodwill (computer recycling drop-off)",
+    "Staples in-store recycling",
+    "Best Buy electronics recycling",
+    "Apple Trade In and free recycling",
+    "City of Boston Zero Waste Days (electronics drop-off)",
+    "City of Cambridge Recycling Center",
+    "City of Somerville Electronic Waste Recycling Program (DPW Yard)",
+    "City of Quincy DPW Yard and curbside electronics collection",
+    "Town of Arlington Reuse & Recycling Center",
+    "Town of Brookline Household Hazardous Waste / electronics drop-off",
+    "City of Newton Resource Recovery Center",
+    "Watertown Recycling Center"
+   ],
+   "note": "Computers 4 People and World Computer Exchange both offer free prepaid mail-in; TEK Collaborative is in Amesbury by appointment; Micro Center/Compudopt is unverified. Replay'd buys rather than takes donations."
+  },
+  "desktops_working": {
+   "best_reuse": [
+    "TEK Collaborative",
+    "World Computer Exchange",
+    "Micro Center recycling and Compudopt donation program (Cambridge)"
+   ],
+   "also_accepts": [
+    "Human-I-T",
+    "Digitunity",
+    "The Salvation Army (Family Stores / donation pickup)",
+    "Computers 4 People"
+   ],
+   "recycling_fallback": [
+    "Dell Reconnect at Goodwill (computer recycling drop-off)",
+    "Staples in-store recycling",
+    "Best Buy electronics recycling",
+    "Apple Trade In and free recycling",
+    "City of Boston Zero Waste Days (electronics drop-off)",
+    "City of Cambridge Recycling Center",
+    "City of Somerville Electronic Waste Recycling Program (DPW Yard)",
+    "City of Quincy DPW Yard and curbside electronics collection",
+    "Town of Arlington Reuse & Recycling Center",
+    "Town of Brookline Household Hazardous Waste / electronics drop-off",
+    "City of Newton Resource Recovery Center",
+    "Watertown Recycling Center"
+   ],
+   "note": "Computers 4 People takes desktops only from businesses/organizations, not through its individual mail-in program. 911 Cell Phone Bank refuses desktop towers."
+  },
+  "laptops_desktops_broken_or_old": {
+   "best_reuse": "no_confirmed_reuse_option",
+   "also_accepts": [
+    "Human-I-T",
+    "Dell Reconnect at Goodwill (computer recycling drop-off)",
+    "The BYTE Shop"
+   ],
+   "recycling_fallback": [
+    "Staples in-store recycling",
+    "Best Buy electronics recycling",
+    "Apple Trade In and free recycling",
+    "Surplus Technology Solutions (STS)",
+    "City of Boston Zero Waste Days (electronics drop-off)",
+    "City of Cambridge Recycling Center",
+    "City of Somerville Electronic Waste Recycling Program (DPW Yard)",
+    "City of Quincy DPW Yard and curbside electronics collection",
+    "Town of Arlington Reuse & Recycling Center",
+    "Town of Brookline Household Hazardous Waste / electronics drop-off",
+    "City of Newton Resource Recovery Center",
+    "Watertown Recycling Center"
+   ],
+   "note": "Human-I-T and Dell Reconnect take computers in any condition and refurbish or recycle them; The BYTE Shop restores vintage/retro machines and offers e-waste drop-off. No local nonprofit was found that promises reuse of broken machines."
+  },
+  "chromebooks": {
+   "best_reuse": [
+    "TEK Collaborative"
+   ],
+   "also_accepts": [
+    "Computers 4 People",
+    "World Computer Exchange",
+    "Human-I-T",
+    "Micro Center recycling and Compudopt donation program (Cambridge)"
+   ],
+   "recycling_fallback": [
+    "Dell Reconnect at Goodwill (computer recycling drop-off)",
+    "Staples in-store recycling",
+    "Best Buy electronics recycling",
+    "City of Boston Zero Waste Days (electronics drop-off)",
+    "City of Cambridge Recycling Center",
+    "City of Somerville Electronic Waste Recycling Program (DPW Yard)",
+    "City of Quincy DPW Yard and curbside electronics collection",
+    "Town of Arlington Reuse & Recycling Center",
+    "Town of Brookline Household Hazardous Waste / electronics drop-off",
+    "City of Newton Resource Recovery Center",
+    "Watertown Recycling Center"
+   ],
+   "note": "Only TEK Collaborative names Chromebooks. The others accept 'laptops' without naming Chromebooks; expired auto-update dates may make older ones unusable for reuse (not addressed on any page read)."
+  },
+  "tablets_and_e_readers": {
+   "best_reuse": [
+    "Computers 4 People",
+    "TEK Collaborative",
+    "World Computer Exchange",
+    "Cell Phones for Soldiers",
+    "Secure the Call",
+    "911 Cell Phone Bank"
+   ],
+   "also_accepts": [
+    "The Salvation Army (Family Stores / donation pickup)",
+    "Human-I-T",
+    "Replay'd",
+    "Micro Center recycling and Compudopt donation program (Cambridge)",
+    "Morgan Memorial Goodwill Industries (stores and donation centers)"
+   ],
+   "recycling_fallback": [
+    "Staples in-store recycling",
+    "Best Buy electronics recycling",
+    "Apple Trade In and free recycling",
+    "City of Boston Zero Waste Days (electronics drop-off)",
+    "Town of Arlington Reuse & Recycling Center",
+    "Watertown Recycling Center"
+   ],
+   "note": "E-readers are named only by The Salvation Army (reuse) and Staples (recycling). Goodwill's state listing self-reports 'cell phones & small tablets'."
+  },
+  "smartphones": {
+   "best_reuse": [
+    "Cell Phones for Soldiers",
+    "Secure the Call",
+    "911 Cell Phone Bank",
+    "Computers 4 People",
+    "World Computer Exchange"
+   ],
+   "also_accepts": [
+    "TEK Collaborative",
+    "Human-I-T",
+    "The Salvation Army (Family Stores / donation pickup)",
+    "The Thrift Shop of Boston",
+    "Replay'd",
+    "Morgan Memorial Goodwill Industries (stores and donation centers)",
+    "Micro Center recycling and Compudopt donation program (Cambridge)"
+   ],
+   "recycling_fallback": [
+    "Dell Reconnect at Goodwill (computer recycling drop-off)",
+    "Staples in-store recycling",
+    "Best Buy electronics recycling",
+    "Apple Trade In and free recycling",
+    "City of Boston Zero Waste Days (electronics drop-off)",
+    "City of Cambridge Recycling Center",
+    "Town of Arlington Reuse & Recycling Center",
+    "Watertown Recycling Center"
+   ],
+   "note": "Cell Phones for Soldiers has 13 local drop boxes listed in its own map; the others are mail-in."
+  },
+  "basic_phones": {
+   "best_reuse": [
+    "Cell Phones for Soldiers",
+    "Secure the Call",
+    "911 Cell Phone Bank"
+   ],
+   "also_accepts": [
+    "The Salvation Army (Family Stores / donation pickup)",
+    "The Thrift Shop of Boston"
+   ],
+   "recycling_fallback": [
+    "Dell Reconnect at Goodwill (computer recycling drop-off)",
+    "Staples in-store recycling",
+    "Best Buy electronics recycling",
+    "City of Boston Zero Waste Days (electronics drop-off)",
+    "City of Cambridge Recycling Center",
+    "Town of Arlington Reuse & Recycling Center",
+    "Watertown Recycling Center"
+   ],
+   "note": "Cell Phones for Soldiers explicitly takes flip phones and older models."
+  },
+  "monitors": {
+   "best_reuse": [
+    "TEK Collaborative"
+   ],
+   "also_accepts": [
+    "Human-I-T",
+    "The Salvation Army (Family Stores / donation pickup)",
+    "Micro Center recycling and Compudopt donation program (Cambridge)"
+   ],
+   "recycling_fallback": [
+    "Dell Reconnect at Goodwill (computer recycling drop-off)",
+    "Staples in-store recycling",
+    "Best Buy electronics recycling",
+    "City of Boston Special Item Pickup (TVs and computer monitors, curbside)",
+    "City of Cambridge curbside TV, monitor and electronics collection",
+    "City of Somerville Electronic Waste Recycling Program (DPW Yard)",
+    "City of Quincy DPW Yard and curbside electronics collection",
+    "Town of Arlington Reuse & Recycling Center",
+    "Town of Brookline Household Hazardous Waste / electronics drop-off",
+    "City of Newton Resource Recovery Center",
+    "Surplus Technology Solutions (STS)"
+   ],
+   "note": "Fees: Staples $29.99, Best Buy $29.99, Arlington $20, Cambridge paid permit over 20 inches; Boston special item pickup and Dell Reconnect are free. The Thrift Shop of Boston refuses monitors."
+  },
+  "tvs_flat_panel": {
+   "best_reuse": [
+    "The Thrift Shop of Boston",
+    "The Salvation Army (Family Stores / donation pickup)"
+   ],
+   "also_accepts": [
+    "Replay'd"
+   ],
+   "recycling_fallback": [
+    "Best Buy electronics recycling",
+    "City of Boston Special Item Pickup (TVs and computer monitors, curbside)",
+    "City of Boston Zero Waste Days (electronics drop-off)",
+    "City of Cambridge curbside TV, monitor and electronics collection",
+    "City of Somerville Electronic Waste Recycling Program (DPW Yard)",
+    "City of Quincy DPW Yard and curbside electronics collection",
+    "Town of Arlington Reuse & Recycling Center",
+    "Town of Brookline Household Hazardous Waste / electronics drop-off",
+    "City of Newton Resource Recovery Center",
+    "Surplus Technology Solutions (STS)"
+   ],
+   "note": "Thrift Shop of Boston takes smart flat-screen TVs only; Salvation Army takes working TVs under 5 years old. Goodwill refuses televisions; Staples does not list TVs; TEK refuses most TVs."
+  },
+  "tvs_crt": {
+   "best_reuse": "no_confirmed_reuse_option",
+   "also_accepts": [],
+   "recycling_fallback": [
+    "City of Boston Special Item Pickup (TVs and computer monitors, curbside)",
+    "City of Boston Zero Waste Days (electronics drop-off)",
+    "Best Buy electronics recycling",
+    "City of Cambridge curbside TV, monitor and electronics collection",
+    "City of Somerville Electronic Waste Recycling Program (DPW Yard)",
+    "City of Quincy DPW Yard and curbside electronics collection",
+    "Town of Arlington Reuse & Recycling Center",
+    "Town of Brookline Household Hazardous Waste / electronics drop-off",
+    "Surplus Technology Solutions (STS)"
+   ],
+   "note": "No reuse option found. Boston says Massachusetts bans these from household trash. Best Buy takes tube TVs 31 inches and smaller for $29.99; STS charges $25-$50 per TV; Boston curbside pickup is free."
+  },
+  "printers_and_scanners": {
+   "best_reuse": [
+    "TEK Collaborative"
+   ],
+   "also_accepts": [
+    "Human-I-T",
+    "The Salvation Army (Family Stores / donation pickup)"
+   ],
+   "recycling_fallback": [
+    "Dell Reconnect at Goodwill (computer recycling drop-off)",
+    "Staples in-store recycling",
+    "Best Buy electronics recycling",
+    "City of Boston Zero Waste Days (electronics drop-off)",
+    "City of Cambridge curbside TV, monitor and electronics collection",
+    "City of Somerville Electronic Waste Recycling Program (DPW Yard)",
+    "City of Quincy DPW Yard and curbside electronics collection",
+    "Town of Arlington Reuse & Recycling Center"
+   ],
+   "note": "TEK names network printers and scanners. Staples charges $9.99 per printer in Massachusetts (scanners free). Thrift Shop of Boston refuses printers."
+  },
+  "ink_and_toner_cartridges": {
+   "best_reuse": "no_confirmed_reuse_option",
+   "also_accepts": [],
+   "recycling_fallback": [
+    "Staples in-store recycling",
+    "City of Cambridge Recycling Center",
+    "City of Somerville Electronic Waste Recycling Program (DPW Yard)",
+    "Town of Arlington Reuse & Recycling Center"
+   ],
+   "note": "Recycling only."
+  },
+  "keyboards_mice_webcams": {
+   "best_reuse": [
+    "TEK Collaborative"
+   ],
+   "also_accepts": [
+    "More Than Words",
+    "Human-I-T"
+   ],
+   "recycling_fallback": [
+    "Dell Reconnect at Goodwill (computer recycling drop-off)",
+    "Staples in-store recycling",
+    "Best Buy electronics recycling",
+    "City of Boston Zero Waste Days (electronics drop-off)",
+    "Town of Arlington Reuse & Recycling Center"
+   ],
+   "note": "More Than Words lists keyboards among gently used game/computer accessories. Webcams are named only by Staples (recycling)."
+  },
+  "cables_chargers_power_adapters": {
+   "best_reuse": [
+    "Cell Phones for Soldiers",
+    "911 Cell Phone Bank"
+   ],
+   "also_accepts": [
+    "Freecycle and Buy Nothing groups (neighbor-to-neighbor giving)"
+   ],
+   "recycling_fallback": [
+    "Dell Reconnect at Goodwill (computer recycling drop-off)",
+    "Staples in-store recycling",
+    "Best Buy electronics recycling",
+    "City of Boston Zero Waste Days (electronics drop-off)",
+    "City of Somerville Electronic Waste Recycling Program (DPW Yard)",
+    "Town of Arlington Reuse & Recycling Center"
+   ],
+   "note": "The phone charities welcome chargers with phones. Thrift Shop of Boston refuses random cables."
+  },
+  "routers_and_networking_gear": {
+   "best_reuse": [
+    "Human-I-T"
+   ],
+   "also_accepts": [
+    "Micro Center recycling and Compudopt donation program (Cambridge)",
+    "Freecycle and Buy Nothing groups (neighbor-to-neighbor giving)"
+   ],
+   "recycling_fallback": [
+    "Staples in-store recycling",
+    "City of Boston Zero Waste Days (electronics drop-off)",
+    "City of Somerville Electronic Waste Recycling Program (DPW Yard)"
+   ],
+   "note": "Human-I-T is the only reuse organization naming networking equipment (ship at own cost or qualifying pickup)."
+  },
+  "external_drives_and_storage": {
+   "best_reuse": [
+    "Human-I-T"
+   ],
+   "also_accepts": [
+    "911 Cell Phone Bank",
+    "Freecycle and Buy Nothing groups (neighbor-to-neighbor giving)"
+   ],
+   "recycling_fallback": [
+    "Dell Reconnect at Goodwill (computer recycling drop-off)",
+    "Staples in-store recycling",
+    "City of Boston Zero Waste Days (electronics drop-off)",
+    "Town of Arlington Reuse & Recycling Center",
+    "Surplus Technology Solutions (STS)"
+   ],
+   "note": "Drives are generally wiped or destroyed rather than passed on; STS offers shredding. Thrift Shop of Boston refuses hard drives."
+  },
+  "game_consoles": {
+   "best_reuse": [
+    "More Than Words"
+   ],
+   "also_accepts": [
+    "Micro Center recycling and Compudopt donation program (Cambridge)",
+    "Gamers Outreach",
+    "Child's Play Charity (hospital wish lists)"
+   ],
+   "recycling_fallback": [
+    "Staples in-store recycling",
+    "Best Buy electronics recycling"
+   ],
+   "note": "More Than Words takes working consoles for resale funding youth job training. Child's Play takes new items only; Gamers Outreach in-kind terms are unclear. Salvation Army's guide does not list game systems."
+  },
+  "video_games_and_controllers": {
+   "best_reuse": [
+    "More Than Words"
+   ],
+   "also_accepts": [
+    "Replay'd",
+    "Child's Play Charity (hospital wish lists)"
+   ],
+   "recycling_fallback": [
+    "Staples in-store recycling"
+   ],
+   "note": "Games must be in original cases. Staples recycles controllers; Best Buy refuses software and discs."
+  },
+  "cameras_and_lenses": {
+   "best_reuse": [
+    "911 Cell Phone Bank"
+   ],
+   "also_accepts": [
+    "Savers West Roxbury Community Donation Center",
+    "Freecycle and Buy Nothing groups (neighbor-to-neighbor giving)"
+   ],
+   "recycling_fallback": [
+    "Staples in-store recycling",
+    "Best Buy electronics recycling",
+    "City of Boston Zero Waste Days (electronics drop-off)"
+   ],
+   "note": "911 Cell Phone Bank lists cameras. No organization read names lenses."
+  },
+  "headphones": {
+   "best_reuse": [
+    "911 Cell Phone Bank"
+   ],
+   "also_accepts": [
+    "Replay'd"
+   ],
+   "recycling_fallback": [
+    "Staples in-store recycling"
+   ],
+   "note": "911 Cell Phone Bank takes headsets and earphones as phone accessories; Replay'd buys bluetooth headphones."
+  },
+  "speakers_and_stereo_equipment": {
+   "best_reuse": [
+    "The Thrift Shop of Boston",
+    "The Salvation Army (Family Stores / donation pickup)",
+    "The Record Co."
+   ],
+   "also_accepts": [
+    "Morgan Memorial Goodwill Industries (stores and donation centers)",
+    "More Than Words",
+    "TEK Collaborative",
+    "Replay'd",
+    "ZUMIX"
+   ],
+   "recycling_fallback": [
+    "Staples in-store recycling",
+    "City of Cambridge curbside TV, monitor and electronics collection",
+    "City of Somerville Electronic Waste Recycling Program (DPW Yard)",
+    "Town of Arlington Reuse & Recycling Center"
+   ],
+   "note": "The Record Co. considers studio/audio gear case by case; ZUMIX in-kind donations are paused. Salvation Army refuses console-model stereos."
+  },
+  "turntables": {
+   "best_reuse": [
+    "The Thrift Shop of Boston"
+   ],
+   "also_accepts": [
+    "The Record Co.",
+    "More Than Words",
+    "The Salvation Army (Family Stores / donation pickup)"
+   ],
+   "recycling_fallback": [
+    "City of Somerville Electronic Waste Recycling Program (DPW Yard)",
+    "Town of Arlington Reuse & Recycling Center"
+   ],
+   "note": "Thrift Shop of Boston names record players; More Than Words takes working small home electronics and vinyl records."
+  },
+  "smartwatches_and_fitness_trackers": {
+   "best_reuse": "no_confirmed_reuse_option",
+   "also_accepts": [
+    "Replay'd"
+   ],
+   "recycling_fallback": [
+    "Staples in-store recycling",
+    "Best Buy electronics recycling",
+    "Apple Trade In and free recycling"
+   ],
+   "note": "No nonprofit reuse option found. Replay'd buys smart watches; Apple recycles Apple Watch free."
+  },
+  "graphing_calculators": {
+   "best_reuse": "no_confirmed_reuse_option",
+   "also_accepts": [
+    "Freecycle and Buy Nothing groups (neighbor-to-neighbor giving)"
+   ],
+   "recycling_fallback": [
+    "Staples in-store recycling"
+   ],
+   "note": "No reuse organization names calculators; Staples recycles them free. Schools were not confirmed to accept them."
+  },
+  "projectors": {
+   "best_reuse": "no_confirmed_reuse_option",
+   "also_accepts": [
+    "TEK Collaborative"
+   ],
+   "recycling_fallback": [
+    "Staples in-store recycling",
+    "Best Buy electronics recycling",
+    "City of Boston Zero Waste Days (electronics drop-off)",
+    "City of Somerville Electronic Waste Recycling Program (DPW Yard)"
+   ],
+   "note": "TEK Collaborative lists 'A/V equipment' but does not name projectors - ask first."
+  },
+  "vr_headsets": {
+   "best_reuse": "no_confirmed_reuse_option",
+   "also_accepts": [
+    "Freecycle and Buy Nothing groups (neighbor-to-neighbor giving)"
+   ],
+   "recycling_fallback": [
+    "City of Quincy DPW Yard and curbside electronics collection",
+    "City of Somerville Electronic Waste Recycling Program (DPW Yard)"
+   ],
+   "note": "Not named on any page read. Quincy takes 'all home, entertainment and business electronics'; Somerville takes most small plug-in items."
+  },
+  "3d_printers_and_maker_equipment": {
+   "best_reuse": "no_confirmed_reuse_option",
+   "also_accepts": [
+    "Artisans Asylum",
+    "Freecycle and Buy Nothing groups (neighbor-to-neighbor giving)"
+   ],
+   "recycling_fallback": [],
+   "note": "Artisans Asylum accepts unspecified 'gifts in kind' (status unclear). Parts and Crafts and Boston Makers could not be confirmed."
+  },
+  "lab_and_scientific_equipment": {
+   "best_reuse": [
+    "BosLab"
+   ],
+   "also_accepts": [
+    "Artisans Asylum"
+   ],
+   "recycling_fallback": [
+    "City of Somerville Electronic Waste Recycling Program (DPW Yard)",
+    "Surplus Technology Solutions (STS)"
+   ],
+   "note": "BosLab accepts lab equipment and will pick up; contact by email (no public address)."
+  },
+  "servers_and_office_it_lots": {
+   "best_reuse": [
+    "Computers 4 People",
+    "Human-I-T",
+    "TEK Collaborative",
+    "World Computer Exchange"
+   ],
+   "also_accepts": [
+    "Digitunity",
+    "Micro Center recycling and Compudopt donation program (Cambridge)",
+    "Surplus Technology Solutions (STS)"
+   ],
+   "recycling_fallback": [
+    "Surplus Technology Solutions (STS)",
+    "Staples in-store recycling",
+    "City of Somerville Electronic Waste Recycling Program (DPW Yard)"
+   ],
+   "note": "Computers 4 People: free pickup for 50+ devices. STS: business pickup with fees. City drop-offs are residents only."
+  },
+  "software_and_licenses": {
+   "best_reuse": "no_confirmed_reuse_option",
+   "also_accepts": [],
+   "recycling_fallback": [],
+   "note": "No option found. Best Buy refuses software; Child's Play takes only new software bought from hospital wish lists."
+  },
+  "small_kitchen_and_household_electronics": {
+   "best_reuse": [
+    "Morgan Memorial Goodwill Industries (stores and donation centers)",
+    "The Thrift Shop of Boston",
+    "Habitat for Humanity Greater Boston ReStore"
+   ],
+   "also_accepts": [
+    "The Salvation Army (Family Stores / donation pickup)",
+    "Savers West Roxbury Community Donation Center",
+    "More Than Words"
+   ],
+   "recycling_fallback": [
+    "City of Cambridge Recycling Center",
+    "City of Somerville Electronic Waste Recycling Program (DPW Yard)",
+    "Town of Arlington Reuse & Recycling Center",
+    "Town of Brookline Household Hazardous Waste / electronics drop-off",
+    "City of Cambridge curbside TV, monitor and electronics collection",
+    "Staples in-store recycling",
+    "Best Buy electronics recycling"
+   ],
+   "note": "More Than Words takes small home electronics but not kitchen appliances. Best Buy refuses most small kitchen appliances."
+  },
+  "batteries_rechargeable_and_lithium": {
+   "best_reuse": "no_confirmed_reuse_option",
+   "also_accepts": [],
+   "recycling_fallback": [
+    "The Battery Network (formerly Call2Recycle) battery drop-off sites",
+    "City of Boston Zero Waste Days (electronics drop-off)",
+    "City of Cambridge Recycling Center",
+    "City of Quincy DPW Yard and curbside electronics collection",
+    "Town of Arlington Reuse & Recycling Center",
+    "Watertown Recycling Center",
+    "Staples in-store recycling",
+    "Micro Center recycling and Compudopt donation program (Cambridge)"
+   ],
+   "note": "Disposal only. Staples charges $2.99 per visit in Massachusetts. Somerville handles these as hazardous waste, not at the e-waste yard. Goodwill, Thrift Shop of Boston and Best Buy refuse loose batteries."
+  },
+  "batteries_alkaline": {
+   "best_reuse": "no_confirmed_reuse_option",
+   "also_accepts": [],
+   "recycling_fallback": [
+    "City of Cambridge Recycling Center",
+    "The Battery Network (formerly Call2Recycle) battery drop-off sites",
+    "Staples in-store recycling"
+   ],
+   "note": "Disposal only. Boston and Arlington tell residents to put alkaline batteries in the trash; Cambridge Recycling Center accepts them sorted; Battery Network takes single-use at select sites only."
+  }
+ },
+ "items_with_no_confirmed_reuse_option": [
+  "laptops_desktops_broken_or_old",
+  "tvs_crt",
+  "ink_and_toner_cartridges",
+  "smartwatches_and_fitness_trackers",
+  "graphing_calculators",
+  "projectors",
+  "vr_headsets",
+  "3d_printers_and_maker_equipment",
+  "software_and_licenses",
+  "batteries_rechargeable_and_lithium",
+  "batteries_alkaline"
+ ],
+ "candidates_checked_no_tech_donations": [
+  {
+   "org_name": "Tech Goes Home",
+   "finding": "Site returned 404 at every path tried; no evidence it accepts devices.",
+   "verified": false
+  },
+  {
+   "org_name": "PCs for People",
+   "finding": "No Massachusetts location; pickups listed for other states only.",
+   "verified": true
+  },
+  {
+   "org_name": "Jane Doe Inc.",
+   "finding": "Does not take phones; refers donors to NCADV, whose phone-donation page now redirects to a merger notice.",
+   "verified": true
+  },
+  {
+   "org_name": "RESPOND (Somerville)",
+   "finding": "Wish list has no tech; other items by request form only.",
+   "verified": true
+  },
+  {
+   "org_name": "Transition House (Cambridge)",
+   "finding": "In-kind items case by case by email; no tech listed.",
+   "verified": true
+  },
+  {
+   "org_name": "Casa Myrna",
+   "finding": "New, unused items only.",
+   "verified": true
+  },
+  {
+   "org_name": "International Institute of New England (Boston)",
+   "finding": "Boston list has no tech; tablets/TVs listed only for Manchester NH; items must be new unless noted.",
+   "verified": true
+  },
+  {
+   "org_name": "Refugee and Immigrant Assistance Center",
+   "finding": "Money only.",
+   "verified": true
+  },
+  {
+   "org_name": "JVS Boston",
+   "finding": "No in-kind donation page found.",
+   "verified": true
+  },
+  {
+   "org_name": "Little Brothers Friends of the Elderly Boston",
+   "finding": "No device donations listed (lbfeboston.org). littlebrothersboston.org is a hijacked spam domain.",
+   "verified": true
+  },
+  {
+   "org_name": "Timothy Smith Network",
+   "finding": "Contact page and payment link only; nothing on devices.",
+   "verified": true
+  },
+  {
+   "org_name": "Boston Children's Hospital Child Life",
+   "finding": "New items from its wish list only, Jan 7-Nov 16; no used items.",
+   "verified": true
+  },
+  {
+   "org_name": "Boston Public Schools",
+   "finding": "In-kind offer form; tech must pass review. A $30 license per donated Chromebook was seen in a search summary only.",
+   "verified": false
+  },
+  {
+   "org_name": "MIT surplus / Equipment Exchange",
+   "finding": "For MIT departments; warehouse 'closed until further notice'.",
+   "verified": true
+  },
+  {
+   "org_name": "Harvard surplus/recycling",
+   "finding": "Pages blocked or unreachable.",
+   "verified": false
+  },
+  {
+   "org_name": "RAW Art Works, BNN Media, Boys & Girls Clubs of Boston, CCTV Cambridge, Somerville Media Center",
+   "finding": "No in-kind equipment donation information on the pages read.",
+   "verified": true
+  },
+  {
+   "org_name": "TecsChange, Parts and Crafts, Extras for Creative Learning, Good Point Recycling",
+   "finding": "Websites could not be reached today.",
+   "verified": false
+  },
+  {
+   "org_name": "City of Somerville Tech Donation Drive with Computers 4 People",
+   "finding": "One-time event on Oct 5, 2024; no current date published.",
+   "verified": true
+  }
+ ],
+ "meta": {
+  "slice": "technology",
+  "researched_on": "2026-12-22",
+  "record_count": 40,
+  "note": "best_reuse is the string 'no_confirmed_reuse_option' when no reuse organization was confirmed; otherwise a list of org_name values matching records."
+ }
+}

@@ -1,0 +1,334 @@
+[
+ {
+  "org_name": "Morgan Memorial Goodwill Industries",
+  "org_type": "nonprofit",
+  "mission": "Goodwill sells donated goods to fund job training, career services and employment programs for people facing barriers to work in eastern and western Massachusetts.",
+  "website": "https://www.goodwillmass.org/",
+  "donation_page_url": "https://www.goodwillmass.org/stores/what-to-donate/",
+  "phone": "617-445-1010",
+  "email": "info@goodwillmass.org",
+  "locations": [
+   {
+    "name": "Goodwill Danvers Store and Donation Center",
+    "street_address": "301 Newbury Street",
+    "city": "Danvers",
+    "zip": "01923",
+    "location_type": "store",
+    "donation_hours": "Mon-Sat 10:00 AM - 5:00 PM; Sun 12:00 PM - 5:00 PM",
+    "notes": "Phone: 978-791-0600. Store hours Mon-Sun 10 AM - 7 PM."
+   },
+   {
+    "name": "Goodwill Donation Center - Chelmsford",
+    "street_address": "299 Chelmsford Street",
+    "city": "Chelmsford",
+    "zip": "01824",
+    "location_type": "attended_donation_center",
+    "donation_hours": "Mon-Sun 8:00 AM - 4:00 PM",
+    "notes": ""
+   },
+   {
+    "name": "Goodwill Donation Center - Concord",
+    "street_address": "211 Sudbury Road",
+    "city": "Concord",
+    "zip": "01742",
+    "location_type": "attended_donation_center",
+    "donation_hours": "Mon-Sun 8:00 AM - 4:00 PM",
+    "notes": ""
+   },
+   {
+    "name": "Goodwill Donation Center - Reading",
+    "street_address": "1342 Main Street",
+    "city": "Reading",
+    "zip": "01867",
+    "location_type": "attended_donation_center",
+    "donation_hours": "Mon-Sun 8:00 AM - 4:00 PM",
+    "notes": ""
+   },
+   {
+    "name": "Goodwill Donation Center - Sudbury",
+    "street_address": "509 Boston Post Road",
+    "city": "Sudbury",
+    "zip": "01776",
+    "location_type": "attended_donation_center",
+    "donation_hours": "Mon-Sun 8:00 AM - 4:00 PM",
+    "notes": ""
+   },
+   {
+    "name": "Goodwill Donation Center - Swampscott",
+    "street_address": "450 Paradise Road",
+    "city": "Swampscott",
+    "zip": "01907",
+    "location_type": "attended_donation_center",
+    "donation_hours": "Mon-Sun 8:00 AM - 4:00 PM",
+    "notes": ""
+   },
+   {
+    "name": "Goodwill Donation Site - Hanover (municipal recycling center)",
+    "street_address": "18 Rockland Street",
+    "city": "Hanover",
+    "zip": "02339",
+    "location_type": "city_drop_off",
+    "donation_hours": "Not listed on Goodwill page",
+    "notes": "Phone: 781-826-3189. Listed by Goodwill under municipal recycling centers; resident sticker required."
+   },
+   {
+    "name": "Goodwill Donation Site - Hingham (municipal recycling center)",
+    "street_address": "1 Sam Ryder Road",
+    "city": "Hingham",
+    "zip": "02043",
+    "location_type": "city_drop_off",
+    "donation_hours": "Not listed on Goodwill page",
+    "notes": "Phone: 781-741-1449. Listed by Goodwill; resident sticker required."
+   },
+   {
+    "name": "Goodwill Donation Site - Medfield (municipal recycling center)",
+    "street_address": "123 North Meadows Road",
+    "city": "Medfield",
+    "zip": "02052",
+    "location_type": "city_drop_off",
+    "donation_hours": "Not listed on Goodwill page",
+    "notes": "Phone: 508-906-3002. Listed by Goodwill; resident sticker required."
+   },
+   {
+    "name": "Goodwill Donation Site - Southborough (municipal recycling center)",
+    "street_address": "147 Cordaville Road",
+    "city": "Southborough",
+    "zip": "01772",
+    "location_type": "city_drop_off",
+    "donation_hours": "Not listed on Goodwill page",
+    "notes": "Phone: 508-485-1210. Listed by Goodwill; resident sticker required. About 27 miles from Boston."
+   }
+  ],
+  "accepts": [
+   "Antiques, collectibles",
+   "Artwork",
+   "Bedspreads, blankets, curtains, tablecloths, decorative pillows",
+   "Bicycles",
+   "Books, records, tapes, CDs, DVDs",
+   "Clothing, belts, scarves, ties, pocketbooks",
+   "Cookware, dishes, pots and pans",
+   "Housewares and decorative items",
+   "Jewelry",
+   "New sealed toys",
+   "Shoes and boots",
+   "Small electronic devices (radios, DVD players, VCRs, etc.)",
+   "Small home furnishings - 1 person carry items only",
+   "Small kitchen appliances (blenders, coffee pots, etc.)",
+   "Sporting goods",
+   "Dell Reconnect computers/electronics: desktops, laptops, phones, tablets, monitors, printers, keyboards, cords (households only)"
+  ],
+  "does_not_accept": [
+   "Camping equipment containing gas, oil, or butane",
+   "Exercise equipment",
+   "Fish tanks",
+   "Food or beverages",
+   "Furnaces or wall heaters",
+   "Large furniture including office and outdoor",
+   "Gas-powered garden tools",
+   "Hazardous materials (paint, oil, cleaning products, batteries, extinguishers)",
+   "Live animals",
+   "Mattresses, box springs, waterbeds, bed frames, futons, pillows",
+   "Pianos and organs",
+   "Plants",
+   "Plumbing or building supplies (cabinets, doors, etc.)",
+   "Recyclable consumer materials (aluminum, glass, plastic, corrugated)",
+   "Sofa beds",
+   "Televisions",
+   "Used toys"
+  ],
+  "most_needed": [],
+  "condition_required": "gently_used",
+  "who_can_donate": "Anyone; the municipal recycling center sites require a resident sticker",
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "active",
+  "source_urls": [
+   "https://www.goodwillmass.org/stores/hours-location/",
+   "https://www.goodwillmass.org/stores/what-to-donate/"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Goodwill's list labels the Hanover, Hingham, Medfield and Southborough entries as municipal recycling centers requiring resident stickers; no hours posted for those. Chelmsford, Concord, Reading, Sudbury and Swampscott listings show only donation center hours and no phone. Wellesley, Weston, Winchester, Lexington, Newton, Arlington, Waltham, Quincy, etc. already in site data. Worcester, Amherst, Chicopee, Hyannis, Northampton are outside 30 miles.",
+  "route": "donation"
+ },
+ {
+  "org_name": "Savers",
+  "org_type": "for_profit",
+  "mission": "Savers (TVI, Inc.) is a for-profit thrift retailer that accepts donated clothing and household goods at store donation centers on behalf of a local nonprofit partner and pays that nonprofit for what is donated.",
+  "website": "https://www.savers.com/",
+  "donation_page_url": "https://www.savers.com/donate",
+  "phone": null,
+  "email": null,
+  "locations": [
+   {
+    "name": "Savers Community Donation Center - Danvers",
+    "street_address": "139 Endicott Street",
+    "city": "Danvers",
+    "zip": "01923",
+    "location_type": "attended_donation_center",
+    "donation_hours": "Mon-Sat 9:00 AM - 9:00 PM; Sun 10:00 AM - 7:00 PM",
+    "notes": "Donation center phone: (978) 955-7558. Donations benefit Epilepsy Foundation of New England (Savers is a for-profit company and pays the nonprofit per pound). "
+   },
+   {
+    "name": "Savers Community Donation Center - Framingham",
+    "street_address": "500 Cochituate Road",
+    "city": "Framingham",
+    "zip": "01701",
+    "location_type": "attended_donation_center",
+    "donation_hours": "Mon-Sat 9:00 AM - 9:00 PM; Sun 10:00 AM - 7:00 PM",
+    "notes": "Donation center phone: (774) 519-6260. Donations benefit Epilepsy Foundation of New England (Savers is a for-profit company and pays the nonprofit per pound). "
+   },
+   {
+    "name": "Savers Community Donation Center - Hanover",
+    "street_address": "2035 Washington Street",
+    "city": "Hanover",
+    "zip": "02339",
+    "location_type": "attended_donation_center",
+    "donation_hours": "Mon-Sat 9:00 AM - 9:00 PM; Sun 10:00 AM - 7:00 PM",
+    "notes": "Donation center phone: (774) 519-6175. Donations benefit Epilepsy Foundation of New England (Savers is a for-profit company and pays the nonprofit per pound). "
+   },
+   {
+    "name": "Savers Community Donation Center - Marlborough",
+    "street_address": "222A East Main Street",
+    "city": "Marlborough",
+    "zip": "01752",
+    "location_type": "attended_donation_center",
+    "donation_hours": "Mon-Sat 9:00 AM - 9:00 PM; Sun 10:00 AM - 7:00 PM",
+    "notes": "Donation center phone: (508) 315-6483. Donations benefit Epilepsy Foundation of New England (Savers is a for-profit company and pays the nonprofit per pound). "
+   },
+   {
+    "name": "Savers Community Donation Center - Norwood",
+    "street_address": "560 Boston Providence Highway",
+    "city": "Norwood",
+    "zip": "02062",
+    "location_type": "attended_donation_center",
+    "donation_hours": "Mon-Sat 9:00 AM - 9:00 PM; Sun 10:00 AM - 7:00 PM",
+    "notes": "Donation center phone: (781) 730-2826. Donations benefit Epilepsy Foundation of New England (Savers is a for-profit company and pays the nonprofit per pound). "
+   },
+   {
+    "name": "Savers Community Donation Center - Wilmington",
+    "street_address": "235 Main Street",
+    "city": "Wilmington",
+    "zip": "01887",
+    "location_type": "attended_donation_center",
+    "donation_hours": "Mon-Sat 9:00 AM - 9:00 PM; Sun 10:00 AM - 7:00 PM",
+    "notes": "Donation center phone: (978) 735-1868. Donations benefit Epilepsy Foundation of New England (Savers is a for-profit company and pays the nonprofit per pound). "
+   },
+   {
+    "name": "Savers Community Donation Center - North Attleborough",
+    "street_address": "1385 South Washington Street",
+    "city": "North Attleborough",
+    "zip": "02760",
+    "location_type": "attended_donation_center",
+    "donation_hours": "Mon-Thu and Sat 7:30 AM - 9:00 PM; Sun 9:30 AM - 7:00 PM; Fri shown as holiday closed this week",
+    "notes": "Donation center phone: (774) 519-6148. Donations benefit Epilepsy Foundation of New England (Savers is a for-profit company and pays the nonprofit per pound). Benefits Big Brothers Big Sisters of Rhode Island, not the Epilepsy Foundation. About 28 miles from Boston."
+   }
+  ],
+  "accepts": [
+   "Backpacks & purses",
+   "Bed & bath",
+   "Books & media",
+   "Clothing & shoes",
+   "Electronics",
+   "Exercise & sporting goods",
+   "Games & toys",
+   "Housewares",
+   "Small appliances",
+   "Small furniture"
+  ],
+  "does_not_accept": [
+   "Large appliances",
+   "Automobile parts",
+   "Construction materials",
+   "Damaged furniture",
+   "Flammable & hazardous materials",
+   "Food",
+   "Infant products",
+   "Mattresses",
+   "Swimming pools",
+   "TV & computer monitors",
+   "Weapons",
+   "Money"
+  ],
+  "most_needed": [],
+  "condition_required": "gently_used",
+  "who_can_donate": null,
+  "methods": [
+   "drop_off"
+  ],
+  "seasonal_or_urgent_needs": "Donate when the center is open; leaving items when closed is illegal. Donors can get 20% off a next purchase (terms apply).",
+  "status": "active",
+  "source_urls": [
+   "https://www.savers.com/donate",
+   "https://stores.savers.com/ma/",
+   "https://stores.savers.com/ma/danvers/community-donation-center-cdc1139.html",
+   "https://stores.savers.com/ma/framingham/community-donation-center-cdc1157.html",
+   "https://stores.savers.com/ma/hanover/community-donation-center-cdc1188.html",
+   "https://stores.savers.com/ma/marlborough/community-donation-center-cdc1215.html",
+   "https://stores.savers.com/ma/norwood/community-donation-center-cdc1207.html",
+   "https://stores.savers.com/ma/wilmington/community-donation-center-cdc1224.html",
+   "https://stores.savers.com/ma/northattleborough/community-donation-center-cdc1150.html"
+  ],
+  "verified": true,
+  "conflicts_or_changes": "Hours are from each donation center page. Framingham, Hanover and Marlborough pages showed Fri as Closed this week only because of the Dec 25 holiday exception; their regular schedule data says Mon-Sat 9-9. North Attleborough page also shows Fri as holiday closed. Phone numbers differ between store and donation center lines. Plymouth, Worcester, Fall River, New Bedford, West Springfield are beyond 30 miles. Saugus and West Roxbury already on site.",
+  "route": "donation"
+ },
+ {
+  "org_name": "The Salvation Army",
+  "org_type": "faith_based",
+  "mission": "The Salvation Army runs Family Stores whose sales fund its Adult Rehabilitation Centers for people struggling with substance abuse.",
+  "website": "https://bostonarc.salvationarmy.org/",
+  "donation_page_url": "https://satruck.org/",
+  "phone": "1-800-728-7825",
+  "email": null,
+  "locations": [
+   {
+    "name": "Salvation Army Family Store - Lynn",
+    "street_address": "10 Munroe Street",
+    "city": "Lynn",
+    "zip": "01901",
+    "location_type": "store",
+    "donation_hours": null,
+    "notes": "Address from Boston ARC page. A Lynn tourism listing (not official) gives store hours Mon-Sat 10-5, Sun closed; not confirmed on a Salvation Army page. Call 1-800-SA-TRUCK before dropping off."
+   }
+  ],
+  "accepts": [
+   "Appliances that work and are not built-in (air conditioners, microwaves, washers/dryers)",
+   "Children's and adults' clothing, outerwear, shoes, suits",
+   "Unbroken furniture (beds, chairs, desks, sofas, cabinets, mattresses)",
+   "Household goods (bakeware, bedding, lamps, dishes, pots and pans)",
+   "Bicycles, books, computers, cell phones, sports equipment, toys",
+   "Automobiles (not accepted at every location)"
+  ],
+  "does_not_accept": [
+   "Appliances with mechanical problems, missing power cord, rust or dirt",
+   "Gas appliances",
+   "Large console TVs and stereos",
+   "TVs more than 5 years old",
+   "Built-in appliances (ovens, stoves, dishwashers)",
+   "Automobile parts (tires, wheels, batteries, seats, engines)",
+   "Paint or chemicals",
+   "Kerosene and gas heaters"
+  ],
+  "most_needed": [
+   "new and gently used clothing"
+  ],
+  "condition_required": "gently_used",
+  "who_can_donate": null,
+  "methods": [
+   "drop_off",
+   "free_pickup"
+  ],
+  "seasonal_or_urgent_needs": null,
+  "status": "unclear",
+  "source_urls": [
+   "https://bostonarc.salvationarmy.org/",
+   "https://bostonarc.salvationarmy.org/bostonarc/donate-goods/",
+   "https://satruck.org/"
+  ],
+  "verified": false,
+  "conflicts_or_changes": "Own site lists the Lynn address but no hours or donation-hours; store locator is JavaScript-only and could not be read. Acceptance varies by location per satruck.org. Saugus ARC (209 Broadway) and Somerville already on site; Haverhill store (132 Merrimack St) is about 30+ miles. Could not confirm any other Salvation Army family store or donation center in Brockton, Quincy, Framingham or Woburn.",
+  "route": "donation"
+ }
+]

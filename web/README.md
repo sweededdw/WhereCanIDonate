@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# WhereCanIDonate.com: web app
 
-## Getting Started
+Local prototype of the site described in [../BUILD_PLAN.md](../BUILD_PLAN.md).
 
-First, run the development server:
+## Run it
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+cd web
+npm install        # also copies MapLibre's map worker into public/
+npm run seed       # ../data/boston-seed.csv → src/data/locations.json
+npm run dev        # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The site plan, wireframes, architecture and publishing steps are at **http://localhost:3000/workup**.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Pages
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Route | What it is |
+|---|---|
+| `/` | “I have ___ near ___” search, most-needed items, the active coat drive |
+| `/search` | Results list and map, with condition, how-to-give and open-now filters |
+| `/places/[id]` | One listing: takes, won't take, condition, hours, report a problem |
+| `/donate/[category]/[town]` | Pages built for search engines, e.g. `/donate/books/cambridge` |
+| `/categories` | The full item taxonomy |
+| `/drives` | Seasonal drives and the yearly calendar |
+| `/suggest` | Suggest a place (saves nothing yet) |
+| `/admin` | Verification queue (no login yet) |
+| `/workup` | Site plan and launch steps |
 
-## Learn More
+## Where things live
 
-To learn more about Next.js, take a look at the following resources:
+- `scripts/import-seed.mjs`: CSV import. Map coordinates are placed by hand in this file until geocoding is set up.
+- `src/lib/categories.ts`: category tree and search aliases (“sofa” → furniture).
+- `src/lib/search.ts`: matching, won't-take rules, condition, distance, open now.
+- `src/lib/places.ts`: ZIP centroids and towns.
+- `scripts/try-search.ts`: quick check of search results (`npx tsx scripts/try-search.ts`).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Not wired up yet
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The forms save nothing, data is a JSON file rather than Supabase, and only one listing has hours. `/workup` lists everything that's stubbed and the steps to go live (GitHub → Supabase → Vercel → domain).
