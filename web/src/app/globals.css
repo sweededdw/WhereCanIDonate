@@ -592,3 +592,238 @@ details.disclose[open]::details-content {
   pointer-events: none;
   visibility: hidden;
 }
+
+/* ---------- Filing cabinet decoration: paper texture, stickers, stamp, clip ---------- */
+.cab-tab { gap: 0.5rem; }
+.cab-tab-icon { width: 20px; height: 20px; flex-shrink: 0; }
+/* Each folder color gets its own paper: ruled lines on light folders, a dot
+   grid on navy, a fine crosshatch on marigold. Very faint; content sits on top. */
+.cab-paper-white,
+.cab-paper-mist {
+  background-image: repeating-linear-gradient(to bottom, transparent 0 31px, rgb(0 38 100 / 0.06) 31px 32px) !important;
+}
+.cab-paper-sky {
+  background-image: radial-gradient(rgb(0 38 100 / 0.09) 1.2px, transparent 1.3px) !important;
+  background-size: 18px 18px !important;
+}
+.cab-paper-navy {
+  background-image: radial-gradient(rgb(255 255 255 / 0.1) 1.2px, transparent 1.3px) !important;
+  background-size: 20px 20px !important;
+}
+.cab-paper-marigold {
+  background-image:
+    repeating-linear-gradient(45deg, rgb(0 12 31 / 0.035) 0 1px, transparent 1px 12px),
+    repeating-linear-gradient(-45deg, rgb(0 12 31 / 0.035) 0 1px, transparent 1px 12px) !important;
+}
+.cab-art {
+  position: relative;
+  display: block;
+  width: 38%;
+  max-width: 300px;
+  flex-shrink: 0;
+  align-self: stretch;
+  pointer-events: none;
+}
+.cab-outline {
+  position: absolute;
+  inset: 4% 6% 10% 4%;
+  border: 2px dashed rgb(0 38 100 / 0.22);
+  border-radius: 1.75rem;
+  rotate: 2.5deg;
+}
+.cab-outline-dark { border-color: rgb(255 255 255 / 0.28); }
+/* Sticker look: a white die-cut edge from stacked drop shadows, then a soft lift. */
+.cab-sticker {
+  position: absolute;
+  width: 46%;
+  height: auto;
+  rotate: var(--r, 0deg);
+  filter:
+    drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff)
+    drop-shadow(0 10px 14px rgb(0 12 31 / 0.22));
+  transition: rotate 300ms var(--ease-out), translate 300ms var(--ease-out);
+}
+.cab-sticker-0 { left: 2%; top: 8%; }
+.cab-sticker-1 { right: 2%; top: 22%; width: 42%; }
+.cab-sticker-2 { left: 24%; bottom: 6%; width: 40%; }
+@media (prefers-reduced-motion: no-preference) {
+  .cab-file:hover .cab-sticker-0 { rotate: calc(var(--r) - 5deg); translate: -3px -4px; }
+  .cab-file:hover .cab-sticker-1 { rotate: calc(var(--r) + 6deg); translate: 3px -6px; }
+  .cab-file:hover .cab-sticker-2 { rotate: calc(var(--r) - 3deg); translate: 0 -5px; }
+}
+/* Rubber stamp: outlined capitals, slightly worn, tilted. */
+.cab-stamp {
+  position: absolute;
+  right: 4%;
+  bottom: 4%;
+  padding: 0.25rem 0.75rem;
+  border: 2.5px solid var(--color-no);
+  border-radius: 0.5rem;
+  color: var(--color-no);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  rotate: -8deg;
+  opacity: 0.78;
+  mix-blend-mode: multiply;
+  -webkit-mask-image: radial-gradient(circle at 30% 40%, #000 60%, rgb(0 0 0 / 0.75) 61%, #000 75%);
+  mask-image: radial-gradient(circle at 30% 40%, #000 60%, rgb(0 0 0 / 0.75) 61%, #000 75%);
+}
+.cab-stamp-dark {
+  color: var(--color-accent);
+  border-color: var(--color-accent);
+  mix-blend-mode: normal;
+}
+.cab-clip {
+  position: absolute;
+  top: -4px;
+  right: 9%;
+  color: #9aa3b0;
+  filter: drop-shadow(0 2px 1px rgb(0 12 31 / 0.25));
+  rotate: 8deg;
+  pointer-events: none;
+}
+@media (max-width: 639px) {
+  .cab-art { width: 34%; }
+  .cab-stamp { font-size: 0.6875rem; padding: 0.15rem 0.5rem; letter-spacing: 0.1em; }
+  .cab-outline { inset: 6% 2% 14% 0; }
+}
+
+/* ---------- Item finder: tiles, tray (src/components/give) ---------- */
+@layer components {
+.item-tile {
+  position: relative;
+  display: flex;
+  width: 100%;
+  min-height: 4rem;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.625rem 0.875rem 0.625rem 0.625rem;
+  border-radius: 1.125rem;
+  background: var(--color-surface);
+  box-shadow: inset 0 0 0 1px var(--color-line), 0 1px 2px rgb(0 12 31 / 0.05);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: box-shadow 160ms, background-color 160ms, scale 150ms var(--ease-out);
+}
+.item-tile:hover { box-shadow: inset 0 0 0 1px var(--color-line-strong), 0 4px 14px -6px rgb(0 12 31 / 0.2); }
+.item-tile:active { scale: 0.97; }
+.item-tile:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 2px; }
+.item-tile[aria-pressed="true"] {
+  background: var(--color-accent-soft);
+  box-shadow: inset 0 0 0 2px var(--color-primary), 0 6px 18px -8px rgb(0 38 100 / 0.45);
+}
+.item-check {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: var(--color-primary);
+  color: #fff;
+  box-shadow: 0 0 0 2px var(--color-surface);
+  opacity: 0;
+  scale: 0.4;
+  transition: opacity 150ms, scale 220ms var(--ease-out);
+}
+.item-tile[aria-pressed="true"] .item-check { opacity: 1; scale: 1; }
+
+.tray {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 0.875rem;
+  border-radius: 1.5rem;
+  background: rgb(255 255 255 / 0.98);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 0 0 1px var(--color-line), 0 18px 48px -16px rgb(0 12 31 / 0.35);
+}
+@media (min-width: 900px) {
+  .tray { flex-direction: row; align-items: center; flex-wrap: wrap; padding: 0.75rem 0.75rem 0.75rem 1.25rem; }
+  .tray > :first-child { flex: 1 1 0; }
+  .tray > .tray-form { flex: 0 1 30rem; }
+  .tray > :last-child:not(.tray-form) { flex-basis: 100%; }
+}
+.tray-chips {
+  display: flex;
+  min-width: 0;
+  gap: 0.375rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+  /* Fade the end so a long list reads as scrollable. */
+  mask-image: linear-gradient(to right, #000 calc(100% - 24px), transparent);
+  padding: 2px 24px 2px 2px;
+}
+.tray-chips::-webkit-scrollbar { display: none; }
+.tray-chip {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 0.375rem;
+  height: 2.25rem;
+  padding: 0 0.25rem 0 0.5rem;
+  border-radius: 999px;
+  background: var(--color-accent-soft);
+  box-shadow: inset 0 0 0 1px rgb(142 94 0 / 0.25);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+.tray-chip-x {
+  display: grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 999px;
+  color: var(--color-ink-2);
+}
+.tray-chip-x:hover { background: rgb(0 12 31 / 0.08); color: var(--color-ink); }
+.tray-form { display: flex; gap: 0.5rem; }
+}
+
+/* ---------- Item finder: result cards ---------- */
+@layer components {
+.place-card {
+  border-radius: 1.75rem;
+  background: var(--color-surface);
+  padding: 1.25rem;
+  box-shadow: var(--shadow-lift);
+  transition: box-shadow 160ms;
+}
+@media (min-width: 640px) { .place-card { padding: 1.5rem 1.75rem; } }
+.place-card[data-active] { box-shadow: 0 0 0 2px var(--color-accent), var(--shadow-lift); }
+.place-num {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  flex-shrink: 0;
+  margin-top: 0.125rem;
+  border-radius: 999px;
+  background: var(--color-primary);
+  color: #fff;
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+.place-card[data-active] .place-num { background: var(--color-accent); color: var(--color-ink); }
+.take-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  height: 1.875rem;
+  padding: 0 0.5rem;
+  border-radius: 999px;
+  background: var(--color-paper);
+  font-size: 0.8125rem;
+}
+.take-chip-on {
+  padding-right: 0.75rem;
+  background: var(--color-accent-soft);
+  box-shadow: inset 0 0 0 1px rgb(142 94 0 / 0.25);
+  font-weight: 500;
+}
+}

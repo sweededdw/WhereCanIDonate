@@ -18,7 +18,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { gsap } from "gsap";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import { CABINET, type CabinetColor } from "@/data/cabinet";
+import { CABINET, type CabinetColor, type CabinetFile } from "@/data/cabinet";
 
 const COLORS: Record<CabinetColor, { bg: string; fg: string; sub: string; pill: string; pillFg: string; edge?: boolean }> = {
   navy: { bg: "#002664", fg: "#ffffff", sub: "rgb(255 255 255 / 0.8)", pill: "#ffc233", pillFg: "#000c1f" },
@@ -47,14 +47,21 @@ function saveReturn(i: number) {
     sessionStorage.setItem(STORE, JSON.stringify({ i, t: Date.now() }));
   } catch {}
 }
-/** The file opened from here in the last half hour, once. */
-function takeReturn(n: number): number | null {
+/** The file opened from here in the last half hour. Read without clearing:
+ *  in development React mounts effects twice, and the second mount must still
+ *  find it. clearReturn() runs once the return animation actually starts. */
+function peekReturn(n: number): number | null {
   try {
     const saved = JSON.parse(sessionStorage.getItem(STORE) ?? "null") as { i: number; t: number } | null;
-    sessionStorage.removeItem(STORE);
     if (saved && Number.isInteger(saved.i) && saved.i >= 0 && saved.i < n && Date.now() - saved.t < 30 * 60_000) return saved.i;
+    sessionStorage.removeItem(STORE);
   } catch {}
   return null;
+}
+function clearReturn() {
+  try {
+    sessionStorage.removeItem(STORE);
+  } catch {}
 }
 
 type Drag = { x: number; y: number; p0: number; axis: "x" | "y" | null; lastV: number; lastPos: number; lastT: number; id: number };
@@ -212,15 +219,33 @@ export function FilingCabinet() {
     motionQuery.addEventListener("change", readMotion);
     window.addEventListener("resize", readVis);
 
+    // Clear anything an earlier open left behind. Next can keep this page's
+    // DOM while another route is showing, so the full-screen sheet and the
+    // hidden file from the pull-out may still be there.
+    s.busy = false;
+    s.lf.forEach((o) => (o.v = 0));
+    s.hv.forEach((o) => (o.v = 0));
+    fileRefs.current.forEach((el) => el && (el.style.opacity = ""));
+    if (sheetRef.current) gsap.set(sheetRef.current, { visibility: "hidden" });
+    if (paperRef.current) gsap.set(paperRef.current, { opacity: 0 });
+    paint();
+
     // Returning from a file's page: put that file back in front.
-    const back = takeReturn(n);
+    const back = peekReturn(n);
     let raf = 0;
     if (back !== null) {
       const i = back;
       s.p = i;
       s.target = i;
       paint();
-      if (!s.reduced) raf = requestAnimationFrame(() => requestAnimationFrame(() => reverse(i)));
+      if (s.reduced) clearReturn();
+      else
+        raf = requestAnimationFrame(() =>
+          requestAnimationFrame(() => {
+            clearReturn();
+            reverse(i);
+          }),
+        );
     }
 
     // Wheel: one file per notch, eased and snapped. It only takes over once
@@ -314,9 +339,13 @@ export function FilingCabinet() {
     const g = s.drag;
     s.drag = null;
     if (!g || !g.axis) return;
-    // A quick flick carries on a file or so.
-    const fling = Math.max(-1.5, Math.min(1.5, (g.lastV * 220) / DRAG_PX));
-    goTo(Math.round(s.p + fling), 0.5);
+    // Snap to the nearest file. A short, quick flick still counts as one
+    // file; velocity only counts if the pointer was moving when it let go.
+    const v = performance.now() - g.lastT > 80 ? 0 : g.lastV;
+    const moved = s.p - g.p0;
+    let steps = Math.round(moved);
+    if (steps === 0 && (Math.abs(moved) > 0.15 || Math.abs(v) > 0.3)) steps = Math.sign(moved || v);
+    goTo(Math.round(g.p0) + steps, 0.5);
   }
 
   function onKeyDown(e: React.KeyboardEvent) {
@@ -392,10 +421,12 @@ export function FilingCabinet() {
                     className="cab-tab"
                     style={{ background: c.bg, boxShadow: c.edge ? `inset 1px 1px 0 ${EDGE}, inset -1px 0 0 ${EDGE}` : undefined }}
                   >
-                    {f.title}
+                    {/* eslint-disable-next-line @next/next/no-img-element -- decorative 20px emoji */}
+                    <img src={`/items/${f.art.tab}.png`} alt="" width={20} height={20} className="cab-tab-icon" draggable={false} />
+                    <span className="truncate">{f.title}</span>
                   </span>
                   <span
-                    className="cab-body"
+                    className={`cab-body cab-paper-${f.color}`}
                     style={{
                       background: c.bg,
                       ...(c.edge ? { boxShadow: `inset 0 0 0 1px ${EDGE}, 0 24px 48px -28px rgb(0 12 31 / 0.45)` } : {}),
@@ -413,6 +444,7 @@ export function FilingCabinet() {
                           <Image src={f.preview.image.src} alt={f.preview.image.alt} fill sizes="320px" className="object-cover" />
                         </span>
                       )}
+                      {!f.preview.image && <CabinetArt art={f.art} tone={f.color} />}
                     </span>
                     <span
                       className="mt-6 inline-flex items-center gap-1.5 self-start rounded-full px-4 py-2 text-sm font-medium"
@@ -422,6 +454,7 @@ export function FilingCabinet() {
                       Open
                       <ArrowRight size={15} aria-hidden />
                     </span>
+                    <PaperClip />
                     <span className="cab-shade" aria-hidden />
                   </span>
                 </Link>
@@ -447,5 +480,47 @@ export function FilingCabinet() {
         <div ref={paperRef} className="absolute inset-0 rounded-[inherit] bg-paper opacity-0" />
       </div>
     </section>
+  );
+}
+
+// Stickers stuck on the folder at an angle, over a dashed outline, with a
+// rubber stamp. Decorative only: the link's name and description carry the
+// meaning, so all of this is hidden from screen readers.
+const TILTS = [-9, 7, -4];
+function CabinetArt({ art, tone }: { art: CabinetFile["art"]; tone: CabinetColor }) {
+  const dark = tone === "navy";
+  return (
+    <span className="cab-art" aria-hidden>
+      <span className={`cab-outline ${dark ? "cab-outline-dark" : ""}`} />
+      {art.stickers.slice(0, 3).map((icon, k) => (
+        // eslint-disable-next-line @next/next/no-img-element -- decorative emoji sticker
+        <img
+          key={icon + k}
+          src={`/items/${icon}.png`}
+          alt=""
+          width={128}
+          height={128}
+          draggable={false}
+          className={`cab-sticker cab-sticker-${k}`}
+          style={{ "--r": `${TILTS[k]}deg` } as CSSProperties}
+        />
+      ))}
+      <span className={`cab-stamp ${dark ? "cab-stamp-dark" : ""}`}>{art.stamp}</span>
+    </span>
+  );
+}
+
+// A paper clip over the top edge of the folder.
+function PaperClip() {
+  return (
+    <svg className="cab-clip" viewBox="0 0 24 64" width="22" height="58" aria-hidden>
+      <path
+        d="M8 50V14a6 6 0 0 1 12 0v38a9 9 0 0 1-18 0V18"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="3"
+        strokeLinecap="round"
+      />
+    </svg>
   );
 }

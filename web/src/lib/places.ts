@@ -128,6 +128,33 @@ export function lookupZip(raw: string | null | undefined) {
   return zip ? { zip, ...ZIPS[zip] } : null;
 }
 
+/**
+ * Is this a ZIP (5 digits, or ZIP+4) or town name we cover? "outside" means a
+ * well-formed ZIP we don't have: a real ZIP outside Greater Boston.
+ */
+export function zipStatus(raw: string): "ok" | "invalid" | "outside" {
+  const value = raw.trim();
+  if (!value) return "invalid";
+  if (lookupZip(value)) return "ok";
+  return /^\d{5}(-\d{4})?$/.test(value) ? "outside" : "invalid";
+}
+
+/**
+ * The residential ZIP nearest a point, for "use my location". Runs on the
+ * device: the point itself is never sent anywhere or kept.
+ */
+export function nearestZip(p: Point) {
+  const area = AREA_ZIPS as Record<string, { po?: boolean }>;
+  let best: string | null = null;
+  let bestMiles = Infinity;
+  for (const [zip, z] of Object.entries(ZIPS)) {
+    if (area[zip]?.po) continue;
+    const d = milesBetween(p, z);
+    if (d < bestMiles) { bestMiles = d; best = zip; }
+  }
+  return best ? { zip: best, miles: bestMiles, ...ZIPS[best] } : null;
+}
+
 export function milesBetween(a: Point, b: Point) {
   const R = 3958.8;
   const toRad = (d: number) => (d * Math.PI) / 180;
