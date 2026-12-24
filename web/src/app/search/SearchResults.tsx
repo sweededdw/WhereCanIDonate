@@ -3,9 +3,10 @@
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState, useTransition } from "react";
 import { ArrowRight, List, MapPinned, Map as MapIcon, SlidersHorizontal } from "lucide-react";
 import { SearchForm } from "@/components/SearchForm";
+import { GhostResults, ThinkingOverlay } from "@/components/ThinkingState";
 import { useNow } from "@/components/Clock";
 import { ResultRow } from "@/components/ResultRow";
 import { SegmentedControl } from "@/components/ui/SegmentedControl";
@@ -14,7 +15,7 @@ import { categoryName } from "@/lib/categories";
 import { TAXONOMY, isComingLater } from "@/data/taxonomy";
 import { fmtMiles, groupByOrg } from "@/lib/group";
 import { lookupZip, type Point } from "@/lib/places";
-import { CONDITIONS, METHODS, search, type Condition, type Method } from "@/lib/search";
+import { CONDITIONS, METHODS, search, unknownWords, type Condition, type Method } from "@/lib/search";
 import type { Dot, Pin } from "@/components/ResultsMap";
 import { DisposalCard, DisposalLink } from "@/components/NobodyTakesIt";
 import { disposalGuideFor } from "@/data/disposal";
@@ -27,6 +28,8 @@ const ResultsMap = dynamic(() => import("@/components/ResultsMap").then((m) => m
 });
 
 const PAGE = 10;
+/** How long the results page waits for the AI reading before showing plain results. */
+const READ_TIMEOUT_MS = 10_000;
 type CondValue = Condition | "any";
 const CONDITION_OPTIONS = [
   { value: "any" as CondValue, label: "Any" },
@@ -82,6 +85,51 @@ export function SearchResults() {
       icons: iconsForQuery(q, ITEMS),
     });
   }, [q, zipCode, zipTown, originKey]);
+  // The AI reading (src/lib/understand.ts): when the search has words the
+  // keyword list can't place ("StandWithUs merch", "my old dorm room"), ask
+  // Claude what they mean in our categories and search again. `asked` keeps
+  // the visitor's own words and stops a second reading.
+  const asked = sp.get("asked");
+  const [readDone, setReadDone] = useState<string | null>(null);
+  const needsReading = !!q && !asked && readDone !== q && (!result.understood || unknownWords(q).length > 0);
+  // Once the AI answers with a better query, the page moves to it inside a
+  // transition, and it keeps thinking until the new results are ready: there
+  // is no render in between that shows the old query's empty page.
+  const [navigating, startNavigation] = useTransition();
+  const reading = needsReading || navigating;
+  useEffect(() => {
+    if (!needsReading) return;
+    let stale = false;
+    const controller = new AbortController();
+    // Thinking never hangs: past this, the visitor gets the ordinary results.
+    const timer = setTimeout(() => controller.abort(), READ_TIMEOUT_MS);
+    fetch("/api/understand", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ text: q }),
+      signal: controller.signal,
+    })
+      .then((r) => (r.ok ? r.json() : null))
+      .catch(() => null)
+      .then((d: { q?: string } | null) => {
+        clearTimeout(timer);
+        // A newer search started while this one was out: ignore the answer.
+        if (stale) return;
+        setReadDone(q);
+        if (!d?.q || d.q === q) return;
+        const next = new URLSearchParams(searchKey);
+        next.set("q", d.q);
+        next.set("asked", q);
+        startNavigation(() => router.replace(`${pathname}?${next.toString()}`, { scroll: false }));
+      });
+    return () => {
+      stale = true;
+      clearTimeout(timer);
+      controller.abort();
+    };
+  }, [needsReading, q, searchKey, router, pathname]);
+  const exactWordsHref = asked ? `${pathname}?${new URLSearchParams({ ...Object.fromEntries(new URLSearchParams(searchKey)), q: asked })}` : "";
+
   const nearbyGroups = useMemo(() => groupByOrg(result.nearby), [result.nearby]);
   const regionalGroups = useMemo(() => groupByOrg(result.regional), [result.regional]);
   // Groups that collect exactly this (a hockey charity for "hockey") often have
@@ -146,7 +194,36 @@ export function SearchResults() {
   // Nothing to filter or map when we did not recognize the item.
   const notUnderstood = result.hasQuery && !result.understood;
 
+  // While the AI reads, the page behind is the shape of results under a blur
+  // and the thinking panel is the one thing in focus. Once the new results are
+  // ready the panel lifts away over them (it is rendered in the same place in
+  // both branches, so it stays mounted for that). Skip keeps the visitor's own
+  // words: it ends the reading, which drops the AI's answer.
+  const thinkingText = reading ? q : (asked ?? q);
+  const thinking = (
+    <ThinkingOverlay
+      open={reading}
+      text={thinkingText}
+      unknown={unknownWords(thinkingText)}
+      where={townName ? `near ${townName}` : origin ? "near you" : "around Boston"}
+      onSkip={() => setReadDone(q)}
+    />
+  );
+
+  if (reading) {
+    return (
+      <>
+        <div className="mx-auto max-w-6xl px-5 pt-8">
+          <SearchForm initialQ={q} initialZip={zipInfo?.zip ?? ""} size="sm" showSuggestions={false} />
+          <GhostResults />
+        </div>
+        {thinking}
+      </>
+    );
+  }
+
   return (
+    <>
     <div className="mx-auto max-w-6xl px-5 pt-8">
       <SearchForm initialQ={q} initialZip={zipInfo?.zip ?? ""} size="sm" showSuggestions={false} />
 
@@ -169,6 +246,15 @@ export function SearchResults() {
           {nearest != null && <>, nearest {fmtMiles(nearest)}</>}
         </p>
       </div>
+
+      {asked && (
+        <p className="mt-4 text-sm text-ink-2">
+          We read &ldquo;{asked}&rdquo; as <span className="font-medium text-ink">{q}</span>.{" "}
+          <Link href={exactWordsHref} className="link-quiet underline">
+            Search your exact words instead
+          </Link>
+        </p>
+      )}
 
       {sparse && (
         <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 rounded-2xl bg-surface px-4 py-3 ring-1 ring-line">
@@ -353,6 +439,8 @@ export function SearchResults() {
         </div>
       </div>
     </div>
+    {thinking}
+    </>
   );
 }
 

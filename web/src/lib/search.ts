@@ -105,6 +105,21 @@ const BROAD = new Map(
   CATEGORIES.map((c) => [c.slug, new Set([c.name, ...(BROAD_ALIASES[c.slug] ?? [])].map(phraseKey))]),
 );
 
+// Every word the keyword search has a meaning for: category names and aliases,
+// plus the condition words guessCondition reads.
+const KNOWN = new Set(
+  [
+    ...CATEGORIES.flatMap((c) => [c.name, ...c.aliases]),
+    ...Object.values(BROAD_ALIASES).flat(),
+    "torn stained ripped worn out broken holes unopened unused sealed tags on",
+  ].flatMap(tokens),
+);
+
+/** Words the keyword search can't place ("standwithus", "merch"): a cue to ask the AI. */
+export function unknownWords(query: string) {
+  return tokens(query).filter((w) => !KNOWN.has(w));
+}
+
 export type Match = {
   /** Categories the query names. */
   direct: string[];
