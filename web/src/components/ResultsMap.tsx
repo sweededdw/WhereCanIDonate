@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { ChevronDown } from "lucide-react";
 import * as maplibregl from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { Point } from "@/lib/places";
@@ -22,13 +23,17 @@ export function ResultsMap({
   origin,
   activeId,
   onSelect,
+  legend = false,
 }: {
   pins: Pin[];
   dots?: Dot[];
   origin: Point | null;
   activeId: string | null;
   onSelect?: (id: string) => void;
+  /** Show the map key: what the pins, rings and dots mean. */
+  legend?: boolean;
 }) {
+  const wrap = useRef<HTMLDivElement>(null);
   const el = useRef<HTMLDivElement>(null);
   const map = useRef<maplibregl.Map | null>(null);
   const markers = useRef(new Map<string, { m: maplibregl.Marker; node: HTMLElement }>());
@@ -54,7 +59,8 @@ export function ResultsMap({
     }
     // Full screen first, zoom under it. Where the browser can't go full screen
     // (iPhone Safari), MapLibre fills the window instead; the same button exits.
-    map.current.addControl(new maplibregl.FullscreenControl(), "top-right");
+    // Full screen takes the wrapper, so the map key comes along.
+    map.current.addControl(new maplibregl.FullscreenControl({ container: wrap.current ?? undefined }), "top-right");
     map.current.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
     // The map may start hidden (phone "List" view); resize when it appears.
     const ro = new ResizeObserver(() => {
@@ -125,13 +131,14 @@ export function ResultsMap({
       const fit = () => {
         m.resize();
         if (single) m.jumpTo({ center: [pins[0].lng, pins[0].lat], zoom: pins[0].approx ? 12 : 14 });
-        else m.fitBounds(bounds, { padding: 60, maxZoom: 14, duration: 0 });
+        // Extra room at the top so no pin starts out under the map key.
+        else m.fitBounds(bounds, { padding: { top: legend ? 210 : 60, right: 60, bottom: 60, left: 60 }, maxZoom: 14, duration: 0 });
       };
       refit.current = fit;
       if (m.loaded()) fit();
       else m.once("load", fit);
     }
-  }, [pins, dots, origin, onSelect]);
+  }, [pins, dots, origin, onSelect, legend]);
 
   // Highlight the hovered result.
   useEffect(() => {
@@ -159,7 +166,95 @@ export function ResultsMap({
       </div>
     );
   }
-  return <div ref={el} className="h-full w-full" aria-label="Map of results" />;
+  return (
+    <div ref={wrap} className="relative h-full w-full">
+      <div ref={el} className="h-full w-full" aria-label="Map of results" />
+      {legend && (
+        <MapKey approx={pins.some((p) => p.approx)} others={dots.length > 0} you={origin != null} />
+      )}
+    </div>
+  );
+}
+
+// The map key. Each sample is drawn with the same sizes and colors as the
+// markers above, smaller, and a row only shows when that mark is on the map.
+const PIN_SAMPLE: React.CSSProperties = {
+  width: 20,
+  height: 20,
+  borderRadius: 999,
+  display: "grid",
+  placeItems: "center",
+  font: "600 10px/1 var(--font-sans)",
+  background: "var(--color-primary)",
+  color: "#fff",
+  boxShadow: "0 0 0 2px var(--color-surface), 0 3px 8px -3px rgb(25 35 70 / .4)",
+};
+
+function MapKey({ approx, others, you }: { approx: boolean; others: boolean; you: boolean }) {
+  const [open, setOpen] = useState(true);
+  return (
+    <div className="absolute top-3 left-3 z-[2] max-w-[calc(100%-4.5rem)] rounded-xl bg-surface/95 text-xs text-ink-2 shadow-lift ring-1 ring-line backdrop-blur-sm">
+      <button
+        type="button"
+        onClick={() => setOpen((o) => !o)}
+        aria-expanded={open}
+        className="flex w-full items-center justify-between gap-3 px-3 py-2 font-medium text-ink"
+      >
+        Map key
+        <ChevronDown size={14} aria-hidden className={`transition-transform duration-150 ${open ? "" : "-rotate-90"}`} />
+      </button>
+      {open && (
+        <ul className="space-y-2 px-3 pt-0.5 pb-3">
+          <KeyRow label="A place in the list, by number">
+            <span style={PIN_SAMPLE}>1</span>
+          </KeyRow>
+          {approx && (
+            <KeyRow label="Spot is approximate (town or ZIP only)">
+              <span style={{ ...PIN_SAMPLE, opacity: 0.75, outline: "2px dashed var(--color-ink-3)", outlineOffset: 2 }}>2</span>
+            </KeyRow>
+          )}
+          {others && (
+            <KeyRow label="Same group, another location. Point at a result to light them up">
+              <span
+                style={{
+                  width: 9,
+                  height: 9,
+                  borderRadius: 999,
+                  background: "var(--color-primary)",
+                  opacity: 0.45,
+                  boxShadow: "0 0 0 1.5px var(--color-surface)",
+                }}
+              />
+            </KeyRow>
+          )}
+          {you && (
+            <KeyRow label="Where you're searching from">
+              <span
+                style={{
+                  width: 14,
+                  height: 14,
+                  borderRadius: 999,
+                  background: "var(--color-harbor)",
+                  boxShadow: "0 0 0 4px rgb(60 100 180 / .25), 0 0 0 2px #fff inset",
+                }}
+              />
+            </KeyRow>
+          )}
+        </ul>
+      )}
+    </div>
+  );
+}
+
+function KeyRow({ label, children }: { label: string; children: React.ReactNode }) {
+  return (
+    <li className="flex max-w-60 items-center gap-2.5 leading-snug">
+      <span className="grid w-6 shrink-0 place-items-center" aria-hidden>
+        {children}
+      </span>
+      {label}
+    </li>
+  );
 }
 
 function escapeHtml(s: string) {

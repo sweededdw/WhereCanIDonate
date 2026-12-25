@@ -430,12 +430,9 @@ export function SearchResults() {
         </div>
 
         <div className={totalOrgs === 0 ? "hidden" : view === "list" ? "hidden lg:block" : ""}>
-          <div className="h-[70dvh] overflow-hidden rounded-2xl ring-1 ring-line lg:sticky lg:top-6 lg:h-[calc(100dvh-3rem)]">
-            <ResultsMap pins={pins} dots={dots} origin={origin} activeId={activeId} onSelect={onSelect} />
+          <div className="h-[70dvh] overflow-hidden rounded-2xl ring-1 ring-line lg:sticky lg:top-24 lg:h-[calc(100dvh-7.5rem)]">
+            <ResultsMap pins={pins} dots={dots} origin={origin} activeId={activeId} onSelect={onSelect} legend />
           </div>
-          <p className="mt-2 text-xs text-ink-3">
-            Numbers match the list. Small dots are an organization&rsquo;s other locations; hover a result to light them up.
-          </p>
         </div>
       </div>
     </div>

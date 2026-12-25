@@ -42,9 +42,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </div>
         <header className="sticky top-0 z-30 bg-paper/85 backdrop-blur-xl">
           <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-6 py-4">
-            <Link href="/" aria-label="WhereCanIDonate home" className="flex items-center gap-2 text-lg font-medium tracking-[-0.03em]">
+            <Link href="/" aria-label="Home" className="flex items-center gap-2 text-lg font-medium tracking-[-0.03em]">
               <Logo />
-              WhereCanIDonate
             </Link>
             <HeaderNav />
             {/* Small screens: one primary link + a menu. <details> works without JS. */}

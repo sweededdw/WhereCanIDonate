@@ -19,7 +19,7 @@ export type NeedEntry = {
   places: { id: string; name: string; town: string | null; lat: number; lng: number; mapped: boolean }[];
 };
 
-/** Short items ("canned tuna") read best as tags; sentences as lines. */
+/** Short items ("canned tuna") show on the card as tags; sentences only on the place page. */
 const SHORT = 40;
 const TAGS_SHOWN = 10;
 
@@ -109,7 +109,8 @@ export function NeededList({ entries, topics, zip }: { entries: NeedEntry[]; top
 
 function NeedCard({ e, place, miles }: { e: NeedEntry; place: NeedEntry["places"][number]; miles: number | null }) {
   const tags = e.items.filter((i) => i.length <= SHORT);
-  const lines = e.items.filter((i) => i.length > SHORT);
+  // Longer notes (sentences from the group's page) stay off the card; they
+  // show on the place page behind "Where to drop off".
   // Each short item is a toggle: pick the ones you'll buy and bring. Several
   // can be on at once; the picks gather into a list you can copy for the store.
   const [picked, setPicked] = useState<string[]>([]);
@@ -188,17 +189,6 @@ function NeedCard({ e, place, miles }: { e: NeedEntry; place: NeedEntry["places"
           )}
         </>
       )}
-      {lines.length > 0 && (
-        <ul className="mt-4 space-y-2 text-[15px] text-ink-2">
-          {lines.map((l) => (
-            <li key={l} className="relative pl-4 first-letter:uppercase">
-              <span className="absolute top-[0.6em] left-0 size-1.5 rounded-full bg-accent" aria-hidden />
-              {l}
-            </li>
-          ))}
-        </ul>
-      )}
-
       <div className="mt-5 flex flex-wrap gap-2">
         <Link href={`/places/${place.id}`} className="btn btn-soft h-10 px-4 text-sm">
           Where to drop off
