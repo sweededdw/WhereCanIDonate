@@ -4,16 +4,18 @@
 // The page behind goes out of focus under a blur, and one panel holds the eye:
 // "Thinking" with a light sweeping across it, the visitor's words with the ones
 // the AI is working out drawn over in highlighter, and steps that tick off as
-// they happen. When the results are ready the panel lifts away and the blur
+// they happen. If the AI finds a typo, the panel flashes "Did you mean" with the
+// fixed words first. When the results are ready the panel lifts away and the blur
 // clears off them.
 
 import { useEffect, useState } from "react";
 import { Check } from "lucide-react";
 import { tokens } from "@/lib/search";
+import { changedWords } from "@/lib/typos";
 
 const STEP_MS = 1100;
 
-type Props = { text: string; unknown: string[]; where: string };
+type Props = { text: string; unknown: string[]; where: string; /** The search with its typo fixed, once the AI has found one. */ meant: string | null };
 
 export function ThinkingOverlay({ open, onSkip, ...props }: Props & { open: boolean; onSkip: () => void }) {
   // Stays mounted after `open` turns false, for the refocus, then leaves.
@@ -36,7 +38,7 @@ export function ThinkingOverlay({ open, onSkip, ...props }: Props & { open: bool
       className={`think-overlay ${open ? "is-open" : "is-leaving"}`}
       role={open ? "dialog" : undefined}
       aria-modal={open || undefined}
-      aria-label={open ? "Thinking" : undefined}
+      aria-label={open ? (props.meant ? "Did you mean" : "Thinking") : undefined}
       aria-hidden={!open || undefined}
       onAnimationEnd={(e) => {
         if (!open && e.target === e.currentTarget) setMounted(false);
@@ -48,7 +50,7 @@ export function ThinkingOverlay({ open, onSkip, ...props }: Props & { open: bool
   );
 }
 
-function Panel({ text, unknown, where, open, onSkip }: Props & { open: boolean; onSkip: () => void }) {
+function Panel({ text, unknown, where, meant, open, onSkip }: Props & { open: boolean; onSkip: () => void }) {
   const puzzling = new Set(unknown);
   // Split on spaces but keep them, so the sentence reads exactly as typed.
   const parts = text.split(/(\s+)/);
@@ -80,6 +82,35 @@ function Panel({ text, unknown, where, open, onSkip }: Props & { open: boolean; 
   // Only the open panel is the page's heading; a leaving one is just a picture.
   const Title = open ? "h1" : "p";
   let n = 0;
+  if (meant) {
+    const fixed = changedWords(text, meant);
+    return (
+      <section className="think-panel" aria-busy={open}>
+        <Title className="page-title text-[clamp(2.5rem,1.9rem+2.6vw,3.75rem)]">Did you mean&hellip;</Title>
+        <p className="think-meant mt-4 text-[clamp(1.5rem,1.2rem+1.4vw,2.25rem)] leading-tight font-medium tracking-[-0.03em] break-words">
+          {meant.split(/(\s+)/).map((p, i) =>
+            [...changedWords("", p)].some((w) => fixed.has(w)) ? (
+              <mark key={i} className="think-word" style={{ "--i": n++ } as React.CSSProperties}>
+                {p}
+              </mark>
+            ) : (
+              <span key={i}>{p}</span>
+            ),
+          )}
+          ?
+        </p>
+        <p className="mt-6 text-[15px] text-ink-2">Looking for places {where}</p>
+        <p className="sr-only" role="status">
+          {open ? `Did you mean ${meant}?` : ""}
+        </p>
+        <div className="mt-7 flex justify-end">
+          <button type="button" onClick={onSkip} className="link-quiet text-sm text-ink-3" tabIndex={open ? 0 : -1}>
+            No, search my exact words
+          </button>
+        </div>
+      </section>
+    );
+  }
   return (
     <section className="think-panel" aria-busy={open}>
       <Title className="page-title text-[clamp(2.5rem,1.9rem+2.6vw,3.75rem)]">

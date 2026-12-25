@@ -1,4 +1,4 @@
-// POST { text } -> { q, unmatched }: the AI reading of a search the keyword
+// POST { text } -> { q, unmatched, meant }: the AI reading of a search the keyword
 // matcher could not follow. The results page calls this; see src/lib/understand.ts.
 
 import Anthropic from "@anthropic-ai/sdk";
