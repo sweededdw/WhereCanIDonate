@@ -13,7 +13,7 @@ const GUIDES: { category: string; name: string; art?: ArtPreset }[] = [
 
 const TOWNS: { slug: string; name: string; art: ArtPreset; seed: number; tone: "light" | "dark" }[] = [
   { slug: "boston", name: "Boston", art: "harbor", seed: 3, tone: "light" },
-  { slug: "cambridge", name: "Cambridge", art: "marigold", seed: 7, tone: "light" },
+  { slug: "cambridge", name: "Cambridge", art: "coral", seed: 7, tone: "light" },
   { slug: "somerville", name: "Somerville", art: "tide", seed: 11, tone: "dark" },
 ];
 

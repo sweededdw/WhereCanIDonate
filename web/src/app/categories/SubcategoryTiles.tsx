@@ -25,7 +25,7 @@ export function SubcategoryTiles({
             {on ? (
               <Link
                 href={searchHref(itemQuery(label))}
-                className="group/tile flex h-full items-center gap-3 rounded-2xl bg-surface px-4 py-3 ring-1 ring-line transition-[background-color,box-shadow,scale] duration-150 ease-out hover:bg-[#f7faff] hover:ring-line-strong active:scale-[0.98]"
+                className="group/tile flex h-full items-center gap-3 rounded-2xl bg-surface px-4 py-3 ring-1 ring-line transition-[background-color,box-shadow,scale] duration-150 ease-out hover:bg-surface-hover hover:ring-line-strong active:scale-[0.98]"
               >
                 <span className="min-w-0 flex-1">
                   <span className="block text-[15px] font-medium text-ink">{label}</span>

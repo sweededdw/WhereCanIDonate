@@ -12,7 +12,7 @@ export default function Home() {
         {/* Soft light from above, so the panel doesn't read as flat. */}
         <div
           aria-hidden
-          className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(60%_55%_at_50%_0%,rgb(0_102_197/0.09),transparent)]"
+          className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(60%_55%_at_50%_0%,color-mix(in_srgb,var(--color-primary)_9%,transparent),transparent)]"
         />
         <div className="mx-auto flex max-w-4xl flex-col items-center gap-10 text-center sm:gap-12">
           <div className="flex flex-col items-center gap-5">

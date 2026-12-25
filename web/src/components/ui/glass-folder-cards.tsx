@@ -5,8 +5,8 @@ import * as React from "react"
 /**
  * Glass Folder Cards — a folder you can actually use, drawn as an object.
  * Adapted from @kedhareswer's "Glassmorphism Folder Cards" (21st.dev), with
- * the artwork, glass and controls recoloured to this site's palette: navy
- * (harbor), marigold, and the pale blues of the page.
+ * the artwork, glass and controls recoloured to this site's palette: teal
+ * (harbor), coral, and the pale teals of the page.
  *
  * Three layers, back to front: a back panel holding a piece of artwork, the
  * files the folder contains, and a frosted-glass front panel that blurs
@@ -31,7 +31,7 @@ import * as React from "react"
  * the site's --font-sans when it is defined.
  */
 
-export type ArtPreset = "harbor" | "marigold" | "sky" | "tide" | "flag"
+export type ArtPreset = "harbor" | "coral" | "sky" | "tide" | "flag"
 
 export type ArtRecipe = {
   /** `marble` folds the colours through each other; `streak` pulls them into a long exposure. */
@@ -75,7 +75,7 @@ export type GlassFolderProps = {
   label?: string
   /** The second line. Defaults to the number of files, which rolls as you add. */
   meta?: string
-  /** `light` is milk glass, `dark` is smoked navy glass. */
+  /** `light` is milk glass, `dark` is smoked teal glass. */
   tone?: "light" | "dark"
   /** What the back panel holds. A preset, your own recipe, or `none` for a plain frosted back. */
   art?: FolderArt
@@ -111,50 +111,50 @@ export type GlassFolderProps = {
 
 // #region art
 export const ART_PRESETS: Record<ArtPreset, ArtRecipe> = {
-  // a long exposure of the harbor at dusk: pale sky pulled down into deep navy
+  // a long exposure of the harbor at dusk: pale sky pulled down into deep teal
   harbor: {
     style: "streak",
-    colors: ["#eef4fb", "#bcd3ec", "#4f7fb8", "#002664", "#000c1f", "#1f4e8c", "#d3e2f4"],
+    colors: ["#F1F7F6", "#BBD0D5", "#5A8995", "#0F4C5C", "#0A2229", "#2A6675", "#D6E1E3"],
     scale: 0.7,
     warp: 1.4,
     angle: -0.62,
     gloss: 0.2,
     veins: 0,
   },
-  // marigold ink folding through navy water
-  marigold: {
+  // coral ink folding through teal water
+  coral: {
     style: "marble",
-    colors: ["#000c1f", "#002664", "#2f5d99", "#0f1d33", "#c98a00", "#ffc233", "#fff4d6"],
+    colors: ["#0A2229", "#0F4C5C", "#387482", "#0C2A32", "#C9583A", "#F58F73", "#FEE9E3"],
     scale: 0.62,
     warp: 3.2,
     angle: -0.5,
     gloss: 0.5,
     veins: 0.5,
   },
-  // the page's own pale blues, nearly white
+  // the page's own pale teals, nearly white
   sky: {
     style: "streak",
-    colors: ["#ffffff", "#eef4fb", "#d3e2f4", "#a9c4e4", "#e2ebf6", "#ffffff"],
+    colors: ["#ffffff", "#F1F7F6", "#D6E1E3", "#A9C3C9", "#E0ECEA", "#ffffff"],
     scale: 0.7,
     warp: 1.6,
     angle: 0.35,
     gloss: 0.25,
     veins: 0,
   },
-  // cold water: navy through cornflower to foam
+  // cold water: teal through sea-glass to foam
   tide: {
     style: "marble",
-    colors: ["#000c1f", "#0a2a57", "#3f72b0", "#0f1d33", "#7fa6d4", "#d3e2f4", "#ffffff"],
+    colors: ["#0A2229", "#093440", "#46808E", "#0C2A32", "#86AAB3", "#D6E1E3", "#ffffff"],
     scale: 0.75,
     warp: 3.6,
     angle: 0.8,
     gloss: 0.5,
     veins: 0.45,
   },
-  // navy and marigold, the logo's two colours, swirled with paper
+  // teal and coral, the logo's two colours, swirled with paper
   flag: {
     style: "marble",
-    colors: ["#002664", "#0b3a80", "#ffc233", "#fff4d6", "#eef4fb", "#4f7fb8", "#000c1f"],
+    colors: ["#0F4C5C", "#175B6D", "#F58F73", "#FEE9E3", "#F1F7F6", "#5A8995", "#0A2229"],
     scale: 0.7,
     warp: 3.4,
     angle: 2.1,
@@ -265,7 +265,7 @@ export type ArtJob = {
 export function createArtJob(width: number, height: number, recipe: ArtRecipe, seed: number): ArtJob {
   const w = Math.max(1, Math.round(width))
   const h = Math.max(1, Math.round(height))
-  const colors = recipe.colors.length >= 2 ? recipe.colors : ["#000c1f", "#eef4fb"]
+  const colors = recipe.colors.length >= 2 ? recipe.colors : ["#0A2229", "#F1F7F6"]
   const stops = colors.map((c, i) => ({ t: i / (colors.length - 1), c: hexToRgb(c) }))
   const scale = recipe.scale ?? 0.7
   const warp = recipe.warp ?? 3
@@ -526,7 +526,7 @@ const FRONT_PATH =
 const MAX_VISIBLE = 4
 
 const SAMPLE_FILES: FolderFile[] = [
-  { name: "Cover — final", meta: "PNG · 4.8 MB", art: "marigold" },
+  { name: "Cover — final", meta: "PNG · 4.8 MB", art: "coral" },
   { name: "Moodboard", meta: "24 images", art: "tide" },
   { name: "Brief.pdf", meta: "PDF · 1.2 MB" },
 ]
@@ -912,9 +912,8 @@ export default function GlassFolder({
   )
 }
 
-// Colours follow the site's design tokens (globals.css): ink #000c1f, navy
-// #002664, marigold #ffc233, pale blues #eef4fb / #e2ebf6 / #d3e2f4. Shadows
-// are tinted navy rather than neutral grey, like --shadow-lift.
+// Colours are the site's design tokens (globals.css). Shadows are tinted with
+// ink rather than neutral grey, like --shadow-lift.
 const GF_CSS = `
 .gf-root {
   --gf-px: 0;
@@ -926,9 +925,9 @@ const GF_CSS = `
   --gf-spread: 0px;
   --gf-fan: 0deg;
   --gf-stack: 15px;
-  --gf-ink: #000c1f;
-  --gf-ink-soft: rgba(0, 12, 31, .6);
-  --gf-focus: #002664;
+  --gf-ink: var(--color-ink);
+  --gf-ink-soft: var(--color-ink-2);
+  --gf-focus: var(--color-primary);
   position: relative;
   display: inline-block;
   flex: none;
@@ -938,7 +937,7 @@ const GF_CSS = `
   -webkit-tap-highlight-color: transparent;
   isolation: isolate;
 }
-.gf-root[data-tone="dark"] { --gf-ink: #ffffff; --gf-ink-soft: rgba(238, 244, 251, .7); --gf-focus: #ffc233; }
+.gf-root[data-tone="dark"] { --gf-ink: #ffffff; --gf-ink-soft: color-mix(in srgb, var(--color-paper) 70%, transparent); --gf-focus: var(--color-accent); }
 .gf-root:hover, .gf-root:focus-within { --gf-hinge: -11deg; --gf-lift: -34px; --gf-spread: 8px; --gf-fan: 1.4deg; --gf-stack: 10px; }
 .gf-root[data-open] { --gf-hinge: -24deg; --gf-lift: -96px; --gf-spread: 40px; --gf-fan: 5deg; --gf-stack: 30px; }
 
@@ -964,20 +963,20 @@ const GF_CSS = `
   bottom: -6px;
   height: 60px;
   border-radius: 40px;
-  background: rgba(1, 14, 36, .3);
+  background: color-mix(in srgb, var(--color-ink) 30%, transparent);
   filter: blur(22px);
   transform: translateX(calc(var(--gf-px) * -8px));
   transition: transform .9s var(--gf-ease), opacity .9s var(--gf-ease);
 }
-.gf-root[data-tone="dark"] .gf-shadow { background: rgba(0, 12, 31, .55); }
+.gf-root[data-tone="dark"] .gf-shadow { background: color-mix(in srgb, var(--color-ink) 55%, transparent); }
 
 .gf-back {
   position: absolute;
   inset: 0;
   overflow: hidden;
-  background: linear-gradient(180deg, #eef4fb 0%, #d3e2f4 100%);
+  background: linear-gradient(180deg, var(--color-paper) 0%, var(--color-sky) 100%);
 }
-.gf-root[data-tone="dark"] .gf-back { background: linear-gradient(180deg, #0b3a80 0%, #00163b 100%); }
+.gf-root[data-tone="dark"] .gf-back { background: linear-gradient(180deg, var(--color-primary-raised) 0%, var(--color-primary-hover) 100%); }
 .gf-art {
   position: absolute;
   left: -12px;
@@ -1033,11 +1032,11 @@ canvas.gf-art[data-ready] { opacity: 1; filter: none; }
   overflow: hidden;
   cursor: pointer;
   pointer-events: auto;
-  background: linear-gradient(180deg, #ffffff 0%, #f4f8fc 100%);
+  background: linear-gradient(180deg, #ffffff 0%, var(--color-surface-hover) 100%);
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, .9),
-    0 0 0 .5px rgba(0, 12, 31, .12),
-    0 10px 26px -8px rgba(1, 14, 36, .28);
+    0 0 0 .5px color-mix(in srgb, var(--color-ink) 12%, transparent),
+    0 10px 26px -8px color-mix(in srgb, var(--color-ink) 28%, transparent);
   transform-origin: 50% 100%;
   transform:
     translate(calc(var(--gf-jx) + var(--gf-slot) * var(--gf-spread)), calc(var(--gf-lift) + var(--gf-depth) * var(--gf-stack) * -1))
@@ -1048,14 +1047,14 @@ canvas.gf-art[data-ready] { opacity: 1; filter: none; }
     translate .9s var(--gf-ease),
     opacity .9s var(--gf-ease);
 }
-.gf-root[data-tone="dark"] .gf-sheet { background: linear-gradient(180deg, #0f2f63 0%, #00163b 100%); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .14), 0 0 0 .5px rgba(255, 255, 255, .1), 0 12px 28px -8px rgba(0, 12, 31, .7); }
-.gf-sheet--art { background: #00163b; }
+.gf-root[data-tone="dark"] .gf-sheet { background: linear-gradient(180deg, var(--color-primary) 0%, var(--color-primary-hover) 100%); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .14), 0 0 0 .5px rgba(255, 255, 255, .1), 0 12px 28px -8px color-mix(in srgb, var(--color-ink) 70%, transparent); }
+.gf-sheet--art { background: var(--color-primary-hover); }
 .gf-root[data-open] .gf-sheet:hover,
 .gf-root[data-open] .gf-sheet:focus-visible {
   transform:
     translate(calc(var(--gf-jx) + var(--gf-slot) * var(--gf-spread)), calc(var(--gf-lift) + var(--gf-depth) * var(--gf-stack) * -1 - 18px))
     rotate(calc(var(--gf-slot) * var(--gf-fan) * .6));
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .9), 0 0 0 .5px rgba(0, 12, 31, .12), 0 22px 40px -12px rgba(1, 14, 36, .42);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .9), 0 0 0 .5px color-mix(in srgb, var(--color-ink) 12%, transparent), 0 22px 40px -12px color-mix(in srgb, var(--color-ink) 42%, transparent);
   transition-delay: 0s;
 }
 .gf-sheet:focus-visible { outline: 3px solid var(--gf-focus); outline-offset: 2px; }
@@ -1076,7 +1075,7 @@ canvas.gf-sheet-art[data-ready] { opacity: 1; filter: none; }
   position: absolute;
   inset: 0;
   border-radius: inherit;
-  background: linear-gradient(180deg, rgba(0, 12, 31, .5) 0%, rgba(0, 12, 31, 0) 36%);
+  background: linear-gradient(180deg, color-mix(in srgb, var(--color-ink) 50%, transparent) 0%, color-mix(in srgb, var(--color-ink) 0%, transparent) 36%);
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .2);
   pointer-events: none;
 }
@@ -1098,16 +1097,16 @@ canvas.gf-sheet-art[data-ready] { opacity: 1; filter: none; }
   font-size: 13px;
   font-weight: 600;
   letter-spacing: -.01em;
-  color: #000c1f;
+  color: var(--color-ink);
 }
 .gf-sheet-meta {
   flex: none;
   font-size: 11px;
   font-weight: 500;
-  color: #59616d;
+  color: var(--color-ink-2);
 }
 .gf-root[data-tone="dark"] .gf-sheet-name, .gf-sheet--art .gf-sheet-name { color: #ffffff; }
-.gf-root[data-tone="dark"] .gf-sheet-meta, .gf-sheet--art .gf-sheet-meta { color: rgba(238, 244, 251, .8); }
+.gf-root[data-tone="dark"] .gf-sheet-meta, .gf-sheet--art .gf-sheet-meta { color: color-mix(in srgb, var(--color-paper) 80%, transparent); }
 .gf-lines {
   position: absolute;
   left: 14px;
@@ -1121,11 +1120,11 @@ canvas.gf-sheet-art[data-ready] { opacity: 1; filter: none; }
   display: block;
   height: 5px;
   border-radius: 3px;
-  background: rgba(0, 38, 100, .09);
+  background: color-mix(in srgb, var(--color-primary) 9%, transparent);
 }
-.gf-lines i:first-child { height: 9px; margin-bottom: 4px; background: rgba(0, 38, 100, .16); }
+.gf-lines i:first-child { height: 9px; margin-bottom: 4px; background: color-mix(in srgb, var(--color-primary) 16%, transparent); }
 .gf-root[data-tone="dark"] .gf-lines i { background: rgba(255, 255, 255, .1); }
-.gf-root[data-tone="dark"] .gf-lines i:first-child { background: rgba(255, 194, 51, .45); }
+.gf-root[data-tone="dark"] .gf-lines i:first-child { background: color-mix(in srgb, var(--color-accent) 45%, transparent); }
 
 .gf-sheet--drop { animation: gf-drop .85s var(--gf-ease) both; }
 @keyframes gf-drop {
@@ -1156,16 +1155,16 @@ canvas.gf-sheet-art[data-ready] { opacity: 1; filter: none; }
   70% { scale: .996 1.006; }
   100% { scale: 1; }
 }
-/* milk glass with a little of the page's blue in it */
+/* milk glass with a little of the page's teal in it */
 .gf-tint {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(180deg, rgba(238, 244, 251, .16) 0%, rgba(238, 244, 251, .52) 42%, rgba(246, 250, 254, .94) 100%);
+    linear-gradient(180deg, color-mix(in srgb, var(--color-paper) 16%, transparent) 0%, color-mix(in srgb, var(--color-paper) 52%, transparent) 42%, color-mix(in srgb, var(--color-surface-hover) 94%, transparent) 100%);
 }
-/* smoked navy glass */
+/* smoked teal glass */
 .gf-root[data-tone="dark"] .gf-tint {
-  background: linear-gradient(180deg, rgba(0, 38, 100, .2) 0%, rgba(0, 30, 80, .64) 46%, rgba(0, 18, 50, .95) 100%);
+  background: linear-gradient(180deg, color-mix(in srgb, var(--color-primary) 20%, transparent) 0%, color-mix(in srgb, var(--color-primary-hover) 64%, transparent) 46%, color-mix(in srgb, var(--color-ink) 95%, transparent) 100%);
 }
 .gf-spec {
   position: absolute;
@@ -1245,38 +1244,38 @@ canvas.gf-sheet-art[data-ready] { opacity: 1; filter: none; }
 .gf-key:hover { transform: translateY(-2px); }
 .gf-key:active { transform: translateY(0) scale(.93); transition-duration: .12s; }
 .gf-key:focus-visible { outline: 3px solid var(--gf-focus); outline-offset: 3px; }
-/* navy, like the site's primary buttons */
+/* teal, like the site's primary buttons */
 .gf-key--add {
   color: #fff;
-  background: radial-gradient(120% 90% at 50% 0%, #1f4e8c 0%, #002664 55%, #00163b 100%);
+  background: radial-gradient(120% 90% at 50% 0%, color-mix(in srgb, var(--color-primary) 85%, white) 0%, var(--color-primary) 55%, var(--color-primary-hover) 100%);
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, .25),
-    inset 0 -3px 8px rgba(0, 12, 31, .6),
-    0 0 0 1px rgba(0, 22, 59, .8),
-    0 14px 22px -8px rgba(1, 14, 36, .5),
-    0 3px 6px -2px rgba(1, 14, 36, .3);
+    inset 0 -3px 8px color-mix(in srgb, var(--color-ink) 60%, transparent),
+    0 0 0 1px color-mix(in srgb, var(--color-primary-hover) 80%, transparent),
+    0 14px 22px -8px color-mix(in srgb, var(--color-ink) 50%, transparent),
+    0 3px 6px -2px color-mix(in srgb, var(--color-ink) 30%, transparent);
 }
-/* marigold on smoked glass; ink on marigold for contrast */
+/* coral on smoked glass; ink on coral for contrast */
 .gf-root[data-tone="dark"] .gf-key--add {
-  color: #000c1f;
-  background: radial-gradient(120% 90% at 50% 0%, #ffd66b 0%, #ffc233 55%, #f5b014 100%);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .6), inset 0 -3px 8px rgba(142, 94, 0, .25), 0 0 0 1px rgba(0, 12, 31, .35), 0 14px 22px -8px rgba(0, 12, 31, .7);
+  color: var(--color-ink);
+  background: radial-gradient(120% 90% at 50% 0%, color-mix(in srgb, var(--color-accent) 75%, white) 0%, var(--color-accent) 55%, var(--color-accent-hover) 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .6), inset 0 -3px 8px color-mix(in srgb, var(--color-ink) 25%, transparent), 0 0 0 1px color-mix(in srgb, var(--color-ink) 35%, transparent), 0 14px 22px -8px color-mix(in srgb, var(--color-ink) 70%, transparent);
 }
 .gf-key--more {
-  color: #002664;
-  background: linear-gradient(180deg, rgba(255, 255, 255, .94) 0%, rgba(226, 235, 246, .86) 100%);
+  color: var(--color-primary);
+  background: linear-gradient(180deg, rgba(255, 255, 255, .94) 0%, color-mix(in srgb, var(--color-paper-2) 86%, transparent) 100%);
   -webkit-backdrop-filter: blur(10px);
   backdrop-filter: blur(10px);
   box-shadow:
     inset 0 1px 0 #fff,
-    inset 0 -2px 4px rgba(0, 38, 100, .06),
-    0 0 0 1px rgba(0, 12, 31, .14),
-    0 10px 18px -8px rgba(1, 14, 36, .3);
+    inset 0 -2px 4px color-mix(in srgb, var(--color-primary) 6%, transparent),
+    0 0 0 1px color-mix(in srgb, var(--color-ink) 14%, transparent),
+    0 10px 18px -8px color-mix(in srgb, var(--color-ink) 30%, transparent);
 }
 .gf-root[data-tone="dark"] .gf-key--more {
   color: #ffffff;
   background: linear-gradient(180deg, rgba(255, 255, 255, .18) 0%, rgba(255, 255, 255, .07) 100%);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .22), 0 0 0 1px rgba(255, 255, 255, .12), 0 10px 18px -8px rgba(0, 12, 31, .6);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .22), 0 0 0 1px rgba(255, 255, 255, .12), 0 10px 18px -8px color-mix(in srgb, var(--color-ink) 60%, transparent);
 }
 .gf-key--more[aria-expanded="true"] { transform: scale(.96); }
 .gf-glyph { display: block; max-width: none; fill: none; stroke: currentColor; stroke-linecap: round; }
@@ -1295,10 +1294,10 @@ canvas.gf-sheet-art[data-ready] { opacity: 1; filter: none; }
   border-radius: 16px;
   display: flex;
   flex-direction: column;
-  background: rgba(246, 250, 254, .76);
+  background: color-mix(in srgb, var(--color-surface-hover) 76%, transparent);
   -webkit-backdrop-filter: blur(24px) saturate(1.6);
   backdrop-filter: blur(24px) saturate(1.6);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .9), 0 0 0 .5px rgba(0, 12, 31, .14), 0 24px 48px -16px rgba(1, 14, 36, .4);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .9), 0 0 0 .5px color-mix(in srgb, var(--color-ink) 14%, transparent), 0 24px 48px -16px color-mix(in srgb, var(--color-ink) 40%, transparent);
   transform-origin: 100% 100%;
   opacity: 0;
   visibility: hidden;
@@ -1306,7 +1305,7 @@ canvas.gf-sheet-art[data-ready] { opacity: 1; filter: none; }
   transition: opacity .2s var(--gf-ease), transform .32s var(--gf-spring), visibility 0s .32s;
 }
 .gf-menu[data-open] { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
-.gf-root[data-tone="dark"] .gf-menu { background: rgba(0, 22, 59, .78); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .1), 0 0 0 .5px rgba(255, 255, 255, .1), 0 24px 48px -16px rgba(0, 12, 31, .8); }
+.gf-root[data-tone="dark"] .gf-menu { background: color-mix(in srgb, var(--color-primary-hover) 78%, transparent); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .1), 0 0 0 .5px rgba(255, 255, 255, .1), 0 24px 48px -16px color-mix(in srgb, var(--color-ink) 80%, transparent); }
 .gf-menu-item {
   all: unset;
   box-sizing: border-box;
@@ -1314,11 +1313,11 @@ canvas.gf-sheet-art[data-ready] { opacity: 1; filter: none; }
   border-radius: 10px;
   font-size: 14px;
   font-weight: 500;
-  color: #000c1f;
+  color: var(--color-ink);
   cursor: pointer;
 }
 .gf-root[data-tone="dark"] .gf-menu-item { color: #ffffff; }
-.gf-menu-item:hover, .gf-menu-item:focus-visible { background: rgba(0, 38, 100, .08); }
+.gf-menu-item:hover, .gf-menu-item:focus-visible { background: color-mix(in srgb, var(--color-primary) 8%, transparent); }
 .gf-root[data-tone="dark"] .gf-menu-item:hover, .gf-root[data-tone="dark"] .gf-menu-item:focus-visible { background: rgba(255, 255, 255, .1); }
 .gf-menu-item--danger { color: #d80007; }
 .gf-root[data-tone="dark"] .gf-menu-item--danger { color: #ff7a7e; }

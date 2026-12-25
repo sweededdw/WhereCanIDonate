@@ -2,8 +2,8 @@
 
 /*
   WhereCanIDonate design system
-  Modeled on america.gov's civic look: plain white page, near-black navy ink,
-  one deep navy for the thing people act on, pale blue-gray panels with big
+  Modeled on america.gov's civic look: plain white page, near-black teal ink,
+  one deep teal for the thing people act on, pale teal panels with big
   soft corners, wide feathered shadows, and a large serif for page titles
   over a tight-tracked grotesk for everything else.
   (Style only: no seals, no "official website" banner, no licensed fonts.)
@@ -21,36 +21,44 @@
   --font-sans: "Switzer", "Helvetica Neue", Arial, sans-serif;
 
   /* Surfaces */
-  --color-paper: #eef4fb;            /* page: pale blue, behind white cards and the search bar */
-  --color-paper-2: #e2ebf6;          /* deeper pale blue: panels and tracks on the page */
+  --color-paper: #F1F7F6;            /* page: pale teal, behind white cards and the search bar */
+  --color-paper-2: #E0ECEA;          /* deeper pale teal: panels and tracks on the page */
   --color-surface: #ffffff;          /* cards, fields */
 
-  /* Ink: navy-black and its tints (65% / ~55% on white, kept AA-legible) */
-  --color-ink: #000c1f;
-  --color-ink-2: #59616d;
-  --color-ink-3: #6b717b;
+  /* Ink: teal-black and its tints (kept AA-legible on white and paper) */
+  --color-ink: #0A2229;
+  --color-ink-2: #53646A;
+  --color-ink-3: #637278;
 
   /* Brand */
-  --color-harbor: #002664;           /* navy: primary buttons, focus */
-  --color-harbor-soft: #e6f0f9;      /* link-blue at 10% */
-  --color-primary: #002664;          /* navy: main buttons, links, map pins */
-  --color-primary-hover: #00163b;
-  /* Marigold accent: selected filters, "Open now" when on, active map pin, logo heart.
-     Text on marigold is always ink (navy-black); white on marigold fails contrast. */
-  --color-accent: #ffc233;
-  --color-accent-hover: #f5b014;
-  --color-accent-soft: #fff4d6;
-  --color-signal: #ffc233;           /* active pin / hovered result */
-  --color-flag: #ffc233;             /* logo heart */
+  --color-harbor: #0F4C5C;           /* teal: primary buttons, focus */
+  --color-harbor-soft: #E1EFF1;      /* pale teal tint */
+  --color-primary: #0F4C5C;          /* teal: main buttons, links, map pins */
+  --color-primary-hover: #093440;
+  /* Coral accent: selected filters, "Open now" when on, active map pin, logo heart.
+     Text on coral is always ink; white on coral fails contrast. Never coral text on a
+     light background. */
+  --color-accent: #F58F73;
+  --color-accent-hover: #EE7655;
+  --color-accent-soft: #FEE9E3;
+  --color-signal: #F58F73;           /* active pin / hovered result */
+  --color-flag: #F58F73;             /* logo heart */
+
+  /* Shades worked out from the colors above */
+  --color-primary-raised: color-mix(in srgb, var(--color-primary) 92%, white);   /* primary button, hovered */
+  --color-surface-hover: color-mix(in srgb, var(--color-paper) 50%, white);      /* white button or tile, hovered */
+  --color-chip: color-mix(in srgb, var(--color-ink) 15%, white);                 /* example buttons */
+  --color-chip-hover: color-mix(in srgb, var(--color-ink) 20%, white);
+  --color-sky: color-mix(in srgb, var(--color-primary) 17%, white);              /* mid teal tint: a folder color */
 
   /* Status */
   --color-yes: #007f26;
   --color-no: #d80007;
   --color-warn: #8e5e00;
 
-  /* Lines: navy-900 at 10% and 18% */
-  --color-line: rgb(0 12 31 / 0.1);
-  --color-line-strong: rgb(0 12 31 / 0.18);
+  /* Lines: ink at 10% and 18% */
+  --color-line: #0A22291A;
+  --color-line-strong: #0A22292E;
 
   /* Bigger, softer corners across the app */
   --radius-lg: 0.75rem;
@@ -58,8 +66,8 @@
   --radius-2xl: 1.75rem;
   --radius-3xl: 2.5rem;
 
-  --shadow-lift: 0 0 0 1px rgb(0 12 31 / 0.04), 0 10px 40px 0 rgb(1 14 36 / 0.08);
-  --shadow-pop: 0 0 0 1px rgb(0 12 31 / 0.05), 0 4px 24px 0 rgb(1 14 36 / 0.16);
+  --shadow-lift: 0 0 0 1px color-mix(in srgb, var(--color-ink) 4%, transparent), 0 10px 40px 0 color-mix(in srgb, var(--color-ink) 8%, transparent);
+  --shadow-pop: 0 0 0 1px color-mix(in srgb, var(--color-ink) 5%, transparent), 0 4px 24px 0 color-mix(in srgb, var(--color-ink) 16%, transparent);
 
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -122,7 +130,7 @@ body {
 }
 
 /* Buttons, after Watermelon UI (ui.watermelon.sh):
-   - primary: solid navy "raised key" (light top edge, dark bottom edge) that presses in;
+   - primary: solid teal "raised key" (light top edge, dark bottom edge) that presses in;
    - quiet: white pill on the page, like Watermelon's inline-action card;
    - soft: tinted pill with no border, like Watermelon's "Run Action" button, for use inside white cards.
    Icons inside buttons are 1.1em and follow the text color. */
@@ -160,7 +168,7 @@ body {
   pointer-events: none;
 }
 
-/* .btn-accent is the same navy primary (class name kept from the first build). */
+/* .btn-accent is the same teal primary (class name kept from the first build). */
 .btn-primary,
 .btn-accent {
   background: var(--color-primary);
@@ -168,12 +176,12 @@ body {
   box-shadow:
     inset 0 1px 0 rgb(255 255 255 / 0.2),
     inset 0 -2px 0 rgb(0 0 0 / 0.25),
-    0 1px 2px rgb(0 12 31 / 0.2),
-    0 8px 20px -8px rgb(0 38 100 / 0.55);
+    0 1px 2px color-mix(in srgb, var(--color-ink) 20%, transparent),
+    0 8px 20px -8px color-mix(in srgb, var(--color-primary) 55%, transparent);
 }
 .btn-primary:hover,
 .btn-accent:hover {
-  background: #0a3373;
+  background: var(--color-primary-raised);
 }
 .btn-primary:active,
 .btn-accent:active {
@@ -181,7 +189,7 @@ body {
   translate: 0 1px;
   box-shadow:
     inset 0 2px 4px rgb(0 0 0 / 0.35),
-    0 1px 1px rgb(0 12 31 / 0.15);
+    0 1px 1px color-mix(in srgb, var(--color-ink) 15%, transparent);
 }
 
 .btn-quiet {
@@ -189,33 +197,33 @@ body {
   color: var(--color-ink);
   box-shadow:
     inset 0 0 0 1px var(--color-line),
-    0 1px 2px rgb(0 12 31 / 0.06);
+    0 1px 2px color-mix(in srgb, var(--color-ink) 6%, transparent);
 }
 .btn-quiet > svg {
   color: var(--color-primary);
 }
 .btn-quiet:hover {
-  background: #f7faff;
+  background: var(--color-surface-hover);
   box-shadow:
     inset 0 0 0 1px var(--color-line-strong),
-    0 2px 6px -1px rgb(0 12 31 / 0.1);
+    0 2px 6px -1px color-mix(in srgb, var(--color-ink) 10%, transparent);
 }
 .btn-quiet:active {
   box-shadow: inset 0 0 0 1px var(--color-line-strong);
 }
 
 .btn-soft {
-  background: rgb(0 38 100 / 0.07);
+  background: color-mix(in srgb, var(--color-primary) 7%, transparent);
   color: var(--color-ink);
 }
 .btn-soft > svg {
   color: var(--color-primary);
 }
 .btn-soft:hover {
-  background: rgb(0 38 100 / 0.12);
+  background: color-mix(in srgb, var(--color-primary) 12%, transparent);
 }
 
-/* Interaction, in the site colorway: navy buttons light their icon marigold on hover;
+/* Interaction, in the site colorway: teal buttons light their icon coral on hover;
    icons move in the direction of what the button does (out-arrows go up-right,
    the phone rings, search pops). Movement is skipped for reduced-motion users. */
 .btn > svg {
@@ -258,9 +266,9 @@ body {
 .btn-suggest {
   overflow: hidden;
   isolation: isolate;
-  background: #d8dce2;
+  background: var(--color-chip);
   color: var(--color-ink);
-  box-shadow: inset 0 0 0 1px rgb(0 12 31 / 0.06);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--color-ink) 6%, transparent);
   transition:
     scale 150ms var(--ease-out),
     translate 150ms var(--ease-out),
@@ -268,13 +276,13 @@ body {
     box-shadow 300ms;
 }
 .btn-suggest:hover {
-  background: #cdd2d9;
+  background: var(--color-chip-hover);
 }
 .btn-suggest[aria-pressed="true"] {
   background: var(--color-surface);
   box-shadow:
     inset 0 0 0 1px var(--color-line),
-    0 2px 8px -2px rgb(0 12 31 / 0.14);
+    0 2px 8px -2px color-mix(in srgb, var(--color-ink) 14%, transparent);
 }
 .btn-suggest::after {
   content: "";
@@ -310,7 +318,7 @@ body {
   height: 2.5rem;
   flex-shrink: 0;
   border-radius: 999px;
-  background: rgb(0 38 100 / 0.07);
+  background: color-mix(in srgb, var(--color-primary) 7%, transparent);
   color: var(--color-primary);
 }
 
@@ -358,14 +366,14 @@ body {
   background: var(--color-accent);
   color: var(--color-ink);
   font-weight: 500;
-  box-shadow: inset 0 0 0 1px rgb(0 12 31 / 0.12);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--color-ink) 12%, transparent);
 }
 .chip[aria-pressed="true"]:hover {
   background: var(--color-accent-hover);
 }
 /* Needed now: each item a group asks for is a line on your own shopping list.
    Not a pill: a squarer key with a ring that fills into a solid black ball
-   when you pick it, on the marigold that marks "selected" across the site. */
+   when you pick it, on the coral that marks "selected" across the site. */
 .need-pick {
   display: inline-flex;
   align-items: center;
@@ -445,8 +453,8 @@ body {
   padding: 0 0.625rem;
   font-size: 0.8125rem;
   font-weight: 500;
-  background: rgb(0 102 197 / 0.1);
-  color: #004ac3;
+  background: color-mix(in srgb, var(--color-primary) 10%, transparent);
+  color: var(--color-primary);
 }
 
 /* Result rows stagger in by ~30ms. */
@@ -512,11 +520,11 @@ body {
 html {
   caret-color: var(--color-harbor);
   accent-color: var(--color-harbor);
-  scrollbar-color: rgb(0 12 31 / 0.28) transparent;
+  scrollbar-color: color-mix(in srgb, var(--color-ink) 28%, transparent) transparent;
 }
-/* Focus ring: navy outline with a small gap. */
+/* Focus ring: teal outline with a small gap. */
 :where(a, button, summary, input, textarea, select, [tabindex]):focus-visible {
-  /* Navy, not marigold: a marigold ring on the pale-blue page is under 3:1 and hard to see. */
+  /* Teal, not coral: a coral ring on the pale page is under 3:1 and hard to see. */
   outline: 2px solid var(--color-primary);
   outline-offset: 2px;
   border-radius: 6px;
@@ -609,7 +617,7 @@ details.disclose[open]::details-content {
   overflow: hidden;
   border-radius: 1.5rem;
   padding: 4.25rem 2.5rem 2rem;
-  box-shadow: 0 -1px 0 rgb(0 12 31 / 0.05), 0 24px 48px -28px rgb(0 12 31 / 0.45);
+  box-shadow: 0 -1px 0 color-mix(in srgb, var(--color-ink) 5%, transparent), 0 24px 48px -28px color-mix(in srgb, var(--color-ink) 45%, transparent);
 }
 .cab-shade {
   position: absolute;
@@ -669,23 +677,23 @@ details.disclose[open]::details-content {
 .cab-tab { gap: 0.5rem; }
 .cab-tab-icon { width: 20px; height: 20px; flex-shrink: 0; }
 /* Each folder color gets its own paper: ruled lines on light folders, a dot
-   grid on navy, a fine crosshatch on marigold. Very faint; content sits on top. */
+   grid on teal, a fine crosshatch on coral. Very faint; content sits on top. */
 .cab-paper-white,
 .cab-paper-mist {
-  background-image: repeating-linear-gradient(to bottom, transparent 0 31px, rgb(0 38 100 / 0.06) 31px 32px) !important;
+  background-image: repeating-linear-gradient(to bottom, transparent 0 31px, color-mix(in srgb, var(--color-primary) 6%, transparent) 31px 32px) !important;
 }
 .cab-paper-sky {
-  background-image: radial-gradient(rgb(0 38 100 / 0.09) 1.2px, transparent 1.3px) !important;
+  background-image: radial-gradient(color-mix(in srgb, var(--color-primary) 9%, transparent) 1.2px, transparent 1.3px) !important;
   background-size: 18px 18px !important;
 }
-.cab-paper-navy {
+.cab-paper-teal {
   background-image: radial-gradient(rgb(255 255 255 / 0.1) 1.2px, transparent 1.3px) !important;
   background-size: 20px 20px !important;
 }
-.cab-paper-marigold {
+.cab-paper-coral {
   background-image:
-    repeating-linear-gradient(45deg, rgb(0 12 31 / 0.035) 0 1px, transparent 1px 12px),
-    repeating-linear-gradient(-45deg, rgb(0 12 31 / 0.035) 0 1px, transparent 1px 12px) !important;
+    repeating-linear-gradient(45deg, color-mix(in srgb, var(--color-ink) 3.5%, transparent) 0 1px, transparent 1px 12px),
+    repeating-linear-gradient(-45deg, color-mix(in srgb, var(--color-ink) 3.5%, transparent) 0 1px, transparent 1px 12px) !important;
 }
 .cab-art {
   position: relative;
@@ -699,7 +707,7 @@ details.disclose[open]::details-content {
 .cab-outline {
   position: absolute;
   inset: 4% 6% 10% 4%;
-  border: 2px dashed rgb(0 38 100 / 0.22);
+  border: 2px dashed color-mix(in srgb, var(--color-primary) 22%, transparent);
   border-radius: 1.75rem;
   rotate: 2.5deg;
 }
@@ -712,7 +720,7 @@ details.disclose[open]::details-content {
   rotate: var(--r, 0deg);
   filter:
     drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff)
-    drop-shadow(0 10px 14px rgb(0 12 31 / 0.22));
+    drop-shadow(0 10px 14px color-mix(in srgb, var(--color-ink) 22%, transparent));
   transition: rotate 300ms var(--ease-out), translate 300ms var(--ease-out);
 }
 .cab-sticker-0 { left: 2%; top: 8%; }
@@ -747,12 +755,17 @@ details.disclose[open]::details-content {
   border-color: var(--color-accent);
   mix-blend-mode: normal;
 }
+/* On the coral folder the stamp is ink: text on coral is never another color. */
+.cab-stamp-ink {
+  color: var(--color-ink);
+  border-color: var(--color-ink);
+}
 .cab-clip {
   position: absolute;
   top: -4px;
   right: 9%;
-  color: #9aa3b0;
-  filter: drop-shadow(0 2px 1px rgb(0 12 31 / 0.25));
+  color: color-mix(in srgb, var(--color-ink) 40%, white);
+  filter: drop-shadow(0 2px 1px color-mix(in srgb, var(--color-ink) 25%, transparent));
   rotate: 8deg;
   pointer-events: none;
 }
@@ -774,17 +787,17 @@ details.disclose[open]::details-content {
   padding: 0.625rem 0.875rem 0.625rem 0.625rem;
   border-radius: 1.125rem;
   background: var(--color-surface);
-  box-shadow: inset 0 0 0 1px var(--color-line), 0 1px 2px rgb(0 12 31 / 0.05);
+  box-shadow: inset 0 0 0 1px var(--color-line), 0 1px 2px color-mix(in srgb, var(--color-ink) 5%, transparent);
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
   transition: box-shadow 160ms, background-color 160ms, scale 150ms var(--ease-out);
 }
-.item-tile:hover { box-shadow: inset 0 0 0 1px var(--color-line-strong), 0 4px 14px -6px rgb(0 12 31 / 0.2); }
+.item-tile:hover { box-shadow: inset 0 0 0 1px var(--color-line-strong), 0 4px 14px -6px color-mix(in srgb, var(--color-ink) 20%, transparent); }
 .item-tile:active { scale: 0.97; }
 .item-tile:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 2px; }
 .item-tile[aria-pressed="true"] {
   background: var(--color-accent-soft);
-  box-shadow: inset 0 0 0 2px var(--color-primary), 0 6px 18px -8px rgb(0 38 100 / 0.45);
+  box-shadow: inset 0 0 0 2px var(--color-primary), 0 6px 18px -8px color-mix(in srgb, var(--color-primary) 45%, transparent);
 }
 .item-check {
   position: absolute;
@@ -813,7 +826,7 @@ details.disclose[open]::details-content {
   background: rgb(255 255 255 / 0.98);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  box-shadow: 0 0 0 1px var(--color-line), 0 18px 48px -16px rgb(0 12 31 / 0.35);
+  box-shadow: 0 0 0 1px var(--color-line), 0 18px 48px -16px color-mix(in srgb, var(--color-ink) 35%, transparent);
 }
 @media (min-width: 900px) {
   .tray { flex-direction: row; align-items: center; flex-wrap: wrap; padding: 0.75rem 0.75rem 0.75rem 1.25rem; }
@@ -841,7 +854,7 @@ details.disclose[open]::details-content {
   padding: 0 0.25rem 0 0.5rem;
   border-radius: 999px;
   background: var(--color-accent-soft);
-  box-shadow: inset 0 0 0 1px rgb(142 94 0 / 0.25);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--color-ink) 25%, transparent);
   font-size: 0.875rem;
   font-weight: 500;
 }
@@ -853,7 +866,7 @@ details.disclose[open]::details-content {
   border-radius: 999px;
   color: var(--color-ink-2);
 }
-.tray-chip-x:hover { background: rgb(0 12 31 / 0.08); color: var(--color-ink); }
+.tray-chip-x:hover { background: color-mix(in srgb, var(--color-ink) 8%, transparent); color: var(--color-ink); }
 .tray-form { display: flex; gap: 0.5rem; }
 }
 
@@ -895,19 +908,19 @@ details.disclose[open]::details-content {
 .take-chip-on {
   padding-right: 0.75rem;
   background: var(--color-accent-soft);
-  box-shadow: inset 0 0 0 1px rgb(142 94 0 / 0.25);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--color-ink) 25%, transparent);
   font-weight: 500;
 }
 }
 
 /* ---------- Thinking: the results page while the AI reads a search ---------- */
-/* "Thinking": a soft blue light sweeps across the letters. */
+/* "Thinking": a soft teal light sweeps across the letters. */
 .think-shimmer {
   background: linear-gradient(
     100deg,
     var(--color-ink) 0%,
     var(--color-ink) 38%,
-    rgb(0 102 197 / 0.5) 50%,
+    color-mix(in srgb, var(--color-primary) 50%, transparent) 50%,
     var(--color-ink) 62%,
     var(--color-ink) 100%
   );
@@ -923,7 +936,7 @@ details.disclose[open]::details-content {
 /* The words the AI is working out, drawn over in highlighter. */
 .think-word {
   color: var(--color-ink);
-  background: linear-gradient(rgb(255 194 51 / 0.5), rgb(255 194 51 / 0.5)) no-repeat 0 88% / 100% 55%;
+  background: linear-gradient(color-mix(in srgb, var(--color-accent) 50%, transparent), color-mix(in srgb, var(--color-accent) 50%, transparent)) no-repeat 0 88% / 100% 55%;
   border-radius: 0.2em;
   padding: 0 0.08em;
 }
@@ -947,7 +960,7 @@ details.disclose[open]::details-content {
   display: grid;
   place-items: center;
   padding: 1.25rem;
-  background: rgb(238 244 251 / 0.5);
+  background: color-mix(in srgb, var(--color-paper) 50%, transparent);
   -webkit-backdrop-filter: blur(14px) saturate(1.15);
   backdrop-filter: blur(14px) saturate(1.15);
 }

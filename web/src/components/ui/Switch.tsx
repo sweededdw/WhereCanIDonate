@@ -34,7 +34,7 @@ export function Switch({
           <motion.span
             layout
             transition={{ type: "spring", stiffness: 600, damping: 34 }}
-            className="block h-5 w-5 rounded-full bg-surface shadow-[0_1px_3px_rgb(25_35_70/0.3)]"
+            className="block h-5 w-5 rounded-full bg-surface shadow-[0_1px_3px_color-mix(in_srgb,var(--color-ink)_30%,transparent)]"
           />
         </button>
         <span>

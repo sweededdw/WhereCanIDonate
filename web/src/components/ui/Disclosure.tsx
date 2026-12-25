@@ -40,7 +40,7 @@ export function Disclosure({
   );
 }
 
-/** Small marigold "needed now" marker used in list rows. */
+/** Small coral "needed now" marker used in list rows. */
 export function NeededNow({ children = "Needed now" }: { children?: React.ReactNode }) {
   return (
     <span className="inline-flex items-center gap-1.5 text-sm font-medium text-ink">

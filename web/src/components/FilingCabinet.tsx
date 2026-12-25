@@ -25,14 +25,14 @@ import { CABINET, type CabinetColor, type CabinetFile } from "@/data/cabinet";
 import { readRecent, type RecentSearch } from "@/lib/recent";
 
 const COLORS: Record<CabinetColor, { bg: string; fg: string; sub: string; pill: string; pillFg: string; edge?: boolean }> = {
-  navy: { bg: "#002664", fg: "#ffffff", sub: "rgb(255 255 255 / 0.8)", pill: "#ffc233", pillFg: "#000c1f" },
-  marigold: { bg: "#ffc233", fg: "#000c1f", sub: "rgb(0 12 31 / 0.75)", pill: "#002664", pillFg: "#ffffff" },
-  white: { bg: "#ffffff", fg: "#000c1f", sub: "#59616d", pill: "#002664", pillFg: "#ffffff", edge: true },
-  sky: { bg: "#d3e2f4", fg: "#000c1f", sub: "#475262", pill: "#002664", pillFg: "#ffffff" },
-  mist: { bg: "#e2ebf6", fg: "#000c1f", sub: "#59616d", pill: "#002664", pillFg: "#ffffff", edge: true },
+  teal: { bg: "var(--color-primary)", fg: "#ffffff", sub: "rgb(255 255 255 / 0.8)", pill: "var(--color-accent)", pillFg: "var(--color-ink)" },
+  coral: { bg: "var(--color-accent)", fg: "var(--color-ink)", sub: "color-mix(in srgb, var(--color-ink) 75%, transparent)", pill: "var(--color-primary)", pillFg: "#ffffff" },
+  white: { bg: "#ffffff", fg: "var(--color-ink)", sub: "var(--color-ink-2)", pill: "var(--color-primary)", pillFg: "#ffffff", edge: true },
+  sky: { bg: "var(--color-sky)", fg: "var(--color-ink)", sub: "var(--color-ink-2)", pill: "var(--color-primary)", pillFg: "#ffffff" },
+  mist: { bg: "var(--color-paper-2)", fg: "var(--color-ink)", sub: "var(--color-ink-2)", pill: "var(--color-primary)", pillFg: "#ffffff", edge: true },
 };
 
-const EDGE = "rgb(0 12 31 / 0.1)";
+const EDGE = "color-mix(in srgb, var(--color-ink) 10%, transparent)";
 const STORE = "wcid:cabinet";
 
 /** Where file i sits for progress p: 0 in front, 1, 2... behind, (-1, 0) leaving. */
@@ -360,7 +360,7 @@ export function FilingCabinet() {
                     className={`cab-body cab-paper-${f.color}`}
                     style={{
                       background: c.bg,
-                      ...(c.edge ? { boxShadow: `inset 0 0 0 1px ${EDGE}, 0 24px 48px -28px rgb(0 12 31 / 0.45)` } : {}),
+                      ...(c.edge ? { boxShadow: `inset 0 0 0 1px ${EDGE}, 0 24px 48px -28px color-mix(in srgb, var(--color-ink) 45%, transparent)` } : {}),
                     }}
                   >
                     <span className="flex min-h-0 flex-1 gap-8">
@@ -419,7 +419,7 @@ export function FilingCabinet() {
 // meaning, so all of this is hidden from screen readers.
 const TILTS = [-9, 7, -4];
 function CabinetArt({ art, tone }: { art: CabinetFile["art"]; tone: CabinetColor }) {
-  const dark = tone === "navy";
+  const dark = tone === "teal";
   return (
     <span className="cab-art" aria-hidden>
       <span className={`cab-outline ${dark ? "cab-outline-dark" : ""}`} />
@@ -436,7 +436,7 @@ function CabinetArt({ art, tone }: { art: CabinetFile["art"]; tone: CabinetColor
           style={{ "--r": `${TILTS[k]}deg` } as CSSProperties}
         />
       ))}
-      <span className={`cab-stamp ${dark ? "cab-stamp-dark" : ""}`}>{art.stamp}</span>
+      <span className={`cab-stamp ${dark ? "cab-stamp-dark" : tone === "coral" ? "cab-stamp-ink" : ""}`}>{art.stamp}</span>
     </span>
   );
 }

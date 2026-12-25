@@ -66,7 +66,7 @@ export function SegmentedControl<T extends string>({
                 <motion.span
                   layoutId={`seg-${id}`}
                   transition={{ type: "spring", stiffness: 420, damping: 34, mass: 0.7 }}
-                  className="absolute inset-0 rounded-full bg-accent shadow-[0_1px_2px_rgb(25_35_70/0.1),0_2px_8px_-2px_rgb(25_35_70/0.12)] ring-1 ring-ink/10"
+                  className="absolute inset-0 rounded-full bg-accent shadow-[0_1px_2px_color-mix(in_srgb,var(--color-ink)_10%,transparent),0_2px_8px_-2px_color-mix(in_srgb,var(--color-ink)_12%,transparent)] ring-1 ring-ink/10"
                 />
               )}
               <span className={`relative z-10 flex items-center gap-1.5 ${active ? "font-semibold" : "font-medium"}`}>

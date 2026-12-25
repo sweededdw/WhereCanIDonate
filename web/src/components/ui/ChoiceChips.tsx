@@ -49,7 +49,7 @@ export function ChoiceChips({
               whileTap={{ scale: 0.93 }}
               transition={spring}
               // .btn shrinks on :active with CSS scale; motion handles the press here instead.
-              className="btn btn-suggest h-10 px-4 text-[15px] active:scale-100 hover:shadow-[inset_0_0_0_1px_rgb(0_12_31/0.06),0_6px_14px_-6px_rgb(0_12_31/0.25)]"
+              className="btn btn-suggest h-10 px-4 text-[15px] active:scale-100 hover:shadow-[inset_0_0_0_1px_color-mix(in_srgb,var(--color-ink)_6%,transparent),0_6px_14px_-6px_color-mix(in_srgb,var(--color-ink)_25%,transparent)]"
             >
               {label}
             </motion.button>

@@ -105,7 +105,7 @@ export function ResultsMap({
         width:28px;height:28px;border-radius:999px;display:grid;place-items:center;
         font:600 12px/1 var(--font-sans);cursor:pointer;
         background:var(--color-primary);color:#fff;
-        box-shadow:0 0 0 2px var(--color-surface),0 4px 12px -4px rgb(25 35 70/.4);
+        box-shadow:0 0 0 2px var(--color-surface),0 4px 12px -4px color-mix(in srgb, var(--color-ink) 40%, transparent);
         ${p.approx ? "opacity:.75;outline:2px dashed var(--color-ink-3);outline-offset:2px;" : ""}
         transition:scale 150ms var(--ease-out),background-color 150ms;`;
       node.addEventListener("click", () => onSelect?.(p.id));
@@ -120,7 +120,7 @@ export function ResultsMap({
     if (origin) {
       const you = document.createElement("div");
       you.style.cssText =
-        "width:14px;height:14px;border-radius:999px;background:var(--color-harbor);box-shadow:0 0 0 4px rgb(60 100 180/.25),0 0 0 2px #fff inset;";
+        "width:14px;height:14px;border-radius:999px;background:var(--color-harbor);box-shadow:0 0 0 4px color-mix(in srgb, var(--color-primary) 25%, transparent),0 0 0 2px #fff inset;";
       const mk = new maplibregl.Marker({ element: you }).setLngLat([origin.lng, origin.lat]).addTo(m);
       markers.current.set("__you", { m: mk, node: you });
       bounds.extend([origin.lng, origin.lat]);
@@ -187,7 +187,7 @@ const PIN_SAMPLE: React.CSSProperties = {
   font: "600 10px/1 var(--font-sans)",
   background: "var(--color-primary)",
   color: "#fff",
-  boxShadow: "0 0 0 2px var(--color-surface), 0 3px 8px -3px rgb(25 35 70 / .4)",
+  boxShadow: "0 0 0 2px var(--color-surface), 0 3px 8px -3px color-mix(in srgb, var(--color-ink) 40%, transparent)",
 };
 
 function MapKey({ approx, others, you }: { approx: boolean; others: boolean; you: boolean }) {
@@ -235,7 +235,7 @@ function MapKey({ approx, others, you }: { approx: boolean; others: boolean; you
                   height: 14,
                   borderRadius: 999,
                   background: "var(--color-harbor)",
-                  boxShadow: "0 0 0 4px rgb(60 100 180 / .25), 0 0 0 2px #fff inset",
+                  boxShadow: "0 0 0 4px color-mix(in srgb, var(--color-primary) 25%, transparent), 0 0 0 2px #fff inset",
                 }}
               />
             </KeyRow>
