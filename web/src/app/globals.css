@@ -995,6 +995,9 @@ details.disclose[open]::details-content {
   .think-line {
     animation: think-line 420ms var(--ease-out) both;
   }
+  .think-meant {
+    animation: think-line 420ms var(--ease-out) both;
+  }
   .think-pip.is-current {
     animation: think-breathe 1.2s ease-in-out infinite;
   }

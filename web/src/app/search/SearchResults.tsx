@@ -20,6 +20,7 @@ import type { Dot, Pin } from "@/components/ResultsMap";
 import { DisposalCard, DisposalLink } from "@/components/NobodyTakesIt";
 import { disposalGuideFor } from "@/data/disposal";
 import { ITEMS } from "@/data/items";
+import { suggestSpelling } from "@/lib/typos";
 import { iconsForQuery, placeName, saveRecent, whatLabel } from "@/lib/recent";
 
 const ResultsMap = dynamic(() => import("@/components/ResultsMap").then((m) => m.ResultsMap), {
@@ -30,6 +31,8 @@ const ResultsMap = dynamic(() => import("@/components/ResultsMap").then((m) => m
 const PAGE = 10;
 /** How long the results page waits for the AI reading before showing plain results. */
 const READ_TIMEOUT_MS = 10_000;
+/** How long "Did you mean" stays up before the results: long enough to read. */
+const MEANT_MS = 1_600;
 type CondValue = Condition | "any";
 const CONDITION_OPTIONS = [
   { value: "any" as CondValue, label: "Any" },
@@ -70,27 +73,14 @@ export function SearchResults() {
     () => search({ q, origin, condition, methods, openNow, now }),
     [q, origin, condition, methods, openNow, now],
   );
-  // Remember this search for the home page's personal folders ("Books, Brighton").
-  const zipCode = zipInfo?.zip ?? "";
-  const zipTown = zipInfo?.town ?? "";
-  useEffect(() => {
-    const parts = q.split(",").map((p) => p.trim()).filter(Boolean);
-    if (!parts.length) return;
-    const params = new URLSearchParams({ q: parts.join(", ") });
-    if (zipCode) params.set("zip", zipCode);
-    saveRecent({
-      what: whatLabel(parts),
-      place: zipTown ? placeName(zipTown) : originKey ? "your area" : "Greater Boston",
-      href: `/search?${params.toString()}`,
-      icons: iconsForQuery(q, ITEMS),
-    });
-  }, [q, zipCode, zipTown, originKey]);
   // The AI reading (src/lib/understand.ts): when the search has words the
   // keyword list can't place ("StandWithUs merch", "my old dorm room"), ask
   // Claude what they mean in our categories and search again. `asked` keeps
   // the visitor's own words and stops a second reading.
   const asked = sp.get("asked");
   const [readDone, setReadDone] = useState<string | null>(null);
+  // A typo the AI fixed, shown for a moment before moving on. `typed` ties it to its search.
+  const [fix, setFix] = useState<{ typed: string; meant: string } | null>(null);
   const needsReading = !!q && !asked && readDone !== q && (!result.understood || unknownWords(q).length > 0);
   // Once the AI answers with a better query, the page moves to it inside a
   // transition, and it keeps thinking until the new results are ready: there
@@ -100,6 +90,7 @@ export function SearchResults() {
   useEffect(() => {
     if (!needsReading) return;
     let stale = false;
+    let flash: ReturnType<typeof setTimeout> | undefined;
     const controller = new AbortController();
     // Thinking never hangs: past this, the visitor gets the ordinary results.
     const timer = setTimeout(() => controller.abort(), READ_TIMEOUT_MS);
@@ -111,24 +102,58 @@ export function SearchResults() {
     })
       .then((r) => (r.ok ? r.json() : null))
       .catch(() => null)
-      .then((d: { q?: string } | null) => {
+      .then((d: { q?: string; meant?: string | null } | null) => {
         clearTimeout(timer);
         // A newer search started while this one was out: ignore the answer.
         if (stale) return;
-        setReadDone(q);
-        if (!d?.q || d.q === q) return;
+        if (!d?.q || d.q === q) return setReadDone(q);
         const next = new URLSearchParams(searchKey);
         next.set("q", d.q);
         next.set("asked", q);
-        startNavigation(() => router.replace(`${pathname}?${next.toString()}`, { scroll: false }));
+        if (d.meant) next.set("meant", d.meant);
+        const show = () => {
+          setReadDone(q);
+          startNavigation(() => router.replace(`${pathname}?${next.toString()}`, { scroll: false }));
+        };
+        if (!d.meant) return show();
+        setFix({ typed: q, meant: d.meant });
+        flash = setTimeout(show, MEANT_MS);
       });
     return () => {
       stale = true;
       clearTimeout(timer);
+      clearTimeout(flash);
       controller.abort();
     };
   }, [needsReading, q, searchKey, router, pathname]);
-  const exactWordsHref = asked ? `${pathname}?${new URLSearchParams({ ...Object.fromEntries(new URLSearchParams(searchKey)), q: asked })}` : "";
+  // Remember this search for the home page's personal folders ("Books, Brighton").
+  const zipCode = zipInfo?.zip ?? "";
+  const zipTown = zipInfo?.town ?? "";
+  useEffect(() => {
+    // Not while the AI is reading: a typo shouldn't become a folder.
+    if (reading) return;
+    const parts = q.split(",").map((p) => p.trim()).filter(Boolean);
+    if (!parts.length) return;
+    const params = new URLSearchParams({ q: parts.join(", ") });
+    if (zipCode) params.set("zip", zipCode);
+    saveRecent({
+      what: whatLabel(parts),
+      place: zipTown ? placeName(zipTown) : originKey ? "your area" : "Greater Boston",
+      href: `/search?${params.toString()}`,
+      icons: iconsForQuery(q, ITEMS),
+    });
+  }, [reading, q, zipCode, zipTown, originKey]);
+  const hrefWith = (change: Record<string, string>) => {
+    const next = new URLSearchParams(searchKey);
+    next.delete("meant");
+    for (const [k, v] of Object.entries(change)) next.set(k, v);
+    return `${pathname}?${next.toString()}`;
+  };
+  const exactWordsHref = asked ? hrefWith({ q: asked }) : "";
+  const meant = sp.get("meant");
+  // Searching their exact words, or the AI couldn't be reached: offer our own
+  // guess at a typo as a question, and change nothing until they say yes.
+  const guess = reading || (asked && asked !== q) ? null : suggestSpelling(q);
 
   const nearbyGroups = useMemo(() => groupByOrg(result.nearby), [result.nearby]);
   const regionalGroups = useMemo(() => groupByOrg(result.regional), [result.regional]);
@@ -205,6 +230,7 @@ export function SearchResults() {
       open={reading}
       text={thinkingText}
       unknown={unknownWords(thinkingText)}
+      meant={fix?.typed === thinkingText ? fix.meant : null}
       where={townName ? `near ${townName}` : origin ? "near you" : "around Boston"}
       onSkip={() => setReadDone(q)}
     />
@@ -225,7 +251,8 @@ export function SearchResults() {
   return (
     <>
     <div className="mx-auto max-w-6xl px-5 pt-8">
-      <SearchForm initialQ={q} initialZip={zipInfo?.zip ?? ""} size="sm" showSuggestions={false} />
+      {/* Keyed so the box takes on the corrected spelling. */}
+      <SearchForm key={meant ?? ""} initialQ={meant ?? q} initialZip={zipInfo?.zip ?? ""} size="sm" showSuggestions={false} />
 
       {/* Headline: organizations, then the drop-off points behind them */}
       <div className="mt-8">
@@ -247,7 +274,26 @@ export function SearchResults() {
         </p>
       </div>
 
-      {asked && (
+      {guess && (
+        <p className="mt-4 text-ink-2">
+          Did you mean{" "}
+          <Link href={hrefWith({ q: guess, asked: q, meant: guess })} className="font-medium text-harbor underline underline-offset-4">
+            {guess}
+          </Link>
+          ?
+        </p>
+      )}
+
+      {asked && asked !== q && meant && (
+        <p className="mt-4 text-sm text-ink-2">
+          Showing places for <span className="font-medium text-ink">{meant}</span>.{" "}
+          <Link href={exactWordsHref} className="link-quiet underline">
+            Search &ldquo;{asked}&rdquo; instead
+          </Link>
+        </p>
+      )}
+
+      {asked && asked !== q && !meant && (
         <p className="mt-4 text-sm text-ink-2">
           We read &ldquo;{asked}&rdquo; as <span className="font-medium text-ink">{q}</span>.{" "}
           <Link href={exactWordsHref} className="link-quiet underline">
