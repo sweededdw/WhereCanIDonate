@@ -559,7 +559,7 @@ function EmptyState({ q, ruledOut, skipped, filtered }: { q: string; ruledOut: O
       )}
       {filtered && <p className="mt-4 text-ink-2">Your filters may be hiding places. Most listings don&rsquo;t have confirmed hours yet, so &ldquo;Open now&rdquo; hides them.</p>}
       <p className={`${byOrg.length || skipped || filtered ? "mt-6" : ""} text-ink-2`}>
-        Know somewhere that takes {q ? <>&ldquo;{q}&rdquo;</> : "this"}? Tell us and we&rsquo;ll check it and add it.
+        Know somewhere that takes {q ? <>&ldquo;{q}&rdquo;</> : "this"}? Tell us about it.
       </p>
       <div className="mt-5 flex flex-wrap gap-3">
         <Link href={`/suggest?item=${encodeURIComponent(q)}`} className="btn btn-primary px-5 py-2.5">

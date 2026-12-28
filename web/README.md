@@ -11,7 +11,7 @@ npm run seed       # ../data/boston-seed.csv → src/data/locations.json
 npm run dev        # http://localhost:3000
 ```
 
-The site plan, wireframes, architecture and publishing steps are at **http://localhost:3000/workup**.
+The site plan, wireframes, architecture and publishing steps are at **http://localhost:3000/workup** (local only).
 
 ## Pages
 
@@ -24,8 +24,8 @@ The site plan, wireframes, architecture and publishing steps are at **http://loc
 | `/categories` | The full item taxonomy |
 | `/drives` | Seasonal drives and the yearly calendar |
 | `/suggest` | Suggest a place (saves nothing yet) |
-| `/admin` | Verification queue (no login yet) |
-| `/workup` | Site plan and launch steps |
+| `/admin` | Verification queue. Only in `next dev`; 404 in production |
+| `/workup` | Site plan and launch steps. Only in `next dev`; 404 in production |
 
 ## Where things live
 

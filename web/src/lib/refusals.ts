@@ -118,3 +118,15 @@ export function curateRefusals(loc: Pick<Location, "doesNotAccept" | "categories
     dropped: all.length - kept,
   };
 }
+
+/**
+ * The sentence for a caution on a result card. "New ones are fine" is only true
+ * when the rule itself is about used items ("used toys"), not when the place
+ * takes only part of a category or the rule names other things too.
+ */
+export function cautionLine(caution: string) {
+  const text = caution.trim().replace(/\.+$/, "");
+  const rule = text.match(/^Doesn't take (.*)$/)?.[1];
+  if (!rule) return `${text}.`;
+  return `Check first: doesn't take ${rule}.${/^(gently )?used\b/i.test(rule) ? " New ones are fine." : ""}`;
+}

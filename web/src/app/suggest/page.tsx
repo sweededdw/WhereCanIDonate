@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import { BadgeCheck, PhoneCall, Search } from "lucide-react";
+import { BadgeCheck, Mail, Search } from "lucide-react";
+import { CONTACT_EMAIL } from "@/lib/contact";
 import { SuggestForm } from "./SuggestForm";
 
 export const metadata: Metadata = { title: "Suggest a place" };
 
-const NEXT = [
-  { icon: <Search size={18} />, title: "We look it up", body: "We read the place's own website and any public listings." },
-  { icon: <PhoneCall size={18} />, title: "We check the details", body: "What they take, what they turn away, and when they're open." },
-  { icon: <BadgeCheck size={18} />, title: "It goes live", body: "Usually within a week. Tell us your email to hear when." },
+const NEXT = !CONTACT_EMAIL ? [] : [
+  { icon: <Mail size={18} />, title: "You send it by email", body: "This form writes the email for you. Nothing is sent until you send it." },
+  { icon: <Search size={18} />, title: "We look for the details", body: "What they take, what they turn away, and when they're open." },
+  { icon: <BadgeCheck size={18} />, title: "We add what we can confirm", body: "Only places whose details we can confirm go on the site." },
 ];
 
 export default function SuggestPage() {
@@ -16,7 +17,7 @@ export default function SuggestPage() {
     <div className="mx-auto max-w-5xl px-5 pt-14">
       <h1 className="page-title">Suggest a place</h1>
       <p className="mt-4 max-w-2xl text-lg text-ink-2">
-        Know a pantry, shelter, thrift store or drive that takes donations? Tell us what you know. We&rsquo;ll check it before it goes live.
+        Know a pantry, shelter, thrift store or drive that takes donations? Tell us what you know. We check places before adding them.
       </p>
 
       <div className="mt-10 grid items-start gap-10 lg:grid-cols-[1fr_300px]">
@@ -25,7 +26,7 @@ export default function SuggestPage() {
         </Suspense>
 
         <aside className="lg:sticky lg:top-8">
-          <h2 className="text-sm font-medium text-ink-2">What happens next</h2>
+          {NEXT.length > 0 && <h2 className="text-sm font-medium text-ink-2">How it works</h2>}
           <ol className="mt-4 grid gap-5">
             {NEXT.map((n) => (
               <li key={n.title} className="flex gap-3">

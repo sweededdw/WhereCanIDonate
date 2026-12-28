@@ -419,7 +419,7 @@ function Publish() {
     },
     {
       title: "Connect the domain",
-      body: "Buy wherecanidonate.com (check that it's available) through Vercel or any registrar. Add it to the Vercel project and point DNS at Vercel. HTTPS is automatic.",
+      body: "Someone else owns wherecanidonate.com, so pick another name. Buy it through Vercel or any registrar. Add it to the Vercel project and point DNS at Vercel. HTTPS is automatic.",
     },
     {
       title: "Verify, then launch",

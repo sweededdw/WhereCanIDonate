@@ -288,7 +288,7 @@ async function PlaceBody({ params }: { params: Promise<{ id: string }> }) {
                   {loc.verified && loc.lastVerified ? fmtDate(loc.lastVerified) : "Public sources only"}
                 </span>
               </p>
-              <ReportProblem name={loc.orgName} />
+              <ReportProblem id={loc.id} name={loc.orgName} />
             </div>
             <p className="mt-3 px-2 pb-1 text-sm text-ink-2">
               {loc.verified

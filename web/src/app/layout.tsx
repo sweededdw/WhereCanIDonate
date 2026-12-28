@@ -72,7 +72,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
                 <Link href="/donate/books/cambridge" className="link-quiet">Donate books in Cambridge</Link>
                 <Link href="/donate/furniture/boston" className="link-quiet">Donate furniture in Boston</Link>
                 <Link href="/suggest" className="link-quiet">Suggest a place</Link>
-                <Link href="/workup" className="link-quiet">Site plan</Link>
               </nav>
               <p className="text-sm text-ink-3">
                 Something wrong? Every listing has a &ldquo;Report a problem&rdquo; button.

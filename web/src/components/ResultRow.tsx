@@ -8,7 +8,7 @@ import {
   CONDITION_LABEL, METHOD_LABEL, ORG_TYPE_LABEL,
   type Location, type Result,
 } from "@/lib/search";
-import { curateRefusals } from "@/lib/refusals";
+import { cautionLine, curateRefusals } from "@/lib/refusals";
 import { OpenBadge, SeasonBadge } from "./Clock";
 
 const SHOW_TAKES = 5;
@@ -127,7 +127,7 @@ export function ResultRow({
           {caution && (
             <p className="mt-3 flex gap-2 rounded-lg bg-accent-soft px-3 py-2 text-sm">
               <Info size={16} className="mt-0.5 shrink-0 text-ink-2" aria-hidden />
-              <span>Check first: {caution.replace("Doesn't take", "doesn't take")}. New ones are fine.</span>
+              <span>{cautionLine(caution)}</span>
             </p>
           )}
 

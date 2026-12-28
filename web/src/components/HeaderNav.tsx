@@ -11,8 +11,6 @@ const LINKS = [
   ["/needed-now", "Needed now"],
   ["/drives", "Drives"],
   ["/suggest", "Suggest a place"],
-  ["/workup", "Site plan"],
-  ["/admin", "Admin"],
 ] as const;
 
 function isCurrent(pathname: string, href: string) {

@@ -6,9 +6,8 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
-      // Search results are endless combinations of the same listings; the
-      // admin page and the site plan aren't for the public.
-      disallow: ["/search", "/admin", "/workup"],
+      // Search results are endless combinations of the same listings.
+      disallow: ["/search"],
     },
     sitemap: `${SITE_URL}/sitemap.xml`,
   };

@@ -5,8 +5,8 @@ import { SITE_URL } from "@/lib/site";
 import { generateStaticParams as donatePages } from "./donate/[category]/[town]/page";
 
 // Every page worth finding from a search engine: the main pages, each
-// category, each place and each "Donate X in Y" page. Search results, the
-// admin page and the site plan are left out (see robots.ts).
+// category, each place and each "Donate X in Y" page. Search results are left
+// out (see robots.ts).
 export default function sitemap(): MetadataRoute.Sitemap {
   const url = (path: string) => `${SITE_URL}${path}`;
   return [

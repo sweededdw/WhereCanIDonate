@@ -10,8 +10,6 @@ const LINKS = [
   ["/needed-now", "Needed now"],
   ["/drives", "Drives"],
   ["/suggest", "Suggest a place"],
-  ["/workup", "Site plan"],
-  ["/admin", "Admin"],
 ] as const;
 
 export function MobileMenu() {

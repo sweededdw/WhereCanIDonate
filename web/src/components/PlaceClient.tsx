@@ -2,6 +2,9 @@
 
 import dynamic from "next/dynamic";
 import { useEffect, useRef, useState } from "react";
+import { CONTACT_EMAIL, emailBody } from "@/lib/contact";
+import { SITE_URL } from "@/lib/site";
+import { EmailHandoff } from "./EmailHandoff";
 import type { Pin } from "./ResultsMap";
 
 const ResultsMap = dynamic(() => import("./ResultsMap").then((m) => m.ResultsMap), {
@@ -20,15 +23,16 @@ const KINDS = [
   { value: "other", label: "Something else" },
 ];
 
-// Prototype: stores nothing. In production this inserts a `reports` row (see /workup).
-export function ReportProblem({ name }: { name: string }) {
+// Nothing is saved yet: the report turns into an email the visitor sends. Later it
+// inserts into the `reports` table (see supabase/README.md).
+export function ReportProblem({ id, name }: { id: string; name: string }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const [kind, setKind] = useState("closed");
-  const [sent, setSent] = useState(false);
+  const [draft, setDraft] = useState<string | null>(null);
 
   useEffect(() => {
     const d = dialog.current;
-    const onClose = () => setTimeout(() => setSent(false), 200);
+    const onClose = () => setTimeout(() => setDraft(null), 200);
     d?.addEventListener("close", onClose);
     return () => d?.removeEventListener("close", onClose);
   }, []);
@@ -43,13 +47,11 @@ export function ReportProblem({ name }: { name: string }) {
         className="pop m-auto w-[min(92vw,460px)] rounded-2xl bg-surface p-0 text-ink shadow-pop backdrop:bg-ink/30"
         onClick={(e) => e.target === dialog.current && dialog.current?.close()}
       >
-        {sent ? (
+        {draft !== null ? (
           <div className="p-6">
-            <p className="font-display text-xl font-semibold">Thanks, we&rsquo;ll check it.</p>
-            <p className="mt-2 text-ink-2">
-              Someone will call or check {name}&rsquo;s site and update the listing. Reports like yours are how this stays accurate.
-            </p>
-            <button className="btn btn-soft mt-6 h-10 px-5" onClick={() => dialog.current?.close()}>
+            <p className="font-display text-xl font-semibold">{CONTACT_EMAIL ? "Your report is ready to send" : "Not sent"}</p>
+            <EmailHandoff subject={`Problem with a listing: ${name}`} body={draft} />
+            <button type="button" className="btn btn-quiet mt-5 h-10 px-5" onClick={() => dialog.current?.close()}>
               Close
             </button>
           </div>
@@ -58,7 +60,14 @@ export function ReportProblem({ name }: { name: string }) {
             className="p-6"
             onSubmit={(e) => {
               e.preventDefault();
-              setSent(true);
+              setDraft(
+                emailBody([
+                  ["Listing", name],
+                  ["Page", `${SITE_URL}/places/${id}`],
+                  ["Problem", KINDS.find((k) => k.value === kind)!.label],
+                  ["Details", String(new FormData(e.currentTarget).get("details") ?? "")],
+                ]),
+              );
             }}
           >
             <p className="font-display text-xl font-semibold">What&rsquo;s wrong with this listing?</p>
@@ -74,13 +83,13 @@ export function ReportProblem({ name }: { name: string }) {
             <label className="mt-4 block text-sm font-medium" htmlFor="report-msg">
               Details (optional)
             </label>
-            <textarea id="report-msg" rows={3} className="field mt-1.5 resize-none" />
+            <textarea id="report-msg" name="details" rows={3} className="field mt-1.5 resize-none" />
             <div className="mt-6 flex justify-between gap-3">
               <button type="button" className="btn btn-soft h-11 px-5" onClick={() => dialog.current?.close()}>
                 Cancel
               </button>
               <button type="submit" className="btn btn-primary h-11 px-5">
-                Send report
+                {CONTACT_EMAIL ? "Write the email" : "Write it up"}
               </button>
             </div>
           </form>
