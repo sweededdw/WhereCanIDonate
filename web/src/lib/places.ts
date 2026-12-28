@@ -128,6 +128,35 @@ export function lookupZip(raw: string | null | undefined) {
   return zip ? { zip, ...ZIPS[zip] } : null;
 }
 
+// Towns that are also everyday words or names: "summer reading" is not a place.
+// These count only after "in", "near" and the like.
+const ALSO_A_WORD = new Set(["reading", "lincoln", "harvard", "franklin", "sharon", "dover", "norfolk", "stow", "hull", "milton", "stoneham", "salem"]);
+
+/**
+ * Pulls a place off the end of what someone typed in the item box: "car in
+ * brookline" -> "car" near 02446. The text comes back unchanged when it names
+ * no place we cover.
+ */
+export function splitPlace(text: string): { q: string; zip: string | null } {
+  const typed = text.trim().replace(/[\s,]+(near|around|by) me$/i, "").replace(/[.?!]+$/, "");
+  const parts = typed.replace(/,?\s+(ma|mass|massachusetts)\.?(?=$|\s+\d{5}$)/i, "").split(/[\s,]+/).filter(Boolean);
+  for (let n = Math.min(3, parts.length); n > 0; n--) {
+    const name = parts.slice(-n).join(" ");
+    let zip: string | null | undefined;
+    if (/^\d{5}(-\d{4})?$/.test(name)) zip = ZIPS[name.slice(0, 5)] ? name.slice(0, 5) : null;
+    else if (!/\d/.test(name)) zip = TOWN_ZIP.get(townKey(name));
+    if (!zip) continue;
+    // Keep the commas in what's left: they separate items.
+    const before = typed.slice(0, typed.toLowerCase().lastIndexOf(parts[parts.length - n].toLowerCase())).replace(/[\s,]+$/, "");
+    const led = before.match(/(^|[\s,])(in|near|around|by|at|from|close to|outside)$/i);
+    if (!led && ALSO_A_WORD.has(townKey(name))) continue;
+    const q = (led ? before.slice(0, led.index) : before).replace(/[\s,]+$/, "");
+    // "couch in Cambridge 02139": the town goes too.
+    return { q: n === 1 && /^\d/.test(name) && q ? splitPlace(q).q : q, zip };
+  }
+  return { q: typed || text.trim(), zip: null };
+}
+
 /**
  * Is this a ZIP (5 digits, or ZIP+4) or town name we cover? "outside" means a
  * well-formed ZIP we don't have: a real ZIP outside Greater Boston.

@@ -14,7 +14,7 @@ import { Switch } from "@/components/ui/Switch";
 import { categoryName } from "@/lib/categories";
 import { TAXONOMY, isComingLater } from "@/data/taxonomy";
 import { fmtMiles, groupByOrg } from "@/lib/group";
-import { lookupZip, type Point } from "@/lib/places";
+import { lookupZip, splitPlace, type Point } from "@/lib/places";
 import { CONDITIONS, METHODS, search, unknownWords, type Condition, type Method } from "@/lib/search";
 import type { Dot, Pin } from "@/components/ResultsMap";
 import { DisposalCard, DisposalLink } from "@/components/NobodyTakesIt";
@@ -52,8 +52,11 @@ export function SearchResults() {
   const [paging, setPaging] = useState({ key: searchKey, shown: PAGE });
   const shown = paging.key === searchKey ? paging.shown : PAGE;
 
-  const q = sp.get("q") ?? "";
-  const zipParam = sp.get("zip");
+  // "Car in Brookline" is a car, near Brookline. The ZIP box wins if both are filled in.
+  const typed = sp.get("q") ?? "";
+  const inText = useMemo(() => splitPlace(typed), [typed]);
+  const q = inText.q;
+  const zipParam = sp.get("zip") ?? (sp.get("lat") ? null : inText.zip);
   const zipInfo = lookupZip(zipParam);
   const lat = Number(sp.get("lat"));
   const lng = Number(sp.get("lng"));
@@ -64,9 +67,10 @@ export function SearchResults() {
     const [a, b] = originKey.split(",").map(Number);
     return { lat: a, lng: b };
   }, [originKey]);
-  const condition = (sp.get("cond") as Condition | null) || null;
+  const condParam = sp.get("cond");
+  const condition = CONDITIONS.find((c) => c.value === condParam)?.value ?? null;
   const methodParam = sp.get("method") ?? "";
-  const methods = useMemo(() => methodParam.split(",").filter(Boolean) as Method[], [methodParam]);
+  const methods = useMemo(() => methodParam.split(",").filter((m): m is Method => METHODS.some((x) => x.value === m)), [methodParam]);
   const openNow = sp.get("open") === "1";
 
   const result = useMemo(
@@ -78,6 +82,7 @@ export function SearchResults() {
   // Claude what they mean in our categories and search again. `asked` keeps
   // the visitor's own words and stops a second reading.
   const asked = sp.get("asked");
+  const zipCode = zipInfo?.zip ?? "";
   const [readDone, setReadDone] = useState<string | null>(null);
   // A typo the AI fixed, shown for a moment before moving on. `typed` ties it to its search.
   const [fix, setFix] = useState<{ typed: string; meant: string } | null>(null);
@@ -102,7 +107,7 @@ export function SearchResults() {
     })
       .then((r) => (r.ok ? r.json() : null))
       .catch(() => null)
-      .then((d: { q?: string; meant?: string | null } | null) => {
+      .then((d: { q?: string; meant?: string | null; unmatched?: string[] } | null) => {
         clearTimeout(timer);
         // A newer search started while this one was out: ignore the answer.
         if (stale) return;
@@ -110,6 +115,10 @@ export function SearchResults() {
         const next = new URLSearchParams(searchKey);
         next.set("q", d.q);
         next.set("asked", q);
+        // The place was in the words the AI just replaced, so keep it here.
+        if (zipCode) next.set("zip", zipCode);
+        const missed = (d.unmatched ?? []).map((m) => m.replace(/\|/g, " ").trim()).filter(Boolean);
+        if (missed.length) next.set("missed", missed.join("|"));
         if (d.meant) next.set("meant", d.meant);
         const show = () => {
           setReadDone(q);
@@ -125,9 +134,8 @@ export function SearchResults() {
       clearTimeout(flash);
       controller.abort();
     };
-  }, [needsReading, q, searchKey, router, pathname]);
+  }, [needsReading, q, zipCode, searchKey, router, pathname]);
   // Remember this search for the home page's personal folders ("Books, Brighton").
-  const zipCode = zipInfo?.zip ?? "";
   const zipTown = zipInfo?.town ?? "";
   useEffect(() => {
     // Not while the AI is reading: a typo shouldn't become a folder.
@@ -146,11 +154,18 @@ export function SearchResults() {
   const hrefWith = (change: Record<string, string>) => {
     const next = new URLSearchParams(searchKey);
     next.delete("meant");
+    next.delete("missed");
+    if (zipCode) next.set("zip", zipCode);
     for (const [k, v] of Object.entries(change)) next.set(k, v);
     return `${pathname}?${next.toString()}`;
   };
   const exactWordsHref = asked ? hrefWith({ q: asked }) : "";
   const meant = sp.get("meant");
+  // Things they named that no listed place takes, so a couch's results don't
+  // pass for an answer about the piano too.
+  const missed = [...new Set([...(sp.get("missed")?.split("|") ?? []), ...(result.understood ? result.missed : [])])]
+    .filter(Boolean)
+    .slice(0, 5);
   // Searching their exact words, or the AI couldn't be reached: offer our own
   // guess at a typo as a question, and change nothing until they say yes.
   const guess = reading || (asked && asked !== q) ? null : suggestSpelling(q);
@@ -251,8 +266,8 @@ export function SearchResults() {
   return (
     <>
     <div className="mx-auto max-w-6xl px-5 pt-8">
-      {/* Keyed so the box takes on the corrected spelling. */}
-      <SearchForm key={meant ?? ""} initialQ={meant ?? q} initialZip={zipInfo?.zip ?? ""} size="sm" showSuggestions={false} />
+      {/* Keyed on the search, so the box always says what the results below are for: after Back, or a fixed typo. */}
+      <SearchForm key={`${meant ?? asked ?? q}|${zipCode}`} initialQ={meant ?? asked ?? q} initialZip={zipInfo?.zip ?? ""} size="sm" showSuggestions={false} />
 
       {/* Headline: organizations, then the drop-off points behind them */}
       <div className="mt-8">
@@ -268,9 +283,9 @@ export function SearchResults() {
         )}
         <p className="tnum mt-2 text-ink-2">
           {zipInfo && <>{zipInfo.town} {zipInfo.zip}</>}
-          {zipInfo && totalPoints > 0 && " · "}
+          {zipInfo && (totalPoints > totalOrgs || nearest != null) && " · "}
           {totalPoints > totalOrgs && <>{totalPoints} drop-off points</>}
-          {nearest != null && <>, nearest {fmtMiles(nearest)}</>}
+          {nearest != null && <>{totalPoints > totalOrgs ? ", nearest" : "Nearest"} {fmtMiles(nearest)}</>}
         </p>
       </div>
 
@@ -299,6 +314,13 @@ export function SearchResults() {
           <Link href={exactWordsHref} className="link-quiet underline">
             Search your exact words instead
           </Link>
+        </p>
+      )}
+
+      {missed.length > 0 && (
+        <p className="mt-4 text-sm text-ink-2" role="status">
+          We don&rsquo;t have anywhere for{" "}
+          <span className="font-medium text-ink">{missed.map((m) => `\u201c${m}\u201d`).join(" or ")}</span> yet, so these results leave it out.
         </p>
       )}
 

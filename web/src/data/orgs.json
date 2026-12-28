@@ -3434,6 +3434,46 @@
   "verified": true,
   "lastChecked": "2026-12-22"
  },
+ "gbh-vehicle-donation-program": {
+  "name": "GBH Vehicle Donation Program",
+  "mission": "Sells donated vehicles to fund GBH public television and radio programming for New England.",
+  "website": "https://wgbh.careasy.org/home",
+  "donationUrl": "https://wgbh.careasy.org/home",
+  "wishlistUrl": null,
+  "accepts": [
+   "cars",
+   "trucks",
+   "trailers",
+   "boats",
+   "RVs",
+   "motorcycles",
+   "campers",
+   "off-road vehicles",
+   "planes",
+   "heavy equipment",
+   "farm machinery",
+   "most other motorized vehicles"
+  ],
+  "doesNotAccept": [],
+  "urgentNow": [],
+  "giftCards": [],
+  "whoCanDonate": null,
+  "fees": [
+   "Free towing."
+  ],
+  "pickup": [],
+  "seasonal": [],
+  "notes": [
+   "Calls taken 7 days a week. Operated through the CARS (careasy.org) platform.",
+   "restrictions: Running or not, but must be in one piece and towable, have an engine, and be tow-truck accessible. Title requirements vary by state."
+  ],
+  "sources": [
+   "https://wgbh.careasy.org/home",
+   "https://wgbh.careasy.org/faq"
+  ],
+  "verified": true,
+  "lastChecked": "2026-12-22"
+ },
  "give-n-glow": {
   "name": "Give n' Glow",
   "mission": "Redirects unused beauty and personal care products from brands and donors to nonprofit partners serving women in need in Massachusetts (shelters, reentry programs and other support services).",
@@ -3471,6 +3511,46 @@
   "verified": true,
   "lastChecked": "2026-12-22"
  },
+ "good-news-garage": {
+  "name": "Good News Garage (Ascentria Community Services)",
+  "mission": "Repairs donated vehicles and awards them to low-income individuals and families in Massachusetts and Vermont; vehicles that are not a fit are auctioned to fund the program.",
+  "website": "https://goodnewsgarage.org/",
+  "donationUrl": "https://goodnewsgarage.org/donate/",
+  "wishlistUrl": null,
+  "accepts": [
+   "cars",
+   "trucks",
+   "vans",
+   "boats",
+   "motorcycles",
+   "mopeds",
+   "commercial vans",
+   "handicapped-equipped vehicles",
+   "RVs",
+   "tractors",
+   "classic/antique and high-value vehicles"
+  ],
+  "doesNotAccept": [],
+  "urgentNow": [],
+  "giftCards": [],
+  "whoCanDonate": null,
+  "fees": [
+   "Free; free towing/pickup, typically 3 to 10 days after title is received."
+  ],
+  "pickup": [],
+  "seasonal": [],
+  "notes": [
+   "Only program found that gives donated cars directly to local people; accepts vehicles from anywhere in the US. Fair-market-value tax deduction if the car is awarded to a family.",
+   "restrictions: Certificate of title and keys needed in most cases (Massachusetts vehicles model year 1980 and older purchased before Nov 26, 1990 are exempt from titling). The FAQ does not state whether non-running vehicles are accepted."
+  ],
+  "sources": [
+   "https://goodnewsgarage.org/",
+   "https://goodnewsgarage.org/car-donation-questions/",
+   "https://goodnewsgarage.org/contact-us/"
+  ],
+  "verified": true,
+  "lastChecked": "2026-12-22"
+ },
  "grandma-s-pantry-at-christ-church-waltham": {
   "name": "Grandma's Pantry at Christ Church Waltham",
   "mission": "Church-run pantry serving Waltham-area clients twice a month.",
@@ -3495,6 +3575,43 @@
   ],
   "sources": [
    "https://www.christchurchwaltham.org/?p=4072"
+  ],
+  "verified": true,
+  "lastChecked": "2026-12-22"
+ },
+ "habitat-for-humanity-greater-boston-cars-for-homes": {
+  "name": "Habitat for Humanity Greater Boston - Cars for Homes",
+  "mission": "Vehicle donation program whose sale proceeds support Habitat Greater Boston's building of affordable homes for local families.",
+  "website": "https://habitatboston.org/",
+  "donationUrl": "https://habitatboston.org/support/donate-your-car/",
+  "wishlistUrl": null,
+  "accepts": [
+   "cars",
+   "trucks",
+   "SUVs",
+   "vans",
+   "RVs",
+   "boats",
+   "motorcycles",
+   "ATVs and UTVs",
+   "construction or farm equipment",
+   "any other vehicle, running or not"
+  ],
+  "doesNotAccept": [],
+  "urgentNow": [],
+  "giftCards": [],
+  "whoCanDonate": null,
+  "fees": [
+   "Free towing."
+  ],
+  "pickup": [],
+  "seasonal": [],
+  "notes": [
+   "Contact email on the page is obfuscated and could not be read.",
+   "restrictions: Does not need to run but all tires must be inflated. All submissions subject to evaluation; some vehicles may not be accepted due to location and condition."
+  ],
+  "sources": [
+   "https://habitatboston.org/support/donate-your-car/"
   ],
   "verified": true,
   "lastChecked": "2026-12-22"
@@ -5437,6 +5554,47 @@
    "https://www.mspca.org/non-monetary-donations/",
    "https://www.mspca.org/boston-adoption-center-volunteer-program/",
    "https://www.mspca.org/contact-us/"
+  ],
+  "verified": true,
+  "lastChecked": "2026-12-22"
+ },
+ "mspca-angell-and-animal-rescue-league-of-boston-vehicle-donation": {
+  "name": "MSPCA-Angell and Animal Rescue League of Boston vehicle donation (CarEasy / CARS)",
+  "mission": "Both animal-welfare organizations accept vehicle donations through the CARS (Charitable Adult Rides & Services) program; sale proceeds support their animal care work.",
+  "website": "https://www.mspca.org/non-monetary-donations/",
+  "donationUrl": "https://careasy.org/nonprofit/animal-rescue-league-of-boston",
+  "wishlistUrl": null,
+  "accepts": [
+   "cars",
+   "trucks",
+   "trailers",
+   "boats",
+   "RVs",
+   "motorcycles",
+   "campers",
+   "off-road vehicles",
+   "planes",
+   "heavy equipment",
+   "farm machinery",
+   "most other motorized vehicles"
+  ],
+  "doesNotAccept": [],
+  "urgentNow": [],
+  "giftCards": [],
+  "whoCanDonate": null,
+  "fees": [
+   "No cost to the donor; expenses are deducted from the sale price."
+  ],
+  "pickup": [],
+  "seasonal": [],
+  "notes": [
+   "Combined record: same CARS back end as GBH. Vehicle list read on the ARL CarEasy page; MSPCA's own page only says 'Donate Your Car' and links to CarEasy.",
+   "restrictions: Running or not. Current and clear title needed; liens must be released."
+  ],
+  "sources": [
+   "https://www.mspca.org/non-monetary-donations/",
+   "https://careasy.org/nonprofit/animal-rescue-league-of-boston",
+   "https://www.arlboston.org/donate/"
   ],
   "verified": true,
   "lastChecked": "2026-12-22"
@@ -8242,6 +8400,36 @@
   ],
   "sources": [
    "https://www.watertownlib.org/donate-1"
+  ],
+  "verified": true,
+  "lastChecked": "2026-12-22"
+ },
+ "wbur-vehicle-donation": {
+  "name": "WBUR Vehicle Donation (Car Talk Vehicle Donation Program)",
+  "mission": "Sells donated vehicles to support WBUR, Boston's NPR news station.",
+  "website": "https://www.wbur.org/",
+  "donationUrl": "https://www.wbur.org/membership/605928/donate-your-car",
+  "wishlistUrl": null,
+  "accepts": [
+   "cars",
+   "trucks",
+   "motorcycles",
+   "boats",
+   "RVs"
+  ],
+  "doesNotAccept": [],
+  "urgentNow": [],
+  "giftCards": [],
+  "whoCanDonate": null,
+  "fees": [],
+  "pickup": [],
+  "seasonal": [],
+  "notes": [
+   "Online form is hosted at cardonationwizard.com/wbur.",
+   "restrictions: WBUR's page does not say whether non-running vehicles are accepted."
+  ],
+  "sources": [
+   "https://www.wbur.org/membership/605928/donate-your-car"
   ],
   "verified": true,
   "lastChecked": "2026-12-22"

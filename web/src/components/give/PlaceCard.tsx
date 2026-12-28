@@ -59,7 +59,7 @@ export const PlaceCard = forwardRef<
           </div>
           <p className="mt-1 text-[15px] text-ink-2">
             {p.regional ? (
-              <>Serves {p.town}</>
+              <>Serves {p.town || "all of Greater Boston"}</>
             ) : p.address ? (
               <>
                 {p.address}, {p.town}

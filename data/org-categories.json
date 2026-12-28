@@ -810,14 +810,19 @@
    "electronics",
    "furniture",
    "textiles-worn",
-   "boating"
+   "boating",
+   "vehicles"
   ],
   "general": [
    "boating"
   ],
   "refuses": [],
   "bins": null,
-  "why": "Wish list of specific items; sailing gear mapped to sporting-goods. Sailing and boating gear."
+  "why": "Wish list of specific items; sailing gear mapped to sporting-goods. Sailing and boating gear.",
+  "named": [
+   "boats",
+   "sailboats"
+  ]
  },
  "community-giving-tree": {
   "categories": [
@@ -853,14 +858,19 @@
  "courageous-sailing": {
   "categories": [
    "outdoor-gear",
-   "boating"
+   "boating",
+   "vehicles"
   ],
   "general": [
    "boating"
   ],
   "refuses": [],
   "bins": null,
-  "why": "Boats ignored; boating equipment mapped to outdoor-gear. Sailing and boating gear."
+  "why": "Boats ignored; boating equipment mapped to outdoor-gear. Sailing and boating gear.",
+  "named": [
+   "boats",
+   "sailboats"
+  ]
  },
  "cradles-to-crayons": {
   "categories": [
@@ -1223,8 +1233,12 @@
   "bins": null
  },
  "gbh-vehicle-donation-program": {
-  "categories": [],
-  "general": [],
+  "categories": [
+   "vehicles"
+  ],
+  "general": [
+   "vehicles"
+  ],
   "refuses": [],
   "bins": null,
   "why": "Vehicles only."
@@ -1243,8 +1257,12 @@
   "why": "New sealed beauty and hygiene items only."
  },
  "good-news-garage": {
-  "categories": [],
-  "general": [],
+  "categories": [
+   "vehicles"
+  ],
+  "general": [
+   "vehicles"
+  ],
   "refuses": [],
   "bins": null
  },
@@ -1256,8 +1274,12 @@
   "why": "Only gives new equipment from manufacturers; no individual donations."
  },
  "habitat-for-humanity-greater-boston-cars-for-homes": {
-  "categories": [],
-  "general": [],
+  "categories": [
+   "vehicles"
+  ],
+  "general": [
+   "vehicles"
+  ],
   "refuses": [],
   "bins": null,
   "why": "Vehicles only."
@@ -1986,8 +2008,12 @@
   "why": "Towels/sheets/blankets are for animal bedding; bin contents not described so bins null."
  },
  "mspca-angell-and-animal-rescue-league-of-boston-vehicle-donation": {
-  "categories": [],
-  "general": [],
+  "categories": [
+   "vehicles"
+  ],
+  "general": [
+   "vehicles"
+  ],
   "refuses": [],
   "bins": null,
   "why": "Vehicles only."
@@ -2119,14 +2145,18 @@
  "piers-park-sailing-center": {
   "categories": [
    "outdoor-gear",
-   "boating"
+   "boating",
+   "vehicles"
   ],
   "general": [
    "boating"
   ],
   "refuses": [],
   "bins": null,
-  "why": "Life jackets, sails and sailing equipment; boats ignored. Sailing and boating gear."
+  "why": "Life jackets, sails and sailing equipment; boats ignored. Sailing and boating gear.",
+  "named": [
+   "boats"
+  ]
  },
  "pine-street-inn": {
   "categories": [
@@ -3077,8 +3107,12 @@
   "why": "Zines counted as books."
  },
  "wbur-vehicle-donation": {
-  "categories": [],
-  "general": [],
+  "categories": [
+   "vehicles"
+  ],
+  "general": [
+   "vehicles"
+  ],
   "refuses": [],
   "bins": null
  },

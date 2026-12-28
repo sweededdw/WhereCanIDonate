@@ -1,5 +1,5 @@
 import { describe, expect, test } from "vitest";
-import { changedWords, editDistance, isSpellingFix, suggestSpelling } from "./typos";
+import { changedWords, changesRealWord, editDistance, isSpellingFix, suggestSpelling } from "./typos";
 
 describe("editDistance", () => {
   test("counts added, dropped, changed and swapped letters", () => {
@@ -43,6 +43,13 @@ describe("suggestSpelling", () => {
     ["couch, labtop", "couch, laptop"],
   ])("%s -> %s", (a, b) => expect(suggestSpelling(a)).toBe(b));
 
-  test.each(["winter coat", "StandWithUs merch", "xqzzkw", ""])("leaves %s alone", (q) =>
+  test.each(["winter coat", "StandWithUs merch", "xqzzkw", "", "car", "boat", "cot", "rubber gloves", "bike helmet"])("leaves %s alone", (q) =>
     expect(suggestSpelling(q)).toBeNull());
+});
+
+describe("changesRealWord", () => {
+  test.each([["cot", "coat"], ["boat", "coat"], ["my car", "my cat"]])("%s is not a slip for %s", (a, b) =>
+    expect(changesRealWord(a, b)).toBe(true));
+  test.each([["wintr caot", "winter coat"], ["labtop", "laptop"], ["wintercoat", "winter coat"]])("%s is a slip for %s", (a, b) =>
+    expect(changesRealWord(a, b)).toBe(false));
 });

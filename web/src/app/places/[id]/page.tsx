@@ -119,7 +119,7 @@ async function PlaceBody({ params }: { params: Promise<{ id: string }> }) {
           <p className="mt-3 text-lg text-ink-2">
             {addressLine ??
               (loc.precision === "region"
-                ? `Serves ${loc.cities.join(", ")}`
+                ? `Serves ${loc.cities.join(", ") || "all of Greater Boston"}`
                 : `${loc.cities.join(", ")}. Exact address not on file yet.`)}
           </p>
           <p className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-ink-2">

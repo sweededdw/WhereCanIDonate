@@ -9,7 +9,7 @@ import { zodOutputFormat } from "@anthropic-ai/sdk/helpers/zod";
 import { z } from "zod";
 import { CATEGORIES } from "./categories";
 import { matchCategories, unknownWords } from "./search";
-import { isSpellingFix, suggestSpelling } from "./typos";
+import { changesRealWord, isSpellingFix, suggestSpelling } from "./typos";
 
 // The cheapest current model: picking items out of a sentence is an easy job.
 const MODEL = "claude-haiku-5-5";
@@ -49,7 +49,9 @@ Some messages end with a guess from a simple spell-checker. It only knows a shor
 
 When the visitor names a thing, use the most specific category that fits it (a crib is baby gear, not furniture).
 Leave out words that are not things to give (who it belonged to, why they are giving it, the visitor's town).
-Put anything that fits no category in "unmatched". Never make up a category.
+Put anything that fits no category in "unmatched". Never make up a category, and never stretch one to fit: a wrong category sends someone across town for nothing.
+"Cars and other vehicles" means the real thing. Toy cars are toys, car seats are baby gear, and car parts, tires and batteries fit nothing.
+Money, blood, hair, medicine, weapons, houses and land fit nothing either.
 
 Categories (slug: name, then examples):
 ${CATEGORIES.map((c) => `${c.slug}: ${c.name}${c.aliases.length ? ` (${c.aliases.slice(0, 12).join(", ")})` : ""}`).join("\n")}`;
@@ -79,6 +81,8 @@ export async function understand(text: string, again = false): Promise<Understoo
   });
   if (response.stop_reason === "refusal" || !response.parsed_output) return null;
   const { items, unmatched, corrected } = response.parsed_output;
+  // It read a real word as a slip ("cot" as "coat"), so the rest of its answer is about the wrong thing.
+  if (isSpellingFix(text, corrected) && changesRealWord(text, corrected)) return null;
   // Only a change of a letter or two per word counts; a rewording is not a typo.
   const meant = isSpellingFix(text, corrected) ? corrected.trim() : null;
   // When fixing the spelling is all the search needed, search exactly that:
@@ -93,7 +97,14 @@ export async function understand(text: string, again = false): Promise<Understoo
     const second = await understand(meant, true);
     return second && { ...second, meant: second.meant ?? meant };
   }
-  const phrases = [...new Set(items.map((i) => PHRASE.get(i.category)).filter((p): p is string => !!p))];
+  // Their own words when the keyword search reads them the same way ("couch" finds
+  // more precise matches than "furniture"), otherwise the category's phrase.
+  const phraseFor = (i: { said: string; category: string }) => {
+    const said = i.said.replace(/[,;\n]+/g, " ").trim();
+    const m = matchCategories(said);
+    return !unknownWords(said).length && m.direct.length === 1 && m.direct[0] === i.category ? said : PHRASE.get(i.category);
+  };
+  const phrases = [...new Set(items.map(phraseFor).filter((p): p is string => !!p))];
   if (!phrases.length) return null;
   return { q: phrases.join(", ").toLowerCase(), unmatched, meant };
 }

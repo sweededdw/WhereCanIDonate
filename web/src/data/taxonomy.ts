@@ -289,7 +289,7 @@ export const TAXONOMY: BrowseCategory[] = [
     examples: "Cars, motorcycles, boats, RVs",
     kind: "goods",
     groups: [
-      { name: "Vehicles", status: "later", note: "Works differently from other donations: the title is transferred and there's tax paperwork.", items: ["Cars", "Trucks", "Motorcycles", "Boats", "RVs", "Trailers", "Usable parts"] },
+      { name: "Vehicles", status: "now", note: "Works differently from other donations: the title is transferred and there's tax paperwork.", items: ["Cars", "Trucks", "Motorcycles", "Boats", "RVs", "Trailers", "Usable parts"] },
     ],
   },
   {

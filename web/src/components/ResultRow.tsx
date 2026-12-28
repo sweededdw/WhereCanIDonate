@@ -16,7 +16,7 @@ const SHOW_REFUSALS = 3;
 
 function whereLine(loc: Location) {
   if (loc.address) return `${loc.address}, ${loc.cities.join(", ")}`;
-  if (loc.precision === "region") return `Serves ${loc.cities.join(", ")}`;
+  if (loc.precision === "region") return `Serves ${loc.cities.join(", ") || "all of Greater Boston"}`;
   if (loc.methods.includes("bin")) return `Bins in ${loc.cities.join(", ")}`;
   return `${loc.cities.join(", ")} · exact address not on file`;
 }

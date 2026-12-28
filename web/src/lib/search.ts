@@ -79,7 +79,9 @@ export const ORG_TYPE_LABEL: Record<string, string> = {
 const STOP = new Set(["a", "an", "the", "of", "my", "some", "old", "bag", "bags", "box", "boxes", "bunch", "few", "lot", "lots", "i", "have", "to", "donate", "and", "for", "with", "in", "used", "new", "gently"]);
 
 function norm(word: string) {
-  let w = word.toLowerCase().replace(/[’']/g, "").replace(/[^a-z0-9-]/g, "");
+  // "décor" reads as "decor". Other alphabets are kept, so a search in another
+  // language counts as words we don't know, not as an empty search.
+  let w = word.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "").replace(/[’']/g, "").replace(/[^\p{L}\p{N}-]/gu, "").replace(/^-+|-+$/g, "");
   if (w === "clothes" || w === "clothing") return "cloth";
   if (w === "children" || w === "childrens" || w === "kid") return "kids";
   if (w.endsWith("ies") && w.length > 4) w = w.slice(0, -3) + "y";
@@ -88,16 +90,13 @@ function norm(word: string) {
   return w;
 }
 
-export function tokens(text: string) {
-  return text.split(/[\s,/]+/).map(norm).filter((w) => w && !STOP.has(w) && !/^\d+$/.test(w));
-}
+const SPLIT = /[\s,;/&+]+/;
+// "Box" and "bag" are dropped as containers, but these are things of their own.
+const pieces = (text: string) =>
+  text.replace(/\bbox[ -]springs?\b/gi, "boxspring").replace(/\blaptop[ -]bags?\b/gi, "laptopbag").split(SPLIT);
 
-function phraseIn(phrase: string[], hay: string[]) {
-  if (!phrase.length) return false;
-  for (let i = 0; i + phrase.length <= hay.length; i++) {
-    if (phrase.every((p, j) => hay[i + j] === p)) return true;
-  }
-  return false;
+export function tokens(text: string) {
+  return pieces(text).map(norm).filter((w) => w && !STOP.has(w) && !/^\d+$/.test(w));
 }
 
 const phraseKey = (text: string) => tokens(text).join(" ");
@@ -105,19 +104,106 @@ const BROAD = new Map(
   CATEGORIES.map((c) => [c.slug, new Set([c.name, ...(BROAD_ALIASES[c.slug] ?? [])].map(phraseKey))]),
 );
 
-// Every word the keyword search has a meaning for: category names and aliases,
-// plus the condition words guessCondition reads.
-const KNOWN = new Set(
-  [
-    ...CATEGORIES.flatMap((c) => [c.name, ...c.aliases]),
-    ...Object.values(BROAD_ALIASES).flat(),
-    "torn stained ripped worn out broken holes unopened unused sealed tags on",
-  ].flatMap(tokens),
-);
+// Every phrase that names a category, by its normalized words. One phrase can
+// belong to several ("towel" is linens and pet supplies).
+const PHRASES = new Map<string, string[]>();
+for (const c of CATEGORIES) {
+  for (const key of new Set([c.name, ...c.aliases].map(phraseKey))) {
+    if (key) PHRASES.set(key, [...(PHRASES.get(key) ?? []), c.slug]);
+  }
+}
+const LONGEST = Math.max(...[...PHRASES.keys()].map((k) => k.split(" ").length));
+
+const words = (text: string) => new Set(text.split(/\s+/).map(norm));
+
+// Words that describe an item, or just come along in a sentence. They don't
+// change what the item is, so they're no reason to ask the AI.
+const DESCRIBES = words(`
+  mini frozen soda kit mat small medium large big little tiny huge giant tall short long wide size xs xl xxl
+  men mens women womens boy boys girl girls kid kids baby infant toddler newborn adult teen child
+  black white red blue green pink purple yellow brown gray grey beige orange gold silver
+  wooden metal plastic leather wool cotton denim velvet silk fleece fur puffer down
+  vintage antique modern clean good great nice excellent condition working gently barely lightly
+  unwanted extra spare dining kitchen living room bedroom bathroom office outdoor patio indoor
+  queen king twin full double single electric folding pair set stack pile couple several many
+  stuff things items gear equipment donation donations donating please where can could give giving away get getting rid want need
+  that this these those it is are on at from our your his her their me we you or plus near do what how take takes who
+  winter summer torn stained ripped worn out broken holes unopened unused sealed tags`);
+
+// Words that often come before the thing itself: a coat rack is not a coat and
+// a toy car is not a car. When a known item follows, that item is the one
+// meant; when an unknown word follows, we don't know the item.
+const MODIFIES = words(`
+  art bed boat book car cat coat coffee computer desk dog dress food glass hat jacket lamp laptop paint phone
+  record shoe sink table tablet tea tie tool toy truck tv van vehicle watch wine wood`);
+
+// Look like something we know, but nobody listed takes them.
+const NOWHERE = new Set(["breast milk", "car battery", "car part", "car tire"]);
+
+type Word = { raw: string; key: string; at: number };
+type Hit = { start: number; end: number; key: string; slugs: string[] };
+
+function wordsOf(text: string): Word[] {
+  return pieces(text)
+    .map((raw, at) => ({ raw, key: norm(raw), at }))
+    .filter((w) => w.key && !STOP.has(w.key) && !/^\d+$/.test(w.key));
+}
+
+/** The items a piece of text names, left to right, longest phrases first. */
+function readItems(ws: Word[]): { hits: Hit[]; unknown: string[] } {
+  const taken = new Array<boolean>(ws.length).fill(false);
+  let hits: Hit[] = [];
+  for (let len = Math.min(LONGEST, ws.length); len > 0; len--) {
+    for (let start = ws.length - len; start >= 0; start--) {
+      if (taken.slice(start, start + len).some(Boolean)) continue;
+      const key = ws.slice(start, start + len).map((w) => w.key).join(" ");
+      const slugs = NOWHERE.has(key) ? [] : PHRASES.get(key);
+      if (!slugs) continue;
+      hits.push({ start, end: start + len, key, slugs });
+      taken.fill(true, start, start + len);
+    }
+  }
+  hits.sort((a, b) => a.start - b.start);
+  const unknown = new Set(ws.filter((w, i) => !taken[i] && !DESCRIBES.has(w.key)).map((w) => w.key));
+  hits = hits.filter((h) => {
+    if (!h.slugs.length) {
+      unknown.add(h.key.split(" ")[0]);
+      return false;
+    }
+    const next = ws[h.end];
+    // "Books, toys" and "books and toys" are two things; "book shelf" is one.
+    if (h.end - h.start > 1 || !next || next.at !== ws[h.start].at + 1) return true;
+    return !(MODIFIES.has(h.key) && !/s$/i.test(ws[h.start].raw) && (taken[h.end] || unknown.has(next.key)));
+  });
+  return { hits, unknown: [...unknown] };
+}
+
+/**
+ * The separate things in a search: "couch, crib", "couch and a winter coat".
+ * Each is searched on its own, so one item never hides another.
+ */
+export function splitItems(query: string): string[] {
+  if (PHRASES.has(phraseKey(query))) return [query.trim()];
+  return query
+    .split(/[,;\n]+/)
+    .map((p) => p.trim())
+    .filter(Boolean)
+    .flatMap((part) => {
+      const ws = wordsOf(part);
+      const { hits } = readItems(ws);
+      if (hits.length < 2) return [part];
+      return hits.map((h, i) => {
+        const from = i === 0 ? 0 : hits[i - 1].end;
+        const to = i === hits.length - 1 ? ws.length : h.end;
+        return ws.slice(from, to).map((w) => w.raw).join(" ");
+      });
+    });
+}
 
 /** Words the keyword search can't place ("standwithus", "merch"): a cue to ask the AI. */
 export function unknownWords(query: string) {
-  return tokens(query).filter((w) => !KNOWN.has(w));
+  if (PHRASES.has(phraseKey(query))) return [];
+  return [...new Set(query.split(/[,;\n]+/).flatMap((p) => readItems(wordsOf(p)).unknown))];
 }
 
 export type Match = {
@@ -129,13 +215,14 @@ export type Match = {
   phrases: string[];
   /** True when the query names a whole category ("furniture"), not one item in it ("couch"). */
   broad: boolean;
+  /** Things in the query we have no category for ("a dragon" in "couch, a dragon"). */
+  missed: string[];
 };
 
-// Several items separated by commas ("couch, crib, bike", from picking more
-// than one example on the front page) match each item on its own, then combine,
-// so the most specific phrase in one item doesn't knock out the others.
+// Several items ("couch, crib, bike", from picking more than one example on
+// the front page) match each item on its own, then combine.
 export function matchCategories(query: string): Match {
-  const parts = query.split(",").map((p) => p.trim()).filter(Boolean);
+  const parts = splitItems(query);
   if (parts.length < 2) return matchOne(query);
   const all = parts.map(matchOne);
   const direct = [...new Set(all.flatMap((m) => m.direct))];
@@ -146,38 +233,44 @@ export function matchCategories(query: string): Match {
     expanded,
     phrases: [...new Set(all.flatMap((m) => m.phrases))],
     broad: hit.length > 0 && hit.every((m) => m.broad),
+    missed: all.flatMap((m) => m.missed),
   };
 }
 
 function matchOne(query: string): Match {
-  const q = tokens(query);
-  if (!q.length) return { direct: [], expanded: null, phrases: [], broad: false };
-  const scored: { slug: string; len: number; phrase: string }[] = [];
-  for (const c of CATEGORIES) {
-    let best = 0;
-    let phrase = "";
-    for (const a of [c.name, ...c.aliases]) {
-      const t = tokens(a);
-      if (t.length > best && phraseIn(t, q)) { best = t.length; phrase = t.join(" "); }
-    }
-    if (best) scored.push({ slug: c.slug, len: best, phrase });
-  }
-  // Prefer the most specific phrase: "winter coat" beats "coat" beats nothing.
-  const top = Math.max(0, ...scored.map((s) => s.len));
-  const hits = scored.filter((s) => s.len === top);
-  const direct = hits.map((s) => s.slug);
-  const expanded = new Set<string>();
-  for (const s of direct) {
-    expanded.add(s);
-    ancestors(s).forEach((a) => expanded.add(a));
-    descendants(s).forEach((d) => expanded.add(d));
-  }
+  if (!query.trim()) return { direct: [], expanded: null, phrases: [], broad: false, missed: [] };
+  // "Bags" alone is a thing to give, though "bags of clothes" is about the clothes.
+  const whole = /^\s*bags?\s*$/i.test(query) ? undefined : PHRASES.get(phraseKey(query));
+  const hits: { key: string; slugs: string[] }[] = /^\s*bags?\s*$/i.test(query)
+    ? [{ key: phraseKey("purses"), slugs: ["bags"] }]
+    : whole
+      ? [{ key: phraseKey(query), slugs: whole }]
+      : readItems(wordsOf(query)).hits;
+  const direct = [...new Set(hits.flatMap((h) => h.slugs))];
+  // Something was typed but nothing recognized: an empty set, which no place matches.
+  const expanded = new Set(direct.flatMap((s) => [s, ...ancestors(s), ...descendants(s)]));
   return {
     direct,
     expanded,
-    phrases: [...new Set(hits.map((h) => h.phrase))],
-    broad: hits.length > 0 && hits.every((h) => BROAD.get(h.slug)?.has(h.phrase)),
+    phrases: [...new Set(hits.map((h) => h.key))],
+    broad: hits.length > 0 && hits.every((h) => h.slugs.every((s) => BROAD.get(s)?.has(h.key))),
+    missed: direct.length ? [] : [query.trim()],
   };
+}
+
+// A place that names kitchen tables takes tables, and one that names beds takes
+// bunk beds. Only within a category: a bathing suit is not a suit.
+const alike = new Map<string, boolean>();
+function sameKind(a: string, b: string) {
+  if (a === b) return true;
+  const key = `${a}|${b}`;
+  let same = alike.get(key);
+  if (same === undefined) {
+    const inB = PHRASES.get(b) ?? [];
+    same = (a.endsWith(` ${b}`) || b.endsWith(` ${a}`)) && (PHRASES.get(a) ?? []).some((s) => inB.includes(s));
+    alike.set(key, same);
+  }
+  return same;
 }
 
 /**
@@ -198,7 +291,7 @@ export function categoryMatch(
   // Rows without the research fields fall back to plain category overlap.
   if (!loc.general) return { match: loc.categories.some((c) => m.expanded!.has(c)), exact: m.direct.some((d) => loc.categories.includes(d)) };
   const has = (slug: string) => loc.categories.includes(slug);
-  if (m.direct.some(has) && m.phrases.some((p) => loc.named?.includes(p))) return { match: true, exact: true };
+  if (m.direct.some(has) && m.phrases.some((p) => loc.named?.some((n) => sameKind(n, p)))) return { match: true, exact: true };
   const up = new Set(m.direct.flatMap((d) => [d, ...ancestors(d)]));
   const refused = loc.refuses?.find((c) => up.has(c));
   if (refused) return { match: false, refused };
@@ -210,14 +303,21 @@ export function categoryMatch(
 }
 
 export function guessCondition(query: string): Condition | null {
-  const q = query.toLowerCase();
-  if (/\b(torn|stained|ripped|worn[- ]?out|broken|holes?)\b/.test(q)) return "worn";
+  const q = query.toLowerCase().replace(/\bnew (balance|york|england|era|testament)\b|\bhole punch(es)?\b/g, "");
+  if (/\b(torn|stained|ripped|worn|broken|holes?)\b/.test(q)) return "worn";
   if (/\b(new|unopened|unused|sealed|tags on)\b/.test(q)) return "new";
   return null;
 }
 
 // Does one of this place's "won't accept" rules cover what the user typed?
 // hard: the place won't take it. soft: it depends on condition, which we don't know yet.
+const ruleWords = new Map<string, string[]>();
+function wordsInRule(rule: string) {
+  let w = ruleWords.get(rule);
+  if (!w) ruleWords.set(rule, (w = tokens(rule.replace(/\b(over|~?\d+\s*yrs?)\b/g, "")).filter((x) => x !== "opened")));
+  return w;
+}
+
 export function refusal(
   loc: Location,
   query: string,
@@ -228,8 +328,8 @@ export function refusal(
   for (const rule of loc.doesNotAccept) {
     const usedOnly = /\b(used|opened)\b/.test(rule);
     if (usedOnly && condition === "new") continue;
-    const words = tokens(rule.replace(/\b(over|~?\d+\s*yrs?)\b/g, "")).filter((w) => w !== "opened");
-    if (words.length && words.every((w) => q.has(w))) {
+    const inRule = wordsInRule(rule);
+    if (inRule.length && inRule.every((w) => q.has(w))) {
       return { rule, hard: !usedOnly || condition !== null };
     }
   }
@@ -312,7 +412,7 @@ export function search(input: SearchInput): ReturnType<typeof searchOne> {
   // A list ("couch, crib") is one search per item, merged: a place shows up if it
   // takes any of them, and one item's "won't take" rule doesn't hide a place
   // that takes another.
-  const parts = input.q.split(",").map((p) => p.trim()).filter(Boolean);
+  const parts = splitItems(input.q);
   if (parts.length < 2) return searchOne(input);
   const runs = parts.map((q) => searchOne({ ...input, q, condition: input.condition ?? guessCondition(input.q) }));
   const merge = (lists: Result[][]) => {
@@ -337,6 +437,7 @@ export function search(input: SearchInput): ReturnType<typeof searchOne> {
     condition: runs[0].condition,
     hasQuery: runs.some((r) => r.hasQuery),
     understood: runs.some((r) => r.understood),
+    missed: runs.flatMap((r) => r.missed),
   };
 }
 
@@ -376,5 +477,5 @@ function searchOne(input: SearchInput) {
 
   nearby.sort(byRank);
   regional.sort(byName);
-  return { nearby, regional, ruledOut, skippedForCondition, direct, condition, hasQuery: expanded !== null, understood: direct.length > 0 };
+  return { nearby, regional, ruledOut, skippedForCondition, direct, condition, hasQuery: expanded !== null, understood: direct.length > 0, missed: matched.missed };
 }
