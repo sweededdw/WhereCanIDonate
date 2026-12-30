@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   },
   description:
     "Type what you're giving and your ZIP or town. See nearby places that will take it, when they're open, and what they turn away. Boston and towns within 30 miles.",
+  openGraph: { siteName: "CanIDonateThis", type: "website" },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

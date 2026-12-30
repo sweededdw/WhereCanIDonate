@@ -1,5 +1,15 @@
 import { FilingCabinet } from "@/components/FilingCabinet";
 import { SearchForm } from "@/components/SearchForm";
+import { SITE_URL } from "@/lib/site";
+
+// Tells Google what to call the site, and which logo is ours.
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "WebSite", name: "CanIDonateThis", alternateName: ["Can I Donate This", "canidonatethis.com"], url: `${SITE_URL}/` },
+    { "@type": "Organization", name: "CanIDonateThis", url: `${SITE_URL}/`, logo: `${SITE_URL}/logo.png` },
+  ],
+};
 
 // The front page is a headline and the search bar, on a tinted rounded panel,
 // with the filing cabinet of the site's other pages below it. The sections
@@ -7,6 +17,7 @@ import { SearchForm } from "@/components/SearchForm";
 export default function Home() {
   return (
     <>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
     <section className="px-4 pt-4 sm:px-6">
       <div className="relative isolate mx-auto max-w-7xl overflow-hidden rounded-[2.5rem] bg-paper-2 px-5 py-20 sm:rounded-[3rem] sm:px-10 sm:py-28">
         {/* Soft light from above, so the panel doesn't read as flat. */}
