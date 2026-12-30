@@ -5,6 +5,7 @@
 // else is general advice that holds in any town.
 
 import { ancestors } from "@/lib/categories";
+import { withoutDeniedFlaws } from "@/lib/search";
 
 export type DisposalStep = {
   title: string;
@@ -243,7 +244,7 @@ const CLOTHING = new Set(["clothing", "linens", "shoes"]);
  *  categories it matched. A search for clothing in worn condition gets the
  *  worn-clothes guide. */
 export function disposalGuideFor(query: string, categories: string[], condition?: string | null): DisposalGuide | null {
-  const q = ` ${query.toLowerCase().replace(/[^a-z0-9 -]+/g, " ").replace(/\s+/g, " ")} `;
+  const q = ` ${withoutDeniedFlaws(query).toLowerCase().replace(/[^a-z0-9 -]+/g, " ").replace(/\s+/g, " ")} `;
   for (const g of DISPOSAL) {
     if (g.phrases.some((p) => q.includes(` ${p} `))) return g;
   }

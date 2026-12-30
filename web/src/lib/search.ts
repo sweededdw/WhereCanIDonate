@@ -93,7 +93,12 @@ function norm(word: string) {
 const SPLIT = /[\s,;/&+]+/;
 // "Box" and "bag" are dropped as containers, but these are things of their own.
 const pieces = (text: string) =>
-  text.replace(/\bbox[ -]springs?\b/gi, "boxspring").replace(/\blaptop[ -]bags?\b/gi, "laptopbag").split(SPLIT);
+  text
+    .replace(/\bbox[ -]springs?\b/gi, "boxspring")
+    .replace(/\blaptop[ -]bags?\b/gi, "laptopbag")
+    .replace(/\bsecond[ -]hand\b/gi, "secondhand")
+    .replace(/\bpre[ -](owned|loved)\b/gi, "pre$1")
+    .split(SPLIT);
 
 export function tokens(text: string) {
   return pieces(text).map(norm).filter((w) => w && !STOP.has(w) && !/^\d+$/.test(w));
@@ -128,7 +133,8 @@ const DESCRIBES = words(`
   queen king twin full double single electric folding pair set stack pile couple several many
   stuff things items gear equipment donation donations donating please where can could give giving away get getting rid want need
   that this these those it is are on at from our your his her their me we you or plus near do what how take takes who
-  winter summer torn stained ripped worn out broken holes unopened unused sealed tags`);
+  winter summer torn stained stain stains ripped rips tears worn out broken cracked damaged holes unopened unused unworn sealed tags
+  like like-new barely hardly rarely lightly slightly well loved once twice never been no not without secondhand preowned preloved`);
 
 // Words that often come before the thing itself: a coat rack is not a coat and
 // a toy car is not a car. When a known item follows, that item is the one
@@ -138,7 +144,7 @@ const MODIFIES = words(`
   record shoe sink table tablet tea tie tool toy truck tv van vehicle watch wine wood`);
 
 // Look like something we know, but nobody listed takes them.
-const NOWHERE = new Set(["breast milk", "car battery", "car part", "car tire"]);
+const NOWHERE = new Set(["breast milk", "car battery", "car part", "car tire", "wood stain"]);
 
 type Word = { raw: string; key: string; at: number };
 type Hit = { start: number; end: number; key: string; slugs: string[] };
@@ -182,7 +188,8 @@ function readItems(ws: Word[]): { hits: Hit[]; unknown: string[] } {
  * The separate things in a search: "couch, crib", "couch and a winter coat".
  * Each is searched on its own, so one item never hides another.
  */
-export function splitItems(query: string): string[] {
+export function splitItems(typed: string): string[] {
+  const query = withoutDeniedFlaws(typed);
   if (PHRASES.has(phraseKey(query))) return [query.trim()];
   return query
     .split(/[,;\n]+/)
@@ -201,7 +208,8 @@ export function splitItems(query: string): string[] {
 }
 
 /** Words the keyword search can't place ("standwithus", "merch"): a cue to ask the AI. */
-export function unknownWords(query: string) {
+export function unknownWords(typed: string) {
+  const query = withoutDeniedFlaws(typed);
   if (PHRASES.has(phraseKey(query))) return [];
   return [...new Set(query.split(/[,;\n]+/).flatMap((p) => readItems(wordsOf(p)).unknown))];
 }
@@ -237,7 +245,8 @@ export function matchCategories(query: string): Match {
   };
 }
 
-function matchOne(query: string): Match {
+function matchOne(typed: string): Match {
+  const query = withoutDeniedFlaws(typed);
   if (!query.trim()) return { direct: [], expanded: null, phrases: [], broad: false, missed: [] };
   // "Bags" alone is a thing to give, though "bags of clothes" is about the clothes.
   const whole = /^\s*bags?\s*$/i.test(query) ? undefined : PHRASES.get(phraseKey(query));
@@ -302,10 +311,37 @@ export function categoryMatch(
   return { match: false };
 }
 
+// ---------- condition ----------
+
+const FLAW = String.raw`(?:torn|tears?|ripped|rips?|stained|stains?|holes?|broken|cracked|cracks?|damaged?|worn(?:[ -]out)?)`;
+// "no holes", "not broken", "no rips, stains or holes". The list only runs on
+// when "or" closes it: in "couch not broken, torn towels" the towels are torn.
+const DENIED_FLAW = new RegExp(
+  String.raw`\b(?:no|not|without|(?:is|are|was|were|has|have|does|do)n[’']?t(?: have)?)\s+(?:(?:any|a|at all|really|visible|big|small)\s+)*${FLAW}(?:(?:\s*,\s*${FLAW})*\s*,?\s*(?:or|nor)\s+(?:any\s+)?${FLAW})?(?![\w-])`,
+  "gi",
+);
+
+/** The search without the flaws it says the item doesn't have: "shirt with no holes" is about a shirt. */
+export function withoutDeniedFlaws(text: string) {
+  const rest = text.replace(DENIED_FLAW, " ");
+  return rest === text || !/[\p{L}\p{N}]/u.test(rest) ? text : rest.replace(/\s+/g, " ").trim();
+}
+
+// Words that look like a condition but belong to a name or a thing.
+const NOT_A_CONDITION =
+  /\bnew (?:balance|york(?:er)?|england|era|testament|jersey|hampshire)\b|\b(?:donut|doughnut|bullet) holes?\b|\bhole[ -]punch(?:e[sd]|ers?)?\b|\bwood stains?\b|\bstain[ -]removers?\b|\bstained[ -]glass\b|\bbroken[ -]in\b|\bused to\b|\bnot (?:brand )?new\b/g;
+
+/** What a search says about the item's condition. The order matters: "gently worn" is not "worn". */
 export function guessCondition(query: string): Condition | null {
-  const q = query.toLowerCase().replace(/\bnew (balance|york|england|era|testament)\b|\bhole punch(es)?\b/g, "");
-  if (/\b(torn|stained|ripped|worn|broken|holes?)\b/.test(q)) return "worn";
-  if (/\b(new|unopened|unused|sealed|tags on)\b/.test(q)) return "new";
+  const q = query.toLowerCase().replace(/[’']/g, "'").replace(NOT_A_CONDITION, " ");
+  if (/\blike[ -]new\b|\b(barely|hardly|rarely)( been)? (worn|used)\b|\b(worn|used)( only| just)? (once|twice)\b/.test(q)) return "like_new";
+  if (/\b(never|not)( been)? (used|opened)\b|\bnever( been)? worn\b|\bunworn\b/.test(q)) return "new";
+  if (/\b(gently|lightly|slightly|well)[ -](worn|used|loved)\b/.test(q)) return "used";
+  // Not withoutDeniedFlaws(): when the flaw is all that was typed ("no holes"), it still isn't there.
+  const said = q.replace(DENIED_FLAW, " ");
+  if (/\b(torn|ripped|stained|stains?|holes?|broken|cracked|damaged|worn)\b/.test(said)) return "worn";
+  if (/\b(new|unopened|unused|sealed|tags on)\b/.test(said)) return "new";
+  if (/\b(used|second[ -]?hand|pre[ -]?(owned|loved))\b/.test(said)) return "used";
   return null;
 }
 
@@ -323,7 +359,7 @@ export function refusal(
   query: string,
   condition: Condition | null,
 ): { rule: string; hard: boolean } | null {
-  const q = new Set(tokens(query));
+  const q = new Set(tokens(withoutDeniedFlaws(query)));
   if (!q.size) return null;
   for (const rule of loc.doesNotAccept) {
     const usedOnly = /\b(used|opened)\b/.test(rule);
