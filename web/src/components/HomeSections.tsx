@@ -35,7 +35,7 @@ const FAQ = [
   },
   {
     q: "Do you take donations or money?",
-    a: "No. WhereCanIDonate is a directory. We point you to the organizations, and you give to them directly.",
+    a: "No. CanIDonateThis is a directory. We point you to the organizations, and you give to them directly.",
   },
 ];
 

@@ -34,7 +34,7 @@ export default function WorkupPage() {
     <div className="mx-auto max-w-4xl px-5 pt-14">
       <h1 className="page-title">Site plan and launch steps</h1>
       <p className="mt-4 max-w-2xl text-lg text-ink-2">
-        How WhereCanIDonate.com goes from this local prototype to a live site. Open a section to read it. Companion to{" "}
+        How CanIDonateThis.com goes from this local prototype to a live site. Open a section to read it. Companion to{" "}
         <code className="text-base">BUILD_PLAN.md</code>.
       </p>
       {/* The list of sections is the table of contents; each opens in place. */}
@@ -419,7 +419,7 @@ function Publish() {
     },
     {
       title: "Connect the domain",
-      body: "Someone else owns wherecanidonate.com, so pick another name. Buy it through Vercel or any registrar. Add it to the Vercel project and point DNS at Vercel. HTTPS is automatic.",
+      body: "Done: www.canidonatethis.com is on the Vercel project, and the old wherecanidonate.vercel.app address redirects to it. HTTPS is automatic.",
     },
     {
       title: "Verify, then launch",

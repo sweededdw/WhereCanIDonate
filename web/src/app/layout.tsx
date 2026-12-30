@@ -6,8 +6,8 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: "WhereCanIDonate — find who takes what you're giving",
-    template: "%s · WhereCanIDonate",
+    default: "CanIDonateThis — find who takes what you're giving",
+    template: "%s · CanIDonateThis",
   },
   description:
     "Type what you're giving and your ZIP or town. See nearby places that will take it, when they're open, and what they turn away. Boston and towns within 30 miles.",

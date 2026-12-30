@@ -1,4 +1,4 @@
-# WhereCanIDonate.com — Build Plan
+# CanIDonateThis.com — Build Plan
 
 **Goal:** One place where someone types *"I have a bag of kids' clothes / a couch / 40 paperbacks / canned food"* plus their ZIP code and gets a list of nearby places that will actually take it: where to go, when they're open, and what they reject.
 

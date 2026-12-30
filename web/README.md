@@ -1,4 +1,4 @@
-# WhereCanIDonate.com: web app
+# CanIDonateThis.com: web app
 
 Local prototype of the site described in [../BUILD_PLAN.md](../BUILD_PLAN.md).
 

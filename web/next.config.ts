@@ -4,6 +4,16 @@ import { PHASE_DEVELOPMENT_SERVER } from "next/constants";
 const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
+  // The site's first address. Old links and search results go to the same page
+  // on the real domain, so the two never compete.
+  redirects: async () => [
+    {
+      source: "/:path*",
+      has: [{ type: "host", value: "wherecanidonate.vercel.app" }],
+      destination: "https://www.canidonatethis.com/:path*",
+      permanent: true,
+    },
+  ],
   turbopack: {
     rules: {
       "*.css": {
